@@ -170,7 +170,7 @@ def build_mix(dur, voice, vsr, slides, events, seed):
             if cnt > hold: last = min(v, last + .6 / rel)
         out[i] = last
     duck = np.interp(np.arange(len(duck)), np.arange(len(out)) * fr + fr / 2, out).astype(np.float32)
-    music *= duck[:, None]; fol *= (1 - .3 * (1 - duck))[:, None]
+    music *= duck[:, None]; fol *= (1 - .55 * (1 - duck))[:, None]  # SFX duck under speech (29 Nov): ~-3 dB, was ~-1.7 dB
     if end_t < dur:
         a, b = int((end_t - .35) * SR), int(end_t * SR); music[a:b] = 0
     for e in events:
