@@ -1,0 +1,16 @@
+Stop changing structures without the Where-Used List.
+
+SAP ABAP structures and table types, Part 2 of 16: where an SE11 structure is used.
+
+1. Program: a variable typed with a structure is a work area
+2. Function module: a parameter type, e.g. ORDER_HEADER_IN LIKE BAPISDHD1 in BAPI_SALESORDER_CREATEFROMDAT2
+3. Table: .INCLUDE ZS_ADDRESS
+4. SE11 Where-Used List shows every user before you change it
+
+Save this for your next structure change.
+
+Next: Part 3, Create a structure in SE11 (tomorrow at 9 AM).
+
+Follow the series so you don't miss it.
+
+#sap #abap #sapabap #ddic #abapcodevault

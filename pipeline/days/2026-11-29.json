@@ -1,0 +1,645 @@
+{
+ "date": "2026-11-29",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "series": "course",
+   "format": "course_lesson",
+   "syllabus": "3.3",
+   "parts": 18,
+   "part": 18,
+   "time": "09:00",
+   "slug": "table-recap-quiz",
+   "tag": "DDIC · Tables 18/18",
+   "comment_word": "SE11",
+   "slides": [
+    {
+     "kind": "cover",
+     "style": "question",
+     "kicker": "Tables · Part 18/18",
+     "title": "Can you pass the *table quiz*?",
+     "voiceover": "Stop: can you answer these three table questions? Last time we learned table mistakes and interview questions. Now, the recap quiz.",
+     "spoken": "Stop: can you answer these three table questions? Last time we learned table mistakes and interview questions. Now, the recap quiz."
+    },
+    {
+     "kind": "scene",
+     "scene": "assemble",
+     "label": "THE WHOLE TOPIC",
+     "heading": "Everything on *one table*",
+     "table": "ZTAIRLINE",
+     "layers": [
+      {
+       "title": "Delivery class A",
+       "sub": "application data",
+       "say": "delivery"
+      },
+      {
+       "title": "Key fields on top",
+       "sub": "MANDT first, then CARRID",
+       "say": "keys"
+      },
+      {
+       "title": "Technical settings",
+       "sub": "data class · size · buffering",
+       "say": "technical"
+      },
+      {
+       "title": "Foreign key",
+       "sub": "COUNTRY → check table T005",
+       "say": "foreign"
+      }
+     ],
+     "say_act": "activate",
+     "voiceover": "Here's the whole topic on one table. Delivery class A, for application data. Keys on top, MANDT first. Technical settings: data class, size and buffering. A foreign key to T zero zero five for the country. Then you activate it, and the table is real.",
+     "spoken": "Here's the whole topic on one table. Delivery class A, for application data. Keys on top, MANDT first. Technical settings: data class, size and buffering. A foreign key to T005 for the country. Then you activate it, and the table is real."
+    },
+    {
+     "kind": "quiz",
+     "question": "Sales orders: which *delivery class*?",
+     "options": [
+      "A (application)",
+      "C (customizing)",
+      "S (system)"
+     ],
+     "answer": 0,
+     "countdown": true,
+     "reveal": true,
+     "voiceover": "Question one. Your table stores sales orders. Which delivery class? Think. It's A, for application data. C is for customizing.",
+     "spoken": "Question one. Your table stores sales orders. Which delivery class? Think. It's A, for application data. C is for customizing."
+    },
+    {
+     "kind": "quiz",
+     "question": "VBAK changes all day. *Buffering*?",
+     "options": [
+      "Fully buffered",
+      "Single records",
+      "Not allowed"
+     ],
+     "answer": 2,
+     "countdown": true,
+     "reveal": true,
+     "voiceover": "Question two. VBAK changes all day. What's its buffering setting? Think. Buffering not allowed. Other servers would read old values.",
+     "spoken": "Question two. VBAK changes all day. What's its buffering setting? Think. Buffering not allowed. Other servers would read old values."
+    },
+    {
+     "kind": "quiz",
+     "question": "A CURR field needs a *what*?",
+     "options": [
+      "Reference field",
+      "Check table",
+      "Search help"
+     ],
+     "answer": 0,
+     "countdown": true,
+     "reveal": true,
+     "voiceover": "Question three. A CURR field won't activate alone. What does it need? Think. A reference field, pointing to a CUKY currency key.",
+     "spoken": "Question three. A CURR field won't activate alone. What does it need? Think. A reference field, pointing to a CUKY currency key."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "*ZTAIRLINE* with real rows",
+     "tcode": "SE16N",
+     "title": "Table ZTAIRLINE · 2 entries",
+     "columns": [
+      "MANDT",
+      "CARRID",
+      "CARRNAME",
+      "COUNTRY",
+      "CURRCODE"
+     ],
+     "rows": [
+      [
+       "100",
+       "LH",
+       "Lufthansa",
+       "DE",
+       "EUR"
+      ],
+      [
+       "100",
+       "AA",
+       "American Airlines",
+       "US",
+       "USD"
+      ]
+     ],
+     "row_say": [
+      "Lufthansa",
+      "American"
+     ],
+     "voiceover": "And here it is in SE16N. Client one hundred, Lufthansa, Germany, in euro. Then American Airlines, in the US, in dollars.",
+     "spoken": "And here it is in SE16N. Client 100, Lufthansa, Germany, in euro. Then American Airlines, in the US, in dollars."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "REMEMBER",
+     "heading": "Keys, settings, *activate*",
+     "tiles": [
+      {
+       "title": "Keys on top, MANDT first",
+       "icon": "key",
+       "say": "keys"
+      },
+      {
+       "title": "Settings + foreign keys",
+       "icon": "check",
+       "say": "settings"
+      },
+      {
+       "title": "Activate = real table",
+       "icon": "db",
+       "say": "activate"
+      }
+     ],
+     "accent": 2,
+     "voiceover": "Takeaway: keys on top, client first. Settings and foreign keys keep data clean. Activate, and SAP builds the real table for you.",
+     "spoken": "Takeaway: keys on top, client first. Settings and foreign keys keep data clean. Activate, and SAP builds the real table for you."
+    }
+   ],
+   "next": {
+    "title": "Sunday FAQ · *Classic* or RAP first?",
+    "when": "today at 1 PM",
+    "voice": "Sunday FAQ, classic or RAP first",
+    "vo": "At one PM: should a fresher skip the classic stuff and jump straight to RAP?"
+   },
+   "caption": "Stop: can you answer these three SAP table questions?\n\nSAP ABAP tables, Part 18 of 18: the recap quiz for database tables in SE11.\n\n1. Sales orders: which delivery class? A, application data (C is customizing)\n2. VBAK changes all day: buffering? Buffering not allowed\n3. A CURR field needs a reference field to a CUKY currency key\n4. The whole topic on one table: ZTAIRLINE, with real rows in SE16N\n\nComment your score: how many did you get right?\n\nNext: Sunday FAQ, Classic or RAP first? (today at 1 PM).\n\nFollow the series so you don't miss it.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#ddic",
+    "#abapcodevault"
+   ]
+  },
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "format": "faq",
+   "time": "13:00",
+   "slug": "faq-classic-or-rap",
+   "tag": "FAQ",
+   "comment_word": "RAP",
+   "rehook": {
+    "stamp": "Common mistake",
+    "slide": 3
+   },
+   "slides": [
+    {
+     "kind": "cover",
+     "style": "question",
+     "kicker": "Sunday FAQ",
+     "title": "Classic first, or *straight to RAP*?",
+     "subtitle": "The order that works",
+     "voiceover": "Stop learning RAP before these three basics. Here's the order that works, in four steps.",
+     "spoken": "Stop learning RAP before these three basics. Here's the order that works, in four steps."
+    },
+    {
+     "kind": "scene",
+     "scene": "tower",
+     "label": "THE PROBLEM",
+     "heading": "RAP needs a *base*",
+     "top": "RAP",
+     "base": [
+      {
+       "title": "Core syntax + internal tables",
+       "say": "syntax"
+      },
+      {
+       "title": "Dictionary + SQL",
+       "say": "dictionary"
+      },
+      {
+       "title": "CDS views",
+       "say": "views"
+      }
+     ],
+     "say_drop": "jump",
+     "say_fall": "falls",
+     "say_land": "stands",
+     "fail_note": "no basics: every line is a mystery",
+     "ok_note": "built on the basics, it stands",
+     "voiceover": "Many freshers jump straight to RAP. It falls over fast. RAP is built on top of the basics. First syntax and internal tables. Then the dictionary and SQL. Then CDS views. Now RAP stands on solid ground.",
+     "spoken": "Many freshers jump straight to RAP. It falls over fast. RAP is built on top of the basics. First syntax and internal tables. Then the dictionary and SQL. Then CDS views. Now RAP stands on solid ground."
+    },
+    {
+     "kind": "flow",
+     "label": "4 STEPS",
+     "heading": "The order in *4 steps*",
+     "steps": [
+      "Core syntax, internal tables",
+      "Dictionary + SQL",
+      "CDS views",
+      "RAP on the BTP trial"
+     ],
+     "voiceover": "One: core syntax and internal tables, in any system. Two: the dictionary and SQL, which we're doing now. Three: CDS views, which define the data model. Four: RAP itself, on the free BTP trial.",
+     "spoken": "One: core syntax and internal tables, in any system. Two: the dictionary and SQL, which we're doing now. Three: CDS views, which define the data model. Four: RAP itself, on the free BTP trial."
+    },
+    {
+     "kind": "versus",
+     "label": "COMMON MISTAKE",
+     "heading": "Tutorials *in the wrong order*",
+     "bad": {
+      "title": "RAP first",
+      "sub": "every line uses basics you skipped",
+      "say": "starting"
+     },
+     "good": {
+      "title": "Basics, then RAP",
+      "sub": "RAP is just the next layer",
+      "say": "learn"
+     },
+     "voiceover": "Common mistake: starting with RAP tutorials. Every line uses basics you never learned. Learn the basics first, and RAP becomes the next layer.",
+     "spoken": "Common mistake: starting with RAP tutorials. Every line uses basics you never learned. Learn the basics first, and RAP becomes the next layer."
+    },
+    {
+     "kind": "answer",
+     "label": "GOOD TO KNOW",
+     "heading": "Classic code *isn't dead*",
+     "body": "Real projects still run and maintain classic code. New cloud code adds stricter rules on top.",
+     "highlight": "still run",
+     "voiceover": "Good to know: classic code isn't going away. Real projects still run it and need people to maintain it. New cloud code just adds stricter rules on top.",
+     "spoken": "Good to know: classic code isn't going away. Real projects still run it and need people to maintain it. New cloud code just adds stricter rules on top."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "TAKEAWAY",
+     "heading": "Basics, CDS, *then RAP*",
+     "tiles": [
+      {
+       "title": "Basics first",
+       "icon": "code",
+       "say": "basics"
+      },
+      {
+       "title": "CDS views next",
+       "icon": "table",
+       "say": "CDS"
+      },
+      {
+       "title": "RAP on top",
+       "icon": "check",
+       "say": "RAP"
+      }
+     ],
+     "accent": 2,
+     "voiceover": "Takeaway: basics first, CDS views next, RAP on top. Our course follows exactly this order.",
+     "spoken": "Takeaway: basics first, CDS views next, RAP on top. Our course follows exactly this order."
+    }
+   ],
+   "next": {
+    "title": "Part 1 · What is a *structure*?",
+    "when": "today at 5 PM",
+    "voice": "part one, what is a structure",
+    "vo": "At five PM: a new topic. Why six loose fields should become one."
+   },
+   "caption": "Stop learning RAP before these three basics.\n\nClassic ABAP or RAP first? A common question from SAP ABAP freshers. The order that works:\n\n1. Core syntax and internal tables\n2. The ABAP Dictionary and ABAP SQL\n3. CDS views, the data model RAP is built on\n4. RAP itself, on the free SAP BTP trial\n\nClassic code is not going away: real projects still run and maintain it. New cloud code adds stricter rules on top.\n\nWhich step are you on right now?\n\nNext: Part 1, What is a structure? (today at 5 PM).\n\nABAP Interview Pack (160 Q&A): link in bio.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#sapfresher",
+    "#abapcodevault"
+   ]
+  },
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "series": "course",
+   "format": "course_lesson",
+   "syllabus": "3.4",
+   "parts": 16,
+   "part": 1,
+   "time": "17:00",
+   "slug": "structure-what-why",
+   "tag": "DDIC · Structures 1/16",
+   "comment_word": "STRUCTURE",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "Structures & table types · Part 1/16",
+     "title": "Ten calls for *one new field*?",
+     "voiceover": "Stop changing ten calls for one new field. Last time we learned the tables recap. Now, a new topic: structures.",
+     "spoken": "Stop changing ten calls for one new field. Last time we learned the tables recap. Now, a new topic: structures."
+    },
+    {
+     "kind": "scene",
+     "scene": "bundle",
+     "label": "THE PROBLEM",
+     "heading": "Loose fields *everywhere*",
+     "structure": "ZS_CUSTOMER",
+     "say_add": "add",
+     "say_bundle": "structure",
+     "say_one": "variable",
+     "var_name": "ls_customer",
+     "voiceover": "Why do we need them? Your program passes six customer fields around. Now add a postcode. Every call has to change. A structure fixes that. It bundles the fields under one name. Now one variable carries every field.",
+     "spoken": "Why do we need them? Your program passes six customer fields around. Now add a postcode. Every call has to change. A structure fixes that. It bundles the fields under one name. Now one variable carries every field."
+    },
+    {
+     "kind": "versus",
+     "label": "COMMON MISTAKE",
+     "heading": "A structure is *not a table*",
+     "bad": {
+      "title": "Structure stores rows",
+      "sub": "nothing goes to the database",
+      "say": "thinking"
+     },
+     "good": {
+      "title": "Structure = a layout",
+      "sub": "the data lives in your variable",
+      "say": "layout"
+     },
+     "voiceover": "Common mistake: thinking a structure stores rows. It doesn't. It's only a layout. The data lives in your variable while the program runs.",
+     "spoken": "Common mistake: thinking a structure stores rows. It doesn't. It's only a layout. The data lives in your variable while the program runs."
+    },
+    {
+     "kind": "code",
+     "label": "CODE",
+     "heading": "One variable, *all fields*",
+     "typewriter": true,
+     "filename": "z_customer_demo.abap",
+     "code": "DATA ls_customer TYPE zs_customer.\nls_customer-name = 'Miller'.\nls_customer-city = 'Berlin'.\nWRITE ls_customer-city.",
+     "voiceover": "In code, declare one variable typed with the structure. Then reach each field with a hyphen. Each field inside a structure is called a component.",
+     "spoken": "In code, declare one variable typed with the structure. Then reach each field with a hyphen. Each field inside a structure is called a component."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "What *ls_customer* holds",
+     "tcode": "DEBUG",
+     "title": "ls_customer · TYPE ZS_CUSTOMER",
+     "columns": [
+      "Component",
+      "Value"
+     ],
+     "rows": [
+      [
+       "NAME",
+       "Miller"
+      ],
+      [
+       "STREET",
+       "Main Street 5"
+      ],
+      [
+       "CITY",
+       "Berlin"
+      ],
+      [
+       "COUNTRY",
+       "DE"
+      ]
+     ],
+     "row_say": [
+      "name",
+      "street",
+      "city",
+      "country"
+     ],
+     "voiceover": "At runtime it holds one customer. Name Miller, a street, city Berlin, country DE, all in one place.",
+     "spoken": "At runtime it holds one customer. Name Miller, a street, city Berlin, country DE, all in one place."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "REMEMBER",
+     "heading": "Group, *no data*, one shape",
+     "tiles": [
+      {
+       "title": "Groups fields",
+       "icon": "table",
+       "say": "groups"
+      },
+      {
+       "title": "Holds no data",
+       "icon": "cross",
+       "say": "data"
+      },
+      {
+       "title": "Gives a variable its shape",
+       "icon": "check",
+       "say": "shape"
+      }
+     ],
+     "accent": 0,
+     "voiceover": "Takeaway: a structure groups fields under one name. It holds no data. It gives one variable its shape, so it carries everything.",
+     "spoken": "Takeaway: a structure groups fields under one name. It holds no data. It gives one variable its shape, so it carries everything."
+    }
+   ],
+   "next": {
+    "title": "Part 2 · Where *structures* are used",
+    "when": "tonight at 7:30 PM",
+    "voice": "part two, where structures are used",
+    "quiz": {
+     "question": "Quiz: does a structure *store rows*?",
+     "options": [
+      "Yes",
+      "No"
+     ]
+    },
+    "vo": "Quiz: does a structure store rows? The answer is in this reel. Comment it."
+   },
+   "caption": "Stop changing ten calls for one new field.\n\nSAP ABAP structures and table types, Part 1 of 16: what an SE11 structure is and why you need it.\n\n1. Loose fields: one new field means changing every call\n2. A structure groups fields under one name (ZS_CUSTOMER)\n3. Common mistake: a structure stores no rows, it is only a layout\n4. DATA ls_customer TYPE zs_customer, then ls_customer-city\n5. Each field inside is a component\n\nQuiz: does a structure store rows? Comment your answer, it is in the reel.\n\nNext: Part 2, Where structures are used (tonight at 7:30 PM).\n\nFollow the series so you don't miss it.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#ddic",
+    "#abapcodevault"
+   ]
+  },
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "series": "course",
+   "format": "course_lesson",
+   "syllabus": "3.4",
+   "parts": 16,
+   "part": 2,
+   "time": "19:30",
+   "slug": "structure-where-used",
+   "tag": "DDIC · Structures 2/16",
+   "comment_word": "WHERE",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "Structures & table types · Part 2/16",
+     "title": "Who else uses *your structure*?",
+     "voiceover": "Stop changing structures without the Where-Used List. Last time we learned what a structure is. Now, where it's used.",
+     "spoken": "Stop changing structures without the Where-Used List. Last time we learned what a structure is. Now, where it's used."
+    },
+    {
+     "kind": "scene",
+     "scene": "hub",
+     "label": "WHERE USED",
+     "heading": "One structure, *three users*",
+     "structure": "ZS_ADDRESS",
+     "users": [
+      {
+       "title": "Program",
+       "sub": "variable type",
+       "icon": "code",
+       "say": "program"
+      },
+      {
+       "title": "Function module",
+       "sub": "parameter type",
+       "icon": "send",
+       "say": "function"
+      },
+      {
+       "title": "Table",
+       "sub": ".INCLUDE",
+       "icon": "table",
+       "say": "table"
+      }
+     ],
+     "say_chg": "change",
+     "voiceover": "Why does it matter? First, a program uses it as a variable's type. Second, a function module uses it as a parameter type. Third, a table includes it with dot INCLUDE. Change the structure once, and all three get it.",
+     "spoken": "Why does it matter? First, a program uses it as a variable's type. Second, a function module uses it as a parameter type. Third, a table includes it with .INCLUDE. Change the structure once, and all three get it."
+    },
+    {
+     "kind": "code",
+     "label": "CODE",
+     "heading": "A *work area*",
+     "typewriter": true,
+     "filename": "z_print_address.abap",
+     "code": "DATA ls_address TYPE zs_address.\nls_address-city = 'Berlin'.\nWRITE ls_address-city.",
+     "voiceover": "In a program, a variable typed with a structure is called a work area. It holds one line of data at a time.",
+     "spoken": "In a program, a variable typed with a structure is called a work area. It holds one line of data at a time."
+    },
+    {
+     "kind": "screen",
+     "heading": "A real *BAPI parameter*",
+     "tcode": "SE37",
+     "object": "Function module BAPI_SALESORDER_CREATEFROMDAT2",
+     "tabs": [
+      "Attributes",
+      "Import",
+      "Export",
+      "Changing",
+      "Tables",
+      "Exceptions"
+     ],
+     "active": 1,
+     "fields": [
+      [
+       "ORDER_HEADER_IN",
+       "LIKE BAPISDHD1"
+      ],
+      [
+       "ORDER_HEADER_INX",
+       "LIKE BAPISDHD1X"
+      ]
+     ],
+     "focus": [
+      0
+     ],
+     "focus_say": [
+      "header"
+     ],
+     "note": "one parameter = the whole order header",
+     "voiceover": "A real example. In SE37, open the BAPI that creates sales orders. On the Import tab, the order header parameter has the structure BAPISDHD1. One parameter carries the whole header.",
+     "spoken": "A real example. In SE37, open the BAPI that creates sales orders. On the Import tab, the order header parameter has the structure BAPISDHD1. One parameter carries the whole header."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "*Where-Used List* for ZS_ADDRESS",
+     "tcode": "SE11",
+     "title": "Where-Used List · Structure ZS_ADDRESS",
+     "columns": [
+      "Object type",
+      "Name"
+     ],
+     "rows": [
+      [
+       "Program",
+       "Z_PRINT_ADDRESS"
+      ],
+      [
+       "Function module",
+       "Z_GET_ADDRESS"
+      ],
+      [
+       "Table",
+       "ZCUSTOMER"
+      ]
+     ],
+     "row_say": [
+      "program",
+      "function",
+      "table"
+     ],
+     "voiceover": "To see every user, open the structure in SE11 and click Where-Used List. You get the program, the function module and the table, with their names.",
+     "spoken": "To see every user, open the structure in SE11 and click Where-Used List. You get the program, the function module and the table, with their names."
+    },
+    {
+     "kind": "versus",
+     "label": "COMMON MISTAKE",
+     "heading": "Deleting a *component* blindly",
+     "bad": {
+      "title": "Delete, then activate",
+      "sub": "programs using it get syntax errors",
+      "say": "deleting"
+     },
+     "good": {
+      "title": "Where-Used List first",
+      "sub": "see who depends on it",
+      "say": "check"
+     },
+     "voiceover": "Common mistake: deleting a component without looking. Programs that use it get syntax errors. Check the Where-Used List first.",
+     "spoken": "Common mistake: deleting a component without looking. Programs that use it get syntax errors. Check the Where-Used List first."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "REMEMBER",
+     "heading": "One shape, *many users*",
+     "tiles": [
+      {
+       "title": "Program · work area",
+       "icon": "code",
+       "say": "programs"
+      },
+      {
+       "title": "Function module · parameter",
+       "icon": "send",
+       "say": "function"
+      },
+      {
+       "title": "Table · .INCLUDE",
+       "icon": "table",
+       "say": "tables"
+      }
+     ],
+     "accent": 0,
+     "voiceover": "Takeaway: programs, function modules, and tables all reuse one structure. So check before you change it.",
+     "spoken": "Takeaway: programs, function modules, and tables all reuse one structure. So check before you change it."
+    }
+   ],
+   "next": {
+    "title": "Part 3 · Create a *structure* in SE11",
+    "when": "tomorrow at 9 AM",
+    "voice": "part three, create a structure in SE11",
+    "vo": "Tomorrow at nine AM: your first structure in SE11, every single click."
+   },
+   "caption": "Stop changing structures without the Where-Used List.\n\nSAP ABAP structures and table types, Part 2 of 16: where an SE11 structure is used.\n\n1. Program: a variable typed with a structure is a work area\n2. Function module: a parameter type, e.g. ORDER_HEADER_IN LIKE BAPISDHD1 in BAPI_SALESORDER_CREATEFROMDAT2\n3. Table: .INCLUDE ZS_ADDRESS\n4. SE11 Where-Used List shows every user before you change it\n\nSave this for your next structure change.\n\nNext: Part 3, Create a structure in SE11 (tomorrow at 9 AM).\n\nFollow the series so you don't miss it.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#ddic",
+    "#abapcodevault"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+Stop: can you answer these three SAP table questions?
+
+SAP ABAP tables, Part 18 of 18: the recap quiz for database tables in SE11.
+
+1. Sales orders: which delivery class? A, application data (C is customizing)
+2. VBAK changes all day: buffering? Buffering not allowed
+3. A CURR field needs a reference field to a CUKY currency key
+4. The whole topic on one table: ZTAIRLINE, with real rows in SE16N
+
+Comment your score: how many did you get right?
+
+Next: Sunday FAQ, Classic or RAP first? (today at 1 PM).
+
+Follow the series so you don't miss it.
+
+#sap #abap #sapabap #ddic #abapcodevault

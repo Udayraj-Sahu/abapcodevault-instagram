@@ -1,0 +1,17 @@
+Stop changing ten calls for one new field.
+
+SAP ABAP structures and table types, Part 1 of 16: what an SE11 structure is and why you need it.
+
+1. Loose fields: one new field means changing every call
+2. A structure groups fields under one name (ZS_CUSTOMER)
+3. Common mistake: a structure stores no rows, it is only a layout
+4. DATA ls_customer TYPE zs_customer, then ls_customer-city
+5. Each field inside is a component
+
+Quiz: does a structure store rows? Comment your answer, it is in the reel.
+
+Next: Part 2, Where structures are used (tonight at 7:30 PM).
+
+Follow the series so you don't miss it.
+
+#sap #abap #sapabap #ddic #abapcodevault

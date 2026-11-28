@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-11-28",
+ "last_queued_date": "2026-11-29",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -71,7 +71,11 @@
   "Course 3.3 Tables part 15 Include vs append structures (ZS_ADDRESS, ZAVBAK-ZZPRIORITY)",
   "READ TABLE without BINARY SEARCH on a sorted table",
   "Course 3.3 Tables part 16 Table key points (keys first, MANDT, data elements, SCARR)",
-  "Course 3.3 Tables part 17 Table mistakes + interview (transparent table, check vs value table)"
+  "Course 3.3 Tables part 17 Table mistakes + interview (transparent table, check vs value table)",
+  "Course 3.3 Tables part 18 Recap quiz (delivery class, buffering, reference field, ZTAIRLINE)",
+  "FAQ: Classic ABAP or RAP first? (basics, SQL, CDS, then RAP)",
+  "Course 3.4 Structures part 1 What + why (ZS_CUSTOMER, component)",
+  "Course 3.4 Structures part 2 Where used (work area, BAPISDHD1, .INCLUDE, Where-Used List)"
  ],
  "recent_formats": {
   "reel": [
@@ -136,6 +140,10 @@
    "course_lesson",
    "myth_fact",
    "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "faq",
+   "course_lesson",
    "course_lesson"
   ],
   "carousel": [],
@@ -143,19 +151,123 @@
   "cover": []
  },
  "course": {
-  "about": "9 AM, 5 PM and 7:30 PM reels teach pipeline/syllabus.json in order. 'next' = the next lesson to start; 'pending_parts' = planned remaining parts of the current lesson (do these first, in order). Domain was re-split to 12 parts on 15 Nov (old part 5 became parts 5 + 6). Tables (3.3) planned on 20 Nov as 18 parts (deep-dive map).",
+  "about": "9 AM, 5 PM and 7:30 PM reels teach pipeline/syllabus.json in order. 'next' = the next lesson to start; 'pending_parts' = planned remaining parts of the current lesson (do these first, in order). Domain was re-split to 12 parts on 15 Nov (old part 5 became parts 5 + 6). Tables (3.3) planned on 20 Nov as 18 parts (deep-dive map). Structures & table types (3.4) planned on 28 Nov as 16 parts (deep-dive map).",
   "next": {
    "section": 3,
-   "lesson": 4
+   "lesson": 5
   },
   "pending_parts": [
    {
-    "syllabus": "3.3",
-    "topic": "Tables",
-    "part": 18,
-    "parts": 18,
-    "title": "Tables recap quiz",
-    "focus": "Map Q10: recap the whole topic + quiz end card."
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 3,
+    "parts": 16,
+    "title": "Create a structure in SE11",
+    "focus": "Map Q4: SE11 > Data type radio > name ZS_... > Create > Structure; short description; every click."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 4,
+    "parts": 16,
+    "title": "The Components tab",
+    "focus": "Map Q5: Component, Typing Method, Component Type (data element) vs Predefined Type button; Data Type, Length, Short Description; activate."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 5,
+    "parts": 16,
+    "title": "Enhancement category",
+    "focus": "Map Q5/Q6: Extras > Enhancement Category before activation (Cannot Be Enhanced, Can Be Enhanced (Character-Type / Character-Type or Numeric / Deep)); the warning if not set."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 6,
+    "parts": 16,
+    "title": "Structures in code",
+    "focus": "Map Q5: DATA ls TYPE zs_x, component selector (hyphen), CLEAR, MOVE-CORRESPONDING basics; one real example."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 7,
+    "parts": 16,
+    "title": "Flat structures",
+    "focus": "Map Q6: only fixed-length elementary components; example ZS_ADDRESS."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 8,
+    "parts": 16,
+    "title": "Nested structures",
+    "focus": "Map Q6: a component that is itself a structure; ls-address-city; example."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 9,
+    "parts": 16,
+    "title": "Deep structures",
+    "focus": "Map Q6: string, internal table or reference inside a structure; what changes (no plain byte copy, cannot be used everywhere)."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 10,
+    "parts": 16,
+    "title": "Table type: what + why",
+    "focus": "Map Q1-Q3 for table types: DDIC type for an internal table; needed for global FM/method parameters."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 11,
+    "parts": 16,
+    "title": "Create a table type: Line Type tab",
+    "focus": "Map Q4/Q5: SE11 > Data type > Table type; Line Type tab (line type = structure ZS_..., or predefined / reference type)."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 12,
+    "parts": 16,
+    "title": "Initialization and Access tab",
+    "focus": "Map Q5: access mode Standard / Sorted / Hashed / Index / Not specified; what each means in short."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 13,
+    "parts": 16,
+    "title": "Primary Key tab",
+    "focus": "Map Q5: key definition (standard key, row type, key components, not specified) and key category unique / non-unique."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 14,
+    "parts": 16,
+    "title": "Structures & table types key points",
+    "focus": "Map Q7."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 15,
+    "parts": 16,
+    "title": "Structures & table types mistakes + interview",
+    "focus": "Map Q8+Q9: changing a used structure, header lines, default key pitfall, flat vs deep; interview Q&A."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 16,
+    "parts": 16,
+    "title": "Structures & table types recap quiz",
+    "focus": "Map Q10: recap + quiz end card."
    }
   ],
   "done": [
@@ -283,6 +395,30 @@
     "parts": 18,
     "title": "Table mistakes + interview",
     "focus": "Map Q8+Q9: common mistakes (no MANDT, wrong delivery class, buffering a changing table, missing reference field) + interview Q&A."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 18,
+    "parts": 18,
+    "title": "Tables recap quiz",
+    "focus": "Map Q10: recap the whole topic + quiz end card."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 1,
+    "parts": 16,
+    "title": "What a structure is + why",
+    "focus": "Map Q1+Q2: a structure groups fields under one name and holds no data; loose fields vs one variable; component."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 2,
+    "parts": 16,
+    "title": "Where structures are used",
+    "focus": "Map Q3: program work area, function module/BAPI parameter (BAPISDHD1), table .INCLUDE; Where-Used List before changing."
    }
   ],
   "terms": [
@@ -376,7 +512,9 @@
    "append structure",
    "modification",
    "ZZ/YY customer field prefix",
-   "Activate (creates the database table)"
+   "Activate (creates the database table)",
+   "component (field of a structure)",
+   "work area"
   ]
  },
  "improve_next": {
@@ -385,7 +523,8 @@
  },
  "faq_done": [
   "Where should a fresher start learning SAP ABAP, and in what order?",
-  "How can I get an SAP system to practise ABAP for free?"
+  "How can I get an SAP system to practise ABAP for free?",
+  "Should I learn classic ABAP or jump straight to ABAP on HANA / RAP?"
  ],
  "notes_link_live": false
 }

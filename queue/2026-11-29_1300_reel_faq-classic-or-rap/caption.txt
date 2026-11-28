@@ -1,0 +1,18 @@
+Stop learning RAP before these three basics.
+
+Classic ABAP or RAP first? A common question from SAP ABAP freshers. The order that works:
+
+1. Core syntax and internal tables
+2. The ABAP Dictionary and ABAP SQL
+3. CDS views, the data model RAP is built on
+4. RAP itself, on the free SAP BTP trial
+
+Classic code is not going away: real projects still run and maintain it. New cloud code adds stricter rules on top.
+
+Which step are you on right now?
+
+Next: Part 1, What is a structure? (today at 5 PM).
+
+ABAP Interview Pack (160 Q&A): link in bio.
+
+#sap #abap #sapabap #sapfresher #abapcodevault
