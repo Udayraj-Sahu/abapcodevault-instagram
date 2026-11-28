@@ -40,7 +40,7 @@ function wrapTok(g, toks, px, wt, maxw, fam = 'ui') {
 }
 // draw wrapped rich text; reveal(i) → 0..1 per word index; returns height
 function rich(g, text, x, y, px, o = {}) {
-  const { wt = 700, maxw = CW, lh = px * 1.18, align = 'left', color = PAL.text, hi = ACC, reveal = null, hl = null, under = 0, fam = 'ui', maxLines = 9 } = o;
+  const { wt = 700, maxw = CW, lh = px * 1.18, align = 'left', color = PAL.text, hi = ACC, reveal = null, hl = null, under = 0, fam = 'ui', maxLines = 9, pulse = null } = o;
   const toks = tokens(text, hl); let lines = wrapTok(g, toks, px, wt, maxw, fam);
   let size = px; while (lines.length > maxLines && size > 24) { size -= 4; lines = wrapTok(g, toks, size, wt, maxw, fam); }
   const LH = lh * size / px; let k = 0;
@@ -52,6 +52,8 @@ function rich(g, text, x, y, px, o = {}) {
       if (r > 0) {
         g.save(); g.globalAlpha *= clamp(r * 2.5); const dy = (1 - eo(r)) * size * 0.35;
         if (t.ph && under > 0) { g.fillStyle = rgba(ACC, 0.22); g.fillRect(cx - 4, yy + size * 0.36, (t.tw + 8) * clamp(under), size * 0.14); }
+        // word emphasis (29 Nov): a highlighted heading word swells to 1.07x and settles when the voice says it
+        const pz = t.hi && pulse ? pulse(t.w) : 0; if (pz > 0) { const sc = 1 + 0.07 * Math.sin(Math.PI * pz); g.translate(cx + t.tw / 2, yy + dy); g.scale(sc, sc); g.translate(-(cx + t.tw / 2), -(yy + dy)); }
         g.fillStyle = t.hi || t.ph ? hi : color; g.fillText(t.w, cx, yy + dy); g.restore();
         // follow-through (27 Nov): a highlighted word's accent underline draws in ~0.15 s after the word lands
         if (t.hi && reveal && hi === ACC) { const u = eo(clamp(reveal(k + 3))); if (u > 0) { g.save(); g.globalAlpha *= 0.85 * clamp(r * 2.5); g.fillStyle = ACC; g.fillRect(cx, yy + size * 0.5, t.tw * u, Math.max(3, size * 0.06)); g.restore(); } }
@@ -122,7 +124,9 @@ function header(g, s, t, Y) {                  // label chip + heading at the to
   if (s.label) { chip(g, plain(s.label), X0, y, { alpha: ss(seg(t, s.t0 - 0.1, s.t0 + 0.15)), color: PAL.dim }); y += 70; }
   const head = s.heading || s.title || '';
   if (head) { const t0 = s.t0 - 0.05;
-    const h = rich(g, head, X0, y + 10, 78, { wt: 700, reveal: k => seg(t, t0 + k * 0.05, t0 + k * 0.05 + 0.22), maxLines: 3 }); y += h + 30; }
+    if (!s._pz) { s._pz = {}; plain(head).split(/\s+/).forEach(w => { const c = cue(s, w, -1, s.t0 + 0.3); if (c > s.t0 + 0.3) s._pz[w] = c; }); }
+    const pulse = w => { const c = s._pz[w]; return c === undefined ? 0 : seg(t, c, c + 0.4); };
+    const h = rich(g, head, X0, y + 10, 78, { wt: 700, reveal: k => seg(t, t0 + k * 0.05, t0 + k * 0.05 + 0.22), maxLines: 3, pulse }); y += h + 30; }
   return y + 30;
 }
 
