@@ -720,8 +720,13 @@ def make_reel(frames, out_mp4, durations, audio=None):
     subprocess.run(cmd, check=True, capture_output=True)
 
 
+SENT_GAP = 0.36          # pause map (29 Nov voice improvement): a raw pause longer than SENT_LONG s (a sentence end) keeps up to
+SENT_LONG = 0.38         # SENT_GAP s; shorter pauses (commas) keep max_gap as before. SENT_GAP = 0 turns it off.
+
+
 def tighten_audio(data, sr, max_gap=0.2, thresh=0.012):
-    """Trim silence at both ends and shorten pauses inside a TTS clip to at most max_gap seconds."""
+    """Trim silence at both ends and shorten pauses inside a TTS clip to at most max_gap seconds
+    (sentence-length pauses keep up to SENT_GAP, so full stops breathe longer than commas)."""
     import numpy as np
     if len(data) == 0:
         return data
@@ -736,6 +741,18 @@ def tighten_audio(data, sr, max_gap=0.2, thresh=0.012):
         return data
     first, last = max(0, idx[0] - 2), min(n, idx[-1] + 4)
     keep, gap = [], int(max_gap / 0.01)
+    long_gap, long_min = max(gap, int(SENT_GAP / 0.01)), int(SENT_LONG / 0.01)
+    runlen = np.zeros(n, dtype=int)          # length of the silent run each frame belongs to
+    f = first
+    while f < last:
+        if loud[f]:
+            f += 1
+            continue
+        e = f
+        while e < last and not loud[e]:
+            e += 1
+        runlen[f:e] = e - f
+        f = e
     run = 0
     for f in range(first, last):
         if loud[f]:
@@ -743,7 +760,7 @@ def tighten_audio(data, sr, max_gap=0.2, thresh=0.012):
             keep.append(f)
         else:
             run += 1
-            if run <= gap:
+            if run <= (long_gap if SENT_GAP > 0 and runlen[f] >= long_min else gap):
                 keep.append(f)
     out = np.concatenate([data[f * hop:(f + 1) * hop] for f in keep])
     fade = min(len(out), int(0.006 * sr))
@@ -1300,7 +1317,7 @@ def sync_to_words(blocks, tl, dur):
 def word_timeline(text, start, length):
     """[(chunk_words, [(word, t0, t1), ...])] with times proportional to word length."""
     chunks = chunk_words(text)
-    weights = [len(w_) + 2.5 for c in chunks for w_ in c]
+    weights = [len(w_) + 2.5 + (2.0 if SENT_GAP > 0 and w_[-1:] in '.?!' else 0) for c in chunks for w_ in c]   # sentence end: room for the pause map
     total = sum(weights) or 1
     t = start
     out = []
