@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-11-29",
+ "last_queued_date": "2026-11-30",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -75,7 +75,11 @@
   "Course 3.3 Tables part 18 Recap quiz (delivery class, buffering, reference field, ZTAIRLINE)",
   "FAQ: Classic ABAP or RAP first? (basics, SQL, CDS, then RAP)",
   "Course 3.4 Structures part 1 What + why (ZS_CUSTOMER, component)",
-  "Course 3.4 Structures part 2 Where used (work area, BAPISDHD1, .INCLUDE, Where-Used List)"
+  "Course 3.4 Structures part 2 Where used (work area, BAPISDHD1, .INCLUDE, Where-Used List)",
+  "Course 3.4 Structures part 3 Create a structure in SE11 (Data type > Structure, $TMP)",
+  "GUI_UPLOAD doesn't work in background: why + fix",
+  "Course 3.4 Structures part 4 Components tab (KUNNR, NAME1_GP, ORT01_GP, LAND1)",
+  "Course 3.4 Structures part 5 Enhancement category (Extras, 4 categories, ZS_CUSTOMER)"
  ],
  "recent_formats": {
   "reel": [
@@ -144,6 +148,10 @@
    "course_lesson",
    "faq",
    "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "story",
+   "course_lesson",
    "course_lesson"
   ],
   "carousel": [],
@@ -157,30 +165,6 @@
    "lesson": 5
   },
   "pending_parts": [
-   {
-    "syllabus": "3.4",
-    "topic": "Structures & table types",
-    "part": 3,
-    "parts": 16,
-    "title": "Create a structure in SE11",
-    "focus": "Map Q4: SE11 > Data type radio > name ZS_... > Create > Structure; short description; every click."
-   },
-   {
-    "syllabus": "3.4",
-    "topic": "Structures & table types",
-    "part": 4,
-    "parts": 16,
-    "title": "The Components tab",
-    "focus": "Map Q5: Component, Typing Method, Component Type (data element) vs Predefined Type button; Data Type, Length, Short Description; activate."
-   },
-   {
-    "syllabus": "3.4",
-    "topic": "Structures & table types",
-    "part": 5,
-    "parts": 16,
-    "title": "Enhancement category",
-    "focus": "Map Q5/Q6: Extras > Enhancement Category before activation (Cannot Be Enhanced, Can Be Enhanced (Character-Type / Character-Type or Numeric / Deep)); the warning if not set."
-   },
    {
     "syllabus": "3.4",
     "topic": "Structures & table types",
@@ -419,6 +403,30 @@
     "parts": 16,
     "title": "Where structures are used",
     "focus": "Map Q3: program work area, function module/BAPI parameter (BAPISDHD1), table .INCLUDE; Where-Used List before changing."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 3,
+    "parts": 16,
+    "title": "Create a structure in SE11",
+    "focus": "Map Q4: SE11 > Data type radio > name ZS_... > Create > Structure; short description; every click."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 4,
+    "parts": 16,
+    "title": "The Components tab",
+    "focus": "Map Q5: Component, Typing Method, Component Type (data element) vs Predefined Type button; Data Type, Length, Short Description; activate."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 5,
+    "parts": 16,
+    "title": "Enhancement category",
+    "focus": "Map Q5/Q6: Extras > Enhancement Category before activation (Cannot Be Enhanced, Can Be Enhanced (Character-Type / Character-Type or Numeric / Deep)); the warning if not set."
    }
   ],
   "terms": [
@@ -514,7 +522,17 @@
    "ZZ/YY customer field prefix",
    "Activate (creates the database table)",
    "component (field of a structure)",
-   "work area"
+   "work area",
+   "Data type option (SE11) / Create Type popup",
+   "Local Object ($TMP)",
+   "Typing Method (Types)",
+   "Component Type (data element)",
+   "Predefined Type button",
+   "enhancement category (Extras > Enhancement Category)",
+   "Not classified / Cannot Be Enhanced / Character-Type / Character-Type or Numeric / Deep",
+   "application server (AL11)",
+   "OPEN DATASET / READ DATASET / CLOSE DATASET",
+   "SY-BATCH"
   ]
  },
  "improve_next": {

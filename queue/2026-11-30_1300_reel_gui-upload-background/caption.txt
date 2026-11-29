@@ -1,0 +1,16 @@
+Stop running GUI_UPLOAD in a 2 AM job.
+
+GUI_UPLOAD in a background job: why it fails and the fix.
+
+1. GUI_UPLOAD reads a file from your PC through SAP GUI
+2. A background job (SM37) has no GUI, so it raises the exception NO_BATCH
+3. Fix: put the file on the application server (AL11) and read it with OPEN DATASET, READ DATASET, CLOSE DATASET
+4. Check SY-BATCH to pick the right path
+
+Have you hit NO_BATCH in a real job?
+
+Next: Part 4, The Components tab (today at 5 PM).
+
+More snippets like this: ABAP Code Vault (link in bio).
+
+#sap #abap #sapabap #sapdeveloper #abapcodevault

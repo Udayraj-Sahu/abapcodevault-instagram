@@ -1,0 +1,17 @@
+Stop typing lengths by hand in SE11.
+
+SAP ABAP structures and table types, Part 4 of 16: the Components tab of an SE11 structure.
+
+1. Component = the field name (CUSTOMER_ID)
+2. Typing Method: Types
+3. Component Type = a data element (KUNNR)
+4. Press Enter: Data Type and Length fill in (CHAR 10)
+5. Common mistake: Predefined Type for every row, so no labels and no F1 help
+
+Quiz: what goes into Component Type? Comment your answer, it is in the reel.
+
+Next: Part 5, The enhancement category (tonight at 7:30 PM).
+
+Follow the series so you don't miss it.
+
+#sap #abap #sapabap #ddic #abapcodevault

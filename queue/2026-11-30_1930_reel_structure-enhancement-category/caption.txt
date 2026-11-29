@@ -1,0 +1,17 @@
+Stop breaking ten programs with one new field.
+
+SAP ABAP structures and table types, Part 5 of 16: the enhancement category.
+
+1. Why: fields may be added to the end of a structure later
+2. Clicks: SE11 change mode, Extras, Enhancement Category
+3. Cannot Be Enhanced, Character-Type, Character-Type or Numeric, Deep
+4. ZS_CUSTOMER has only CHAR fields: Character-Type fits
+5. Mistake: leaving it Not classified and ignoring the warning
+
+Save this for your next structure activation.
+
+Next: Part 6, Structures in code (tomorrow at 9 AM).
+
+Follow the series so you don't miss it.
+
+#sap #abap #sapabap #ddic #abapcodevault

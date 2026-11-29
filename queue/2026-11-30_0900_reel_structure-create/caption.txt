@@ -1,0 +1,19 @@
+Stop clicking Database table to make a structure.
+
+SAP ABAP structures and table types, Part 3 of 16: how to create an SE11 structure, every click.
+
+1. SE11: choose the Data type option (there is no Structure button)
+2. Name ZS_CUSTOMER, click Create
+3. Popup: choose Structure, press Enter
+4. Fill the Short Description (mandatory)
+5. Save as Local Object ($TMP), then add components
+
+Common mistake: choosing Database table builds a real table with rows.
+
+Save this for your first structure.
+
+Next: Why GUI_UPLOAD fails at night (today at 1 PM).
+
+Follow the series so you don't miss it.
+
+#sap #abap #sapabap #ddic #abapcodevault

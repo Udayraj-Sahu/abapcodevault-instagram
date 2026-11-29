@@ -341,7 +341,7 @@ K.output = K.table = {
     g.restore();
     if (s._v) { const p = drop(t, s._v, 0.3); if (p > 0) { g.save(); g.globalAlpha *= clamp(p * 2); const vy = y + h + 40;
       const path = new Path2D(); path.roundRect(X0, vy, CW, 104, 52); E.litShape(g, path, { accent: true, glowR: 30, bbox: [X0, vy, CW, 104] });
-      T(g, plain(s.verdict), X0 + CW / 2, vy + 53, fitPx(g, plain(s.verdict), 42, CW - 60, 700), { wt: 700, color: '#0A0B0F', align: 'center' }); g.restore(); } }
+      const vt = plain(typeof s.verdict === 'object' ? (s.verdict.text || '') : s.verdict); T(g, vt, X0 + CW / 2, vy + 53, fitPx(g, vt, 42, CW - 60, 700), { wt: 700, color: '#0A0B0F', align: 'center' }); g.restore(); } }
   },
 };
 K.chat = {

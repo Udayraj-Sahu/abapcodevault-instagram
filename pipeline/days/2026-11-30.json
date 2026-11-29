@@ -1,0 +1,726 @@
+{
+ "date": "2026-11-30",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "series": "course",
+   "format": "course_lesson",
+   "syllabus": "3.4",
+   "parts": 16,
+   "part": 3,
+   "time": "09:00",
+   "slug": "structure-create",
+   "tag": "DDIC · Structures 3/16",
+   "comment_word": "SE11",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "Structures & table types · Part 3/16",
+     "title": "Where's *Structure* in SE11?",
+     "voiceover": "Stop clicking Database table to make a structure. Last time we learned where structures are used. Now, how to create one.",
+     "spoken": "Stop clicking Database table to make a structure. Last time we learned where structures are used. Now, how to create one."
+    },
+    {
+     "kind": "scene",
+     "scene": "createtype",
+     "label": "THE PROBLEM",
+     "heading": "It hides behind *Data type*",
+     "name": "ZS_CUSTOMER",
+     "say_miss": "button",
+     "say_pick": "pick",
+     "say_create": "Create",
+     "say_popup": "popup",
+     "say_choose": "Choose",
+     "voiceover": "Here's the catch. SE eleven has no Structure button. A structure is a data type. So pick Data type, type Z S customer, and click Create. A popup asks which kind of type. Choose Structure, and press Enter to open it.",
+     "spoken": "Here's the catch. SE11 has no Structure button. A structure is a data type. So pick Data type, type ZS_CUSTOMER, and click Create. A popup asks which kind of type. Choose Structure, and press Enter to open it."
+    },
+    {
+     "kind": "flow",
+     "label": "EVERY CLICK",
+     "heading": "Create it in *5 steps*",
+     "steps": [
+      "SE11: Data type",
+      "Name ZS_CUSTOMER, Create",
+      "Popup: Structure, Enter",
+      "Short Description",
+      "Save, then add components"
+     ],
+     "voiceover": "Every click, in order. SE eleven, the Data type option. Name it Z S customer, then Create. Popup: Structure, then Enter. Short Description: one line of text. Save, then add the components.",
+     "spoken": "Every click, in order. SE11, the Data type option. Name it ZS_CUSTOMER, then Create. Popup: Structure, then Enter. Short Description: one line of text. Save, then add the components."
+    },
+    {
+     "kind": "screen",
+     "heading": "The *first screen*",
+     "tcode": "SE11",
+     "object": "Structure ZS_CUSTOMER",
+     "tabs": [
+      "Attributes",
+      "Components",
+      "Input Help/Check",
+      "Currency/quantity fields"
+     ],
+     "active": 1,
+     "fields": [
+      [
+       "Short Description",
+       "Customer master data"
+      ],
+      [
+       "Package",
+       "$TMP (Local Object)"
+      ]
+     ],
+     "focus": [
+      0,
+      1
+     ],
+     "focus_say": {
+      "0": "short",
+      "1": "package"
+     },
+     "note": "description is mandatory",
+     "voiceover": "Inside, the short description is mandatory. Type Customer master data. When you save, click Local Object for practice. That puts it in package dollar T M P, with no transport.",
+     "spoken": "Inside, the short description is mandatory. Type Customer master data. When you save, click Local Object for practice. That puts it in package $TMP, with no transport."
+    },
+    {
+     "kind": "versus",
+     "label": "COMMON MISTAKE",
+     "heading": "The *wrong radio button*",
+     "bad": {
+      "title": "Database table",
+      "sub": "builds a real table with rows",
+      "say": "picking"
+     },
+     "good": {
+      "title": "Data type → Structure",
+      "sub": "a layout, no rows",
+      "say": "structure"
+     },
+     "voiceover": "Common mistake: picking Database table. That builds a real table that stores rows. For a structure, choose Data type every time.",
+     "spoken": "Common mistake: picking Database table. That builds a real table that stores rows. For a structure, choose Data type every time."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "What you have *after saving*",
+     "tcode": "SE11",
+     "title": "Structure ZS_CUSTOMER",
+     "columns": [
+      "Field",
+      "Value"
+     ],
+     "rows": [
+      [
+       "Structure",
+       "ZS_CUSTOMER"
+      ],
+      [
+       "Short Description",
+       "Customer master data"
+      ],
+      [
+       "Package",
+       "$TMP"
+      ],
+      [
+       "Status",
+       "Inactive"
+      ]
+     ],
+     "row_say": [
+      "structure",
+      "description",
+      "package",
+      "inactive"
+     ],
+     "verdict": {
+      "text": "SAVED",
+      "good": true
+     },
+     "voiceover": "After saving, here's what you have. The structure Z S customer, its description, package dollar T M P, and status: inactive, not live yet.",
+     "spoken": "After saving, here's what you have. The structure ZS_CUSTOMER, its description, package $TMP, and status: inactive, not live yet."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "REMEMBER",
+     "heading": "Data type, *then Structure*",
+     "tiles": [
+      {
+       "title": "Data type option",
+       "icon": "search",
+       "say": "data"
+      },
+      {
+       "title": "Structure in the popup",
+       "icon": "table",
+       "say": "structure"
+      },
+      {
+       "title": "Short description, save",
+       "icon": "save",
+       "say": "description"
+      }
+     ],
+     "accent": 1,
+     "voiceover": "Takeaway: data type first. Then structure in the popup. Then a short description before you save.",
+     "spoken": "Takeaway: data type first. Then structure in the popup. Then a short description before you save."
+    }
+   ],
+   "next": {
+    "title": "Why *GUI_UPLOAD* fails at night",
+    "when": "today at 1 PM",
+    "voice": "why GUI upload fails at night",
+    "vo": "At one PM: the upload that works all day, then fails at two AM."
+   },
+   "caption": "Stop clicking Database table to make a structure.\n\nSAP ABAP structures and table types, Part 3 of 16: how to create an SE11 structure, every click.\n\n1. SE11: choose the Data type option (there is no Structure button)\n2. Name ZS_CUSTOMER, click Create\n3. Popup: choose Structure, press Enter\n4. Fill the Short Description (mandatory)\n5. Save as Local Object ($TMP), then add components\n\nCommon mistake: choosing Database table builds a real table with rows.\n\nSave this for your first structure.\n\nNext: Why GUI_UPLOAD fails at night (today at 1 PM).\n\nFollow the series so you don't miss it.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#ddic",
+    "#abapcodevault"
+   ]
+  },
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "format": "story",
+   "time": "13:00",
+   "slug": "gui-upload-background",
+   "tag": "Additional concepts",
+   "comment_word": "AL11",
+   "rehook": {
+    "stamp": "Common mistake",
+    "slide": 4
+   },
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "Additional concepts",
+     "title": "Works by day, *fails at 2 AM*?",
+     "subtitle": "GUI_UPLOAD in a background job",
+     "voiceover": "Stop running GUI upload in a two AM job. Here's why it fails, and the fix.",
+     "spoken": "Stop running GUI_UPLOAD in a 2 AM job. Here's why it fails, and the fix."
+    },
+    {
+     "kind": "story",
+     "time": "2:00 AM",
+     "place": "Background job",
+     "heading": "The job *loads nothing*",
+     "lines": [
+      "You test ZUPLOAD in SE38: it works",
+      "The night job in SM37: zero rows"
+     ],
+     "lesson": "Same code, different result",
+     "voiceover": "The story. You test the upload in SE thirty eight, and it works. Then it runs as a night job in SM thirty seven. Zero rows loaded.",
+     "spoken": "The story. You test the upload in SE38, and it works. Then it runs as a night job in SM37. Zero rows loaded."
+    },
+    {
+     "kind": "scene",
+     "scene": "nogui",
+     "label": "WHY",
+     "heading": "A job has *no PC*",
+     "job": "ZUPLOAD",
+     "say_reach": "reads",
+     "say_none": "background",
+     "say_err": "raises",
+     "say_fix": "fix",
+     "say_ok": "reads",
+     "voiceover": "Why? GUI upload reads a file from your PC, through SAP GUI. A background job has no GUI and no PC. So it raises the exception NO BATCH. The fix: put the file on the application server, the SAP machine itself. The job reads it from there, every night.",
+     "spoken": "Why? GUI_UPLOAD reads a file from your PC, through SAP GUI. A background job has no GUI and no PC. So it raises the exception NO_BATCH. The fix: put the file on the application server, the SAP machine itself. The job reads it from there, every night."
+    },
+    {
+     "kind": "code",
+     "label": "THE FIX",
+     "heading": "Read it with *OPEN DATASET*",
+     "typewriter": true,
+     "filename": "zupload.abap",
+     "code": "OPEN DATASET lv_file FOR INPUT\n  IN TEXT MODE ENCODING DEFAULT.\nDO. READ DATASET lv_file INTO lv_line.\n  IF sy-subrc <> 0. EXIT. ENDIF.\n  APPEND lv_line TO lt_lines. ENDDO.\nCLOSE DATASET lv_file.",
+     "voiceover": "In code, open the dataset for input, in text mode. Read it line by line, until S Y subrc isn't zero. Append each line, then close the dataset.",
+     "spoken": "In code, open the dataset for input, in text mode. Read it line by line, until S Y subrc isn't zero. Append each line, then close the dataset."
+    },
+    {
+     "kind": "versus",
+     "label": "COMMON MISTAKE",
+     "heading": "One path for *both modes*",
+     "bad": {
+      "title": "GUI_UPLOAD in the job",
+      "sub": "NO_BATCH, zero rows",
+      "say": "path"
+     },
+     "good": {
+      "title": "Check SY-BATCH first",
+      "sub": "job: OPEN DATASET · online: GUI_UPLOAD",
+      "say": "check"
+     },
+     "voiceover": "Common mistake: one code path for both modes. Check S Y batch first. In a job, read the dataset. Online, GUI upload still works fine.",
+     "spoken": "Common mistake: one code path for both modes. Check SY-BATCH first. In a job, read the dataset. Online, GUI_UPLOAD still works fine."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "The file in *AL11*",
+     "tcode": "AL11",
+     "title": "Application server directory · upload folder",
+     "columns": [
+      "File Name",
+      "Length"
+     ],
+     "rows": [
+      [
+       "orders_20261129.csv",
+       "47905"
+      ],
+      [
+       "orders_20261130.csv",
+       "48210"
+      ]
+     ],
+     "row_say": [
+      "yesterday",
+      "today"
+     ],
+     "highlight": 1,
+     "verdict": {
+      "text": "JOB READS IT",
+      "good": true
+     },
+     "voiceover": "AL eleven shows the server folders. Yesterday's orders file is there. Today's file sits next to it, ready for tonight's job.",
+     "spoken": "AL11 shows the server folders. Yesterday's orders file is there. Today's file sits next to it, ready for tonight's job."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "TAKEAWAY",
+     "heading": "No GUI, *no upload*",
+     "tiles": [
+      {
+       "title": "Jobs have no GUI",
+       "icon": "cross",
+       "say": "jobs"
+      },
+      {
+       "title": "File on the app server",
+       "icon": "db",
+       "say": "server"
+      },
+      {
+       "title": "OPEN DATASET",
+       "icon": "code",
+       "say": "dataset"
+      }
+     ],
+     "accent": 2,
+     "voiceover": "Takeaway: jobs have no GUI. Put the file on the server, and read it with OPEN DATASET, every time it runs.",
+     "spoken": "Takeaway: jobs have no GUI. Put the file on the server, and read it with OPEN DATASET, every time it runs."
+    }
+   ],
+   "next": {
+    "title": "Part 4 · The *Components* tab",
+    "when": "today at 5 PM",
+    "voice": "part four, the Components tab",
+    "vo": "At five PM: we fill the structure, field by field."
+   },
+   "caption": "Stop running GUI_UPLOAD in a 2 AM job.\n\nGUI_UPLOAD in a background job: why it fails and the fix.\n\n1. GUI_UPLOAD reads a file from your PC through SAP GUI\n2. A background job (SM37) has no GUI, so it raises the exception NO_BATCH\n3. Fix: put the file on the application server (AL11) and read it with OPEN DATASET, READ DATASET, CLOSE DATASET\n4. Check SY-BATCH to pick the right path\n\nHave you hit NO_BATCH in a real job?\n\nNext: Part 4, The Components tab (today at 5 PM).\n\nMore snippets like this: ABAP Code Vault (link in bio).",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#sapdeveloper",
+    "#abapcodevault"
+   ]
+  },
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "series": "course",
+   "format": "course_lesson",
+   "syllabus": "3.4",
+   "parts": 16,
+   "part": 4,
+   "time": "17:00",
+   "slug": "structure-components-tab",
+   "tag": "DDIC · Structures 4/16",
+   "comment_word": "COMPONENT",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "Structures & table types · Part 4/16",
+     "title": "Stop typing *lengths* by hand",
+     "voiceover": "Stop typing lengths by hand in SE eleven. Last time we learned how to create a structure. Now, the Components tab.",
+     "spoken": "Stop typing lengths by hand in SE11. Last time we learned how to create a structure. Now, the Components tab."
+    },
+    {
+     "kind": "scene",
+     "scene": "bump",
+     "title": "No fields, *no structure*",
+     "actor": "Activate",
+     "blocker": "0 components",
+     "blocker_icon": "cross",
+     "say": "nothing",
+     "message": "a structure IS its fields",
+     "msg_say": "fill",
+     "voiceover": "Why does this tab matter? A structure is its fields. With no components, there's nothing to activate. So we fill them here, one row each.",
+     "spoken": "Why does this tab matter? A structure is its fields. With no components, there's nothing to activate. So we fill them here, one row each."
+    },
+    {
+     "kind": "screen",
+     "heading": "One row, *four columns*",
+     "tcode": "SE11",
+     "object": "Structure ZS_CUSTOMER",
+     "tabs": [
+      "Attributes",
+      "Components",
+      "Input Help/Check",
+      "Currency/quantity fields"
+     ],
+     "active": 1,
+     "fields": [
+      [
+       "Component",
+       "CUSTOMER_ID"
+      ],
+      [
+       "Typing Method",
+       "Types"
+      ],
+      [
+       "Component Type",
+       "KUNNR"
+      ],
+      [
+       "Data Type / Length",
+       "CHAR 10"
+      ]
+     ],
+     "focus": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "focus_say": {
+      "0": "component",
+      "1": "typing",
+      "2": "element",
+      "3": "fills"
+     },
+     "voiceover": "Row one. The component is the field name, customer ID. Typing method: types. Component type: the data element KUNNR. Press Enter, and SAP fills the data type and length.",
+     "spoken": "Row one. The component is the field name, CUSTOMER_ID. Typing method: Types. Component type: the data element KUNNR. Press Enter, and SAP fills the data type and length."
+    },
+    {
+     "kind": "scene",
+     "scene": "autofill",
+     "label": "WATCH",
+     "heading": "The *data element* does the work",
+     "say_type": "Type",
+     "say_enter": "Enter",
+     "say_more": "Same",
+     "voiceover": "Watch the data element do the work. Type KUNNR and press Enter. Type, length and text arrive on their own. Same for name, city and country. Four rows, and you never typed a length.",
+     "spoken": "Watch the data element do the work. Type KUNNR and press Enter. Type, length and text arrive on their own. Same for name, city and country. Four rows, and you never typed a length."
+    },
+    {
+     "kind": "versus",
+     "label": "COMMON MISTAKE",
+     "heading": "*Predefined Type* everywhere",
+     "bad": {
+      "title": "Predefined Type",
+      "sub": "raw CHAR 35, no label, no F1 help",
+      "say": "clicking"
+     },
+     "good": {
+      "title": "Data element",
+      "sub": "type, labels and F1 help in one place",
+      "say": "element"
+     },
+     "voiceover": "Common mistake: clicking Predefined Type for every row. That's a raw type and length, with no labels and no help. Use a data element whenever one exists.",
+     "spoken": "Common mistake: clicking Predefined Type for every row. That's a raw type and length, with no labels and no help. Use a data element whenever one exists."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "The *finished* Components tab",
+     "tcode": "SE11",
+     "title": "ZS_CUSTOMER · Components",
+     "columns": [
+      "Component",
+      "Comp. Type",
+      "Type",
+      "Len"
+     ],
+     "rows": [
+      [
+       "CUSTOMER_ID",
+       "KUNNR",
+       "CHAR",
+       "10"
+      ],
+      [
+       "NAME",
+       "NAME1_GP",
+       "CHAR",
+       "35"
+      ],
+      [
+       "CITY",
+       "ORT01_GP",
+       "CHAR",
+       "35"
+      ],
+      [
+       "COUNTRY",
+       "LAND1",
+       "CHAR",
+       "3"
+      ]
+     ],
+     "row_say": [
+      "customer",
+      "name",
+      "city",
+      "country"
+     ],
+     "voiceover": "Here's the finished tab. Customer ID, ten characters. Name and city, thirty five each. Country, three. Then check it, and activate.",
+     "spoken": "Here's the finished tab. Customer ID, 10 characters. Name and city, 35 each. Country, 3. Then check it, and activate."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "REMEMBER",
+     "heading": "Name it, *type it*, Enter",
+     "tiles": [
+      {
+       "title": "Component = field name",
+       "icon": "edit",
+       "say": "component"
+      },
+      {
+       "title": "Type = a data element",
+       "icon": "key",
+       "say": "element"
+      },
+      {
+       "title": "Enter fills the rest",
+       "icon": "check",
+       "say": "Enter"
+      }
+     ],
+     "accent": 1,
+     "voiceover": "Takeaway: the component is the field name. Its type should be a data element. Enter fills the rest for you.",
+     "spoken": "Takeaway: the component is the field name. Its type should be a data element. Enter fills the rest for you."
+    }
+   ],
+   "next": {
+    "title": "Part 5 · The *enhancement category*",
+    "when": "tonight at 7:30 PM",
+    "voice": "part five, the enhancement category",
+    "quiz": {
+     "question": "Quiz: Component Type takes a *what*?",
+     "options": [
+      "Domain",
+      "Data element"
+     ]
+    },
+    "vo": "Quiz: what goes into Component Type? The answer is in this reel. Comment it."
+   },
+   "caption": "Stop typing lengths by hand in SE11.\n\nSAP ABAP structures and table types, Part 4 of 16: the Components tab of an SE11 structure.\n\n1. Component = the field name (CUSTOMER_ID)\n2. Typing Method: Types\n3. Component Type = a data element (KUNNR)\n4. Press Enter: Data Type and Length fill in (CHAR 10)\n5. Common mistake: Predefined Type for every row, so no labels and no F1 help\n\nQuiz: what goes into Component Type? Comment your answer, it is in the reel.\n\nNext: Part 5, The enhancement category (tonight at 7:30 PM).\n\nFollow the series so you don't miss it.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#ddic",
+    "#abapcodevault"
+   ]
+  },
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "series": "course",
+   "format": "course_lesson",
+   "syllabus": "3.4",
+   "parts": 16,
+   "part": 5,
+   "time": "19:30",
+   "slug": "structure-enhancement-category",
+   "tag": "DDIC · Structures 5/16",
+   "comment_word": "EXTRAS",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "Structures & table types · Part 5/16",
+     "title": "One new field, *ten broken programs*?",
+     "voiceover": "Stop breaking ten programs with one new field. Last time we learned the Components tab. Now, the enhancement category.",
+     "spoken": "Stop breaking ten programs with one new field. Last time we learned the Components tab. Now, the enhancement category."
+    },
+    {
+     "kind": "scene",
+     "scene": "slot",
+     "label": "WHY",
+     "heading": "Fields *added later*",
+     "structure": "ZS_CUSTOMER",
+     "say_add": "adds",
+     "say_cat": "category",
+     "say_char": "Character",
+     "say_num": "number",
+     "voiceover": "Why does it exist? One day, someone adds fields to the end of your structure. Programs using it could break. The enhancement category says what may be added later. Character type allows text fields. A number field gets a warning in the checks.",
+     "spoken": "Why does it exist? One day, someone adds fields to the end of your structure. Programs using it could break. The enhancement category says what may be added later. Character type allows text fields. A number field gets a warning in the checks."
+    },
+    {
+     "kind": "flow",
+     "label": "EVERY CLICK",
+     "heading": "Set it in *4 clicks*",
+     "steps": [
+      "Change mode on ZS_CUSTOMER",
+      "Extras menu",
+      "Enhancement Category",
+      "Choose one, then activate"
+     ],
+     "voiceover": "Every click. Change mode on your structure in SE eleven. Extras, in the menu bar. Enhancement Category. Choose one, confirm it, then activate the structure.",
+     "spoken": "Every click. Change mode on your structure in SE11. Extras, in the menu bar. Enhancement Category. Choose one, confirm it, then activate the structure."
+    },
+    {
+     "kind": "output",
+     "label": "INSIDE THE POPUP",
+     "heading": "The *four* real choices",
+     "tcode": "SE11",
+     "title": "Maintain Enhancement Category",
+     "columns": [
+      "Category",
+      "Allows later"
+     ],
+     "rows": [
+      [
+       "Cannot Be Enhanced",
+       "no new fields"
+      ],
+      [
+       "Can Be Enhanced (Character-Type)",
+       "text fields: C, N, D, T"
+      ],
+      [
+       "Can Be Enh. (Char.-Type or Numeric)",
+       "text and numbers"
+      ],
+      [
+       "Can Be Enhanced (Deep)",
+       "also strings, tables"
+      ]
+     ],
+     "row_say": [
+      "cannot",
+      "only",
+      "numeric",
+      "deep"
+     ],
+     "voiceover": "There are four real choices. Cannot be enhanced: nothing new. Character type: only text fields. Character type or numeric: numbers too. Deep: anything, even strings and tables. Not classified is just the empty default.",
+     "spoken": "There are four real choices. Cannot be enhanced: nothing new. Character type: only text fields. Character type or numeric: numbers too. Deep: anything, even strings and tables. Not classified is just the empty default."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "Our *ZS_CUSTOMER*",
+     "tcode": "SE11",
+     "title": "ZS_CUSTOMER · Components",
+     "columns": [
+      "Component",
+      "Type"
+     ],
+     "rows": [
+      [
+       "CUSTOMER_ID",
+       "CHAR 10"
+      ],
+      [
+       "NAME",
+       "CHAR 35"
+      ],
+      [
+       "CITY",
+       "CHAR 35"
+      ],
+      [
+       "COUNTRY",
+       "CHAR 3"
+      ]
+     ],
+     "row_say": [
+      "customer",
+      "name",
+      "city",
+      "country"
+     ],
+     "verdict": {
+      "text": "CHARACTER-TYPE",
+      "good": true
+     },
+     "voiceover": "Our Z S customer has only CHAR fields: customer ID, name, city and country. So character type fits it best.",
+     "spoken": "Our ZS_CUSTOMER has only CHAR fields: customer ID, name, city and country. So character type fits it best."
+    },
+    {
+     "kind": "versus",
+     "label": "COMMON MISTAKE",
+     "heading": "*Ignoring* the warning",
+     "bad": {
+      "title": "Leave it Not classified",
+      "sub": "activation log warns",
+      "say": "leaving"
+     },
+     "good": {
+      "title": "Pick it before activating",
+      "sub": "decide what may come later",
+      "say": "pick"
+     },
+     "voiceover": "Common mistake: leaving it not classified and ignoring the warning. Pick the category before you activate, every single time.",
+     "spoken": "Common mistake: leaving it not classified and ignoring the warning. Pick the category before you activate, every single time."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "REMEMBER",
+     "heading": "Extras, *then activate*",
+     "tiles": [
+      {
+       "title": "Extras → Enhancement Category",
+       "icon": "search",
+       "say": "extras"
+      },
+      {
+       "title": "Says what may be added",
+       "icon": "edit",
+       "say": "decides"
+      },
+      {
+       "title": "Set it before activating",
+       "icon": "check",
+       "say": "before"
+      }
+     ],
+     "accent": 2,
+     "voiceover": "Takeaway: Extras, Enhancement Category. It decides what may be added later. Set it before you activate it.",
+     "spoken": "Takeaway: Extras, Enhancement Category. It decides what may be added later. Set it before you activate it."
+    }
+   ],
+   "next": {
+    "title": "Part 6 · Structures *in code*",
+    "when": "tomorrow at 9 AM",
+    "voice": "part six, structures in code",
+    "vo": "Tomorrow at nine AM: one hyphen, and you reach any field."
+   },
+   "caption": "Stop breaking ten programs with one new field.\n\nSAP ABAP structures and table types, Part 5 of 16: the enhancement category.\n\n1. Why: fields may be added to the end of a structure later\n2. Clicks: SE11 change mode, Extras, Enhancement Category\n3. Cannot Be Enhanced, Character-Type, Character-Type or Numeric, Deep\n4. ZS_CUSTOMER has only CHAR fields: Character-Type fits\n5. Mistake: leaving it Not classified and ignoring the warning\n\nSave this for your next structure activation.\n\nNext: Part 6, Structures in code (tomorrow at 9 AM).\n\nFollow the series so you don't miss it.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#ddic",
+    "#abapcodevault"
+   ]
+  }
+ ]
+}
