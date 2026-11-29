@@ -448,7 +448,11 @@ function drawCaption(g, t) {
   const c = S.caps.find(c => t >= c.t0 - 0.04 && t < c.t1); if (!c) return;
   // active word (spoken now) lights in the accent colour, karaoke-style (typography improvement 25 Nov)
   let hl = -1; if (c.w) c.w.forEach(([a], i) => { if (t >= a - 0.03) hl = i; });
+  // caption bounce (animation improvement 29 Nov): each new chunk lands like a sticker, 0.86 -> overshoot -> 1.0 in 0.26 s
+  const bk = seg(t, c.t0 - 0.04, c.t0 + 0.22), sc = bk >= 1 ? 1 : 0.86 + 0.14 * E.back(bk, 2.4), cy = 1560 - 42;
+  g.save(); g.translate(540, cy); g.scale(sc, sc); g.translate(-540, -cy);
   E.toast(g, c.text, Math.min(seg(t, c.t0 - 0.04, c.t0 + 0.12), 1), { y: 1560, px: 44, dense: 0.4, hl });
+  g.restore();
 }
 function chrome(g, t) {
   // segmented progress (one segment per slide) + series tag
