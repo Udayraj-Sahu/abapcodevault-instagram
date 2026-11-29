@@ -1,11 +1,15 @@
-# Reel insights (updated 2026-11-29 03:44 IST)
+# Reel insights (updated 2026-11-30 03:44 IST)
 
-Followers: 9  ·  reels tracked: 58
+Followers: 9  ·  reels tracked: 62
 
 | Reel | Views | Reach | Avg watch (s) | Skip rate | Likes | Comments | Shares (sends) | Saves |
 |---|---|---|---|---|---|---|---|---|
+| 2026-11-29_1930 structure-where-used |  |  |  |  | 0 | 0 |  |  |
+| 2026-11-29_1700 structure-what-why |  |  |  |  | 0 | 0 |  |  |
+| 2026-11-29_1300 faq-classic-or-rap |  |  |  |  | 1 | 0 |  |  |
+| 2026-11-29_0900 table-recap-quiz |  |  |  |  | 0 | 0 |  |  |
 | 2026-11-28_1930 table-mistakes-interview |  |  |  |  | 2 | 0 |  |  |
-| 2026-11-28_1700 table-key-points |  |  |  |  | 1 | 0 |  |  |
+| 2026-11-28_1700 table-key-points |  |  |  |  | 2 | 0 |  |  |
 | 2026-11-28_1300 binary-search-unsorted |  |  |  |  | 0 | 0 |  |  |
 | 2026-11-28_0900 table-include-append |  |  |  |  | 0 | 0 |  |  |
 | 2026-11-27_1930 table-cardinality |  |  |  |  | 1 | 0 |  |  |

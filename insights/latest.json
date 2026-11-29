@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29 03:44 IST",
+ "updated": "2026-11-30 03:44 IST",
  "account": {
   "id": "17841471895107573",
   "followers_count": 9,
-  "media_count": 62
+  "media_count": 66
  },
  "unsupported_metrics": [
   "comments",
@@ -20,18 +20,18 @@
   "views"
  ],
  "errors": {
-  "reach": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ae_IhE5s_vM2Cii3J2q",
-  "views": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Anf8P2526_B3Xg1oQUl",
-  "likes": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APu60b3VpK9xok7XG7P",
-  "comments": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AImBBrV26q5rdOOJTRZ",
-  "shares": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxCbAChN3ew4CmsVL5b",
-  "saved": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AsGjZyaW4mPEMAByEM7",
-  "total_interactions": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AxigIXOkQKIKF2l_cyH",
-  "ig_reels_avg_watch_time": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQbQNF_jLy0eQp4NeqX",
-  "ig_reels_video_view_total_time": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ap1zBM_sZ3UBguQgIAD",
-  "reels_skip_rate": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8fe22jLstILDLYIK31",
-  "follows": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6cfCec5hL4SbZBp2Z7",
-  "profile_visits": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgnKia5dMDxEYMZ7sDw"
+  "reach": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZVFkm_DyZw7d85Cqxb",
+  "views": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZAy3jcoJjo0QM0nnFf",
+  "likes": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aj958TPAWqAWaO20R70",
+  "comments": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AR0gE6BvGbFwZPxiApG",
+  "shares": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A9YLoeMYNOWE4ISrcCl",
+  "saved": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIf6s6KClt1vUw62ohT",
+  "total_interactions": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AKYQF2_if0BbfFtzUoo",
+  "ig_reels_avg_watch_time": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"At_XXYnR5peaxDuOGOp",
+  "ig_reels_video_view_total_time": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZyvsxfQhkBUGpq1NB6",
+  "reels_skip_rate": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AePqfQNUrlppvVzsVq2",
+  "follows": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A6U0VK49bn124MHN9rk",
+  "profile_visits": "failed: 400 {\"error\":{\"message\":\"(#10) Application does not have permission for this action\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A5ySraE26odljPI-kZT"
  },
  "reels": [
   {
@@ -430,7 +430,7 @@
    "folder": "2026-11-28_1700_reel_table-key-points",
    "published_at": "2026-11-28T17:02:09+05:30",
    "permalink": "https://www.instagram.com/reel/DgSJzbRJoQA/",
-   "likes": 1,
+   "likes": 2,
    "comments": 0
   },
   {
@@ -438,6 +438,34 @@
    "published_at": "2026-11-28T19:31:28+05:30",
    "permalink": "https://www.instagram.com/reel/DgSa4X2ASyl/",
    "likes": 2,
+   "comments": 0
+  },
+  {
+   "folder": "2026-11-29_0900_reel_table-recap-quiz",
+   "published_at": "2026-11-29T09:01:30+05:30",
+   "permalink": "https://www.instagram.com/reel/DgT3lU5CQ0K/",
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "folder": "2026-11-29_1300_reel_faq-classic-or-rap",
+   "published_at": "2026-11-29T13:02:18+05:30",
+   "permalink": "https://www.instagram.com/reel/DgUTKBXuPtS/",
+   "likes": 1,
+   "comments": 0
+  },
+  {
+   "folder": "2026-11-29_1700_reel_structure-what-why",
+   "published_at": "2026-11-29T17:01:19+05:30",
+   "permalink": "https://www.instagram.com/reel/DgUugmKt7cz/",
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "folder": "2026-11-29_1930_reel_structure-where-used",
+   "published_at": "2026-11-29T19:32:08+05:30",
+   "permalink": "https://www.instagram.com/reel/DgU_wW1hyFV/",
+   "likes": 0,
    "comments": 0
   }
  ]
