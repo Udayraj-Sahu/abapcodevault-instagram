@@ -136,12 +136,8 @@
       "package",
       "inactive"
      ],
-     "verdict": {
-      "text": "SAVED",
-      "good": true
-     },
-     "voiceover": "After saving, here's what you have. The structure Z S customer, its description, package dollar T M P, and status: inactive, not live yet.",
-     "spoken": "After saving, here's what you have. The structure ZS_CUSTOMER, its description, package $TMP, and status: inactive, not live yet."
+     "voiceover": "After saving, here's what you have. The structure Z S customer and its description. Package dollar T M P. And status: inactive, not live yet.",
+     "spoken": "After saving, here's what you have. The structure ZS_CUSTOMER and its description. Package $TMP. And status: inactive, not live yet."
     },
     {
      "kind": "scene",
@@ -656,10 +652,6 @@
       "city",
       "country"
      ],
-     "verdict": {
-      "text": "CHARACTER-TYPE",
-      "good": true
-     },
      "voiceover": "Our Z S customer has only CHAR fields: customer ID, name, city and country. So character type fits it best.",
      "spoken": "Our ZS_CUSTOMER has only CHAR fields: customer ID, name, city and country. So character type fits it best."
     },
