@@ -1,0 +1,17 @@
+Stop declaring 4 variables for one customer.
+
+SAP ABAP structures and table types, Part 6 of 16: how to use an SE11 structure in code.
+
+1. DATA ls_customer TYPE zs_customer: one variable, all fields
+2. The hyphen is the component selector: ls_customer-name
+3. CLEAR empties every field at once
+4. MOVE-CORRESPONDING copies fields with the same name, others stay unchanged
+5. Common mistake: a dot instead of a hyphen
+
+Save this for your next work area.
+
+Next: Hide fields with MODIF ID (today at 1 PM).
+
+Follow the series so you don't miss it.
+
+#sap #abap #sapabap #ddic #abapcodevault

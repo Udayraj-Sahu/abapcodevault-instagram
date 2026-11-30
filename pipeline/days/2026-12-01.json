@@ -1,0 +1,718 @@
+{
+ "date": "2026-12-01",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "series": "course",
+   "format": "course_lesson",
+   "syllabus": "3.4",
+   "parts": 16,
+   "part": 6,
+   "time": "09:00",
+   "slug": "structure-code",
+   "tag": "DDIC · Structures 6/16",
+   "comment_word": "HYPHEN",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "Structures & table types · Part 6/16",
+     "title": "Four variables for *one customer*?",
+     "voiceover": "Stop declaring four variables for one customer. Last time we learned the enhancement category. Now, structures in code.",
+     "spoken": "Stop declaring 4 variables for one customer. Last time we learned the enhancement category. Now, structures in code."
+    },
+    {
+     "kind": "scene",
+     "scene": "hyphen",
+     "label": "THE FIX",
+     "heading": "One variable, *every field*",
+     "say_decl": "declare",
+     "say_hold": "holds",
+     "say_hy": "hyphen",
+     "say_clear": "clear",
+     "voiceover": "Here's the fix. Declare one variable with type Z S customer. It holds all four fields at once. A hyphen reaches one of them, like customer hyphen name. That hyphen is called the component selector. Clear empties every field at once.",
+     "spoken": "Here's the fix. Declare one variable with TYPE ZS_CUSTOMER. It holds all 4 fields at once. A hyphen reaches one of them, like ls_customer-name. That hyphen is called the component selector. CLEAR empties every field at once."
+    },
+    {
+     "kind": "code",
+     "label": "IN CODE",
+     "heading": "Declare, *fill*, clear",
+     "typewriter": true,
+     "filename": "zstruct_demo.abap",
+     "code": "DATA ls_customer TYPE zs_customer.\nls_customer-customer_id = '0000001000'.\nls_customer-name = 'Asha Rao'.\nls_customer-city = 'Pune'.\nCLEAR ls_customer.",
+     "voiceover": "In code, the data line declares it. Then you fill each field through a hyphen: the ID, the name, the city. The last line clears it again.",
+     "spoken": "In code, the data line declares it. Then you fill each field through a hyphen: the ID, the name, the city. The last line clears it again."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "What the *debugger* shows",
+     "tcode": "Debugger",
+     "title": "ls_customer · before CLEAR",
+     "columns": [
+      "Component",
+      "Value"
+     ],
+     "rows": [
+      [
+       "CUSTOMER_ID",
+       "0000001000"
+      ],
+      [
+       "NAME",
+       "Asha Rao"
+      ],
+      [
+       "CITY",
+       "Pune"
+      ],
+      [
+       "COUNTRY",
+       "(empty)"
+      ]
+     ],
+     "row_say": [
+      "customer",
+      "name",
+      "city",
+      "country"
+     ],
+     "highlight": 1,
+     "voiceover": "Before the clear, the debugger shows this. Customer ID one thousand, with leading zeros. Name, Asha Rao. City, Pune. Country stays empty, we never filled it.",
+     "spoken": "Before the CLEAR, the debugger shows this. Customer ID 1000, with leading zeros. Name, Asha Rao. City, Pune. Country stays empty, we never filled it."
+    },
+    {
+     "kind": "scene",
+     "scene": "corr",
+     "label": "SHORTCUT",
+     "heading": "Same name, *copied*",
+     "say_copy": "copies",
+     "say_match": "match",
+     "say_skip": "amount",
+     "say_stay": "city",
+     "voiceover": "One more shortcut. MOVE CORRESPONDING copies fields with the same name. Customer ID and name match, so they're copied. Amount has no partner, so it's skipped. City and country keep their old values.",
+     "spoken": "One more shortcut. MOVE-CORRESPONDING copies fields with the same name. Customer ID and name match, so they're copied. Amount has no partner, so it's skipped. City and country keep their old values."
+    },
+    {
+     "kind": "versus",
+     "label": "COMMON MISTAKE",
+     "heading": "A *dot* is not a hyphen",
+     "bad": {
+      "title": "ls_customer.name",
+      "sub": "a dot ends the statement",
+      "say": "dot"
+     },
+     "good": {
+      "title": "ls_customer-name",
+      "sub": "the hyphen = component selector",
+      "say": "hyphen"
+     },
+     "voiceover": "Common mistake: a dot, like in Java. Here a dot ends the statement, so you get a syntax error. The hyphen is the only way in, every time.",
+     "spoken": "Common mistake: a dot, like in Java. Here a dot ends the statement, so you get a syntax error. The hyphen is the only way in, every time."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "REMEMBER",
+     "heading": "One variable, *one hyphen*",
+     "accent": 1,
+     "tiles": [
+      {
+       "title": "TYPE zs_customer",
+       "icon": "code",
+       "say": "type"
+      },
+      {
+       "title": "Hyphen reaches a field",
+       "icon": "key",
+       "say": "hyphen"
+      },
+      {
+       "title": "CLEAR empties all",
+       "icon": "cross",
+       "say": "clear"
+      }
+     ],
+     "voiceover": "Takeaway: type it once with the structure. The hyphen reaches any field. Clear empties all of them at once.",
+     "spoken": "Takeaway: TYPE it once with the structure. The hyphen reaches any field. CLEAR empties all of them at once."
+    }
+   ],
+   "next": {
+    "title": "Hide fields with *MODIF ID*",
+    "when": "today at 1 PM",
+    "voice": "hide fields with modif I D",
+    "vo": "At one PM: one radio button, and half your selection screen disappears."
+   },
+   "caption": "Stop declaring 4 variables for one customer.\n\nSAP ABAP structures and table types, Part 6 of 16: how to use an SE11 structure in code.\n\n1. DATA ls_customer TYPE zs_customer: one variable, all fields\n2. The hyphen is the component selector: ls_customer-name\n3. CLEAR empties every field at once\n4. MOVE-CORRESPONDING copies fields with the same name, others stay unchanged\n5. Common mistake: a dot instead of a hyphen\n\nSave this for your next work area.\n\nNext: Hide fields with MODIF ID (today at 1 PM).\n\nFollow the series so you don't miss it.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#ddic",
+    "#abapcodevault"
+   ]
+  },
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "format": "before_after",
+   "time": "13:00",
+   "slug": "modif-id-toggle",
+   "tag": "Additional concepts",
+   "comment_word": "MODIF",
+   "rehook": {
+    "stamp": "Common mistake",
+    "slide": 4
+   },
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "Additional concepts",
+     "title": "Two fields, but *users need one*?",
+     "subtitle": "MODIF ID + LOOP AT SCREEN",
+     "voiceover": "Stop showing two fields when users need one. Yesterday, PC file or server file. Now, show only the one they picked.",
+     "spoken": "Stop showing two fields when users need one. Yesterday, PC file or server file. Now, show only the one they picked."
+    },
+    {
+     "kind": "scene",
+     "scene": "toggle",
+     "label": "BEFORE → AFTER",
+     "heading": "Only the *right field*",
+     "say_both": "both",
+     "say_click": "click",
+     "say_hide": "disappears",
+     "say_stay": "server",
+     "voiceover": "Before: both path fields show, and users fill the wrong one. After: they click Server file. The PC path disappears, and the server path stays, ready to fill.",
+     "spoken": "Before: both path fields show, and users fill the wrong one. After: they click Server file. The PC path disappears, and the server path stays, ready to fill."
+    },
+    {
+     "kind": "code",
+     "label": "STEP 1",
+     "heading": "Tag each *group*",
+     "typewriter": true,
+     "filename": "zfile_load.abap",
+     "code": "PARAMETERS: p_pc RADIOBUTTON GROUP g1\n              DEFAULT 'X' USER-COMMAND rb,\n            p_srv RADIOBUTTON GROUP g1.\nPARAMETERS p_file TYPE string MODIF ID pc.\nPARAMETERS p_path TYPE string MODIF ID srv.",
+     "voiceover": "Step one. Give each field a modif I D, a group name of up to three letters. Add user command to the radio button, so a click refreshes the screen.",
+     "spoken": "Step one. Give each field a MODIF ID, a group name of up to 3 letters. Add USER-COMMAND to the radio button, so a click refreshes the screen."
+    },
+    {
+     "kind": "code",
+     "label": "STEP 2",
+     "heading": "Hide the *group*",
+     "typewriter": true,
+     "filename": "zfile_load.abap",
+     "code": "AT SELECTION-SCREEN OUTPUT.\n  LOOP AT SCREEN.\n    IF screen-group1 = 'PC' AND p_srv = 'X'.\n      screen-active = '0'. MODIFY SCREEN.\n    ENDIF.\n  ENDLOOP.",
+     "voiceover": "Step two. At selection screen output, loop at screen. If group one is P C and the server button is on, set active to zero. Then modify screen.",
+     "spoken": "Step two. AT SELECTION-SCREEN OUTPUT, LOOP AT SCREEN. If group1 is PC and the server button is on, set active to 0. Then MODIFY SCREEN."
+    },
+    {
+     "kind": "versus",
+     "label": "COMMON MISTAKE",
+     "heading": "Hidden, but *never refreshed*",
+     "bad": {
+      "title": "No USER-COMMAND",
+      "sub": "screen changes only after Enter",
+      "say": "forgetting"
+     },
+     "good": {
+      "title": "Add USER-COMMAND",
+      "sub": "every click redraws the screen",
+      "say": "redraws"
+     },
+     "voiceover": "Common mistake: forgetting user command on the radio button. Nothing changes until the user presses Enter. Add it, and each click redraws the screen right away.",
+     "spoken": "Common mistake: forgetting USER-COMMAND on the radio button. Nothing changes until the user presses Enter. Add it, and each click redraws the screen right away."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "What *LOOP AT SCREEN* sees",
+     "tcode": "SE38",
+     "title": "Server file picked",
+     "columns": [
+      "Field",
+      "group1",
+      "active"
+     ],
+     "rows": [
+      [
+       "P_FILE",
+       "PC",
+       "0 · hidden"
+      ],
+      [
+       "P_PATH",
+       "SRV",
+       "1 · shown"
+      ]
+     ],
+     "row_say": [
+      "file",
+      "path"
+     ],
+     "highlight": 1,
+     "verdict": {
+      "text": "1 FIELD SHOWN",
+      "good": true
+     },
+     "voiceover": "With Server file picked, the loop sees this. The file field, group P C, gets active zero, so it's hidden. The path field, group S R V, stays at one.",
+     "spoken": "With Server file picked, the loop sees this. The file field, group PC, gets active 0, so it's hidden. The path field, group SRV, stays at 1."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "TAKEAWAY",
+     "heading": "Tag, loop, *hide*",
+     "accent": 2,
+     "tiles": [
+      {
+       "title": "MODIF ID tags a group",
+       "icon": "edit",
+       "say": "tags"
+      },
+      {
+       "title": "LOOP AT SCREEN",
+       "icon": "search",
+       "say": "loop"
+      },
+      {
+       "title": "active = 0, MODIFY",
+       "icon": "check",
+       "say": "modify"
+      }
+     ],
+     "voiceover": "Takeaway: modif I D tags the group. Loop at screen finds it. Set active to zero, then modify screen, every time.",
+     "spoken": "Takeaway: MODIF ID tags the group. LOOP AT SCREEN finds it. Set active to 0, then MODIFY SCREEN, every time."
+    }
+   ],
+   "next": {
+    "title": "Part 7 · *Flat* structures",
+    "when": "today at 5 PM",
+    "voice": "part seven, flat structures",
+    "vo": "At five PM: why some structures always have the same length, and the one field that breaks it."
+   },
+   "caption": "Stop showing two fields when users need one.\n\nSAP ABAP selection screen: hide fields with MODIF ID and LOOP AT SCREEN.\n\n1. Give each field a MODIF ID (a group name, up to 3 characters)\n2. Add USER-COMMAND to the radio button so a click refreshes the screen\n3. In AT SELECTION-SCREEN OUTPUT, LOOP AT SCREEN, check screen-group1\n4. Set screen-active = '0' and MODIFY SCREEN\n\nInterviewers ask this one: how do you hide a field on a selection screen?\n\nNext: Part 7, Flat structures (today at 5 PM).\n\nABAP Interview Pack (160 Q&A): link in bio.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#sapinterview",
+    "#abapcodevault"
+   ]
+  },
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "series": "course",
+   "format": "course_lesson",
+   "syllabus": "3.4",
+   "parts": 16,
+   "part": 7,
+   "time": "17:00",
+   "slug": "structure-flat",
+   "tag": "DDIC · Structures 7/16",
+   "comment_word": "FLAT",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "Structures & table types · Part 7/16",
+     "title": "Why is it *always 113* long?",
+     "voiceover": "Stop adding a string to your flat structure. Last time we learned structures in code. Now, flat structures.",
+     "spoken": "Stop adding a STRING to your flat structure. Last time we learned structures in code. Now, flat structures."
+    },
+    {
+     "kind": "scene",
+     "scene": "ruler",
+     "label": "WHAT IT IS",
+     "heading": "Fixed length, *every field*",
+     "structure": "ZS_ADDRESS",
+     "say_total": "whole",
+     "blocks": [
+      {
+       "name": "STREET",
+       "len": 60,
+       "say": "street"
+      },
+      {
+       "name": "CITY",
+       "len": 40,
+       "say": "city"
+      },
+      {
+       "name": "POSTCODE",
+       "len": 10,
+       "say": "postcode"
+      },
+      {
+       "name": "COUNTRY",
+       "len": 3,
+       "say": "country"
+      }
+     ],
+     "voiceover": "A flat structure has only fixed length fields. Street takes sixty characters. City, forty. Postcode, ten. Country, three. So the whole thing is always one hundred thirteen characters long.",
+     "spoken": "A flat structure has only fixed-length fields. Street takes 60 characters. City, 40. Postcode, 10. Country, 3. So the whole thing is always 113 characters long."
+    },
+    {
+     "kind": "output",
+     "label": "WHAT COUNTS AS FIXED",
+     "heading": "Fixed-length *types*",
+     "tcode": "SE11",
+     "title": "Predefined types",
+     "columns": [
+      "Type",
+      "Length"
+     ],
+     "rows": [
+      [
+       "CHAR · NUMC",
+       "fixed"
+      ],
+      [
+       "DATS · TIMS",
+       "fixed (8 · 6)"
+      ],
+      [
+       "INT4 · DEC",
+       "fixed"
+      ],
+      [
+       "STRING",
+       "grows → not flat"
+      ]
+     ],
+     "row_say": [
+      "char",
+      "dates",
+      "numbers",
+      "string"
+     ],
+     "highlight": 3,
+     "voiceover": "Which types count as fixed? CHAR and NUMC. Dates and times. Numbers like INT4 and packed decimals. But a string grows as you fill it, so it's not fixed.",
+     "spoken": "Which types count as fixed? CHAR and NUMC. Dates and times. Numbers like INT4 and packed decimals. But a STRING grows as you fill it, so it's not fixed."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "*ZS_ADDRESS* with values",
+     "tcode": "Debugger",
+     "title": "ls_address",
+     "columns": [
+      "Component",
+      "Value",
+      "Length"
+     ],
+     "rows": [
+      [
+       "STREET",
+       "MG Road 12",
+       "60"
+      ],
+      [
+       "CITY",
+       "Pune",
+       "40"
+      ],
+      [
+       "POSTCODE",
+       "411001",
+       "10"
+      ],
+      [
+       "COUNTRY",
+       "IN",
+       "3"
+      ]
+     ],
+     "row_say": [
+      "street",
+      "city",
+      "postcode",
+      "country"
+     ],
+     "voiceover": "Fill it with real values. Street, MG Road twelve. City, Pune. Postcode four one one zero zero one, country IN. Short values get padded with spaces, so the length never changes.",
+     "spoken": "Fill it with real values. Street, MG Road 12. City, Pune. Postcode 411001, country IN. Short values get padded with spaces, so the length never changes."
+    },
+    {
+     "kind": "scene",
+     "scene": "ruler",
+     "label": "WATCH",
+     "heading": "Add one *STRING*",
+     "structure": "ZS_ADDRESS",
+     "say_string": "remark",
+     "blocks": [
+      {
+       "name": "STREET",
+       "len": 60,
+       "say": "now"
+      },
+      {
+       "name": "CITY",
+       "len": 40,
+       "say": "add"
+      },
+      {
+       "name": "POSTCODE",
+       "len": 10,
+       "say": "remark"
+      },
+      {
+       "name": "COUNTRY",
+       "len": 3,
+       "say": "field"
+      }
+     ],
+     "voiceover": "Now add a remark field of type string. It grows with every word, so nobody knows the length up front. The structure isn't flat anymore.",
+     "spoken": "Now add a REMARK field of type STRING. It grows with every word, so nobody knows the length up front. The structure isn't flat anymore.",
+     "instant": true
+    },
+    {
+     "kind": "versus",
+     "label": "COMMON MISTAKE",
+     "heading": "*STRING* for a short text",
+     "bad": {
+      "title": "REMARK · STRING",
+      "sub": "structure is no longer flat",
+      "say": "using"
+     },
+     "good": {
+      "title": "REMARK · CHAR 80",
+      "sub": "fixed length, still flat",
+      "say": "char"
+     },
+     "voiceover": "Common mistake: using a string for a short remark, then expecting it to stay flat. If you need flat, use CHAR with a set length instead.",
+     "spoken": "Common mistake: using a STRING for a short remark, then expecting it to stay flat. If you need flat, use CHAR with a set length instead."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "REMEMBER",
+     "heading": "Fixed fields, *fixed length*",
+     "accent": 2,
+     "tiles": [
+      {
+       "title": "Only fixed-length fields",
+       "icon": "table",
+       "say": "only"
+      },
+      {
+       "title": "Short values padded",
+       "icon": "edit",
+       "say": "padded"
+      },
+      {
+       "title": "STRING → not flat",
+       "icon": "cross",
+       "say": "string"
+      }
+     ],
+     "voiceover": "Takeaway: only fixed length fields make it flat. Short values get padded. One string field, and it's not flat anymore.",
+     "spoken": "Takeaway: only fixed-length fields make it flat. Short values get padded. One STRING field, and it's not flat anymore."
+    }
+   ],
+   "next": {
+    "title": "Part 8 · *Nested* structures",
+    "when": "tonight at 7:30 PM",
+    "voice": "part eight, nested structures",
+    "quiz": {
+     "question": "Quiz: is a *STRING* field flat?",
+     "options": [
+      "Yes",
+      "No"
+     ]
+    },
+    "vo": "Quiz: is a string field flat? The answer is in this reel. Comment it."
+   },
+   "caption": "Stop adding a STRING to your flat structure.\n\nSAP ABAP structures and table types, Part 7 of 16: flat structures in SE11.\n\n1. A flat structure has only fixed-length fields\n2. ZS_ADDRESS: STREET 60 + CITY 40 + POSTCODE 10 + COUNTRY 3 = always 113 characters\n3. Fixed: CHAR, NUMC, DATS, TIMS, INT4, DEC\n4. Short values are padded with spaces\n5. Common mistake: a STRING field, and the structure is no longer flat\n\nQuiz: is a STRING field flat? Comment your answer, it is in the reel.\n\nNext: Part 8, Nested structures (tonight at 7:30 PM).\n\nFollow the series so you don't miss it.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#ddic",
+    "#abapcodevault"
+   ]
+  },
+  {
+   "type": "reel",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "series": "course",
+   "format": "course_lesson",
+   "syllabus": "3.4",
+   "parts": 16,
+   "part": 8,
+   "time": "19:30",
+   "slug": "structure-nested",
+   "tag": "DDIC · Structures 8/16",
+   "comment_word": "NESTED",
+   "slides": [
+    {
+     "kind": "cover",
+     "kicker": "Structures & table types · Part 8/16",
+     "title": "Same address fields, *copied 3 times*?",
+     "voiceover": "Stop copying address fields into three structures. Last time we learned flat structures. Now, nested structures.",
+     "spoken": "Stop copying address fields into 3 structures. Last time we learned flat structures. Now, nested structures."
+    },
+    {
+     "kind": "scene",
+     "scene": "nest",
+     "label": "THE FIX",
+     "heading": "A structure *inside* a structure",
+     "structure": "ZS_VENDOR",
+     "say_dup": "copy",
+     "say_build": "build",
+     "say_drop": "component",
+     "say_nest": "that's",
+     "voiceover": "Customer, vendor and plant all need an address. Don't copy street and city three times. Build Z S address once. Then use it as one component inside Z S vendor. That's a nested structure.",
+     "spoken": "Customer, vendor and plant all need an address. Don't copy street and city 3 times. Build ZS_ADDRESS once. Then use it as one component inside ZS_VENDOR. That's a nested structure."
+    },
+    {
+     "kind": "screen",
+     "heading": "One row, *one structure*",
+     "tcode": "SE11",
+     "object": "Structure ZS_VENDOR",
+     "tabs": [
+      "Attributes",
+      "Components",
+      "Input Help/Check",
+      "Currency/quantity fields"
+     ],
+     "active": 1,
+     "fields": [
+      [
+       "Component",
+       "ADDRESS"
+      ],
+      [
+       "Typing Method",
+       "Types"
+      ],
+      [
+       "Component Type",
+       "ZS_ADDRESS"
+      ]
+     ],
+     "focus": [
+      0,
+      1,
+      2
+     ],
+     "focus_say": {
+      "0": "component",
+      "1": "typing",
+      "2": "structure"
+     },
+     "note": "a structure as the type",
+     "voiceover": "In SE eleven, it's just one row. Component: address. Typing method: types. Component type: the structure Z S address, not a data element.",
+     "spoken": "In SE11, it's just one row. Component: ADDRESS. Typing Method: Types. Component Type: the structure ZS_ADDRESS, not a data element."
+    },
+    {
+     "kind": "code",
+     "label": "IN CODE",
+     "heading": "Two *hyphens*",
+     "typewriter": true,
+     "filename": "zvendor_demo.abap",
+     "code": "DATA ls_vendor TYPE zs_vendor.\nls_vendor-vendor_id = '0000300001'.\nls_vendor-address-city = 'Pune'.\nls_vendor-address-country = 'IN'.",
+     "voiceover": "In code, you step down one level at a time. Vendor, hyphen address, hyphen city. Each hyphen goes one level deeper.",
+     "spoken": "In code, you step down one level at a time. ls_vendor-address-city. Each hyphen goes one level deeper."
+    },
+    {
+     "kind": "output",
+     "label": "EXAMPLE",
+     "heading": "In the *debugger*",
+     "tcode": "Debugger",
+     "title": "ls_vendor",
+     "columns": [
+      "Component",
+      "Value"
+     ],
+     "rows": [
+      [
+       "VENDOR_ID",
+       "0000300001"
+      ],
+      [
+       "NAME",
+       "Rao Steel"
+      ],
+      [
+       "ADDRESS-CITY",
+       "Pune"
+      ],
+      [
+       "ADDRESS-COUNTRY",
+       "IN"
+      ]
+     ],
+     "row_say": [
+      "vendor",
+      "name",
+      "city",
+      "country"
+     ],
+     "highlight": 2,
+     "voiceover": "The debugger shows the levels. Vendor ID and name on top. Then address city, Pune. And address country, IN, one level down.",
+     "spoken": "The debugger shows the levels. Vendor ID and name on top. Then address city, Pune. And address country, IN, one level down."
+    },
+    {
+     "kind": "sap_error",
+     "label": "COMMON MISTAKE",
+     "heading": "Skipping a *level*",
+     "tcode": "SE38",
+     "title": "ZVENDOR_DEMO",
+     "code": [
+      "DATA ls_vendor TYPE zs_vendor.",
+      "ls_vendor-city = 'Pune'."
+     ],
+     "bad_line": 1,
+     "message": "The data object \"LS_VENDOR\" does not have a component called \"CITY\".",
+     "say": "syntax",
+     "voiceover": "Common mistake: skipping the address level. Vendor hyphen city gives a syntax error right away. Name every level, one hyphen at a time.",
+     "spoken": "Common mistake: skipping the ADDRESS level. ls_vendor-city gives a syntax error right away. Name every level, one hyphen at a time."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "REMEMBER",
+     "heading": "One *hyphen* per level",
+     "accent": 2,
+     "tiles": [
+      {
+       "title": "Build ZS_ADDRESS once",
+       "icon": "table",
+       "say": "build"
+      },
+      {
+       "title": "Use it as a component",
+       "icon": "key",
+       "say": "component"
+      },
+      {
+       "title": "One hyphen per level",
+       "icon": "code",
+       "say": "hyphen"
+      }
+     ],
+     "voiceover": "Takeaway: build the address once. Use it as a component anywhere. Then one hyphen for every level you go down.",
+     "spoken": "Takeaway: build the address once. Use it as a component anywhere. Then one hyphen for every level you go down."
+    }
+   ],
+   "next": {
+    "title": "Part 9 · *Deep* structures",
+    "when": "tomorrow at 9 AM",
+    "voice": "part nine, deep structures",
+    "vo": "Tomorrow at nine AM: the field type that makes a structure deep, and what stops working."
+   },
+   "caption": "Stop copying address fields into 3 structures.\n\nSAP ABAP structures and table types, Part 8 of 16: nested structures in SE11.\n\n1. Build ZS_ADDRESS once (STREET, CITY, COUNTRY)\n2. Use it as one component (ADDRESS) inside ZS_VENDOR\n3. In SE11: Typing Method Types, Component Type = the structure\n4. In code: ls_vendor-address-city, one hyphen per level\n5. Common mistake: ls_vendor-city, a syntax error\n\nSave this for your next SE11 structure.\n\nNext: Part 9, Deep structures (tomorrow at 9 AM).\n\nFollow the series so you don't miss it.",
+   "hashtags": [
+    "#sap",
+    "#abap",
+    "#sapabap",
+    "#ddic",
+    "#abapcodevault"
+   ]
+  }
+ ]
+}

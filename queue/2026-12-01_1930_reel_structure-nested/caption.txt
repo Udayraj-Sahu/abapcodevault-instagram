@@ -1,0 +1,17 @@
+Stop copying address fields into 3 structures.
+
+SAP ABAP structures and table types, Part 8 of 16: nested structures in SE11.
+
+1. Build ZS_ADDRESS once (STREET, CITY, COUNTRY)
+2. Use it as one component (ADDRESS) inside ZS_VENDOR
+3. In SE11: Typing Method Types, Component Type = the structure
+4. In code: ls_vendor-address-city, one hyphen per level
+5. Common mistake: ls_vendor-city, a syntax error
+
+Save this for your next SE11 structure.
+
+Next: Part 9, Deep structures (tomorrow at 9 AM).
+
+Follow the series so you don't miss it.
+
+#sap #abap #sapabap #ddic #abapcodevault

@@ -1,0 +1,17 @@
+Stop adding a STRING to your flat structure.
+
+SAP ABAP structures and table types, Part 7 of 16: flat structures in SE11.
+
+1. A flat structure has only fixed-length fields
+2. ZS_ADDRESS: STREET 60 + CITY 40 + POSTCODE 10 + COUNTRY 3 = always 113 characters
+3. Fixed: CHAR, NUMC, DATS, TIMS, INT4, DEC
+4. Short values are padded with spaces
+5. Common mistake: a STRING field, and the structure is no longer flat
+
+Quiz: is a STRING field flat? Comment your answer, it is in the reel.
+
+Next: Part 8, Nested structures (tonight at 7:30 PM).
+
+Follow the series so you don't miss it.
+
+#sap #abap #sapabap #ddic #abapcodevault

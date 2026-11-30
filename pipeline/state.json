@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-11-30",
+ "last_queued_date": "2026-12-01",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -79,7 +79,11 @@
   "Course 3.4 Structures part 3 Create a structure in SE11 (Data type > Structure, $TMP)",
   "GUI_UPLOAD doesn't work in background: why + fix",
   "Course 3.4 Structures part 4 Components tab (KUNNR, NAME1_GP, ORT01_GP, LAND1)",
-  "Course 3.4 Structures part 5 Enhancement category (Extras, 4 categories, ZS_CUSTOMER)"
+  "Course 3.4 Structures part 5 Enhancement category (Extras, 4 categories, ZS_CUSTOMER)",
+  "Course 3.4 Structures part 6 Structures in code (ls_customer-name, CLEAR, MOVE-CORRESPONDING)",
+  "Hide/show fields with MODIF ID",
+  "Course 3.4 Structures part 7 Flat structures (ZS_ADDRESS 113 chars, STRING not flat)",
+  "Course 3.4 Structures part 8 Nested structures (ZS_VENDOR-ADDRESS, ls_vendor-address-city)"
  ],
  "recent_formats": {
   "reel": [
@@ -152,6 +156,10 @@
    "course_lesson",
    "story",
    "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "before_after",
+   "course_lesson",
    "course_lesson"
   ],
   "carousel": [],
@@ -165,30 +173,6 @@
    "lesson": 5
   },
   "pending_parts": [
-   {
-    "syllabus": "3.4",
-    "topic": "Structures & table types",
-    "part": 6,
-    "parts": 16,
-    "title": "Structures in code",
-    "focus": "Map Q5: DATA ls TYPE zs_x, component selector (hyphen), CLEAR, MOVE-CORRESPONDING basics; one real example."
-   },
-   {
-    "syllabus": "3.4",
-    "topic": "Structures & table types",
-    "part": 7,
-    "parts": 16,
-    "title": "Flat structures",
-    "focus": "Map Q6: only fixed-length elementary components; example ZS_ADDRESS."
-   },
-   {
-    "syllabus": "3.4",
-    "topic": "Structures & table types",
-    "part": 8,
-    "parts": 16,
-    "title": "Nested structures",
-    "focus": "Map Q6: a component that is itself a structure; ls-address-city; example."
-   },
    {
     "syllabus": "3.4",
     "topic": "Structures & table types",
@@ -427,6 +411,30 @@
     "parts": 16,
     "title": "Enhancement category",
     "focus": "Map Q5/Q6: Extras > Enhancement Category before activation (Cannot Be Enhanced, Can Be Enhanced (Character-Type / Character-Type or Numeric / Deep)); the warning if not set."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 6,
+    "parts": 16,
+    "title": "Structures in code",
+    "focus": "Map Q5: DATA ls TYPE zs_x, component selector (hyphen), CLEAR, MOVE-CORRESPONDING basics; one real example."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 7,
+    "parts": 16,
+    "title": "Flat structures",
+    "focus": "Map Q6: only fixed-length elementary components; example ZS_ADDRESS."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 8,
+    "parts": 16,
+    "title": "Nested structures",
+    "focus": "Map Q6: a component that is itself a structure; ls-address-city; example."
    }
   ],
   "terms": [
@@ -532,7 +540,18 @@
    "Not classified / Cannot Be Enhanced / Character-Type / Character-Type or Numeric / Deep",
    "application server (AL11)",
    "OPEN DATASET / READ DATASET / CLOSE DATASET",
-   "SY-BATCH"
+   "SY-BATCH",
+   "component selector (hyphen)",
+   "CLEAR",
+   "MOVE-CORRESPONDING (same-name fields)",
+   "flat structure (only fixed-length fields)",
+   "fixed-length types (CHAR, NUMC, DATS, TIMS, INT4, DEC)",
+   "STRING (grows, not fixed)",
+   "nested structure (structure as a component)",
+   "MODIF ID / screen-group1",
+   "LOOP AT SCREEN / MODIFY SCREEN",
+   "AT SELECTION-SCREEN OUTPUT",
+   "USER-COMMAND (radio button)"
   ]
  },
  "improve_next": {

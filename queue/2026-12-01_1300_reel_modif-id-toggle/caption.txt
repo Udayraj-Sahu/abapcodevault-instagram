@@ -1,0 +1,16 @@
+Stop showing two fields when users need one.
+
+SAP ABAP selection screen: hide fields with MODIF ID and LOOP AT SCREEN.
+
+1. Give each field a MODIF ID (a group name, up to 3 characters)
+2. Add USER-COMMAND to the radio button so a click refreshes the screen
+3. In AT SELECTION-SCREEN OUTPUT, LOOP AT SCREEN, check screen-group1
+4. Set screen-active = '0' and MODIFY SCREEN
+
+Interviewers ask this one: how do you hide a field on a selection screen?
+
+Next: Part 7, Flat structures (today at 5 PM).
+
+ABAP Interview Pack (160 Q&A): link in bio.
+
+#sap #abap #sapabap #sapinterview #abapcodevault
