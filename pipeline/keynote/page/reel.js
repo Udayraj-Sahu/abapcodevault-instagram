@@ -458,7 +458,11 @@ function chrome(g, t) {
   // segmented progress (one segment per slide) + series tag
   const n = S.slides.length, x0 = 60, x1 = 1020, gap = 8, w = (x1 - x0 - gap * (n - 1)) / n, y = 214;
   S.slides.forEach((s, i) => { const x = x0 + i * (w + gap); g.fillStyle = 'rgba(255,255,255,.12)'; rr(g, x, y, w, 6, 3); g.fill();
-    const p = clamp((t - s.t0) / (s.t1 - s.t0)); if (p > 0) { g.fillStyle = ACC; rr(g, x, y, w * p, 6, 3); g.fill(); } });
+    const p = clamp((t - s.t0) / (s.t1 - s.t0)); if (p > 0) { g.fillStyle = ACC; rr(g, x, y, w * p, 6, 3); g.fill(); }
+    // cut marker (cuts improvement 1 Dec): on every cut the finished segment flashes and a light dot pops at the new segment's start
+    const k = seg(t, s.t1 - 0.05, s.t1 + 0.4); if (i < n - 1 && k > 0 && k < 1) { const f = 1 - eo(k);
+      g.save(); g.globalAlpha *= f; g.fillStyle = '#FFFFFF'; rr(g, x, y - 1, w, 8, 4); g.fill(); g.restore();
+      E.glow(g, x + w + gap, y + 3, 34, ACC, 0.8 * f); } });
   if (S.tag) T(g, S.tag, x0, y + 42, 26, { wt: 700, fam: 'mono', color: PAL.mute });
 }
 
