@@ -816,6 +816,13 @@ def script_lint(p):
         hook = re.split(r"(?<=[.?!])\s+", first["voiceover"].strip())[0]
         if len(hook.split()) > SCRIPT_HOOK_MAX:
             msgs.append(f"SCRIPT: hook has {len(hook.split())} words in {slug} (max {SCRIPT_HOOK_MAX}): '{hook[:50]}'")
+        # caption line 1 = the spoken hook (1 Dec): the caption's first line must repeat the reel's first spoken sentence
+        sp_hook = re.split(r"(?<=[.?!])\s+", (first.get("spoken") or first["voiceover"]).strip())[0]
+        cap1 = (p.get("caption") or "").strip().split("\n")[0]
+        _n = lambda x: re.sub(r"[^a-z0-9]+", " ", x.lower()).strip()
+        full = _n(first.get("spoken") or first["voiceover"])
+        if cap1 and not (full.startswith(_n(cap1)) or _n(cap1).startswith(_n(sp_hook))):
+            msgs.append(f"SCRIPT: caption line 1 of {slug} is not the spoken hook: '{cap1[:50]}' vs '{sp_hook[:50]}'")
         if p.get("series") == "course" and int(p.get("part", 1) or 1) > 1:
             if not re.search(r"Last time we learned [^.]+\. Now, ", first["voiceover"]):
                 msgs.append(f"SCRIPT: {slug} has no recap line 'Last time we learned X. Now, Y.' after the hook")
