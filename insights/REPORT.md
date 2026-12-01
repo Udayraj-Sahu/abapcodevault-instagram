@@ -1,81 +1,81 @@
-# Reel insights (updated 2026-12-01 14:41 IST)
+# Reel insights (updated 2026-12-01 14:53 IST)
 
 Followers: 9  ·  reels tracked: 68
 
 | Reel | Views | Reach | Avg watch (s) | Skip rate | Likes | Comments | Shares (sends) | Saves |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-01_1300 modif-id-toggle |  |  |  |  | 0 | 0 |  |  |
-| 2026-12-01_0900 structure-code |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-30_1930 structure-enhancement-category |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-30_1700 structure-components-tab |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-30_1300 gui-upload-background |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-30_0900 structure-create |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-29_1930 structure-where-used |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-29_1700 structure-what-why |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-29_1300 faq-classic-or-rap |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-29_0900 table-recap-quiz |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-28_1930 table-mistakes-interview |  |  |  |  | 2 | 0 |  |  |
-| 2026-11-28_1700 table-key-points |  |  |  |  | 2 | 0 |  |  |
-| 2026-11-28_1300 binary-search-unsorted |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-28_0900 table-include-append |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-27_1930 table-cardinality |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-27_1700 table-foreign-key |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-27_1300 select-single-vs-up-to |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-27_0900 table-log-data-changes |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-26_1930 table-buffering |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-26_1700 table-technical-settings |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-26_1300 bapi-missing-commit |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-26_0900 table-currency-quantity |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-25_1930 table-primary-key-mandt |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-25_1700 table-fields-tab |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-25_1300 lock-objects-enqueue |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-25_0900 table-data-browser-setting |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-22_1930 table-delivery-class |  |  |  |  | 1 | 1 |  |  |
-| 2026-11-22_1700 table-create |  |  |  |  | 0 | 1 |  |  |
-| 2026-11-22_1300 faq-free-practice-system |  |  |  |  | 0 | 1 |  |  |
-| 2026-11-22_0900 table-types |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-21_1930 table-where-used |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-21_1700 table-what-why |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-21_1300 st22-dump-checklist |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-21_0900 data-element-recap-quiz |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-20_1930 data-element-mistakes-interview |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-20_1700 data-element-key-points |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-20_1300 alpha-leading-zeros |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-20_0900 data-element-documentation |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-19_1930 data-element-parameter-id |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-19_1700 data-element-search-help |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-19_1300 for-all-entries-trap |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-19_0900 data-element-field-label-tab |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-18_1930 data-element-data-type-tab |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-18_1700 data-element-create |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-18_1300 bapi-x-structure-trap |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-18_0900 data-element-where-used |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-17_1930 data-element-what-why |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-17_1700 domain-mistakes-interview |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-17_1300 itab-types-interview |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-17_0900 domain-key-points |  |  |  |  | 2 | 0 |  |  |
-| 2026-11-16_1930 domain-value-table |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-16_1700 domain-intervals |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-16_1300 value-operator-quiz |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-16_0900 domain-fixed-values |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-15_1930 domain-output-characteristics |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-15_1700 domain-dates-money |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-15_1300 faq-where-to-start |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-15_0900 domain-format-block |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-14_1930 domain-create |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-14_1700 domain-where-used |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-14_1300 select-in-loop |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-14_0900 domain-what-why |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-13_1930 domain-definition-tab |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-13_1300 salv-alv-5-lines |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-13_0900 ddic-basics |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-12_1930 course-roadmap |  |  |  |  | 0 | 0 |  |  |
-| 2026-11-12_1300 course-announcement |  |  |  |  | 1 | 0 |  |  |
-| 2026-11-11_2100 find-error-message-source |  |  |  |  | 2 | 0 |  |  |
+| 2026-12-01_1300 modif-id-toggle | 31 | 25 | 6.1 | 86% | 0 | 0 |  |  |
+| 2026-12-01_0900 structure-code | 46 | 33 | 3.5 | 87% | 0 | 0 |  |  |
+| 2026-11-30_1930 structure-enhancement-category | 17 | 11 | 1.1 | 93% | 0 | 0 |  |  |
+| 2026-11-30_1700 structure-components-tab | 77 | 54 | 2.3 | 88% | 1 | 0 |  |  |
+| 2026-11-30_1300 gui-upload-background | 84 | 72 | 1.8 | 90% | 0 | 0 |  |  |
+| 2026-11-30_0900 structure-create | 90 | 81 | 2.0 | 94% | 0 | 0 |  |  |
+| 2026-11-29_1930 structure-where-used | 32 | 20 | 4.4 | 84% | 0 | 0 |  |  |
+| 2026-11-29_1700 structure-what-why | 115 | 53 | 2.0 | 91% | 0 | 0 |  |  |
+| 2026-11-29_1300 faq-classic-or-rap | 107 | 82 | 2.2 | 87% | 1 | 0 |  |  |
+| 2026-11-29_0900 table-recap-quiz | 141 | 123 | 2.1 | 98% | 0 | 0 |  | 1 |
+| 2026-11-28_1930 table-mistakes-interview | 112 | 64 | 2.5 | 86% | 2 | 0 |  |  |
+| 2026-11-28_1700 table-key-points | 27 | 22 | 1.4 | 93% | 2 | 0 |  |  |
+| 2026-11-28_1300 binary-search-unsorted | 65 | 25 | 1.5 | 88% | 0 | 0 |  |  |
+| 2026-11-28_0900 table-include-append | 50 | 35 | 1.8 | 90% | 0 | 0 |  | 1 |
+| 2026-11-27_1930 table-cardinality | 39 | 24 | 1.7 | 95% | 1 | 0 |  |  |
+| 2026-11-27_1700 table-foreign-key | 26 | 18 | 2.4 | 91% | 0 | 0 |  | 1 |
+| 2026-11-27_1300 select-single-vs-up-to | 48 | 41 | 4.3 | 87% | 0 | 0 |  |  |
+| 2026-11-27_0900 table-log-data-changes | 23 | 13 | 1.6 | 87% | 0 | 0 |  |  |
+| 2026-11-26_1930 table-buffering | 26 | 18 | 3.8 | 91% | 0 | 0 |  |  |
+| 2026-11-26_1700 table-technical-settings | 80 | 36 | 1.8 | 95% | 1 | 0 |  |  |
+| 2026-11-26_1300 bapi-missing-commit | 27 | 16 | 5.6 | 83% | 0 | 0 |  |  |
+| 2026-11-26_0900 table-currency-quantity | 87 | 77 | 2.7 | 85% | 0 | 0 |  |  |
+| 2026-11-25_1930 table-primary-key-mandt | 20 | 13 | 4.0 | 81% | 0 | 0 |  |  |
+| 2026-11-25_1700 table-fields-tab | 23 | 17 | 3.7 | 79% | 0 | 0 |  |  |
+| 2026-11-25_1300 lock-objects-enqueue | 43 | 25 | 4.6 | 78% | 0 | 0 | 1 |  |
+| 2026-11-25_0900 table-data-browser-setting | 31 | 27 | 3.7 | 93% | 0 | 0 |  |  |
+| 2026-11-22_1930 table-delivery-class | 55 | 26 | 5.4 | 87% | 1 | 1 |  |  |
+| 2026-11-22_1700 table-create | 17 | 9 | 11.5 | 75% | 0 | 1 |  |  |
+| 2026-11-22_1300 faq-free-practice-system | 81 | 29 | 3.4 | 90% | 0 | 1 |  |  |
+| 2026-11-22_0900 table-types | 20 | 12 | 4.4 | 88% | 0 | 0 |  |  |
+| 2026-11-21_1930 table-where-used | 23 | 15 | 5.1 | 90% | 1 | 0 |  |  |
+| 2026-11-21_1700 table-what-why | 11 | 4 | 10.4 | 56% | 0 | 0 |  |  |
+| 2026-11-21_1300 st22-dump-checklist | 35 | 26 | 2.7 | 97% | 0 | 0 |  |  |
+| 2026-11-21_0900 data-element-recap-quiz | 40 | 19 | 6.1 | 83% | 0 | 0 |  |  |
+| 2026-11-20_1930 data-element-mistakes-interview | 71 | 31 | 1.8 | 96% | 0 | 0 |  | 1 |
+| 2026-11-20_1700 data-element-key-points | 107 | 54 | 3.2 | 72% | 1 | 0 |  |  |
+| 2026-11-20_1300 alpha-leading-zeros | 58 | 40 | 2.6 | 89% | 0 | 0 |  |  |
+| 2026-11-20_0900 data-element-documentation | 44 | 27 | 1.9 | 85% | 0 | 0 |  |  |
+| 2026-11-19_1930 data-element-parameter-id | 36 | 29 | 1.8 | 85% | 0 | 0 |  |  |
+| 2026-11-19_1700 data-element-search-help | 35 | 18 | 3.5 | 93% | 0 | 0 |  |  |
+| 2026-11-19_1300 for-all-entries-trap | 116 | 69 | 1.2 | 94% | 1 | 0 |  |  |
+| 2026-11-19_0900 data-element-field-label-tab | 45 | 28 | 1.8 | 92% | 0 | 0 |  |  |
+| 2026-11-18_1930 data-element-data-type-tab | 71 | 47 | 3.1 | 92% | 0 | 0 |  |  |
+| 2026-11-18_1700 data-element-create | 108 | 74 | 1.4 | 95% | 0 | 0 |  |  |
+| 2026-11-18_1300 bapi-x-structure-trap | 105 | 82 | 3.0 | 90% | 0 | 0 |  |  |
+| 2026-11-18_0900 data-element-where-used | 91 | 76 | 2.2 | 94% | 0 | 0 |  |  |
+| 2026-11-17_1930 data-element-what-why | 105 | 79 | 2.1 | 85% | 1 | 0 |  | 1 |
+| 2026-11-17_1700 domain-mistakes-interview | 100 | 86 | 1.7 | 93% | 1 | 0 |  |  |
+| 2026-11-17_1300 itab-types-interview | 79 | 65 | 2.2 | 90% | 0 | 0 |  |  |
+| 2026-11-17_0900 domain-key-points | 116 | 85 | 1.6 | 90% | 2 | 0 |  | 1 |
+| 2026-11-16_1930 domain-value-table | 101 | 86 | 1.2 | 97% | 0 | 0 |  |  |
+| 2026-11-16_1700 domain-intervals | 96 | 72 | 2.4 | 89% | 0 | 0 |  |  |
+| 2026-11-16_1300 value-operator-quiz | 142 | 121 | 1.4 | 92% | 0 | 0 |  |  |
+| 2026-11-16_0900 domain-fixed-values | 110 | 80 | 3.0 | 87% | 0 | 0 |  |  |
+| 2026-11-15_1930 domain-output-characteristics | 116 | 102 | 1.7 | 92% | 0 | 0 |  |  |
+| 2026-11-15_1700 domain-dates-money | 114 | 88 | 3.1 | 92% | 0 | 0 |  |  |
+| 2026-11-15_1300 faq-where-to-start | 121 | 99 | 2.7 | 90% | 1 | 0 |  | 1 |
+| 2026-11-15_0900 domain-format-block | 119 | 100 | 2.6 | 93% | 0 | 0 |  |  |
+| 2026-11-14_1930 domain-create | 114 | 99 | 2.1 | 93% | 0 | 0 |  |  |
+| 2026-11-14_1700 domain-where-used | 122 | 108 | 2.3 | 87% | 0 | 0 |  |  |
+| 2026-11-14_1300 select-in-loop | 107 | 82 | 2.1 | 90% | 0 | 0 |  |  |
+| 2026-11-14_0900 domain-what-why | 119 | 108 | 1.8 | 91% | 0 | 0 |  |  |
+| 2026-11-13_1930 domain-definition-tab | 118 | 101 | 3.4 | 81% | 0 | 0 |  | 1 |
+| 2026-11-13_1300 salv-alv-5-lines | 117 | 102 | 3.1 | 90% | 0 | 0 | 1 |  |
+| 2026-11-13_0900 ddic-basics | 153 | 106 | 4.4 | 87% | 1 | 0 |  |  |
+| 2026-11-12_1930 course-roadmap | 141 | 105 | 4.4 | 90% | 0 | 0 |  | 1 |
+| 2026-11-12_1300 course-announcement | 228 | 120 | 3.3 | 91% | 1 | 0 | 1 |  |
+| 2026-11-11_2100 find-error-message-source | 190 | 162 | 2.8 | 88% | 2 | 0 |  | 2 |
 
 ## Averages
-- Views per reel: 0
-- Average watch time: 0.0 s
-- Shares (sends) per reel: 0.00 · saves per reel: 0.00
+- Views per reel: 79
+- Average watch time: 3.0 s
+- Shares (sends) per reel: 0.04 · saves per reel: 0.16
 
-_Not available yet (the token needs the insights permission): comments, follows, ig_reels_avg_watch_time, ig_reels_video_view_total_time, likes, profile_visits, reach, reels_skip_rate, saved, shares, total_interactions, views_
+_Not available yet (the token needs the insights permission): follows, profile_visits_
