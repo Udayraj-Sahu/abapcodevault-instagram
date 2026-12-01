@@ -123,6 +123,22 @@ def check_url(folder, name, base, tries=4):
     return False
 
 
+def reel_extras(folder):
+    """Optional publish settings from post.json (1 Dec viral plan): collaborators (max 3 usernames,
+    each must accept in the app) and trial reels (non-followers only; Instagram may refuse them
+    below 1,000 followers, then we publish normally)."""
+    try:
+        meta = json.load(open(os.path.join(folder, "post.json"), encoding="utf-8"))
+    except Exception:
+        return {}, False
+    extra = {}
+    collab = [c.lstrip("@") for c in meta.get("collaborators", []) if c][:3]
+    if collab:
+        extra["collaborators"] = json.dumps(collab)
+    trial = bool(meta.get("trial"))
+    return extra, trial
+
+
 def create_reel(folder, ig_id, caption, rounds=3):
     """Create a ready reel container. Instagram fetches the video itself, and a slow or
     failing CDN shows up as "Media upload has failed with error code 2207076/2207077",
@@ -140,8 +156,21 @@ def create_reel(folder, ig_id, caption, rounds=3):
                       "caption": caption, "share_to_feed": "true"}
             if has_cover:
                 params["cover_url"] = url_for(folder, "cover.jpg", base)
+            extra, trial = reel_extras(folder)
+            params.update(extra)
+            if trial:
+                params["trial_params"] = json.dumps({"graduation_strategy": "SS_PERFORMANCE"})
             try:
-                cid = call("POST", f"{ig_id}/media", params)["id"]
+                try:
+                    cid = call("POST", f"{ig_id}/media", params)["id"]
+                except RuntimeError as e:
+                    if not (trial or extra):
+                        raise
+                    # trial reels / collaborators refused (e.g. under 1,000 followers): publish a normal reel
+                    print(f"  trial/collab settings refused ({e}); publishing a normal reel")
+                    for k in ("trial_params", "collaborators"):
+                        params.pop(k, None)
+                    cid = call("POST", f"{ig_id}/media", params)["id"]
                 wait_ready(cid, 900)
                 print(f"  container ready via {base}")
                 return cid

@@ -195,8 +195,8 @@ def make_keynote_reel(p, slides, durations, speech, vo_wav, folder, handle, word
     dur = round(t + 0.1, 3)
     tag = p.get("tag", "")
     scenes = p.get("scenes") or f"scenes/{p.get('slug', 'reel')}.js"
-    spec = {"scenes": scenes if os.path.exists(os.path.join(KEY, "page", scenes)) else None, "dur": dur, "slides": spec_slides, "caps": caption_chunks(spec_slides), "handle": handle,
-            "tag": tag.upper() if tag else "", "comment": p.get("comment_word", "")}
+    spec = {"scenes": scenes if os.path.exists(os.path.join(KEY, "page", scenes)) else None, "dur": dur, "slides": spec_slides, "caps": caption_chunks(spec_slides, 22 if (p.get("caption_style") == "kinetic" or p.get("mode") == "viral") else 28), "caption_style": p.get("caption_style") or ("kinetic" if p.get("mode") == "viral" else None), "series": p.get("series_card"), "handle": handle,
+            "tag": (tag.upper() if tag else "") if p.get("mode") != "viral" else "", "comment": p.get("comment_word", "")}
     os.makedirs(os.path.join(KEY, "page", "jobs"), exist_ok=True)
     job = f"jobs/{p.get('slug', 'reel')}.json"
     json.dump(spec, open(os.path.join(KEY, "page", job), "w"), ensure_ascii=False)

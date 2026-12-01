@@ -1,0 +1,131 @@
+# Viral plan (user decision 1 Dec 2026): the rulebook for every reel from 2 Dec
+
+Why: after 72 lesson reels the account had 9 followers, median ~80 views, ~90% of viewers skipping in the first
+3 seconds and ~0 sends. Instagram's top signals are watch time, likes and SENDS (DM shares), and sends matter most
+for reaching non-followers (Mosseri, Jan 2025). Lessons that need earlier parts don't get sent. Full research:
+reports "Instagram virality playbook for SAP reels" (1 Dec). This file overrides older README / NIGHTLY rules where they
+conflict (course reels, 4 slots, "next" end cards, 9 AM / 5 PM / 7:30 PM slots, comment_word promises).
+
+## 1. Schedule: 3 reels a day, all automatic (IST)
+
+| Slot | Pillar priority | Length |
+|---|---|---|
+| 13:00 | cheat_sheet / interview | 30-50 s / 35-60 s |
+| 18:30 | mistake_fix / career | 25-40 s / 40-60 s |
+| 21:15 | meme (relatable SAP-developer humour) | 7-15 s, loopable |
+
+Weekly rotation (21 reels: meme 6, mistake_fix 5, cheat_sheet 4, interview 4, career 2):
+
+| Day | 13:00 | 18:30 | 21:15 |
+|---|---|---|---|
+| Mon | cheat_sheet (trial reel) | mistake_fix | meme |
+| Tue | interview | mistake_fix | meme |
+| Wed | cheat_sheet | career | meme |
+| Thu | interview | mistake_fix | meme |
+| Fri | cheat_sheet | mistake_fix | meme |
+| Sat | interview | career | meme |
+| Sun | cheat_sheet | mistake_fix | interview |
+
+From day 14 the insights loop (section 7) may move one weekly slot from the worst pillar to the best (floor 2/week).
+No course lessons on Instagram. Course material (pipeline/syllabus.json, state.json course) is raw input: cut it into
+standalone single-idea reels for mistake_fix / cheat_sheet / interview. Never "Part N/16", never "last time we learned".
+
+## 2. Every reel stands alone and is built to be SENT
+- A stranger who has never seen the account must get the whole point. No recap, no series dependency.
+- One idea per reel. Every reel answers: "who would forward this, to whom, and why?" Write that person into the CTA.
+- End on the payoff (loop back to frame 1 for memes), never on a generic follow card. The generator adds no end
+  card in "mode": "viral".
+
+## 3. The first second (the account's #1 problem: ~90% skip rate)
+- Frame 1 already shows the tension or payoff: big hook text (<= 8 words) + one bold visual (red code line, ST22 dump,
+  error message, number, the two characters reacting). No logo, no black lead-in, no title card, no part number,
+  no slow camera move. Every element of slide 1 is visible at t = 0 (scenes start at t0 - 0.3).
+- The voice starts at 0.0-0.2 s with the hook sentence (<= 8 words); the on-screen hook repeats its key phrase.
+- Banned openings: "Hey guys", "Welcome back", "In today's lesson", "Did you know", "This changed everything",
+  "You need to see this", any definition as the first line.
+
+Hook formulas (set "hook_formula" to the id; rotate them, use each at least twice in the first 10 days):
+
+| id | On screen (frame 1) | Voice (never says ABAP) | Pillars |
+|---|---|---|---|
+| stop_do | STOP: SELECT inside LOOP | "Stop putting a SELECT inside a loop. Do this instead." | mistake_fix |
+| result_first | Report: 42 min → 9 sec | "This report went from forty-two minutes to nine seconds. One change." | mistake_fix |
+| dumps_in_prod | This line dumps in PRD | "This one line passes every test, then dumps in production." | mistake_fix |
+| numbered | 5 T-codes most devs ignore | "Five tee codes most SAP developers never use. Number three saves hours." | cheat_sheet |
+| nobody_tells | Nobody tells you this before your 1st SAP project | (same) | interview, career |
+| interviewer | Interviewer: BAPI vs BADI? | "Interviewer asks: bappy or baddy, what's the difference? Most freshers mix it up." | interview |
+| pov | POV: "It's just a small change" | none or one line | meme |
+| expect_reality | DEV ✅ QA ✅ PRD 💀 | "Development: works. Quality: works. Production..." | meme |
+| question | Still building reports with WRITE? | "Still building reports with WRITE? Here's what interviewers expect." | mistake_fix, interview |
+| deadline | ECC support ends 2027. Your job? | "SAP's old E C C loses mainstream support in 2027. Here's what that means for developers." | career |
+| ai_anxiety | Will AI replace SAP developers? | "Will SAP's AI assistant replace SAP developers? Here's what it really does." | career |
+
+## 4. Script templates per pillar (times in seconds)
+
+MEME (7-15 s, "secs" per slide, usually NO voiceover; text + music + sound effects carry it on mute)
+- 1-2 slides of the built-in "meme" scene (pipeline/keynote/page/memes.js): "top" setup line + 2-4 beats
+  (screen, chat, person with mood, stamp, vs, counter). Punchline beat (stamp / dead character / ST22) at 60-80% of
+  the reel. Last frame should echo frame 1 so it loops. Topics: DEV vs PROD, "small change", transport stuck,
+  ST22 at 6:55 PM Friday, functional spec changes after UAT, "works in debugger", SELECT * on BSEG, sy-subrc not
+  checked, go-live weekend, code review comments, "who wrote this? (it was me)". Real dump names / T-codes only.
+MISTAKE_FIX (25-40 s): 0 hook: bad code on screen in red + hook text · 2.5 why it hurts (one sentence, a real
+  consequence) · 8 BEFORE code (<= 6 lines, culprit highlighted) · 15 AFTER code, the fix lit · 24 payoff in big text
+  (rule of thumb) · end: the send line ("Send this to the dev who still does this").
+CHEAT_SHEET (30-50 s, 3-7 items): 0 "N things..." with the count visible · item 1 = strongest · each item <= 6 s
+  (label + T-code/syntax + one-line use) · last slide: ALL items on one screen (screenshot = save) · save CTA.
+INTERVIEW (35-60 s): 0 "Interviewer:" + the question · 3 "Most freshers say..." wrong answer struck through ·
+  10 correct answer in 2-3 crisp points with a tiny code or diagram · 40 the follow-up question interviewers ask
+  next · send CTA ("Send this to someone with an SAP interview this week").
+CAREER (40-60 s): 0 tension hook (deadline / AI / demand) · 3 one cited fact on screen with its source name (check it
+  with WebSearch the same night; never invent numbers) · 15 what it means for a developer (3 beats) · 40 honest,
+  optimistic turn · end: a question for comments ("Which module are you in?").
+
+## 5. Visual rules (keynote engine, "mode": "viral")
+- "mode": "viral" turns on big kinetic captions (bold capitals, spoken word in lime) and no automatic end card.
+- Story scenes act the idea out (README "Story scenes"): built-in moments (collision, sign, grid, bump, pileup), the
+  "meme" scene, the two characters (pipeline/keynote/page/characters.js: person(g, x, y, scale, 'dev'|'con', t,
+  {mood: neutral|happy|shock|dead|cry|sad|smug|angry|sweat})) and CUSTOM scenes per reel in scenes/<slug>.js.
+  Every graphic must explain the concept itself (user, 1 Dec: decoration that does not help understanding is
+  wrong); show real SAP objects (code, the real dump name, the real T-code screen, real table names).
+- Big and few: hook text >= 64 px, code panels 3-6 lines at >= 34 px, <= 2 labels per screen besides captions.
+  Something changes every 2-3 s. Content between screen y 300 and 1440; nothing in the right 15% below y 1100.
+- Vary the look: never two reels in a row with the same opening scene type; rotate the accent scene types.
+
+## 6. Voice, captions, hashtags, metadata
+- Voice am_michael. NEVER say "ABAP" (say "SAP", "SAP code", "SAP developers"). Spell for the voice: BAPI → "bappy",
+  BADI → "baddy", ALV → "A L V", SE38 → "S E thirty-eight", ST22 → "S T twenty-two", S/4HANA → "S four HANA",
+  T-code → "tee code", CDS → "C D S", OData → "oh data", ECC → "E C C"; numbers as words in "voiceover", digits allowed
+  in "spoken" (subtitles).
+- Caption line 1 = the spoken hook as a searchable headline ("SAP ABAP performance: SELECT inside LOOP fix").
+  Then 2-4 short lines adding ONE fact not in the video, then ONE call to action. CTA mix per week: ~45% send prompt
+  tied to a situation ("Send this to the dev who...", "Send to someone with an interview this week"), ~30% save
+  prompt ("Save this for your next ABAP interview"), ~25% question for comments. Every caption contains a send or
+  share prompt (the generator checks it). No links in captions; "Free notes: link in bio" is allowed. No "tag 10
+  friends", no "comment an emoji", no "like if". At most one emoji.
+- Hashtags 3-5: #sapabap + 1-2 topical (#s4hana, #saptcodes, #sapinterview, #abapdeveloper, #sapperformance) +
+  #sapdeveloper or #saptraining. No #viral, no #coding.
+- Day-file fields per reel: "mode": "viral", "pillar" (meme | mistake_fix | cheat_sheet | interview | career),
+  "hook_formula" (id above), "time", "slug", "tag" (short topic, no part numbers), "voice": "am_michael",
+  "voice_lang": "en", "slides", "caption", "hashtags", optional "collaborators" (only usernames listed in
+  pipeline/partners.json with consent), "trial": true on Monday 13:00 (publish falls back to a normal reel if
+  Instagram refuses trial reels; trial reels need ~1,000 followers).
+
+## 7. The insights loop (every night, before choosing topics)
+insights/REPORT.md (updated ~8:41 PM) has per-reel views, reach, skip rate, average watch time, sends and saves, plus
+medians "By pillar" and "By hook formula". Decisions use medians over >= 5 reels, never one reel:
+- Hook formula with median skip rate > 85% over >= 5 reels: retire it (note it in state.json viral.retired_hooks).
+  Under 70%: use it more. Target: skip rate <= 60%, stretch <= 40%.
+- Breakout = a reel with >= 3x the median views of the last 20 reels: within 2 days make 3 follow-ups in the same
+  format and pillar with a different topic (fresh render, never a re-upload).
+- After day 14 (from 16 Dec): move one weekly slot from the pillar with the lowest median sends per 1k reach to the
+  best one (floor 2/week); write the new rotation into state.json viral.rotation.
+- Median average watch time under 40% of the length for a pillar: cut its target length by 25% or move the payoff
+  earlier.
+- Week-on-week median views down > 25% with unchanged skip rate: tell the user and propose testing 2 reels/day.
+- Day 30 (31 Dec) review: median views >= 3x the old baseline (~80 → 240+), >= 3 reels over 1,000 views, best hooks at
+  <= 40-60% skip, 100+ followers. Write the month-2 rules here.
+Record each night's reading and decision in state.json viral.log (one line per night).
+
+## 8. Things the user does once (not automated)
+Profile name field "SAP ABAP Tips | Code Vault", bio with the free-notes line, public search on, pin the 3 reels
+with the most sends per reach; ask 2-3 SAP creators for collabs and list those who agree in pipeline/partners.json.

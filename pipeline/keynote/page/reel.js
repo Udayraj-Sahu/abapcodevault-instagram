@@ -444,8 +444,20 @@ function camAt(t) {
 }
 
 // ───────── captions + chrome ─────────
+function kineticCaption(g, t, c) {   // big centred bold captions, spoken word in the accent colour (viral-style test 1 Dec)
+  let hl = -1; if (c.w) c.w.forEach(([a], i) => { if (t >= a - 0.03) hl = i; });
+  const words = c.text.toUpperCase().split(' '); const bk = seg(t, c.t0 - 0.04, c.t0 + 0.2), sc = bk >= 1 ? 1 : 0.8 + 0.2 * E.back(bk, 2.6);
+  const px = fitPx(g, c.text.toUpperCase(), 76, 940, 700), y = 1530;
+  g.save(); g.font = font(px, 700); const sp = g.measureText(' ').width, ws = words.map(w => g.measureText(w).width);
+  const tot = ws.reduce((a, b) => a + b, 0) + sp * (words.length - 1); let x = 540 - tot / 2;
+  g.translate(540, y); g.scale(sc, sc); g.translate(-540, -y); g.textBaseline = 'middle';
+  words.forEach((w, i) => { g.lineWidth = px * 0.16; g.strokeStyle = 'rgba(5,6,9,.9)'; g.lineJoin = 'round'; g.strokeText(w, x, y);
+    g.fillStyle = i === hl ? ACC : '#F4F6FA'; g.fillText(w, x, y); x += ws[i] + sp; });
+  g.restore();
+}
 function drawCaption(g, t) {
   const c = S.caps.find(c => t >= c.t0 - 0.04 && t < c.t1); if (!c) return;
+  if (S.caption_style === 'kinetic') return kineticCaption(g, t, c);
   // active word (spoken now) lights in the accent colour, karaoke-style (typography improvement 25 Nov)
   let hl = -1; if (c.w) c.w.forEach(([a], i) => { if (t >= a - 0.03) hl = i; });
   // caption bounce (animation improvement 29 Nov): each new chunk lands like a sticker, 0.86 -> overshoot -> 1.0 in 0.26 s

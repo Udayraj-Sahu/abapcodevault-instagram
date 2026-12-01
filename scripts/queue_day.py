@@ -28,8 +28,19 @@ def slot_times(date):
     return {x.get("slug"): x["time"] for x in spec.get("posts", []) if x.get("time")}
 
 
+def post_meta(date):
+    """Per-post extras kept in post.json (1 Dec viral plan): pillar + hook formula for the insights
+    loop, and collaborators / trial for publishing."""
+    p = os.path.join(ROOT, "pipeline", "days", f"{date}.json")
+    if not os.path.exists(p):
+        return {}
+    spec = json.load(open(p, encoding="utf-8"))
+    keep = ("pillar", "hook_formula", "hook", "collaborators", "trial", "format")
+    return {x.get("slug"): {k: x[k] for k in keep if k in x} for x in spec.get("posts", [])}
+
+
 def main(day_dir, date, at=None):
-    times = slot_times(date)
+    times, metas = slot_times(date), post_meta(date)
     for src in sorted(glob.glob(os.path.join(day_dir, "*"))):
         if not os.path.isdir(src):
             continue
@@ -51,7 +62,7 @@ def main(day_dir, date, at=None):
             for i, png in enumerate(sorted(glob.glob(os.path.join(src, "slide_*.png"))), 1):
                 Image.open(png).convert("RGB").save(os.path.join(dst, f"slide_{i:02d}.jpg"), quality=92)
         shutil.copy(os.path.join(src, "caption.txt"), os.path.join(dst, "caption.txt"))
-        json.dump({"type": kind, "publish_date": date, "publish_time": when},
+        json.dump({"type": kind, "publish_date": date, "publish_time": when, **metas.get(slug, {})},
                   open(os.path.join(dst, "post.json"), "w"), indent=2)
         print("queued", os.path.basename(dst))
 

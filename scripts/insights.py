@@ -59,7 +59,13 @@ def main():
             continue
         m, bad = media_metrics(mid)
         unsupported.update(bad)
-        rows.append({"folder": folder, "published_at": v.get("published_at"), **m})
+        meta = {}
+        try:
+            meta = json.load(open(os.path.join(root, "queue", folder, "post.json"), encoding="utf-8"))
+        except Exception:
+            pass
+        rows.append({"folder": folder, "published_at": v.get("published_at"), "pillar": meta.get("pillar", ""),
+                     "hook_formula": meta.get("hook_formula", ""), **m})
     os.makedirs(os.path.join(root, "insights"), exist_ok=True)
     now = dt.datetime.now(IST).strftime("%Y-%m-%d %H:%M IST")
     json.dump({"updated": now, "account": acct or {}, "unsupported_metrics": sorted(unsupported), "errors": ERRORS, "reels": rows},
@@ -94,8 +100,29 @@ def main():
               f"- Views per reel: {avg('views') or 0:.0f}",
               f"- Average watch time: {(avg('ig_reels_avg_watch_time') or 0)/1000:.1f} s",
               f"- Shares (sends) per reel: {avg('shares') or 0:.2f} · saves per reel: {avg('saved') or 0:.2f}"]
+    # viral plan (1 Dec): compare pillars and hook formulas on medians (single reels are too noisy at this size)
+    def med(xs):
+        xs = sorted(x for x in xs if x is not None)
+        return xs[len(xs) // 2] if xs else None
+    def group(key, title):
+        groups = {}
+        for r in rows:
+            if r.get(key):
+                groups.setdefault(r[key], []).append(r)
+        if not groups:
+            return []
+        out = ["", f"## By {title} (medians)", "", f"| {title} | Reels | Views | Skip rate | Avg watch (s) | Sends/1k reach | Saves/1k reach |", "|---|---|---|---|---|---|---|"]
+        for k, rs in sorted(groups.items(), key=lambda kv: -(med([g(r, 'views') for r in kv[1]]) or 0)):
+            def per(metric):
+                vals = [(g(r, metric) or 0) * 1000 / g(r, "reach") for r in rs if g(r, "reach")]
+                return f"{med(vals):.1f}" if vals else ""
+            sk, aw = med([g(r, "reels_skip_rate") for r in rs]), med([g(r, "ig_reels_avg_watch_time") for r in rs])
+            out.append(f"| {k} | {len(rs)} | {med([g(r, 'views') for r in rs]) or ''} | {f'{sk:.0f}%' if sk is not None else ''} | "
+                       f"{f'{aw/1000:.1f}' if aw else ''} | {per('shares')} | {per('saved')} |")
+        return out
+    lines += group("pillar", "pillar") + group("hook_formula", "hook formula")
     if unsupported:
-        lines += ["", f"_Not available yet (the token needs the insights permission): {', '.join(sorted(unsupported))}_"]
+        lines += ["", f"_Metrics Instagram did not return for reels: {', '.join(sorted(unsupported))}_"]
     open(os.path.join(root, "insights", "REPORT.md"), "w").write("\n".join(lines) + "\n")
     print(f"insights saved for {len(rows)} reels; unsupported: {sorted(unsupported)}")
     for m, e in list(ERRORS.items())[:3]:

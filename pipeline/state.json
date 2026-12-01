@@ -563,5 +563,14 @@
   "How can I get an SAP system to practise ABAP for free?",
   "Should I learn classic ABAP or jump straight to ABAP on HANA / RAP?"
  ],
- "notes_link_live": false
+ "notes_link_live": false,
+ "viral": {
+  "started": "2026-12-02",
+  "rotation": null,
+  "retired_hooks": [],
+  "breakouts": [],
+  "log": [
+   "2026-12-01: switched to the viral plan; baseline median views ~80, skip rate ~90%, sends ~0.04/reel (68 lesson reels)"
+  ]
+ }
 }

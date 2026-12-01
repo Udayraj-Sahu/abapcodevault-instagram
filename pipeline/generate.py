@@ -826,7 +826,27 @@ def script_lint(p):
         if p.get("series") == "course" and int(p.get("part", 1) or 1) > 1:
             if not re.search(r"Last time we learned [^.]+\. Now, ", first["voiceover"]):
                 msgs.append(f"SCRIPT: {slug} has no recap line 'Last time we learned X. Now, Y.' after the hook")
+    if p.get("mode") == "viral":   # viral plan (1 Dec), see pipeline/VIRAL_PLAN.md
+        for k in ("pillar", "hook_formula"):
+            if not p.get(k):
+                msgs.append(f"VIRAL: {slug} has no \"{k}\" (needed for the insights loop)")
+        if p.get("pillar") and p["pillar"] not in VIRAL_PILLARS:
+            msgs.append(f"VIRAL: {slug} pillar '{p['pillar']}' is not one of {', '.join(VIRAL_PILLARS)}")
+        tags = p.get("hashtags") or []
+        if len(tags) > 5:
+            msgs.append(f"VIRAL: {slug} has {len(tags)} hashtags (Instagram allows 5)")
+        cap = (p.get("caption") or "").lower()
+        if not any(w in cap for w in ("send this", "send it", "share this", "tag ")):
+            msgs.append(f"VIRAL: {slug} caption has no send prompt (sends are the top signal for non-followers)")
+        n_words = sum(len((s.get("voiceover") or "").split()) for s in p.get("slides", []))
+        cap_w = VIRAL_MAX_WORDS.get(p.get("pillar"), 150)
+        if n_words > cap_w:
+            msgs.append(f"VIRAL: {slug} voiceover has {n_words} words (max {cap_w} for {p.get('pillar')})")
     return msgs
+
+
+VIRAL_PILLARS = ["meme", "mistake_fix", "cheat_sheet", "interview", "career"]
+VIRAL_MAX_WORDS = {"meme": 25, "mistake_fix": 90, "cheat_sheet": 100, "interview": 100, "career": 150}
 
 
 SCRIPT_CUE_LAST = 3  # a sync word among the last 3 words of a slide lands ~1 s before the cut: too late to be seen (28 Nov)
@@ -1959,7 +1979,9 @@ def make_motion_reel(p, slides, folder, handle, accent):
                 fh.write(msg + "\n")
         voice, sr = sf.read(vo_wav, dtype="float32")
     else:
-        durations, speech, sr = [default] * len(slides), [(0.2, default - 0.6)] * len(slides), 24000
+        # no voiceover (meme reels, 1 Dec): each slide lasts its own "secs" (default seconds_per_slide)
+        durations = [float(s.get("secs", default)) for s in slides]
+        speech, sr = [(0.2, max(0.5, d - 0.6)) for d in durations], 24000
         voice = np.zeros(int(sum(durations) * sr), dtype="float32")
     if p.get("engine", "keynote") == "keynote":       # approved 25 Nov: Dark Tech Keynote engine for every reel
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -3090,7 +3112,7 @@ def with_outro(p, slides):
     - "next": {...} on the post -> a "Next: <title>" card (replaces a reel's own follow CTA at the end);
     - otherwise course parts that continue get "Part N is next", everything else the follow card.
     "outro": false turns it off."""
-    if p.get("outro") is False or not slides:
+    if p.get("outro") is False or p.get("mode") == "viral" or not slides:   # viral reels end on their own send/loop beat (1 Dec)
         return slides
     last = slides[-1]
     own_cta = last.get("kind") == "cta" and "follow" in json.dumps(last, ensure_ascii=False).lower()

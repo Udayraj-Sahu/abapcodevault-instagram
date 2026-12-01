@@ -8,6 +8,8 @@ on:
     - cron: "37 6 * * *"     # 12:07 PM IST -> waits for 1:00 PM carousel
     - cron: "7 11 * * *"     # 4:37 PM IST  -> waits for 5:00 PM reel
     - cron: "7 13 * * *"     # 6:37 PM IST  -> waits for 7:30 PM reel
+    - cron: "37 11 * * *"    # 5:07 PM IST  -> waits for 6:30 PM reel (viral plan, 1 Dec)
+    - cron: "47 14 * * *"    # 8:17 PM IST  -> waits for 9:15 PM reel (viral plan, 1 Dec)
     # backup checks; each run posts only what is due and published.json prevents doubles
     - cron: "17,47 * * * *"
   workflow_dispatch:
