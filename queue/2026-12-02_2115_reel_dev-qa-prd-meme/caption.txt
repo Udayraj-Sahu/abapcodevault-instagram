@@ -1,0 +1,7 @@
+SAP ABAP meme: works in DEV and QA, then ST22 in PRD
+
+TSV_TNEW_PAGE_ALLOC_FAILED means your internal table ran out of memory. 12 test rows never show it, 40 million production rows always do.
+
+Send this to the dev who tested with 12 rows.
+
+#sapabap #abapdeveloper #sapdeveloper

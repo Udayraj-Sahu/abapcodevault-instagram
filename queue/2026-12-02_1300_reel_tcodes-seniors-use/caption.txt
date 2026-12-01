@@ -1,0 +1,8 @@
+5 T-codes seniors use, juniors never open: SAP ABAP cheat sheet
+
+SAT, SE16H, SM50, SCI, SE39.
+SAT replaced the old SE30 for runtime analysis, so if your notes still say SE30, update them.
+
+Send this to the junior dev on your team who still debugs slow reports line by line.
+
+#sapabap #saptcodes #abapdeveloper #sapdeveloper

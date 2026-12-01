@@ -1,0 +1,8 @@
+ECC support ends 2027: what it means for SAP ABAP developers
+
+SAP's dates: mainstream maintenance for Business Suite 7 (ECC 6.0, EHP 6-8) ends 31 Dec 2027, optional extended maintenance runs to end of 2030.
+S/4HANA itself is committed until at least 2040 (SAP, Feb 2020).
+
+Which are you on: ECC or S/4HANA? Send this to a friend still coding on ECC.
+
+#sapabap #s4hana #abapdeveloper #sapdeveloper

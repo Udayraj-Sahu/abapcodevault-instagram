@@ -1,0 +1,455 @@
+{
+ "date": "2026-12-02",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "cheat_sheet",
+   "hook_formula": "numbered",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "time": "13:00",
+   "slug": "tcodes-seniors-use",
+   "tag": "5 T-codes seniors use",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "tc_hook",
+     "hook": "*5 T-codes* seniors use, juniors never open",
+     "voiceover": "Five tee codes seniors use, juniors never open. Number one finds slow code.",
+     "spoken": "5 T-codes seniors use, juniors never open. Number 1 finds slow code."
+    },
+    {
+     "kind": "scene",
+     "scene": "tc_item",
+     "num": 1,
+     "tcode": "SAT",
+     "name": "Runtime analysis",
+     "window": "SAT · Hit list",
+     "cols": [
+      "Statement",
+      "Calls",
+      "Net %"
+     ],
+     "w": [
+      0.58,
+      0.22,
+      0.2
+     ],
+     "rows": [
+      [
+       "SELECT SINGLE vbap",
+       "5,000",
+       "71%"
+      ],
+      [
+       "LOOP AT lt_items",
+       "1",
+       "12%"
+      ],
+      [
+       "CALL METHOD format",
+       "5,000",
+       "9%"
+      ],
+      [
+       "ALV display",
+       "1",
+       "3%"
+      ]
+     ],
+     "hot": 0,
+     "hot_red": true,
+     "say_hot": "statement",
+     "say_use": "eats",
+     "use": "Shows the statement eating the time",
+     "voiceover": "S A T, runtime analysis. It shows which statement eats the time.",
+     "spoken": "SAT, runtime analysis. It shows which statement eats the time."
+    },
+    {
+     "kind": "scene",
+     "scene": "tc_item",
+     "num": 2,
+     "tcode": "SE16H",
+     "name": "Table browser that can count",
+     "window": "SE16H · VBAK grouped",
+     "cols": [
+      "Sales org",
+      "Orders",
+      "Net value"
+     ],
+     "w": [
+      0.34,
+      0.33,
+      0.33
+     ],
+     "rows": [
+      [
+       "1000",
+       "48,210",
+       "9.1M"
+      ],
+      [
+       "2000",
+       "12,077",
+       "2.4M"
+      ],
+      [
+       "3000",
+       "3,982",
+       "0.7M"
+      ]
+     ],
+     "hot": 0,
+     "say_hot": "count",
+     "say_use": "without",
+     "use": "Group, count, sum: no report needed",
+     "voiceover": "S E sixteen H. Group, count and sum any table, with no report to write.",
+     "spoken": "SE16H. Group, count and sum any table, with no report to write."
+    },
+    {
+     "kind": "scene",
+     "scene": "tc_item",
+     "num": 3,
+     "tcode": "SM50",
+     "name": "Work processes, live",
+     "window": "SM50 · Work process overview",
+     "cols": [
+      "Type",
+      "Status",
+      "Time",
+      "Program"
+     ],
+     "w": [
+      0.16,
+      0.26,
+      0.2,
+      0.38
+     ],
+     "rows": [
+      [
+       "DIA",
+       "Running",
+       "5 s",
+       "SAPMV45A"
+      ],
+      [
+       "BTC",
+       "Running",
+       "3,604 s",
+       "ZSD_BILLING"
+      ],
+      [
+       "DIA",
+       "Waiting",
+       "",
+       ""
+      ],
+      [
+       "UPD",
+       "Waiting",
+       "",
+       ""
+      ]
+     ],
+     "hot": 1,
+     "hot_red": true,
+     "say_hot": "stuck",
+     "say_use": "cancel",
+     "use": "Find the stuck job, cancel it",
+     "voiceover": "S M fifty shows the job stuck for an hour. Cancel it right from this screen.",
+     "spoken": "SM50 shows the job stuck for an hour. Cancel it right from this screen."
+    },
+    {
+     "kind": "scene",
+     "scene": "tc_item",
+     "num": 4,
+     "tcode": "SCI",
+     "name": "Code Inspector",
+     "window": "SCI · Inspection results",
+     "cols": [
+      "Check",
+      "Finding",
+      "Line"
+     ],
+     "w": [
+      0.32,
+      0.5,
+      0.18
+     ],
+     "rows": [
+      [
+       "Performance",
+       "SELECT in LOOP",
+       "42"
+      ],
+      [
+       "Security",
+       "Dynamic WHERE",
+       "88"
+      ],
+      [
+       "Syntax",
+       "Unused variable",
+       "12"
+      ]
+     ],
+     "hot": 0,
+     "hot_red": true,
+     "say_hot": "flags",
+     "use": "Catch it before your code review",
+     "voiceover": "S C I, the code inspector, flags a SELECT in a loop before review.",
+     "spoken": "SCI, the Code Inspector, flags a SELECT in a loop before review."
+    },
+    {
+     "kind": "scene",
+     "scene": "tc_item",
+     "num": 5,
+     "tcode": "SE39",
+     "name": "Split-screen editor",
+     "window": "SE39 · ZSD_BILLING: DEV vs PRD",
+     "cols": [
+      "DEV",
+      "PRD"
+     ],
+     "w": [
+      0.5,
+      0.5
+     ],
+     "rows": [
+      [
+       "SELECT vbeln",
+       "SELECT vbeln"
+      ],
+      [
+       "  FROM vbak",
+       "  FROM vbak"
+      ],
+      [
+       "  WHERE erdat > lv_d",
+       "  WHERE erdat >= lv_d"
+      ],
+      [
+       "  INTO TABLE @lt.",
+       "  INTO TABLE @lt."
+      ]
+     ],
+     "hot": 2,
+     "say_hot": "changed",
+     "use": "Spot the one line that changed",
+     "voiceover": "S E thirty-nine compares two programs side by side. The changed line lights up.",
+     "spoken": "SE39 compares two programs side by side. The changed line lights up."
+    },
+    {
+     "kind": "scene",
+     "scene": "tc_all",
+     "heading": "*5 T-codes* to screenshot",
+     "say_save": "save",
+     "save": "Save this for your next slow report",
+     "voiceover": "All five on one screen. Screenshot it, and save it for your next slow report.",
+     "spoken": "All 5 on one screen. Screenshot it, and save it for your next slow report."
+    }
+   ],
+   "caption": "5 T-codes seniors use, juniors never open: SAP ABAP cheat sheet\n\nSAT, SE16H, SM50, SCI, SE39.\nSAT replaced the old SE30 for runtime analysis, so if your notes still say SE30, update them.\n\nSend this to the junior dev on your team who still debugs slow reports line by line.",
+   "hashtags": [
+    "#sapabap",
+    "#saptcodes",
+    "#abapdeveloper",
+    "#sapdeveloper"
+   ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "career",
+   "hook_formula": "deadline",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "time": "18:30",
+   "slug": "ecc-2027-what-it-means",
+   "tag": "ECC 2027 for developers",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "ecc_hook",
+     "hook": "*ECC support ends 2027.* Your job?",
+     "days": 394,
+     "voiceover": "E C C support ends twenty twenty-seven. Don't panic. Here's what it means for SAP developers.",
+     "spoken": "ECC support ends 2027. Don't panic. Here's what it means for SAP developers."
+    },
+    {
+     "kind": "scene",
+     "scene": "ecc_timeline",
+     "heading": "What *SAP* says",
+     "voiceover": "SAP says mainstream maintenance for E C C ends at the end of twenty twenty-seven. Extended maintenance costs extra, and runs to the end of twenty thirty.",
+     "spoken": "SAP says mainstream maintenance for ECC ends at the end of 2027. Extended maintenance costs extra, and runs to the end of 2030."
+    },
+    {
+     "kind": "output",
+     "label": "WHAT CHANGES FOR YOU",
+     "heading": "Every *Z program* gets checked",
+     "tcode": "ATC",
+     "title": "Custom code check for S/4HANA",
+     "columns": [
+      "Finding",
+      "Fix in your Z code"
+     ],
+     "rows": [
+      [
+       "VBUK / VBUP gone",
+       "use VBAK / VBAP"
+      ],
+      [
+       "KONV replaced",
+       "PRCD_ELEMENTS"
+      ],
+      [
+       "MATNR 40 chars",
+       "check lengths"
+      ]
+     ],
+     "row_say": [
+      "status",
+      "pricing",
+      "material"
+     ],
+     "verdict": {
+      "text": "MIGRATION = WORK FOR DEVELOPERS",
+      "good": true
+     },
+     "voiceover": "Every custom program gets checked before the move. Old status tables like V B U K are gone. Pricing moves out of K O N V. Material numbers grow to forty characters.",
+     "spoken": "Every custom program gets checked before the move. Old status tables like VBUK are gone. Pricing moves out of KONV. Material numbers grow to 40 characters."
+    },
+    {
+     "kind": "scene",
+     "scene": "grid",
+     "label": "NEW SKILLS",
+     "heading": "What new projects *ask for*",
+     "accent": 2,
+     "tiles": [
+      {
+       "title": "CDS views",
+       "icon": "table",
+       "say": "views"
+      },
+      {
+       "title": "RAP model",
+       "icon": "code",
+       "say": "rap"
+      },
+      {
+       "title": "Clean core",
+       "icon": "check",
+       "say": "clean"
+      }
+     ],
+     "voiceover": "New projects ask for three skills. C D S views for data. The rap model for apps. And clean core extensions, not modifications.",
+     "spoken": "New projects ask for three skills. CDS views for data. The RAP model for apps. And clean core extensions, not modifications."
+    },
+    {
+     "kind": "scene",
+     "scene": "ecc_turn",
+     "heading": "Your skills *still count*",
+     "skills": [
+      "SELECT",
+      "Debugging",
+      "BAPIs"
+     ],
+     "skills_say": [
+      "select",
+      "debugging",
+      "bappies"
+     ],
+     "say_q": "which",
+     "question": "Which are you on: *ECC* or *S/4HANA*?",
+     "voiceover": "The good part? Your SELECT, debugging and bappy skills still count. Someone has to move all that code. So, which are you on right now, E C C or S four HANA?",
+     "spoken": "The good part? Your SELECT, debugging and BAPI skills still count. Someone has to move all that code. So, which are you on right now, ECC or S/4HANA?"
+    }
+   ],
+   "caption": "ECC support ends 2027: what it means for SAP ABAP developers\n\nSAP's dates: mainstream maintenance for Business Suite 7 (ECC 6.0, EHP 6-8) ends 31 Dec 2027, optional extended maintenance runs to end of 2030.\nS/4HANA itself is committed until at least 2040 (SAP, Feb 2020).\n\nWhich are you on: ECC or S/4HANA? Send this to a friend still coding on ECC.",
+   "hashtags": [
+    "#sapabap",
+    "#s4hana",
+    "#abapdeveloper",
+    "#sapdeveloper"
+   ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "meme",
+   "hook_formula": "expect_reality",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "time": "21:15",
+   "slug": "dev-qa-prd-meme",
+   "tag": "DEV vs PRD",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "meme",
+     "secs": 11,
+     "top": "DEV: works. QA: works. *PRD:*",
+     "beats": [
+      {
+       "type": "vs",
+       "at": 0,
+       "gap": 0.4,
+       "left_label": "DEV",
+       "right_label": "PRD",
+       "left": {
+        "type": "screen",
+        "title": "SE38 · 12 rows",
+        "status": "ok",
+        "lines": [
+         "Runtime 0.3 s",
+         "No errors"
+        ]
+       },
+       "right": {
+        "type": "screen",
+        "title": "ST22",
+        "status": "error",
+        "lines": [
+         "TSV_TNEW_PAGE_",
+         "ALLOC_FAILED",
+         "No memory"
+        ]
+       }
+      },
+      {
+       "type": "counter",
+       "at": 3.0,
+       "label": "Rows in PRD",
+       "from": 12,
+       "to": 40000000,
+       "dur": 2.0,
+       "y": 800
+      },
+      {
+       "type": "person",
+       "at": 5.0,
+       "y": 960,
+       "scale": 1.0,
+       "kind": "dev",
+       "mood": "dead"
+      },
+      {
+       "type": "stamp",
+       "at": 7.4,
+       "y": 560,
+       "text": "Tested with 12 rows"
+      }
+     ]
+    }
+   ],
+   "caption": "SAP ABAP meme: works in DEV and QA, then ST22 in PRD\n\nTSV_TNEW_PAGE_ALLOC_FAILED means your internal table ran out of memory. 12 test rows never show it, 40 million production rows always do.\n\nSend this to the dev who tested with 12 rows.",
+   "hashtags": [
+    "#sapabap",
+    "#abapdeveloper",
+    "#sapdeveloper"
+   ]
+  }
+ ]
+}

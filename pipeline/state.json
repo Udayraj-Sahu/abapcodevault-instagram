@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-12-01",
+ "last_queued_date": "2026-12-02",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -83,7 +83,10 @@
   "Course 3.4 Structures part 6 Structures in code (ls_customer-name, CLEAR, MOVE-CORRESPONDING)",
   "Hide/show fields with MODIF ID",
   "Course 3.4 Structures part 7 Flat structures (ZS_ADDRESS 113 chars, STRING not flat)",
-  "Course 3.4 Structures part 8 Nested structures (ZS_VENDOR-ADDRESS, ls_vendor-address-city)"
+  "Course 3.4 Structures part 8 Nested structures (ZS_VENDOR-ADDRESS, ls_vendor-address-city)",
+  "Cheat sheet: 5 T-codes seniors use (SAT, SE16H, SM50, SCI, SE39)",
+  "Career: ECC mainstream support ends 2027 (SAP dates, ATC custom code, CDS/RAP/clean core)",
+  "Meme: DEV works, QA works, PRD TSV_TNEW_PAGE_ALLOC_FAILED (tested with 12 rows)"
  ],
  "recent_formats": {
   "reel": [
@@ -570,7 +573,8 @@
   "retired_hooks": [],
   "breakouts": [],
   "log": [
-   "2026-12-01: switched to the viral plan; baseline median views ~80, skip rate ~90%, sends ~0.04/reel (68 lesson reels)"
+   "2026-12-01: switched to the viral plan; baseline median views ~80, skip rate ~90%, sends ~0.04/reel (68 lesson reels)",
+   "2026-12-01 night: no viral-plan reels measured yet (first ones post 2 Dec); old lesson baseline median ~80 views, ~90% skip. Decision: standard Wed rotation, first tests of numbered, deadline, expect_reality; nothing retired."
   ]
  }
 }
