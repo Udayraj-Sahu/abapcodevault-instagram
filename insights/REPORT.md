@@ -1,9 +1,14 @@
-# Reel insights (updated 2026-11-30 03:44 IST)
+# Reel insights (updated 2026-12-01 11:20 IST)
 
-Followers: 9  ·  reels tracked: 62
+Followers: 9  ·  reels tracked: 67
 
 | Reel | Views | Reach | Avg watch (s) | Skip rate | Likes | Comments | Shares (sends) | Saves |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-01_0900 structure-code |  |  |  |  | 0 | 0 |  |  |
+| 2026-11-30_1930 structure-enhancement-category |  |  |  |  | 0 | 0 |  |  |
+| 2026-11-30_1700 structure-components-tab |  |  |  |  | 1 | 0 |  |  |
+| 2026-11-30_1300 gui-upload-background |  |  |  |  | 0 | 0 |  |  |
+| 2026-11-30_0900 structure-create |  |  |  |  | 0 | 0 |  |  |
 | 2026-11-29_1930 structure-where-used |  |  |  |  | 0 | 0 |  |  |
 | 2026-11-29_1700 structure-what-why |  |  |  |  | 0 | 0 |  |  |
 | 2026-11-29_1300 faq-classic-or-rap |  |  |  |  | 1 | 0 |  |  |
