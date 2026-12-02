@@ -1,0 +1,142 @@
+{
+ "date": "2026-12-03",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "time": "13:00",
+   "slug": "bapi-vs-badi",
+   "tag": "SAP INTERVIEW",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Interviewer asks: bappy or baddy, what's the difference? Most freshers mix them up.",
+     "spoken": "Interviewer asks: BAPI or BADI, what's the difference? Most freshers mix them up."
+    },
+    {
+     "kind": "scene",
+     "scene": "wrong",
+     "voiceover": "The usual answer: both are enhancements. Wrong.",
+     "spoken": "The usual answer: both are enhancements. Wrong."
+    },
+    {
+     "kind": "scene",
+     "scene": "bapi",
+     "voiceover": "A bappy is a standard function module SAP gives you. Your program calls it to create or read data, like a sales order.",
+     "spoken": "A BAPI is a standard function module SAP gives you. Your program calls it to create or read data, like a sales order."
+    },
+    {
+     "kind": "scene",
+     "scene": "badi",
+     "voiceover": "A baddy is a hook inside SAP's own code. SAP calls your class at a fixed point, so you add logic without touching the standard.",
+     "spoken": "A BADI is a hook inside SAP's own code. SAP calls your class at a fixed point, so you add logic without touching the standard."
+    },
+    {
+     "kind": "scene",
+     "scene": "sum",
+     "voiceover": "So: with a bappy, you call SAP. With a baddy, SAP calls you.",
+     "spoken": "So: with a BAPI, you call SAP. With a BADI, SAP calls you."
+    },
+    {
+     "kind": "scene",
+     "scene": "next",
+     "voiceover": "Next question: how do you find a baddy? Answer in the comments, and send this to someone with an interview.",
+     "spoken": "Next question: how do you find a BADI? Answer in the comments, and send this to someone with an interview."
+    }
+   ],
+   "caption": "Interviewer asks: BAPI or BADI, what's the difference? (SAP ABAP interview question)\n\nBAPI = a standard function module you call to create or read business data (e.g. BAPI_SALESORDER_CREATEFROMDAT2).\nBADI = an enhancement hook where SAP calls your class (SE18 definition, SE19 implementation).\n\nSend this to someone with an SAP interview this week.",
+   "hashtags": [
+    "#sapabap",
+    "#sapinterview",
+    "#abapdeveloper",
+    "#sapdeveloper"
+   ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "mistake_fix",
+   "hook_formula": "stop_do",
+   "time": "18:30",
+   "slug": "select-star-two-fields",
+   "tag": "SAP PERFORMANCE",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "wide",
+     "voiceover": "Stop using SELECT star for two fields. It drags every column of the table across, and you use two.",
+     "spoken": "Stop using SELECT star for two fields. It drags every column of the table across, and you use two."
+    },
+    {
+     "kind": "code",
+     "heading": "Name the *fields*",
+     "filename": "z_materials.abap",
+     "typewriter": true,
+     "code": "SELECT matnr, mtart\n  FROM mara\n  INTO TABLE @DATA(lt_mara).",
+     "voiceover": "Name the fields you need instead.",
+     "spoken": "Name the fields you need instead."
+    },
+    {
+     "kind": "scene",
+     "scene": "narrow",
+     "voiceover": "Now only those two columns travel. Less memory, and a faster report, especially on big tables.",
+     "spoken": "Now only those two columns travel. Less memory, and a faster report, especially on big tables."
+    },
+    {
+     "kind": "scene",
+     "scene": "rule",
+     "rule": "Name your *fields*, not star.",
+     "voiceover": "Name your fields. Send this to the dev who still writes SELECT star.",
+     "spoken": "Name your fields. Send this to the dev who still writes SELECT star."
+    }
+   ],
+   "caption": "Stop using SELECT * for two fields (SAP ABAP performance)\n\nSELECT * reads every column of the table into memory. Name only the fields you need, the database sends less and your report runs faster.\n\nSend this to the dev who still writes SELECT *.",
+   "hashtags": [
+    "#sapabap",
+    "#sapperformance",
+    "#abapdeveloper",
+    "#sapdeveloper"
+   ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "quiz",
+   "hook_formula": "question",
+   "time": "21:15",
+   "slug": "quiz-integer-division",
+   "tag": "SAP CODE QUIZ",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "q",
+     "voiceover": "What does this print? Seven, divided by two, stored in an integer. Three, three point five, or four? Comment your answer before the reveal.",
+     "spoken": "What does this print? 7 divided by 2, stored in an integer. 3, 3.5, or 4? Comment your answer before the reveal."
+    },
+    {
+     "kind": "scene",
+     "scene": "a",
+     "voiceover": "It's four. An integer rounds the result, it doesn't cut it off. Three point five becomes four. Want three? Use DIV.",
+     "spoken": "It's 4. An integer rounds the result, it doesn't cut it off. 3.5 becomes 4. Want 3? Use DIV."
+    }
+   ],
+   "caption": "What does this print? SAP ABAP quiz: 7 / 2 in a TYPE i variable\n\nAnswer: 4. Type i results are rounded, not truncated (3.5 becomes 4). For whole-number division use DIV (7 DIV 2 = 3), for the remainder MOD.\n\nDid you get it right? Send this to a dev friend and see if they do.",
+   "hashtags": [
+    "#sapabap",
+    "#abapdeveloper",
+    "#sapdeveloper",
+    "#codingquiz"
+   ]
+  }
+ ]
+}

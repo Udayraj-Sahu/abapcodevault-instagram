@@ -1,0 +1,7 @@
+Stop using SELECT * for two fields (SAP ABAP performance)
+
+SELECT * reads every column of the table into memory. Name only the fields you need, the database sends less and your report runs faster.
+
+Send this to the dev who still writes SELECT *.
+
+#sapabap #sapperformance #abapdeveloper #sapdeveloper

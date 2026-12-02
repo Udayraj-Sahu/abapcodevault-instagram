@@ -1,0 +1,8 @@
+Interviewer asks: BAPI or BADI, what's the difference? (SAP ABAP interview question)
+
+BAPI = a standard function module you call to create or read business data (e.g. BAPI_SALESORDER_CREATEFROMDAT2).
+BADI = an enhancement hook where SAP calls your class (SE18 definition, SE19 implementation).
+
+Send this to someone with an SAP interview this week.
+
+#sapabap #sapinterview #abapdeveloper #sapdeveloper

@@ -12,18 +12,18 @@ conflict (course reels, 4 slots, "next" end cards, 9 AM / 5 PM / 7:30 PM slots, 
 |---|---|---|
 | 13:00 | cheat_sheet / interview | 30-50 s / 35-60 s |
 | 18:30 | mistake_fix / career | 25-40 s / 40-60 s |
-| 21:15 | meme (relatable SAP-developer humour) | 7-15 s, loopable |
+| 21:15 | quiz ("What does this code print?", user replaced memes 2 Dec) | 15-25 s |
 
-Weekly rotation (21 reels: meme 6, mistake_fix 5, cheat_sheet 4, interview 4, career 2):
+Weekly rotation (21 reels: quiz 6, mistake_fix 5, cheat_sheet 4, interview 4, career 2). MEMES ARE DROPPED (user, 2 Dec): never make a meme reel; the 'meme' pillar and the pov / expect_reality hooks are retired.
 
 | Day | 13:00 | 18:30 | 21:15 |
 |---|---|---|---|
-| Mon | cheat_sheet (trial reel) | mistake_fix | meme |
-| Tue | interview | mistake_fix | meme |
-| Wed | cheat_sheet | career | meme |
-| Thu | interview | mistake_fix | meme |
-| Fri | cheat_sheet | mistake_fix | meme |
-| Sat | interview | career | meme |
+| Mon | cheat_sheet (trial reel) | mistake_fix | quiz |
+| Tue | interview | mistake_fix | quiz |
+| Wed | cheat_sheet | career | quiz |
+| Thu | interview | mistake_fix | quiz |
+| Fri | cheat_sheet | mistake_fix | quiz |
+| Sat | interview | career | quiz |
 | Sun | cheat_sheet | mistake_fix | interview |
 
 From day 14 the insights loop (section 7) may move one weekly slot from the worst pillar to the best (floor 2/week).
@@ -56,6 +56,7 @@ Hook formulas (set "hook_formula" to the id; rotate them, use each at least twic
 | interviewer | Interviewer: BAPI vs BADI? | "Interviewer asks: bappy or baddy, what's the difference? Most freshers mix it up." | interview |
 | pov | POV: "It's just a small change" | none or one line | meme |
 | expect_reality | DEV ✅ QA ✅ PRD 💀 | "Development: works. Quality: works. Production..." | meme |
+| what_prints | What does this print? (code on screen at t = 0) | "What does this print? Three, three point five, or four? Comment before the reveal." | quiz |
 | question | Still building reports with WRITE? | "Still building reports with WRITE? Here's what interviewers expect." | mistake_fix, interview |
 | deadline | ECC support ends 2027. Your job? | "SAP's old E C C loses mainstream support in 2027. Here's what that means for developers." | career |
 | ai_anxiety | Will AI replace SAP developers? | "Will SAP's AI assistant replace SAP developers? Here's what it really does." | career |
@@ -68,6 +69,7 @@ MEME (7-15 s, "secs" per slide, usually NO voiceover; text + music + sound effec
   the reel. Last frame should echo frame 1 so it loops. Topics: DEV vs PROD, "small change", transport stuck,
   ST22 at 6:55 PM Friday, functional spec changes after UAT, "works in debugger", SELECT * on BSEG, sy-subrc not
   checked, go-live weekend, code review comments, "who wrote this? (it was me)". Real dump names / T-codes only.
+QUIZ (15-25 s, example scenes/quiz-integer-division.js): 0 "What does this print?" + 3-5 lines of real code + 3 options, all visible on frame 1 · ask to comment before the reveal · 3-2-1 countdown · reveal the right option lit, the others dimmed · one-line WHY in big text · the right way / the variant (e.g. DIV) · caption: answer + why + "send this to a dev friend and see if they get it". Pick traps that surprise working developers (rounding, initial values, sy-subrc, string offsets, CONDENSE, READ TABLE BINARY SEARCH on unsorted tables, FOR ALL ENTRIES with an empty driver table, field-symbols, LOOP ... WHERE, COLLECT, DELETE ADJACENT DUPLICATES without SORT). Run the logic mentally twice; never post a wrong answer.
 MISTAKE_FIX (25-40 s): 0 hook: bad code on screen in red + hook text · 2.5 why it hurts (one sentence, a real
   consequence) · 8 BEFORE code (<= 6 lines, culprit highlighted) · 15 AFTER code, the fix lit · 24 payoff in big text
   (rule of thumb) · end: the send line ("Send this to the dev who still does this").

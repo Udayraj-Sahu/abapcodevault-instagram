@@ -5,7 +5,7 @@ import * as E from './engine.js';
 const { W, H, PAL, clamp, lerp, seg, ss, eo, eio, back, hash, TAU, rr, font, rgba } = E;
 
 let S = null;                          // spec
-const SLOT = 1500;                     // world distance between slides
+const SLOT = 1900;                     // world distance between slides (1900: the next slide never peeks in at the bottom edge)
 const X0 = 70, CW = 940;               // content column (world x)
 const ACC = '#B7F34A';
 E.setAccent(ACC);

@@ -182,6 +182,8 @@ def build_mix(dur, voice, vsr, slides, events, seed):
 
 
 def make_keynote_reel(p, slides, durations, speech, vo_wav, folder, handle, word_timeline):
+    folder = os.path.abspath(folder)   # node runs in pipeline/keynote, so paths must be absolute
+    vo_wav = os.path.abspath(vo_wav) if vo_wav else vo_wav
     import soundfile as sf
     ensure_setup()
     t, spec_slides = 0.0, []

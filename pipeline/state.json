@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-12-02",
+ "last_queued_date": "2026-12-03",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -86,7 +86,10 @@
   "Course 3.4 Structures part 8 Nested structures (ZS_VENDOR-ADDRESS, ls_vendor-address-city)",
   "Cheat sheet: 5 T-codes seniors use (SAT, SE16H, SM50, SCI, SE39)",
   "Career: ECC mainstream support ends 2027 (SAP dates, ATC custom code, CDS/RAP/clean core)",
-  "Meme: DEV works, QA works, PRD TSV_TNEW_PAGE_ALLOC_FAILED (tested with 12 rows)"
+  "Meme: DEV works, QA works, PRD TSV_TNEW_PAGE_ALLOC_FAILED (tested with 12 rows)",
+  "Interview: BAPI vs BADI",
+  "Mistake fix: SELECT * for 2 fields",
+  "Quiz: 7 / 2 in TYPE i prints 4 (DIV gives 3)"
  ],
  "recent_formats": {
   "reel": [
@@ -570,11 +573,15 @@
  "viral": {
   "started": "2026-12-02",
   "rotation": null,
-  "retired_hooks": [],
+  "retired_hooks": [
+   "expect_reality",
+   "pov"
+  ],
   "breakouts": [],
   "log": [
    "2026-12-01: switched to the viral plan; baseline median views ~80, skip rate ~90%, sends ~0.04/reel (68 lesson reels)",
-   "2026-12-01 night: no viral-plan reels measured yet (first ones post 2 Dec); old lesson baseline median ~80 views, ~90% skip. Decision: standard Wed rotation, first tests of numbered, deadline, expect_reality; nothing retired."
+   "2026-12-01 night: no viral-plan reels measured yet (first ones post 2 Dec); old lesson baseline median ~80 views, ~90% skip. Decision: standard Wed rotation, first tests of numbered, deadline, expect_reality; nothing retired.",
+   "2026-12-02: user dropped memes; 21:15 slot is now a code quiz. Nightly + backup runs failed (usage limit); 3 Dec reels made in the chat session."
   ]
  }
 }

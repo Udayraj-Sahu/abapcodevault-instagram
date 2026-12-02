@@ -1,0 +1,7 @@
+What does this print? SAP ABAP quiz: 7 / 2 in a TYPE i variable
+
+Answer: 4. Type i results are rounded, not truncated (3.5 becomes 4). For whole-number division use DIV (7 DIV 2 = 3), for the remainder MOD.
+
+Did you get it right? Send this to a dev friend and see if they do.
+
+#sapabap #abapdeveloper #sapdeveloper #codingquiz
