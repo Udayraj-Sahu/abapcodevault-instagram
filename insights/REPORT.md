@@ -1,13 +1,17 @@
-# Reel insights (updated 2026-12-01 14:53 IST)
+# Reel insights (updated 2026-12-02 18:42 IST)
 
-Followers: 9  ·  reels tracked: 68
+Followers: 9  ·  reels tracked: 72
 
 | Reel | Views | Reach | Avg watch (s) | Skip rate | Likes | Comments | Shares (sends) | Saves |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-01_1300 modif-id-toggle | 31 | 25 | 6.1 | 86% | 0 | 0 |  |  |
-| 2026-12-01_0900 structure-code | 46 | 33 | 3.5 | 87% | 0 | 0 |  |  |
+| 2026-12-02_1830 ecc-2027-what-it-means |  |  |  | 0% | 0 | 0 |  |  |
+| 2026-12-02_1300 tcodes-seniors-use | 37 | 21 | 3.0 | 83% | 1 | 0 |  |  |
+| 2026-12-01_1930 structure-nested | 15 | 9 | 11.1 | 73% | 0 | 0 |  |  |
+| 2026-12-01_1700 structure-flat | 21 | 13 | 2.9 | 89% | 0 | 0 |  |  |
+| 2026-12-01_1300 modif-id-toggle | 57 | 44 | 3.7 | 94% | 0 | 0 |  |  |
+| 2026-12-01_0900 structure-code | 51 | 36 | 3.3 | 88% | 0 | 0 |  |  |
 | 2026-11-30_1930 structure-enhancement-category | 17 | 11 | 1.1 | 93% | 0 | 0 |  |  |
-| 2026-11-30_1700 structure-components-tab | 77 | 54 | 2.3 | 88% | 1 | 0 |  |  |
+| 2026-11-30_1700 structure-components-tab | 78 | 54 | 2.3 | 88% | 1 | 0 |  |  |
 | 2026-11-30_1300 gui-upload-background | 84 | 72 | 1.8 | 90% | 0 | 0 |  |  |
 | 2026-11-30_0900 structure-create | 90 | 81 | 2.0 | 94% | 0 | 0 |  |  |
 | 2026-11-29_1930 structure-where-used | 32 | 20 | 4.4 | 84% | 0 | 0 |  |  |
@@ -74,8 +78,22 @@ Followers: 9  ·  reels tracked: 68
 | 2026-11-11_2100 find-error-message-source | 190 | 162 | 2.8 | 88% | 2 | 0 |  | 2 |
 
 ## Averages
-- Views per reel: 79
-- Average watch time: 3.0 s
-- Shares (sends) per reel: 0.04 · saves per reel: 0.16
+- Views per reel: 76
+- Average watch time: 3.1 s
+- Shares (sends) per reel: 0.04 · saves per reel: 0.15
 
-_Not available yet (the token needs the insights permission): follows, profile_visits_
+## By pillar (medians)
+
+| pillar | Reels | Views | Skip rate | Avg watch (s) | Sends/1k reach | Saves/1k reach |
+|---|---|---|---|---|---|---|
+| cheat_sheet | 1 | 37 | 83% | 3.0 | 0.0 | 0.0 |
+| career | 1 |  | 0% |  |  |  |
+
+## By hook formula (medians)
+
+| hook formula | Reels | Views | Skip rate | Avg watch (s) | Sends/1k reach | Saves/1k reach |
+|---|---|---|---|---|---|---|
+| numbered | 1 | 37 | 83% | 3.0 | 0.0 | 0.0 |
+| deadline | 1 |  | 0% |  |  |  |
+
+_Metrics Instagram did not return for reels: follows, profile_visits_

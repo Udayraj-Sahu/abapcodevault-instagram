@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01 14:53 IST",
+ "updated": "2026-12-02 18:42 IST",
  "account": {
   "id": "17841471895107573",
   "followers_count": 9,
-  "media_count": 72
+  "media_count": 76
  },
  "unsupported_metrics": [
   "follows",
@@ -17,6 +17,8 @@
   {
    "folder": "2026-11-11_2100_reel_find-error-message-source",
    "published_at": "2026-11-11T21:28:37+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 162,
    "views": 190,
    "likes": 2,
@@ -32,6 +34,8 @@
   {
    "folder": "2026-11-12_1300_reel_course-announcement",
    "published_at": "2026-11-12T13:11:40+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 120,
    "views": 228,
    "likes": 1,
@@ -47,6 +51,8 @@
   {
    "folder": "2026-11-12_1930_reel_course-roadmap",
    "published_at": "2026-11-12T19:31:28+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 105,
    "views": 141,
    "likes": 0,
@@ -62,6 +68,8 @@
   {
    "folder": "2026-11-13_0900_reel_ddic-basics",
    "published_at": "2026-11-13T09:01:16+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 106,
    "views": 153,
    "likes": 1,
@@ -77,6 +85,8 @@
   {
    "folder": "2026-11-13_1300_reel_salv-alv-5-lines",
    "published_at": "2026-11-13T13:09:05+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 102,
    "views": 117,
    "likes": 0,
@@ -92,6 +102,8 @@
   {
    "folder": "2026-11-13_1930_reel_domain-definition-tab",
    "published_at": "2026-11-13T19:39:51+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 101,
    "views": 118,
    "likes": 0,
@@ -107,6 +119,8 @@
   {
    "folder": "2026-11-14_0900_reel_domain-what-why",
    "published_at": "2026-11-14T09:01:06+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 108,
    "views": 119,
    "likes": 0,
@@ -122,6 +136,8 @@
   {
    "folder": "2026-11-14_1300_reel_select-in-loop",
    "published_at": "2026-11-14T13:01:53+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 82,
    "views": 107,
    "likes": 0,
@@ -137,6 +153,8 @@
   {
    "folder": "2026-11-14_1700_reel_domain-where-used",
    "published_at": "2026-11-14T17:01:03+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 108,
    "views": 122,
    "likes": 0,
@@ -152,6 +170,8 @@
   {
    "folder": "2026-11-14_1930_reel_domain-create",
    "published_at": "2026-11-14T19:31:06+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 99,
    "views": 114,
    "likes": 0,
@@ -167,6 +187,8 @@
   {
    "folder": "2026-11-15_0900_reel_domain-format-block",
    "published_at": "2026-11-15T09:02:00+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 100,
    "views": 119,
    "likes": 0,
@@ -182,6 +204,8 @@
   {
    "folder": "2026-11-15_1300_reel_faq-where-to-start",
    "published_at": "2026-11-15T13:01:22+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 99,
    "views": 121,
    "likes": 1,
@@ -197,6 +221,8 @@
   {
    "folder": "2026-11-15_1700_reel_domain-dates-money",
    "published_at": "2026-11-15T17:01:22+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 88,
    "views": 114,
    "likes": 0,
@@ -212,6 +238,8 @@
   {
    "folder": "2026-11-15_1930_reel_domain-output-characteristics",
    "published_at": "2026-11-15T19:31:22+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 102,
    "views": 116,
    "likes": 0,
@@ -227,6 +255,8 @@
   {
    "folder": "2026-11-16_0900_reel_domain-fixed-values",
    "published_at": "2026-11-16T09:01:35+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 80,
    "views": 110,
    "likes": 0,
@@ -242,6 +272,8 @@
   {
    "folder": "2026-11-16_1300_reel_value-operator-quiz",
    "published_at": "2026-11-16T13:01:06+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 121,
    "views": 142,
    "likes": 0,
@@ -257,6 +289,8 @@
   {
    "folder": "2026-11-16_1700_reel_domain-intervals",
    "published_at": "2026-11-16T17:01:15+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 72,
    "views": 96,
    "likes": 0,
@@ -272,6 +306,8 @@
   {
    "folder": "2026-11-16_1930_reel_domain-value-table",
    "published_at": "2026-11-16T19:53:01+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 86,
    "views": 101,
    "likes": 0,
@@ -287,6 +323,8 @@
   {
    "folder": "2026-11-17_0900_reel_domain-key-points",
    "published_at": "2026-11-17T09:03:30+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 85,
    "views": 116,
    "likes": 2,
@@ -302,6 +340,8 @@
   {
    "folder": "2026-11-17_1300_reel_itab-types-interview",
    "published_at": "2026-11-17T13:10:03+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 65,
    "views": 79,
    "likes": 0,
@@ -317,6 +357,8 @@
   {
    "folder": "2026-11-17_1700_reel_domain-mistakes-interview",
    "published_at": "2026-11-17T17:01:26+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 86,
    "views": 100,
    "likes": 1,
@@ -332,6 +374,8 @@
   {
    "folder": "2026-11-17_1930_reel_data-element-what-why",
    "published_at": "2026-11-17T19:31:34+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 79,
    "views": 105,
    "likes": 1,
@@ -347,6 +391,8 @@
   {
    "folder": "2026-11-18_0900_reel_data-element-where-used",
    "published_at": "2026-11-18T09:02:07+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 76,
    "views": 91,
    "likes": 0,
@@ -362,6 +408,8 @@
   {
    "folder": "2026-11-18_1300_reel_bapi-x-structure-trap",
    "published_at": "2026-11-18T13:01:05+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 82,
    "views": 105,
    "likes": 0,
@@ -377,6 +425,8 @@
   {
    "folder": "2026-11-18_1700_reel_data-element-create",
    "published_at": "2026-11-18T17:01:17+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 74,
    "views": 108,
    "likes": 0,
@@ -392,6 +442,8 @@
   {
    "folder": "2026-11-18_1930_reel_data-element-data-type-tab",
    "published_at": "2026-11-18T19:31:49+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 47,
    "views": 71,
    "likes": 0,
@@ -407,6 +459,8 @@
   {
    "folder": "2026-11-19_0900_reel_data-element-field-label-tab",
    "published_at": "2026-11-19T09:01:12+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 28,
    "views": 45,
    "likes": 0,
@@ -422,6 +476,8 @@
   {
    "folder": "2026-11-19_1300_reel_for-all-entries-trap",
    "published_at": "2026-11-19T13:01:09+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 69,
    "views": 116,
    "likes": 1,
@@ -437,6 +493,8 @@
   {
    "folder": "2026-11-19_1700_reel_data-element-search-help",
    "published_at": "2026-11-19T17:01:41+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 18,
    "views": 35,
    "likes": 0,
@@ -452,6 +510,8 @@
   {
    "folder": "2026-11-19_1930_reel_data-element-parameter-id",
    "published_at": "2026-11-19T19:31:34+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 29,
    "views": 36,
    "likes": 0,
@@ -467,6 +527,8 @@
   {
    "folder": "2026-11-20_0900_reel_data-element-documentation",
    "published_at": "2026-11-20T09:01:07+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 27,
    "views": 44,
    "likes": 0,
@@ -482,6 +544,8 @@
   {
    "folder": "2026-11-20_1300_reel_alpha-leading-zeros",
    "published_at": "2026-11-20T13:01:08+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 40,
    "views": 58,
    "likes": 0,
@@ -497,6 +561,8 @@
   {
    "folder": "2026-11-20_1700_reel_data-element-key-points",
    "published_at": "2026-11-20T17:01:43+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 54,
    "views": 107,
    "likes": 1,
@@ -512,6 +578,8 @@
   {
    "folder": "2026-11-20_1930_reel_data-element-mistakes-interview",
    "published_at": "2026-11-20T19:31:33+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 31,
    "views": 71,
    "likes": 0,
@@ -527,6 +595,8 @@
   {
    "folder": "2026-11-21_0900_reel_data-element-recap-quiz",
    "published_at": "2026-11-21T09:01:39+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 19,
    "views": 40,
    "likes": 0,
@@ -542,6 +612,8 @@
   {
    "folder": "2026-11-21_1300_reel_st22-dump-checklist",
    "published_at": "2026-11-21T13:01:23+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 26,
    "views": 35,
    "likes": 0,
@@ -557,6 +629,8 @@
   {
    "folder": "2026-11-21_1700_reel_table-what-why",
    "published_at": "2026-11-21T17:01:28+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 4,
    "views": 11,
    "likes": 0,
@@ -572,6 +646,8 @@
   {
    "folder": "2026-11-21_1930_reel_table-where-used",
    "published_at": "2026-11-21T19:31:32+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 15,
    "views": 23,
    "likes": 1,
@@ -587,6 +663,8 @@
   {
    "folder": "2026-11-22_0900_reel_table-types",
    "published_at": "2026-11-22T09:01:28+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 12,
    "views": 20,
    "likes": 0,
@@ -602,6 +680,8 @@
   {
    "folder": "2026-11-22_1300_reel_faq-free-practice-system",
    "published_at": "2026-11-22T13:01:09+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 29,
    "views": 81,
    "likes": 0,
@@ -617,6 +697,8 @@
   {
    "folder": "2026-11-22_1700_reel_table-create",
    "published_at": "2026-11-22T17:02:13+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 9,
    "views": 17,
    "likes": 0,
@@ -632,6 +714,8 @@
   {
    "folder": "2026-11-22_1930_reel_table-delivery-class",
    "published_at": "2026-11-22T19:32:26+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 26,
    "views": 55,
    "likes": 1,
@@ -647,6 +731,8 @@
   {
    "folder": "2026-11-25_0900_reel_table-data-browser-setting",
    "published_at": "2026-11-25T10:10:35+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 27,
    "views": 31,
    "likes": 0,
@@ -662,6 +748,8 @@
   {
    "folder": "2026-11-25_1300_reel_lock-objects-enqueue",
    "published_at": "2026-11-25T13:01:05+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 25,
    "views": 43,
    "likes": 0,
@@ -677,6 +765,8 @@
   {
    "folder": "2026-11-25_1700_reel_table-fields-tab",
    "published_at": "2026-11-25T17:01:22+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 17,
    "views": 23,
    "likes": 0,
@@ -692,6 +782,8 @@
   {
    "folder": "2026-11-25_1930_reel_table-primary-key-mandt",
    "published_at": "2026-11-25T19:31:29+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 13,
    "views": 20,
    "likes": 0,
@@ -707,6 +799,8 @@
   {
    "folder": "2026-11-26_0900_reel_table-currency-quantity",
    "published_at": "2026-11-26T09:02:18+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 77,
    "views": 87,
    "likes": 0,
@@ -722,6 +816,8 @@
   {
    "folder": "2026-11-26_1300_reel_bapi-missing-commit",
    "published_at": "2026-11-26T13:01:24+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 16,
    "views": 27,
    "likes": 0,
@@ -737,6 +833,8 @@
   {
    "folder": "2026-11-26_1700_reel_table-technical-settings",
    "published_at": "2026-11-26T17:01:36+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 36,
    "views": 80,
    "likes": 1,
@@ -752,6 +850,8 @@
   {
    "folder": "2026-11-26_1930_reel_table-buffering",
    "published_at": "2026-11-26T19:31:10+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 18,
    "views": 26,
    "likes": 0,
@@ -767,6 +867,8 @@
   {
    "folder": "2026-11-27_0900_reel_table-log-data-changes",
    "published_at": "2026-11-27T09:01:39+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 13,
    "views": 23,
    "likes": 0,
@@ -774,14 +876,16 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1614,
-   "ig_reels_video_view_total_time": 38758,
+   "ig_reels_avg_watch_time": 1560,
+   "ig_reels_video_view_total_time": 39022,
    "reels_skip_rate": 87,
    "permalink": "https://www.instagram.com/reel/DgOt_S3BBcI/"
   },
   {
    "folder": "2026-11-27_1300_reel_select-single-vs-up-to",
    "published_at": "2026-11-27T13:01:13+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 41,
    "views": 48,
    "likes": 0,
@@ -797,6 +901,8 @@
   {
    "folder": "2026-11-27_1700_reel_table-foreign-key",
    "published_at": "2026-11-27T17:02:13+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 18,
    "views": 26,
    "likes": 0,
@@ -812,6 +918,8 @@
   {
    "folder": "2026-11-27_1930_reel_table-cardinality",
    "published_at": "2026-11-27T19:31:30+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 24,
    "views": 39,
    "likes": 1,
@@ -827,6 +935,8 @@
   {
    "folder": "2026-11-28_0900_reel_table-include-append",
    "published_at": "2026-11-28T09:02:13+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 35,
    "views": 50,
    "likes": 0,
@@ -834,14 +944,16 @@
    "shares": 0,
    "saved": 1,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 1845,
-   "ig_reels_video_view_total_time": 90436,
+   "ig_reels_avg_watch_time": 1813,
+   "ig_reels_video_view_total_time": 90662,
    "reels_skip_rate": 89.8,
    "permalink": "https://www.instagram.com/reel/DgRS3b6B1xP/"
   },
   {
    "folder": "2026-11-28_1300_reel_binary-search-unsorted",
    "published_at": "2026-11-28T13:01:29+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 25,
    "views": 65,
    "likes": 0,
@@ -857,6 +969,8 @@
   {
    "folder": "2026-11-28_1700_reel_table-key-points",
    "published_at": "2026-11-28T17:02:09+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 22,
    "views": 27,
    "likes": 2,
@@ -864,14 +978,16 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 1402,
-   "ig_reels_video_view_total_time": 37859,
+   "ig_reels_avg_watch_time": 1420,
+   "ig_reels_video_view_total_time": 39772,
    "reels_skip_rate": 92.6,
    "permalink": "https://www.instagram.com/reel/DgSJzbRJoQA/"
   },
   {
    "folder": "2026-11-28_1930_reel_table-mistakes-interview",
    "published_at": "2026-11-28T19:31:28+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 64,
    "views": 112,
    "likes": 2,
@@ -887,6 +1003,8 @@
   {
    "folder": "2026-11-29_0900_reel_table-recap-quiz",
    "published_at": "2026-11-29T09:01:30+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 123,
    "views": 141,
    "likes": 0,
@@ -902,6 +1020,8 @@
   {
    "folder": "2026-11-29_1300_reel_faq-classic-or-rap",
    "published_at": "2026-11-29T13:02:18+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 82,
    "views": 107,
    "likes": 1,
@@ -917,6 +1037,8 @@
   {
    "folder": "2026-11-29_1700_reel_structure-what-why",
    "published_at": "2026-11-29T17:01:19+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 53,
    "views": 115,
    "likes": 0,
@@ -932,6 +1054,8 @@
   {
    "folder": "2026-11-29_1930_reel_structure-where-used",
    "published_at": "2026-11-29T19:32:08+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 20,
    "views": 32,
    "likes": 0,
@@ -947,6 +1071,8 @@
   {
    "folder": "2026-11-30_0900_reel_structure-create",
    "published_at": "2026-11-30T09:01:30+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 81,
    "views": 90,
    "likes": 0,
@@ -962,6 +1088,8 @@
   {
    "folder": "2026-11-30_1300_reel_gui-upload-background",
    "published_at": "2026-11-30T13:01:26+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 72,
    "views": 84,
    "likes": 0,
@@ -977,21 +1105,25 @@
   {
    "folder": "2026-11-30_1700_reel_structure-components-tab",
    "published_at": "2026-11-30T17:01:33+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 54,
-   "views": 77,
+   "views": 78,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 2272,
-   "ig_reels_video_view_total_time": 165922,
-   "reels_skip_rate": 87.7,
+   "ig_reels_avg_watch_time": 2270,
+   "ig_reels_video_view_total_time": 167992,
+   "reels_skip_rate": 87.8,
    "permalink": "https://www.instagram.com/reel/DgXTUKFKSmb/"
   },
   {
    "folder": "2026-11-30_1930_reel_structure-enhancement-category",
    "published_at": "2026-11-30T19:31:42+05:30",
+   "pillar": "",
+   "hook_formula": "",
    "reach": 11,
    "views": 17,
    "likes": 0,
@@ -999,40 +1131,112 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1125,
-   "ig_reels_video_view_total_time": 16884,
+   "ig_reels_avg_watch_time": 1149,
+   "ig_reels_video_view_total_time": 18393,
    "reels_skip_rate": 93.3,
    "permalink": "https://www.instagram.com/reel/DgXkd62uRcg/"
   },
   {
    "folder": "2026-12-01_0900_reel_structure-code",
    "published_at": "2026-12-01T09:01:36+05:30",
-   "reach": 33,
-   "views": 46,
+   "pillar": "",
+   "hook_formula": "",
+   "reach": 36,
+   "views": 51,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 3509,
-   "ig_reels_video_view_total_time": 136875,
-   "reels_skip_rate": 86.8,
+   "ig_reels_avg_watch_time": 3317,
+   "ig_reels_video_view_total_time": 142631,
+   "reels_skip_rate": 88.1,
    "permalink": "https://www.instagram.com/reel/DgZBNGuN4Si/"
   },
   {
    "folder": "2026-12-01_1300_reel_modif-id-toggle",
    "published_at": "2026-12-01T13:01:26+05:30",
-   "reach": 25,
-   "views": 31,
+   "pillar": "",
+   "hook_formula": "",
+   "reach": 44,
+   "views": 57,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 6113,
-   "ig_reels_video_view_total_time": 165061,
-   "reels_skip_rate": 86.2,
+   "ig_reels_avg_watch_time": 3669,
+   "ig_reels_video_view_total_time": 194498,
+   "reels_skip_rate": 94.2,
    "permalink": "https://www.instagram.com/reel/DgZcoTYT7EU/"
+  },
+  {
+   "folder": "2026-12-01_1700_reel_structure-flat",
+   "published_at": "2026-12-01T17:01:29+05:30",
+   "pillar": "",
+   "hook_formula": "",
+   "reach": 13,
+   "views": 21,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 2915,
+   "ig_reels_video_view_total_time": 58319,
+   "reels_skip_rate": 88.9,
+   "permalink": "https://www.instagram.com/reel/DgZ4GQVTZQd/"
+  },
+  {
+   "folder": "2026-12-01_1930_reel_structure-nested",
+   "published_at": "2026-12-01T19:31:26+05:30",
+   "pillar": "",
+   "hook_formula": "",
+   "reach": 9,
+   "views": 15,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 11104,
+   "ig_reels_video_view_total_time": 155469,
+   "reels_skip_rate": 72.7,
+   "permalink": "https://www.instagram.com/reel/DgaJRYkxIRe/"
+  },
+  {
+   "folder": "2026-12-02_1300_reel_tcodes-seniors-use",
+   "published_at": "2026-12-02T13:01:08+05:30",
+   "pillar": "cheat_sheet",
+   "hook_formula": "numbered",
+   "reach": 21,
+   "views": 37,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 3034,
+   "ig_reels_video_view_total_time": 91044,
+   "reels_skip_rate": 83.3,
+   "permalink": "https://www.instagram.com/reel/DgcBbacxeKH/"
+  },
+  {
+   "folder": "2026-12-02_1830_reel_ecc-2027-what-it-means",
+   "published_at": "2026-12-02T18:31:21+05:30",
+   "pillar": "career",
+   "hook_formula": "deadline",
+   "reach": 0,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 0,
+   "ig_reels_video_view_total_time": 0,
+   "reels_skip_rate": 0,
+   "permalink": "https://www.instagram.com/reel/DgcnMnyIvqN/"
   }
  ]
 }
