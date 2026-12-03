@@ -53,6 +53,58 @@
     "#s4hana",
     "#sapdeveloper"
    ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "series": "o2c",
+   "episode": 2,
+   "time": "17:00",
+   "slug": "o2c-edi-idoc",
+   "tag": "SAP ORDER TO CASH",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Two hundred orders a day. Nobody types them. Here's how.",
+     "spoken": "200 orders a day. Nobody types them. Here's how."
+    },
+    {
+     "kind": "scene",
+     "scene": "flow",
+     "voiceover": "BuildMart's system creates a purchase order, and sends it as an E D I message. SAP receives it as an I doc, type orders zero five. It checks the partner profile. Is it really BuildMart? Then it creates the sales order by itself.",
+     "spoken": "BuildMart's system creates a purchase order, and sends it as an EDI message. SAP receives it as an IDoc, type ORDERS05. It checks the partner profile. Is it really BuildMart? Then it creates the sales order by itself."
+    },
+    {
+     "kind": "scene",
+     "scene": "idoc",
+     "voiceover": "Inside the I doc, it's the same data your team typed. A header. Partners, who buys and where it ships. Their P O number. Each item, and the material.",
+     "spoken": "Inside the IDoc, it's the same data your team typed. A header. Partners, who buys and where it ships. Their PO number. Each item, and the material."
+    },
+    {
+     "kind": "scene",
+     "scene": "status",
+     "voiceover": "Every I doc gets a status. Sixty-four, waiting. Fifty-three, order created. Fifty-one, error. And that's when the developer gets a call.",
+     "spoken": "Every IDoc gets a status. 64, waiting. 53, order created. 51, error. And that's when the developer gets a call."
+    },
+    {
+     "kind": "scene",
+     "scene": "built",
+     "voiceover": "One catch. BuildMart uses its own product codes. The code that turns them into your materials? I built that. Send this to someone who still types orders by hand.",
+     "spoken": "One catch. BuildMart uses its own product codes. The code that turns them into your materials? I built that. Send this to someone who still types orders by hand."
+    }
+   ],
+   "caption": "200 orders a day, nobody types them: how EDI orders become SAP sales orders (IDoc ORDERS05 explained)\n\nThe customer's PO arrives as an IDoc. SAP checks the partner profile (WE20), maps the segments to the order and posts it. Status 53 = sales order created, 51 = error to fix in WE02 / BD87.\n\nNext in the series: how the paint leaves the warehouse (delivery).\n\nSend this to someone who still types orders by hand.",
+   "hashtags": [
+    "#sapabap",
+    "#sapsd",
+    "#sapidoc",
+    "#sapdeveloper"
+   ]
   }
  ]
 }

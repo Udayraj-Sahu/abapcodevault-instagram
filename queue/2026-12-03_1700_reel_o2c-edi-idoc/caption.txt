@@ -1,0 +1,9 @@
+200 orders a day, nobody types them: how EDI orders become SAP sales orders (IDoc ORDERS05 explained)
+
+The customer's PO arrives as an IDoc. SAP checks the partner profile (WE20), maps the segments to the order and posts it. Status 53 = sales order created, 51 = error to fix in WE02 / BD87.
+
+Next in the series: how the paint leaves the warehouse (delivery).
+
+Send this to someone who still types orders by hand.
+
+#sapabap #sapsd #sapidoc #sapdeveloper

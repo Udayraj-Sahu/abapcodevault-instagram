@@ -87,7 +87,8 @@
   "Cheat sheet: 5 T-codes seniors use (SAT, SE16H, SM50, SCI, SE39)",
   "Career: ECC mainstream support ends 2027 (SAP dates, ATC custom code, CDS/RAP/clean core)",
   "Meme: DEV works, QA works, PRD TSV_TNEW_PAGE_ALLOC_FAILED (tested with 12 rows)",
-  "SAP Story O2C ep 1: sales order VA01"
+  "SAP Story O2C ep 1: sales order VA01",
+  "SAP Story O2C ep 2: EDI / IDoc ORDERS05 order intake"
  ],
  "recent_formats": {
   "reel": [
@@ -588,7 +589,7 @@
    "started": "2026-12-03",
    "slot": "18:30",
    "season": "o2c",
-   "next_episode": 2,
+   "next_episode": 3,
    "done": [
     {
      "date": "2026-12-03",
@@ -596,6 +597,13 @@
      "episode": 1,
      "slug": "o2c-sales-order",
      "topic": "sales order VA01"
+    },
+    {
+     "date": "2026-12-03",
+     "series": "o2c",
+     "episode": 2,
+     "slug": "o2c-edi-idoc",
+     "topic": "EDI / IDoc order intake"
     }
    ]
   }
