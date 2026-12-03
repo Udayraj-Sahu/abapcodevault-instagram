@@ -5,67 +5,11 @@
   {
    "type": "reel",
    "mode": "viral",
-   "pillar": "interview",
-   "hook_formula": "interviewer",
-   "time": "13:00",
-   "slug": "bapi-vs-badi",
-   "tag": "SAP INTERVIEW",
-   "voice": "am_michael",
-   "voice_lang": "en",
-   "slides": [
-    {
-     "kind": "scene",
-     "scene": "ask",
-     "voiceover": "Interviewer asks: bappy or baddy, what's the difference? Most freshers mix them up.",
-     "spoken": "Interviewer asks: BAPI or BADI, what's the difference? Most freshers mix them up."
-    },
-    {
-     "kind": "scene",
-     "scene": "wrong",
-     "voiceover": "The usual answer: both are enhancements. Wrong.",
-     "spoken": "The usual answer: both are enhancements. Wrong."
-    },
-    {
-     "kind": "scene",
-     "scene": "bapi",
-     "voiceover": "A bappy is a standard function module SAP gives you. Your program calls it to create or read data, like a sales order.",
-     "spoken": "A BAPI is a standard function module SAP gives you. Your program calls it to create or read data, like a sales order."
-    },
-    {
-     "kind": "scene",
-     "scene": "badi",
-     "voiceover": "A baddy is a hook inside SAP's own code. SAP calls your class at a fixed point, so you add logic without touching the standard.",
-     "spoken": "A BADI is a hook inside SAP's own code. SAP calls your class at a fixed point, so you add logic without touching the standard."
-    },
-    {
-     "kind": "scene",
-     "scene": "sum",
-     "voiceover": "So: with a bappy, you call SAP. With a baddy, SAP calls you.",
-     "spoken": "So: with a BAPI, you call SAP. With a BADI, SAP calls you."
-    },
-    {
-     "kind": "scene",
-     "scene": "next",
-     "voiceover": "Next question: how do you find a baddy? Answer in the comments, and send this to someone with an interview.",
-     "spoken": "Next question: how do you find a BADI? Answer in the comments, and send this to someone with an interview."
-    }
-   ],
-   "caption": "Interviewer asks: BAPI or BADI, what's the difference? (SAP ABAP interview question)\n\nBAPI = a standard function module you call to create or read business data (e.g. BAPI_SALESORDER_CREATEFROMDAT2).\nBADI = an enhancement hook where SAP calls your class (SE18 definition, SE19 implementation).\n\nSend this to someone with an SAP interview this week.",
-   "hashtags": [
-    "#sapabap",
-    "#sapinterview",
-    "#abapdeveloper",
-    "#sapdeveloper"
-   ]
-  },
-  {
-   "type": "reel",
-   "mode": "viral",
    "pillar": "sap_story",
    "hook_formula": "what_happens",
    "series": "o2c",
    "episode": 1,
-   "time": "17:00",
+   "time": "13:00",
    "slug": "o2c-sales-order",
    "tag": "SAP ORDER TO CASH",
    "voice": "am_michael",
@@ -108,38 +52,6 @@
     "#sapsd",
     "#s4hana",
     "#sapdeveloper"
-   ]
-  },
-  {
-   "type": "reel",
-   "mode": "viral",
-   "pillar": "quiz",
-   "hook_formula": "question",
-   "time": "21:30",
-   "slug": "quiz-integer-division",
-   "tag": "SAP CODE QUIZ",
-   "voice": "am_michael",
-   "voice_lang": "en",
-   "slides": [
-    {
-     "kind": "scene",
-     "scene": "q",
-     "voiceover": "What does this print? Seven, divided by two, stored in an integer. Three, three point five, or four? Comment your answer before the reveal.",
-     "spoken": "What does this print? 7 divided by 2, stored in an integer. 3, 3.5, or 4? Comment your answer before the reveal."
-    },
-    {
-     "kind": "scene",
-     "scene": "a",
-     "voiceover": "It's four. An integer rounds the result, it doesn't cut it off. Three point five becomes four. Want three? Use DIV.",
-     "spoken": "It's 4. An integer rounds the result, it doesn't cut it off. 3.5 becomes 4. Want 3? Use DIV."
-    }
-   ],
-   "caption": "What does this print? SAP ABAP quiz: 7 / 2 in a TYPE i variable\n\nAnswer: 4. Type i results are rounded, not truncated (3.5 becomes 4). For whole-number division use DIV (7 DIV 2 = 3), for the remainder MOD.\n\nDid you get it right? Send this to a dev friend and see if they do.",
-   "hashtags": [
-    "#sapabap",
-    "#abapdeveloper",
-    "#sapdeveloper",
-    "#codingquiz"
    ]
   }
  ]
