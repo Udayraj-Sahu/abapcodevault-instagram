@@ -1,17 +1,37 @@
 {
- "updated": "2026-12-02 18:42 IST",
+ "updated": "2026-12-03 22:57 IST",
  "account": {
   "id": "17841471895107573",
   "followers_count": 9,
-  "media_count": 76
+  "media_count": 79
  },
  "unsupported_metrics": [
+  "comments",
   "follows",
-  "profile_visits"
+  "ig_reels_avg_watch_time",
+  "ig_reels_video_view_total_time",
+  "likes",
+  "profile_visits",
+  "reach",
+  "reels_skip_rate",
+  "saved",
+  "shares",
+  "total_interactions",
+  "views"
  ],
  "errors": {
   "follows": "failed: 400 {\"error\":{\"message\":\"(#100) The Media Insights API does not support the follows metric for this media product type.\",\"code\":100,\"type\":\"OAuthExcepti",
-  "profile_visits": "failed: 400 {\"error\":{\"message\":\"(#100) The Media Insights API does not support the profile_visits metric for this media product type.\",\"code\":100,\"type\":\"OAuth"
+  "profile_visits": "failed: 400 {\"error\":{\"message\":\"(#100) The Media Insights API does not support the profile_visits metric for this media product type.\",\"code\":100,\"type\":\"OAuth",
+  "reach": "failed: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18455613565124818' does not exist, cannot be loaded due to missing permissions, or doe",
+  "views": "failed: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18455613565124818' does not exist, cannot be loaded due to missing permissions, or doe",
+  "likes": "failed: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18455613565124818' does not exist, cannot be loaded due to missing permissions, or doe",
+  "comments": "failed: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18455613565124818' does not exist, cannot be loaded due to missing permissions, or doe",
+  "shares": "failed: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18455613565124818' does not exist, cannot be loaded due to missing permissions, or doe",
+  "saved": "failed: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18455613565124818' does not exist, cannot be loaded due to missing permissions, or doe",
+  "total_interactions": "failed: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18455613565124818' does not exist, cannot be loaded due to missing permissions, or doe",
+  "ig_reels_avg_watch_time": "failed: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18455613565124818' does not exist, cannot be loaded due to missing permissions, or doe",
+  "ig_reels_video_view_total_time": "failed: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18455613565124818' does not exist, cannot be loaded due to missing permissions, or doe",
+  "reels_skip_rate": "failed: 400 {\"error\":{\"message\":\"Unsupported get request. Object with ID '18455613565124818' does not exist, cannot be loaded due to missing permissions, or doe"
  },
  "reels": [
   {
@@ -928,7 +948,7 @@
    "saved": 0,
    "total_interactions": 1,
    "ig_reels_avg_watch_time": 1683,
-   "ig_reels_video_view_total_time": 63980,
+   "ig_reels_video_view_total_time": 65646,
    "reels_skip_rate": 94.6,
    "permalink": "https://www.instagram.com/reel/DgP2FgjCGN1/"
   },
@@ -961,8 +981,8 @@
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 1472,
-   "ig_reels_video_view_total_time": 89830,
+   "ig_reels_avg_watch_time": 1455,
+   "ig_reels_video_view_total_time": 90266,
    "reels_skip_rate": 88.5,
    "permalink": "https://www.instagram.com/reel/DgRuQGqoLTl/"
   },
@@ -1209,16 +1229,16 @@
    "published_at": "2026-12-02T13:01:08+05:30",
    "pillar": "cheat_sheet",
    "hook_formula": "numbered",
-   "reach": 21,
-   "views": 37,
+   "reach": 71,
+   "views": 97,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 3034,
-   "ig_reels_video_view_total_time": 91044,
-   "reels_skip_rate": 83.3,
+   "ig_reels_avg_watch_time": 2926,
+   "ig_reels_video_view_total_time": 251695,
+   "reels_skip_rate": 87.1,
    "permalink": "https://www.instagram.com/reel/DgcBbacxeKH/"
   },
   {
@@ -1226,17 +1246,74 @@
    "published_at": "2026-12-02T18:31:21+05:30",
    "pillar": "career",
    "hook_formula": "deadline",
-   "reach": 0,
-   "views": 0,
+   "reach": 25,
+   "views": 54,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saved": 0,
    "total_interactions": 0,
-   "ig_reels_avg_watch_time": 0,
-   "ig_reels_video_view_total_time": 0,
-   "reels_skip_rate": 0,
+   "ig_reels_avg_watch_time": 5584,
+   "ig_reels_video_view_total_time": 279212,
+   "reels_skip_rate": 75.5,
    "permalink": "https://www.instagram.com/reel/DgcnMnyIvqN/"
+  },
+  {
+   "folder": "2026-12-02_2115_reel_dev-qa-prd-meme",
+   "published_at": "2026-12-02T21:16:05+05:30",
+   "pillar": "meme",
+   "hook_formula": "expect_reality"
+  },
+  {
+   "folder": "2026-12-03_1300_reel_o2c-sales-order",
+   "published_at": "2026-12-03T13:01:23+05:30",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "reach": 8,
+   "views": 13,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 6003,
+   "ig_reels_video_view_total_time": 54029,
+   "reels_skip_rate": 62.5,
+   "permalink": "https://www.instagram.com/reel/DgemOqFNVkh/"
+  },
+  {
+   "folder": "2026-12-03_1700_reel_o2c-edi-idoc",
+   "published_at": "2026-12-03T17:01:31+05:30",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "reach": 6,
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 23961,
+   "ig_reels_video_view_total_time": 167729,
+   "reels_skip_rate": 50,
+   "permalink": "https://www.instagram.com/reel/DgfBsxpKDnF/"
+  },
+  {
+   "folder": "2026-12-03_2130_reel_o2c-delivery",
+   "published_at": "2026-12-03T21:34:04+05:30",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "reach": 4,
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 0,
+   "ig_reels_avg_watch_time": 10589,
+   "ig_reels_video_view_total_time": 52946,
+   "reels_skip_rate": 75,
+   "permalink": "https://www.instagram.com/reel/Dgfg6q3Mpm0/"
   }
  ]
 }

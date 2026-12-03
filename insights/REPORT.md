@@ -1,11 +1,15 @@
-# Reel insights (updated 2026-12-02 18:42 IST)
+# Reel insights (updated 2026-12-03 22:57 IST)
 
-Followers: 9  ·  reels tracked: 72
+Followers: 9  ·  reels tracked: 76
 
 | Reel | Views | Reach | Avg watch (s) | Skip rate | Likes | Comments | Shares (sends) | Saves |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-02_1830 ecc-2027-what-it-means |  |  |  | 0% | 0 | 0 |  |  |
-| 2026-12-02_1300 tcodes-seniors-use | 37 | 21 | 3.0 | 83% | 1 | 0 |  |  |
+| 2026-12-03_2130 o2c-delivery | 5 | 4 | 10.6 | 75% | 0 | 0 |  |  |
+| 2026-12-03_1700 o2c-edi-idoc | 12 | 6 | 24.0 | 50% | 0 | 0 |  |  |
+| 2026-12-03_1300 o2c-sales-order | 13 | 8 | 6.0 | 62% | 0 | 0 |  |  |
+| 2026-12-02_2115 dev-qa-prd-meme |  |  |  |  | 0 | 0 |  |  |
+| 2026-12-02_1830 ecc-2027-what-it-means | 54 | 25 | 5.6 | 76% | 0 | 0 |  |  |
+| 2026-12-02_1300 tcodes-seniors-use | 97 | 71 | 2.9 | 87% | 1 | 0 |  |  |
 | 2026-12-01_1930 structure-nested | 15 | 9 | 11.1 | 73% | 0 | 0 |  |  |
 | 2026-12-01_1700 structure-flat | 21 | 13 | 2.9 | 89% | 0 | 0 |  |  |
 | 2026-12-01_1300 modif-id-toggle | 57 | 44 | 3.7 | 94% | 0 | 0 |  |  |
@@ -78,22 +82,26 @@ Followers: 9  ·  reels tracked: 72
 | 2026-11-11_2100 find-error-message-source | 190 | 162 | 2.8 | 88% | 2 | 0 |  | 2 |
 
 ## Averages
-- Views per reel: 76
-- Average watch time: 3.1 s
+- Views per reel: 75
+- Average watch time: 3.6 s
 - Shares (sends) per reel: 0.04 · saves per reel: 0.15
 
 ## By pillar (medians)
 
 | pillar | Reels | Views | Skip rate | Avg watch (s) | Sends/1k reach | Saves/1k reach |
 |---|---|---|---|---|---|---|
-| cheat_sheet | 1 | 37 | 83% | 3.0 | 0.0 | 0.0 |
-| career | 1 |  | 0% |  |  |  |
+| cheat_sheet | 1 | 97 | 87% | 2.9 | 0.0 | 0.0 |
+| career | 1 | 54 | 76% | 5.6 | 0.0 | 0.0 |
+| sap_story | 3 | 12 | 62% | 10.6 | 0.0 | 0.0 |
+| meme | 1 |  |  |  |  |  |
 
 ## By hook formula (medians)
 
 | hook formula | Reels | Views | Skip rate | Avg watch (s) | Sends/1k reach | Saves/1k reach |
 |---|---|---|---|---|---|---|
-| numbered | 1 | 37 | 83% | 3.0 | 0.0 | 0.0 |
-| deadline | 1 |  | 0% |  |  |  |
+| numbered | 1 | 97 | 87% | 2.9 | 0.0 | 0.0 |
+| deadline | 1 | 54 | 76% | 5.6 | 0.0 | 0.0 |
+| what_happens | 3 | 12 | 62% | 10.6 | 0.0 | 0.0 |
+| expect_reality | 1 |  |  |  |  |  |
 
-_Metrics Instagram did not return for reels: follows, profile_visits_
+_Metrics Instagram did not return for reels: comments, follows, ig_reels_avg_watch_time, ig_reels_video_view_total_time, likes, profile_visits, reach, reels_skip_rate, saved, shares, total_interactions, views_
