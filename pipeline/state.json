@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-12-03",
+ "last_queued_date": "2026-12-04",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -89,7 +89,10 @@
   "Meme: DEV works, QA works, PRD TSV_TNEW_PAGE_ALLOC_FAILED (tested with 12 rows)",
   "SAP Story O2C ep 1: sales order VA01",
   "SAP Story O2C ep 2: EDI / IDoc ORDERS05 order intake",
-  "SAP Story O2C ep 3: delivery VL01N + picking"
+  "SAP Story O2C ep 3: delivery VL01N + picking",
+  "SAP Story O2C ep 4: post goods issue VL02N (601, COGS/inventory entry, vehicle-number check)",
+  "SAP Story O2C ep 5: billing VF01 (F2, GST 18%, customer/revenue/GST entry, e-invoice IRN)",
+  "SAP Story O2C ep 6: invoice PDF (output RD00, print program, Adobe form SFP)"
  ],
  "recent_formats": {
   "reel": [
@@ -589,13 +592,14 @@
    "2026-12-03: user switched the 18:30 slot to the SAP Story series (how SAP runs a business); Ep 1 sales order VA01 queued for today 18:30, replacing select-star-two-fields.",
    "2026-12-03: user set today only to 13:00 / 17:00 / 21:30 (Ep 1 moved to 17:00, quiz to 21:30); from 4 Dec back to 13:00 / 18:30 / 21:15.",
    "2026-12-03 12:31: user: from today ALL three reels are SAP Story. Ep 1 moved to 13:00; bapi-vs-badi and the integer quiz unqueued (kept for later); Ep 2 at 17:00, Ep 3 at 21:30 today.",
-   "2026-12-03: user: all three daily reels are SAP Story from today. Today 13:00 ep1 VA01, 17:00 ep2 EDI/IDoc, 21:30 ep3 delivery. From 4 Dec: 13:00/18:30/21:15 = ep 4 (PGI), 5 (billing), 6 (invoice form)."
+   "2026-12-03: user: all three daily reels are SAP Story from today. Today 13:00 ep1 VA01, 17:00 ep2 EDI/IDoc, 21:30 ep3 delivery. From 4 Dec: 13:00/18:30/21:15 = ep 4 (PGI), 5 (billing), 6 (invoice form).",
+   "2026-12-04: insights (3 story reels, hours old): sap_story median skip 62% / watch 10.6 s vs ~90% / ~2.5 s for the old lessons; n<5 so no hook retirement or rotation change; keep all 3 slots on SAP Story. Queued O2C ep 4 PGI, 5 billing, 6 invoice PDF; next ep 7 payment F-28."
   ],
   "story": {
    "started": "2026-12-03",
    "slot": "all",
    "season": "o2c",
-   "next_episode": 4,
+   "next_episode": 7,
    "done": [
     {
      "date": "2026-12-03",
@@ -617,6 +621,27 @@
      "episode": 3,
      "slug": "o2c-delivery",
      "topic": "delivery VL01N + picking"
+    },
+    {
+     "date": "2026-12-04",
+     "series": "o2c",
+     "episode": 4,
+     "slug": "o2c-goods-issue",
+     "topic": "post goods issue VL02N"
+    },
+    {
+     "date": "2026-12-04",
+     "series": "o2c",
+     "episode": 5,
+     "slug": "o2c-billing",
+     "topic": "billing VF01"
+    },
+    {
+     "date": "2026-12-04",
+     "series": "o2c",
+     "episode": 6,
+     "slug": "o2c-invoice-form",
+     "topic": "invoice PDF output + Adobe form"
     }
    ],
    "slots": [

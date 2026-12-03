@@ -1,0 +1,9 @@
+Paint delivered, ₹64 lakh not billed yet: what happens inside SAP (VF01 billing explained)
+
+The invoice copies prices from the sales order and quantities from the delivery. On save, SAP posts the accounting document too: customer debit, revenue and GST credit. Paint is taxed at 18% GST in India.
+
+Next in the series: where the invoice PDF comes from.
+
+Send this to someone in finance who still thinks SAP is just data entry.
+
+#sapabap #sapsd #sapfico #s4hana #sapdeveloper

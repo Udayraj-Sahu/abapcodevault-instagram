@@ -1,0 +1,9 @@
+This one click moves 2,000 buckets and the money: what happens inside SAP (post goods issue VL02N explained)
+
+Post goods issue uses movement type 601. It creates a material document and an accounting document in the same second: cost of goods sold up, inventory down, valued at the material's cost price, not the selling price.
+
+Next in the series: the invoice (VF01 billing).
+
+Send this to someone who works in a warehouse.
+
+#sapabap #sapsd #sapmm #s4hana #sapdeveloper

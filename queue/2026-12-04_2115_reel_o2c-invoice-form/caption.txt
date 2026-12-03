@@ -1,0 +1,9 @@
+Your invoice PDF? Nobody makes it by hand inside SAP (output type RD00 + Adobe form explained)
+
+Output determination picks the form, the medium and the timing. A print program reads the billing document and passes the data to an Adobe form built in SFP. In S/4HANA the same job can run through output management with BRF+ rules.
+
+That closes the selling side. Next in the series: the customer pays (F-28).
+
+Send this to someone who thinks invoices print themselves.
+
+#sapabap #sapsd #adobeforms #s4hana #sapdeveloper

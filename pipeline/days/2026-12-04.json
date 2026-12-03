@@ -1,0 +1,177 @@
+{
+ "date": "2026-12-04",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "series": "o2c",
+   "tag": "SAP ORDER TO CASH",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "episode": 4,
+   "time": "13:00",
+   "slug": "o2c-goods-issue",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "This one click moves two thousand buckets. And the money. Here's what happens inside SAP.",
+     "spoken": "This one click moves 2,000 buckets. And the money. Here's what happens inside SAP."
+    },
+    {
+     "kind": "scene",
+     "scene": "vl02n",
+     "voiceover": "The truck is loaded. The warehouse opens tee code V L zero two N, and the delivery. Everything is picked. Then they click post goods issue, and the truck leaves.",
+     "spoken": "The truck is loaded. The warehouse opens T-code VL02N, and the delivery. Everything is picked. Then they click Post Goods Issue, and the truck leaves."
+    },
+    {
+     "kind": "scene",
+     "scene": "stock",
+     "voiceover": "First, the stock. Movement type six zero one takes the buckets out of plant one thousand. Stock drops from five thousand to three thousand, in real time.",
+     "spoken": "First, the stock. Movement type 601 takes the buckets out of plant 1000. Stock drops from 5,000 to 3,000, in real time."
+    },
+    {
+     "kind": "scene",
+     "scene": "money",
+     "voiceover": "Then the money. SAP posts an accounting entry by itself. Cost of goods sold goes up. The inventory value goes down. Finance never typed it.",
+     "spoken": "Then the money. SAP posts an accounting entry by itself. Cost of goods sold goes up. The inventory value goes down. Finance never typed it."
+    },
+    {
+     "kind": "scene",
+     "scene": "did",
+     "voiceover": "So one click did four things. It reduces stock. It posts the accounting entry. It sets goods movement status C. And it updates the document flow, so billing can start.",
+     "spoken": "So one click did 4 things. It reduces stock. It posts the accounting entry. It sets goods movement status C. And it updates the document flow, so billing can start."
+    },
+    {
+     "kind": "scene",
+     "scene": "built",
+     "voiceover": "But one day, a truck left with no vehicle number. Now goods issue is blocked until someone enters it. That check? I built that. Send this to someone who works in a warehouse.",
+     "spoken": "But one day, a truck left with no vehicle number. Now goods issue is blocked until someone enters it. That check? I built that. Send this to someone who works in a warehouse."
+    }
+   ],
+   "caption": "This one click moves 2,000 buckets and the money: what happens inside SAP (post goods issue VL02N explained)\n\nPost goods issue uses movement type 601. It creates a material document and an accounting document in the same second: cost of goods sold up, inventory down, valued at the material's cost price, not the selling price.\n\nNext in the series: the invoice (VF01 billing).\n\nSend this to someone who works in a warehouse.",
+   "hashtags": [
+    "#sapabap",
+    "#sapsd",
+    "#sapmm",
+    "#s4hana",
+    "#sapdeveloper"
+   ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "series": "o2c",
+   "tag": "SAP ORDER TO CASH",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "episode": 5,
+   "time": "18:30",
+   "slug": "o2c-billing",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Paint delivered. Sixty-four lakh not billed yet. Here's what happens inside SAP.",
+     "spoken": "Paint delivered. 64 lakh not billed yet. Here's what happens inside SAP."
+    },
+    {
+     "kind": "scene",
+     "scene": "vf01",
+     "voiceover": "Finance opens tee code V F zero one. It needs just one field. The delivery number. They press save, and SAP builds the invoice.",
+     "spoken": "Finance opens T-code VF01. It needs just one field. The delivery number. They press save, and SAP builds the invoice."
+    },
+    {
+     "kind": "scene",
+     "scene": "invoice",
+     "voiceover": "Every price comes from the order. White paint, two thousand buckets, at two thousand five hundred rupees. Primer, five hundred, at one thousand. Net, fifty-five lakh. Plus eighteen percent G S T. Total, sixty-four lakh ninety thousand.",
+     "spoken": "Every price comes from the order. White paint, 2,000 buckets, at 2,500 rupees. Primer, 500, at 1,000. Net, 55 lakh. Plus 18 percent GST. Total, 64 lakh 90 thousand."
+    },
+    {
+     "kind": "scene",
+     "scene": "posting",
+     "voiceover": "And the accounting entry posts itself. BuildMart now owes sixty-four lakh ninety thousand. Revenue, fifty-five lakh. G S T payable, nine lakh ninety thousand.",
+     "spoken": "And the accounting entry posts itself. BuildMart now owes 64 lakh 90 thousand. Revenue, 55 lakh. GST payable, 9 lakh 90 thousand."
+    },
+    {
+     "kind": "scene",
+     "scene": "did",
+     "voiceover": "SAP also did this by itself. It copied prices from the order. It worked out the tax. It opened an item, due in thirty days. And it linked the invoice to the delivery.",
+     "spoken": "SAP also did this by itself. It copied prices from the order. It worked out the tax. It opened an item, due in 30 days. And it linked the invoice to the delivery."
+    },
+    {
+     "kind": "scene",
+     "scene": "built",
+     "voiceover": "In India, big sellers must register each invoice on the government's E invoice portal. It sends back an I R N in seconds. The code that gets it? I built that. Send this to someone in finance.",
+     "spoken": "In India, big sellers must register each invoice on the government's e-invoice portal. It sends back an IRN in seconds. The code that gets it? I built that. Send this to someone in finance."
+    }
+   ],
+   "caption": "Paint delivered, ₹64 lakh not billed yet: what happens inside SAP (VF01 billing explained)\n\nThe invoice copies prices from the sales order and quantities from the delivery. On save, SAP posts the accounting document too: customer debit, revenue and GST credit. Paint is taxed at 18% GST in India.\n\nNext in the series: where the invoice PDF comes from.\n\nSend this to someone in finance who still thinks SAP is just data entry.",
+   "hashtags": [
+    "#sapabap",
+    "#sapsd",
+    "#sapfico",
+    "#s4hana",
+    "#sapdeveloper"
+   ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "series": "o2c",
+   "tag": "SAP ORDER TO CASH",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "episode": 6,
+   "time": "21:15",
+   "slug": "o2c-invoice-form",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Your invoice PDF? Nobody makes it by hand. Here's what happens inside SAP.",
+     "spoken": "Your invoice PDF? Nobody makes it by hand. Here's what happens inside SAP."
+    },
+    {
+     "kind": "scene",
+     "scene": "output",
+     "voiceover": "When the invoice is saved, SAP checks its output settings. Output type R D zero zero, the invoice. Medium, email. Timing, immediately, the moment you save it.",
+     "spoken": "When the invoice is saved, SAP checks its output settings. Output type RD00, the invoice. Medium, email. Timing, immediately, the moment you save it."
+    },
+    {
+     "kind": "scene",
+     "scene": "form",
+     "voiceover": "Then a print program reads the invoice, and fills a form, piece by piece. Your logo and G S T number. BuildMart's address. The items, with H S N codes. The tax and the total. Then the scannable Q R code, from the portal.",
+     "spoken": "Then a print program reads the invoice, and fills a form, piece by piece. Your logo and GST number. BuildMart's address. The items, with HSN codes. The tax and the total. Then the scannable QR code, from the portal."
+    },
+    {
+     "kind": "scene",
+     "scene": "rest",
+     "voiceover": "Then SAP does the rest. It turns it into a PDF. It emails it to BuildMart. It stores a copy with the invoice. And it marks the output green, so finance knows it went.",
+     "spoken": "Then SAP does the rest. It turns it into a PDF. It emails it to BuildMart. It stores a copy with the invoice. And it marks the output green, so finance knows it went."
+    },
+    {
+     "kind": "scene",
+     "scene": "built",
+     "voiceover": "That form is an Adobe form, built in tee code S F P. The layout, the logic, the email? I built that. Send this to someone who thinks invoices print themselves.",
+     "spoken": "That form is an Adobe form, built in T-code SFP. The layout, the logic, the email? I built that. Send this to someone who thinks invoices print themselves."
+    }
+   ],
+   "caption": "Your invoice PDF? Nobody makes it by hand inside SAP (output type RD00 + Adobe form explained)\n\nOutput determination picks the form, the medium and the timing. A print program reads the billing document and passes the data to an Adobe form built in SFP. In S/4HANA the same job can run through output management with BRF+ rules.\n\nThat closes the selling side. Next in the series: the customer pays (F-28).\n\nSend this to someone who thinks invoices print themselves.",
+   "hashtags": [
+    "#sapabap",
+    "#sapsd",
+    "#adobeforms",
+    "#s4hana",
+    "#sapdeveloper"
+   ]
+  }
+ ]
+}
