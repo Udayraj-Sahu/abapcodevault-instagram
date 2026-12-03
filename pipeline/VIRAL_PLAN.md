@@ -1,6 +1,6 @@
 # Viral plan (user decision 1 Dec 2026): the rulebook for every reel from 2 Dec
 
-**3 Dec 2026 update (user): the 18:30 reel is now the SAP STORY series every day: "how SAP runs a business" (an order comes in → what happens inside SAP). Rules in section 9; it overrides the 18:30 column below.**
+**3 Dec 2026 update (user, final): ALL THREE daily reels (13:00, 18:30, 21:15) are SAP STORY episodes: "how SAP runs a business" (an order comes in → what happens inside SAP). Rules in section 9; it overrides the pillar tables, hook rotation and quiz/cheat-sheet/interview/career rules below (keep the first-second, voice, caption and visual rules).**
 
 Why: after 72 lesson reels the account had 9 followers, median ~80 views, ~90% of viewers skipping in the first
 3 seconds and ~0 sends. Instagram's top signals are watch time, likes and SENDS (DM shares), and sends matter most
@@ -135,7 +135,7 @@ Record each night's reading and decision in state.json viral.log (one line per n
 Profile name field "SAP ABAP Tips | Code Vault", bio with the free-notes line, public search on, pin the 3 reels
 with the most sends per reach; ask 2-3 SAP creators for collabs and list those who agree in pipeline/partners.json.
 
-## 9. SAP Story series (user decision 3 Dec 2026): "how SAP runs a business", daily at 18:30
+## 9. SAP Story series (user decision 3 Dec 2026): "how SAP runs a business", all 3 daily slots (13:00, 18:30, 21:15)
 Why: the user wants reels that show what happens inside SAP when the business does something (an order comes in, goods
 leave, an invoice goes out, money arrives). Business people, freshers and consultants all get it, and the developer's
 "I built that" beat quietly proves real project work. Style reference: an animated explainer (dark grid, real-looking SAP
@@ -148,9 +148,8 @@ PRIMER-10L (500 BKT), plant 1000, sales org 1000, channel 10, division 00, PO-77
 Warehouse, Finance, Purchasing) and the Developer ("I built that"). Reuse gui(), HEAD, ITEMS from
 pipeline/keynote/page/scenes/o2c-sales-order.js (import them) and draw every new T-code screen in the same style.
 
-Seasons (state.json viral.story holds the season and next episode; make them in order, one per day):
-- Season 1 Order to Cash: 1 sales order VA01 (done 3 Dec) · 2 how BuildMart's order arrives by itself (EDI / IDoc,
-  ORDERS05, partner profile WE20; dev beat: the IDoc mapping) · 3 delivery VL01N (picking, plant/shipping point) ·
+Seasons (state.json viral.story holds the season and next episode; make them in order, THREE per night: next_episode, +1, +2 for 13:00, 18:30, 21:15; a season's recap may be followed by episode 1 of the next season the same day):
+- Season 1 Order to Cash: 1 sales order VA01 · 2 EDI / IDoc ORDERS05 · 3 delivery VL01N + picking (1-3 done 3 Dec) ·
   4 post goods issue (stock drops, accounting doc Dr cost of goods sold / Cr inventory created automatically) ·
   5 billing VF01 (invoice, Dr customer / Cr revenue, GST) · 6 the invoice PDF (output type, Adobe Form; dev beat) ·
   7 payment F-28 (incoming payment clears the open item) · 8 recap: the whole Order to Cash flow in one reel.
@@ -160,6 +159,11 @@ Seasons (state.json viral.story holds the season and next episode; make them in 
   report / ALV). Season 4 Hire to Retire: hiring PA40 · time · payroll run · payslip (dev beat: the payslip form).
 - After the seasons, standalone "what happens in SAP when..." episodes: customer returns, credit block VKM1, stock
   transfer between plants, rush order, cancelled invoice, price change mid-order.
+
+Every episode needs fresh custom scenes (scenes/<slug>.js; examples o2c-sales-order.js, o2c-edi-idoc.js, o2c-delivery.js).
+Vary the opening visual between the 3 reels of a day. Season 2 Procure to Pay covers BOTH material and service flows
+(service: PR/PO item category D, service entry sheet create/accept/revoke, no stock, Dr expense / Cr GR/IR) and uses
+the characters Riya (Purchasing), Arjun (Warehouse), Meera (Finance) + the Developer.
 
 Script template (45-75 s, ~2.6 words/s, max 200 words):
 0 hook (<= 8 spoken words): the business event + "what happens inside SAP" on screen with the two characters and a

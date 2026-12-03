@@ -88,7 +88,8 @@
   "Career: ECC mainstream support ends 2027 (SAP dates, ATC custom code, CDS/RAP/clean core)",
   "Meme: DEV works, QA works, PRD TSV_TNEW_PAGE_ALLOC_FAILED (tested with 12 rows)",
   "SAP Story O2C ep 1: sales order VA01",
-  "SAP Story O2C ep 2: EDI / IDoc ORDERS05 order intake"
+  "SAP Story O2C ep 2: EDI / IDoc ORDERS05 order intake",
+  "SAP Story O2C ep 3: delivery VL01N + picking"
  ],
  "recent_formats": {
   "reel": [
@@ -571,7 +572,11 @@
  "notes_link_live": false,
  "viral": {
   "started": "2026-12-02",
-  "rotation": null,
+  "rotation": {
+   "13:00": "sap_story",
+   "18:30": "sap_story",
+   "21:15": "sap_story"
+  },
   "retired_hooks": [
    "expect_reality",
    "pov"
@@ -583,13 +588,14 @@
    "2026-12-02: user dropped memes; 21:15 slot is now a code quiz. Nightly + backup runs failed (usage limit); 3 Dec reels made in the chat session.",
    "2026-12-03: user switched the 18:30 slot to the SAP Story series (how SAP runs a business); Ep 1 sales order VA01 queued for today 18:30, replacing select-star-two-fields.",
    "2026-12-03: user set today only to 13:00 / 17:00 / 21:30 (Ep 1 moved to 17:00, quiz to 21:30); from 4 Dec back to 13:00 / 18:30 / 21:15.",
-   "2026-12-03 12:31: user: from today ALL three reels are SAP Story. Ep 1 moved to 13:00; bapi-vs-badi and the integer quiz unqueued (kept for later); Ep 2 at 17:00, Ep 3 at 21:30 today."
+   "2026-12-03 12:31: user: from today ALL three reels are SAP Story. Ep 1 moved to 13:00; bapi-vs-badi and the integer quiz unqueued (kept for later); Ep 2 at 17:00, Ep 3 at 21:30 today.",
+   "2026-12-03: user: all three daily reels are SAP Story from today. Today 13:00 ep1 VA01, 17:00 ep2 EDI/IDoc, 21:30 ep3 delivery. From 4 Dec: 13:00/18:30/21:15 = ep 4 (PGI), 5 (billing), 6 (invoice form)."
   ],
   "story": {
    "started": "2026-12-03",
-   "slot": "18:30",
+   "slot": "all",
    "season": "o2c",
-   "next_episode": 3,
+   "next_episode": 4,
    "done": [
     {
      "date": "2026-12-03",
@@ -604,7 +610,19 @@
      "episode": 2,
      "slug": "o2c-edi-idoc",
      "topic": "EDI / IDoc order intake"
+    },
+    {
+     "date": "2026-12-03",
+     "series": "o2c",
+     "episode": 3,
+     "slug": "o2c-delivery",
+     "topic": "delivery VL01N + picking"
     }
+   ],
+   "slots": [
+    "13:00",
+    "18:30",
+    "21:15"
    ]
   }
  }

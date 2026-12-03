@@ -1,0 +1,9 @@
+Order saved, paint still in the warehouse: how a delivery works in SAP (VL01N + picking explained)
+
+The outbound delivery copies the items from the sales order, so nothing is typed twice. Picking status C means fully picked; the document flow links order 12345 to delivery 80001234.
+
+Next in the series: post goods issue, the click that moves stock and money.
+
+Send this to someone just starting in SAP SD.
+
+#sapabap #sapsd #saplogistics #sapdeveloper
