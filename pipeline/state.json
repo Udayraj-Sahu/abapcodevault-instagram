@@ -88,13 +88,8 @@
   "Career: ECC mainstream support ends 2027 (SAP dates, ATC custom code, CDS/RAP/clean core)",
   "Meme: DEV works, QA works, PRD TSV_TNEW_PAGE_ALLOC_FAILED (tested with 12 rows)",
   "Interview: BAPI vs BADI",
-  "Mistake fix: SELECT * for 2 fields",
   "Quiz: 7 / 2 in TYPE i prints 4 (DIV gives 3)",
-  {
-   "date": "2026-12-03",
-   "slug": "o2c-sales-order",
-   "topic": "SAP Story O2C ep 1: sales order VA01"
-  }
+  "SAP Story O2C ep 1: sales order VA01"
  ],
  "recent_formats": {
   "reel": [
