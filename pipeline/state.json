@@ -89,7 +89,12 @@
   "Meme: DEV works, QA works, PRD TSV_TNEW_PAGE_ALLOC_FAILED (tested with 12 rows)",
   "Interview: BAPI vs BADI",
   "Mistake fix: SELECT * for 2 fields",
-  "Quiz: 7 / 2 in TYPE i prints 4 (DIV gives 3)"
+  "Quiz: 7 / 2 in TYPE i prints 4 (DIV gives 3)",
+  {
+   "date": "2026-12-03",
+   "slug": "o2c-sales-order",
+   "topic": "SAP Story O2C ep 1: sales order VA01"
+  }
  ],
  "recent_formats": {
   "reel": [
@@ -581,7 +586,23 @@
   "log": [
    "2026-12-01: switched to the viral plan; baseline median views ~80, skip rate ~90%, sends ~0.04/reel (68 lesson reels)",
    "2026-12-01 night: no viral-plan reels measured yet (first ones post 2 Dec); old lesson baseline median ~80 views, ~90% skip. Decision: standard Wed rotation, first tests of numbered, deadline, expect_reality; nothing retired.",
-   "2026-12-02: user dropped memes; 21:15 slot is now a code quiz. Nightly + backup runs failed (usage limit); 3 Dec reels made in the chat session."
-  ]
+   "2026-12-02: user dropped memes; 21:15 slot is now a code quiz. Nightly + backup runs failed (usage limit); 3 Dec reels made in the chat session.",
+   "2026-12-03: user switched the 18:30 slot to the SAP Story series (how SAP runs a business); Ep 1 sales order VA01 queued for today 18:30, replacing select-star-two-fields."
+  ],
+  "story": {
+   "started": "2026-12-03",
+   "slot": "18:30",
+   "season": "o2c",
+   "next_episode": 2,
+   "done": [
+    {
+     "date": "2026-12-03",
+     "series": "o2c",
+     "episode": 1,
+     "slug": "o2c-sales-order",
+     "topic": "sales order VA01"
+    }
+   ]
+  }
  }
 }

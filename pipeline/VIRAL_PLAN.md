@@ -1,5 +1,7 @@
 # Viral plan (user decision 1 Dec 2026): the rulebook for every reel from 2 Dec
 
+**3 Dec 2026 update (user): the 18:30 reel is now the SAP STORY series every day: "how SAP runs a business" (an order comes in → what happens inside SAP). Rules in section 9; it overrides the 18:30 column below.**
+
 Why: after 72 lesson reels the account had 9 followers, median ~80 views, ~90% of viewers skipping in the first
 3 seconds and ~0 sends. Instagram's top signals are watch time, likes and SENDS (DM shares), and sends matter most
 for reaching non-followers (Mosseri, Jan 2025). Lessons that need earlier parts don't get sent. Full research:
@@ -11,20 +13,20 @@ conflict (course reels, 4 slots, "next" end cards, 9 AM / 5 PM / 7:30 PM slots, 
 | Slot | Pillar priority | Length |
 |---|---|---|
 | 13:00 | cheat_sheet / interview | 30-50 s / 35-60 s |
-| 18:30 | mistake_fix / career | 25-40 s / 40-60 s |
+| 18:30 | sap_story (from 3 Dec, section 9) | 45-75 s |
 | 21:15 | quiz ("What does this code print?", user replaced memes 2 Dec) | 15-25 s |
 
 Weekly rotation (21 reels: quiz 6, mistake_fix 5, cheat_sheet 4, interview 4, career 2). MEMES ARE DROPPED (user, 2 Dec): never make a meme reel; the 'meme' pillar and the pov / expect_reality hooks are retired.
 
 | Day | 13:00 | 18:30 | 21:15 |
 |---|---|---|---|
-| Mon | cheat_sheet (trial reel) | mistake_fix | quiz |
-| Tue | interview | mistake_fix | quiz |
-| Wed | cheat_sheet | career | quiz |
-| Thu | interview | mistake_fix | quiz |
-| Fri | cheat_sheet | mistake_fix | quiz |
-| Sat | interview | career | quiz |
-| Sun | cheat_sheet | mistake_fix | interview |
+| Mon | cheat_sheet (trial reel) | sap_story | quiz |
+| Tue | interview | sap_story | quiz |
+| Wed | mistake_fix | sap_story | quiz |
+| Thu | interview | sap_story | quiz |
+| Fri | cheat_sheet | sap_story | quiz |
+| Sat | career | sap_story | quiz |
+| Sun | mistake_fix | sap_story | interview |
 
 From day 14 the insights loop (section 7) may move one weekly slot from the worst pillar to the best (floor 2/week).
 No course lessons on Instagram. Course material (pipeline/syllabus.json, state.json course) is raw input: cut it into
@@ -59,6 +61,7 @@ Hook formulas (set "hook_formula" to the id; rotate them, use each at least twic
 | what_prints | What does this print? (code on screen at t = 0) | "What does this print? Three, three point five, or four? Comment before the reveal." | quiz |
 | question | Still building reports with WRITE? | "Still building reports with WRITE? Here's what interviewers expect." | mistake_fix, interview |
 | deadline | ECC support ends 2027. Your job? | "SAP's old E C C loses mainstream support in 2027. Here's what that means for developers." | career |
+| what_happens | 2,000 buckets ordered. What happens in SAP? | "Two thousand buckets ordered. Here's what happens inside SAP." | sap_story |
 | ai_anxiety | Will AI replace SAP developers? | "Will SAP's AI assistant replace SAP developers? Here's what it really does." | career |
 
 ## 4. Script templates per pillar (times in seconds)
@@ -131,3 +134,45 @@ Record each night's reading and decision in state.json viral.log (one line per n
 ## 8. Things the user does once (not automated)
 Profile name field "SAP ABAP Tips | Code Vault", bio with the free-notes line, public search on, pin the 3 reels
 with the most sends per reach; ask 2-3 SAP creators for collabs and list those who agree in pipeline/partners.json.
+
+## 9. SAP Story series (user decision 3 Dec 2026): "how SAP runs a business", daily at 18:30
+Why: the user wants reels that show what happens inside SAP when the business does something (an order comes in, goods
+leave, an invoice goes out, money arrives). Business people, freshers and consultants all get it, and the developer's
+"I built that" beat quietly proves real project work. Style reference: an animated explainer (dark grid, real-looking SAP
+screen that fills in field by field, a "SAP checks..." list ticking, a twist, the developer's speech bubble).
+
+Story world (keep it identical in every episode so viewers follow it): YOUR COMPANY makes paint; the customer is the
+store chain BuildMart Stores (sold-to BUILDMART, ship-to BM-INDORE); materials PAINT-WHITE-20L (2,000 BKT) and
+PRIMER-10L (500 BKT), plant 1000, sales org 1000, channel 10, division 00, PO-7781, payment terms NT30, sales order
+12345. Characters: the Consultant drawn as "Sales team" / the business side (label it per episode: Sales team,
+Warehouse, Finance, Purchasing) and the Developer ("I built that"). Reuse gui(), HEAD, ITEMS from
+pipeline/keynote/page/scenes/o2c-sales-order.js (import them) and draw every new T-code screen in the same style.
+
+Seasons (state.json viral.story holds the season and next episode; make them in order, one per day):
+- Season 1 Order to Cash: 1 sales order VA01 (done 3 Dec) · 2 how BuildMart's order arrives by itself (EDI / IDoc,
+  ORDERS05, partner profile WE20; dev beat: the IDoc mapping) · 3 delivery VL01N (picking, plant/shipping point) ·
+  4 post goods issue (stock drops, accounting doc Dr cost of goods sold / Cr inventory created automatically) ·
+  5 billing VF01 (invoice, Dr customer / Cr revenue, GST) · 6 the invoice PDF (output type, Adobe Form; dev beat) ·
+  7 payment F-28 (incoming payment clears the open item) · 8 recap: the whole Order to Cash flow in one reel.
+- Season 2 Procure to Pay (the depot runs low on pigment): purchase requisition ME51N · PO ME21N (release strategy)
+  · goods receipt MIGO 101 · vendor invoice MIRO (3-way match) · vendor payment F110 · recap.
+- Season 3 Record to Report: journal entry FB50 · month-end close · GST report · balance sheet (dev beat: a custom
+  report / ALV). Season 4 Hire to Retire: hiring PA40 · time · payroll run · payslip (dev beat: the payslip form).
+- After the seasons, standalone "what happens in SAP when..." episodes: customer returns, credit block VKM1, stock
+  transfer between plants, rush order, cancelled invoice, price change mid-order.
+
+Script template (45-75 s, ~2.6 words/s, max 200 words):
+0 hook (<= 8 spoken words): the business event + "what happens inside SAP" on screen with the two characters and a
+real-looking notification/document · the T-code screen fills field by field AS EACH FIELD IS SPOKEN, a short chip
+says what the field means ("who buys") · 1-2 yellow callout tags ("HEADER = the whole order") · the "SAP checks..."
+or "SAP does..." moment (3-4 ticks: what SAP does automatically behind the click: stock, accounting entry, status,
+document number) · the twist: something automatic a developer built (IDoc, user exit/BAdI, output form, custom check,
+report) with the Developer's bubble "I built that." · end with a send line ("Send this to someone who thinks SAP is
+just data entry") or a comment question. Episode 2+ open with a 1-line "so far" only inside the hook (e.g. "The order
+is saved. Now the paint has to leave the warehouse."), never "last episode". Every episode must make sense alone.
+Accuracy: real T-codes, real field names, real document flow; check anything unsure with WebSearch the same night.
+Day-file: "pillar": "sap_story", "hook_formula": "what_happens" (or another fitting id), "series": "o2c" | "p2p" |
+"r2r" | "h2r" | "standalone", "episode": N, "tag": "SAP ORDER TO CASH" (season name, no part numbers on screen).
+Caption: line 1 = spoken hook + "(VA01 ... explained)"; 2-3 lines with one extra fact; "Next in the series: <next
+step>." is allowed here (caption only); then the send / comment CTA; hashtags #sapabap + #sapsd / #sapmm / #sapfico +
+#s4hana / #sapdeveloper.

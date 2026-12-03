@@ -61,48 +61,52 @@
   {
    "type": "reel",
    "mode": "viral",
-   "pillar": "mistake_fix",
-   "hook_formula": "stop_do",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "series": "o2c",
+   "episode": 1,
    "time": "18:30",
-   "slug": "select-star-two-fields",
-   "tag": "SAP PERFORMANCE",
+   "slug": "o2c-sales-order",
+   "tag": "SAP ORDER TO CASH",
    "voice": "am_michael",
    "voice_lang": "en",
    "slides": [
     {
      "kind": "scene",
-     "scene": "wide",
-     "voiceover": "Stop using SELECT star for two fields. It drags every column of the table across, and you use two.",
-     "spoken": "Stop using SELECT star for two fields. It drags every column of the table across, and you use two."
-    },
-    {
-     "kind": "code",
-     "heading": "Name the *fields*",
-     "filename": "z_materials.abap",
-     "typewriter": true,
-     "code": "SELECT matnr, mtart\n  FROM mara\n  INTO TABLE @DATA(lt_mara).",
-     "voiceover": "Name the fields you need instead.",
-     "spoken": "Name the fields you need instead."
+     "scene": "hook",
+     "voiceover": "Two thousand buckets ordered. Here's what happens inside SAP, step by step.",
+     "spoken": "2,000 buckets ordered. Here's what happens inside SAP, step by step."
     },
     {
      "kind": "scene",
-     "scene": "narrow",
-     "voiceover": "Now only those two columns travel. Less memory, and a faster report, especially on big tables.",
-     "spoken": "Now only those two columns travel. Less memory, and a faster report, especially on big tables."
+     "scene": "header",
+     "voiceover": "Your sales team opens tee code V A zero one. Order type, sales org, channel and division say who is selling. Sold-to is who buys. Ship-to is where it goes. Then their P O number, the delivery date, and payment terms. That's the header. It covers the whole order.",
+     "spoken": "Your sales team opens T-code VA01. Order type, sales org, channel and division say who is selling. Sold-to is who buys. Ship-to is where it goes. Then their PO number, the delivery date, and payment terms. That's the header. It covers the whole order."
     },
     {
      "kind": "scene",
-     "scene": "rule",
-     "rule": "Name your *fields*, not star.",
-     "voiceover": "Name your fields. Send this to the dev who still writes SELECT star.",
-     "spoken": "Name your fields. Send this to the dev who still writes SELECT star."
+     "scene": "items",
+     "voiceover": "Now the items, what's being sold. White paint, two thousand buckets. Primer, five hundred. One order, many items.",
+     "spoken": "Now the items, what's being sold. White paint, 2,000 buckets. Primer, 500. One order, many items."
+    },
+    {
+     "kind": "scene",
+     "scene": "checks",
+     "voiceover": "Hit save, and SAP checks four things. The price from their contract. Their credit limit. Stock in your plant. And the delivery date. All clear? Order saved.",
+     "spoken": "Hit save, and SAP checks 4 things. The price from their contract. Their credit limit. Stock in your plant. And the delivery date. All clear? Order saved."
+    },
+    {
+     "kind": "scene",
+     "scene": "edi",
+     "voiceover": "But big chains don't type orders. Their system sends them straight into SAP, over E D I, and the order creates itself. That automatic order? I built that. Send this to someone who thinks SAP is just data entry.",
+     "spoken": "But big chains don't type orders. Their system sends them straight into SAP, over EDI, and the order creates itself. That automatic order? I built that. Send this to someone who thinks SAP is just data entry."
     }
    ],
-   "caption": "Stop using SELECT * for two fields (SAP ABAP performance)\n\nSELECT * reads every column of the table into memory. Name only the fields you need, the database sends less and your report runs faster.\n\nSend this to the dev who still writes SELECT *.",
+   "caption": "2,000 buckets ordered: what happens inside SAP (VA01 sales order explained)\n\nThe header says who buys, where it ships and how they pay. The items say what is sold. On save, SAP checks pricing, credit limit, stock availability (ATP) and the delivery date before it gives the order a number.\n\nNext in the series: how the paint leaves the warehouse (delivery).\n\nSend this to someone who thinks SAP is just data entry.",
    "hashtags": [
     "#sapabap",
-    "#sapperformance",
-    "#abapdeveloper",
+    "#sapsd",
+    "#s4hana",
     "#sapdeveloper"
    ]
   },

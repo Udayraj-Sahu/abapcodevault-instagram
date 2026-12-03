@@ -1,0 +1,9 @@
+2,000 buckets ordered: what happens inside SAP (VA01 sales order explained)
+
+The header says who buys, where it ships and how they pay. The items say what is sold. On save, SAP checks pricing, credit limit, stock availability (ATP) and the delivery date before it gives the order a number.
+
+Next in the series: how the paint leaves the warehouse (delivery).
+
+Send this to someone who thinks SAP is just data entry.
+
+#sapabap #sapsd #s4hana #sapdeveloper
