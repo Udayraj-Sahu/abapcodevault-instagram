@@ -143,7 +143,8 @@ leave, an invoice goes out, money arrives). Business people, freshers and consul
 "I built that" beat quietly proves real project work. Style reference: an animated explainer (dark grid, real-looking SAP
 screen that fills in field by field, a "SAP checks..." list ticking, a twist, the developer's speech bubble).
 
-Story world (keep it identical in every episode so viewers follow it): YOUR COMPANY makes paint; the customer is the
+[REPLACED 5 Dec 2026 by section 10.3: every reel now has its OWN story, setting and cast. The block below is only the old default world, usable as one option.]
+Old story world: YOUR COMPANY makes paint; the customer is the
 store chain BuildMart Stores (sold-to BUILDMART, ship-to BM-INDORE); materials PAINT-WHITE-20L (2,000 BKT) and
 PRIMER-10L (500 BKT), plant 1000, sales org 1000, channel 10, division 00, PO-7781, payment terms NT30, sales order
 12345. Characters: the Consultant drawn as "Sales team" / the business side (label it per episode: Sales team,
@@ -193,10 +194,32 @@ format stays (section 9); everything about how it looks and sounds changes from 
    accent colour (10) · background theme (midnight, navy, plum, forest, ember, graphite, teal, wine) · grid on/off ·
    captions (kinetic, word = one big word at a time, boxed = word chips, lower = lower third, toast) · motion between
    scenes (vertical scroll, horizontal swipe, zoom = jump cut + punch-in + flash, cut = hard cut + shake, tilt, drift)
-   · sound effects (standard, punchy, soft, minimal) · voice (17 English voices, male/female, US/UK) · pace.
+   · sound effects (standard, punchy, soft, minimal) · voice (17 English voices, male/female, US/UK) · pace · 4 cut
+   transitions (style.cuts, none from the previous reel) · cast_seed (new characters).
 2. NO BACKGROUND MUSIC: voice + sound effects only (keynote_reel.py MUSIC_GAIN = 0; generate.py plays music only if a
    post sets "music": true). Never turn music back on unless the user asks.
-3. SCENE DESIGN IS ALSO NEW EVERY REEL (the writer's job, not the picker's): the hook frame's layout, the visual
+3. NEW STORY + NEW CAST + NEW SCENES EVERY REEL (user, 5 Dec 2026: "every reel has its own different scenes, characters,
+   story that connect to the user, cuts, motion, edits"). The SAP topic still follows the season order (section 9), but:
+   - STORY: each reel is its own little story with a conflict the viewer feels, told so they see themselves in it.
+     Rotate story frames, never the previous reel's: POV ("POV: your first week as an SAP consultant..."), boss
+     pressure ("6 PM, your boss calls..."), angry customer, truck waiting at the gate, month-end panic, new intern,
+     interview question, before/after, "what if SAP didn't exist", race against the clock, detective (find the missing
+     invoice), day-in-the-life, small Indian business (kirana distributor, pharma stockist, textile mill, dairy,
+     auto-parts dealer, cement trader...), big company. A new company / product / city per reel, not always paint.
+   - CAST: draw people with pipeline/keynote/page/cast.js: actor(g, x, y, scale, t, role, STYLE.cast_seed, {pose,
+     mood, label, talk}) - roles boss, ceo, intern, dev, customer, sales, warehouse, driver, accountant, buyer, auditor,
+     vendor, shopkeeper, staff; poses stand, wave, point, panic, cross, cheer, type, shrug, facepalm; moods neutral,
+     happy, shock, sad, cry, smug, angry, sweat, wink, think, dead. The cast_seed from pick_style gives new faces,
+     skin tones, hair and outfits every reel. Give them names in the story (Indian names, different every reel).
+     Characters ACT: they react on cue words (mood/pose changes), talk (talk: true while their line plays), move.
+   - SCENES: the hook layout, the visual metaphor and how elements enter must differ from the previous reel's
+     (slide in, scale pop, typewriter, draw-on line, flip, stamp, stack, split screen, zoom-through, phone/WhatsApp
+     chat, whiteboard sketch, receipt print, map/route, timeline, countdown clock, chat bubbles, notification storm).
+   - EDITS: style.cuts gives 4 cut types (wipe, iris, glitch, whip, flash, slice, spin, zoomthrough, stamp) used in turn
+     at every scene change (or set "transition" on a slide); add camera punch-ins inside scenes on key words (scene
+     cam(s, t) returning {zoom, dx, dy}); vary scene lengths (some 3 s fast cuts, some 8 s builds).
+   Example of the cast + cuts: pipeline/keynote/page/scenes/_example-cast.js.
+   Old point 3 kept for reference: SCENE DESIGN IS ALSO NEW EVERY REEL (the writer's job, not the picker's): the hook frame's layout, the visual
    metaphor, how elements enter (slide in, scale pop, typewriter, draw-on line, flip, stamp, stack, split screen,
    zoom-through, phone mock-up, chat bubbles, whiteboard sketch, receipt print, map/route, timeline...), the "SAP
    checks" moment and the developer reveal must each look different from the previous reel's. Before writing scenes,

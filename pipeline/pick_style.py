@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STATE = os.path.join(HERE, "state.json")
 
 DIMS = {
-    "accent": ["#B7F34A", "#FF8A3D", "#4FD8FF", "#FF5FA2", "#FFD23F", "#A78BFA", "#2EE6A6", "#FF4D4D", "#F5F5F5", "#7CB8FF"],
+    "accent": ["#B7F34A", "#FF8A3D", "#4FD8FF", "#FF5FA2", "#FFD23F", "#A78BFA", "#2EE6A6", "#FF4D4D", "#7CB8FF"],
     "bg": ["midnight", "navy", "plum", "forest", "ember", "graphite", "teal", "wine"],
     "captions": ["kinetic", "word", "boxed", "lower", "toast"],
     "motion": ["vertical", "horizontal", "zoom", "cut", "tilt", "drift"],
@@ -24,6 +24,7 @@ DIMS = {
     "pace": ["snappy", "calm", "fast"],
     "grid": [True, False],
 }
+CUTS = ["wipe", "iris", "glitch", "whip", "flash", "slice", "spin", "zoomthrough", "stamp"]   # per-cut transitions
 # pace only has 3 values and grid 2, so "different from the previous reel" is enforced for them too (they cycle)
 KEYS = list(DIMS)
 
@@ -47,7 +48,10 @@ def pick(st, rng=random):
                 o2 = [o for o in opts if o not in {e["style"].get(k) for e in recent}]
                 opts = o2 or opts
             s[k] = rng.choice(opts)
-        if json.dumps(s, sort_keys=True) not in used: return s
+        prev_cuts = set(prev.get("cuts") or [])
+        s["cuts"] = rng.sample([c for c in CUTS if c not in prev_cuts] or CUTS, 4)   # 4 cut types, none from the previous reel
+        s["cast_seed"] = "%08x" % rng.getrandbits(32)   # new faces / outfits for every reel (cast.js actor(..., seed))
+        if json.dumps({k: s[k] for k in KEYS}, sort_keys=True) not in used: return s
     return s
 
 

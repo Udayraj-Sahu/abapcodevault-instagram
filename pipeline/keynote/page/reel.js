@@ -443,14 +443,22 @@ function camAt(t) {
   const MO = ST.motion || 'vertical', hard = MO === 'zoom' || MO === 'cut';
   const s = S.slides[i]; let y = s.Y, x = 540 + s.X, rot = 0, sx = 0, sy_ = 0;
   const prev = S.slides[i - 1]; const tr = MO === 'horizontal' ? 0.42 : 0.5;
-  if (!hard) {
-    if (prev && t < s.t0 + tr / 2) { const p = eio(seg(t, s.t0 - tr / 2, s.t0 + tr / 2)); y = lerp(prev.Y, s.Y, p); x = lerp(540 + prev.X, 540 + s.X, p); if (MO === 'tilt') rot = Math.sin(p * Math.PI) * 0.06; }
-    const nxt = S.slides[i + 1]; if (nxt && t > nxt.t0 - tr / 2) { const p = eio(seg(t, nxt.t0 - tr / 2, nxt.t0 + tr / 2)); y = lerp(s.Y, nxt.Y, p); x = lerp(540 + s.X, 540 + nxt.X, p); if (MO === 'tilt') rot = Math.sin(p * Math.PI) * 0.06; }
+  const hardIn = hard || !!s.trans, nx0 = S.slides[i + 1], hardOut = hard || !!(nx0 && nx0.trans);
+  {
+    if (!hardIn && prev && t < s.t0 + tr / 2) { const p = eio(seg(t, s.t0 - tr / 2, s.t0 + tr / 2)); y = lerp(prev.Y, s.Y, p); x = lerp(540 + prev.X, 540 + s.X, p); if (MO === 'tilt') rot = Math.sin(p * Math.PI) * 0.06; }
+    const nxt = S.slides[i + 1]; if (!hardOut && nxt && t > nxt.t0 - tr / 2) { const p = eio(seg(t, nxt.t0 - tr / 2, nxt.t0 + tr / 2)); y = lerp(s.Y, nxt.Y, p); x = lerp(540 + s.X, 540 + nxt.X, p); if (MO === 'tilt') rot = Math.sin(p * Math.PI) * 0.06; }
   }
   const u = seg(t, s.t0, s.t1);
   let zoom = i === 0 ? lerp(1.05, 1.0, eo(u)) : lerp(1.0, 1.035, u);
   if (MO === 'zoom' && i > 0) zoom *= lerp(1.22, 1.0, eo(seg(t, s.t0, s.t0 + 0.32)));
   if (MO === 'cut' && i > 0) { const k = 1 - seg(t, s.t0, s.t0 + 0.3); sx = Math.sin(t * 95) * 18 * k; sy_ = Math.cos(t * 81) * 14 * k; }
+  // per-cut camera transitions (5 Dec 2026): spin, zoomthrough, stamp
+  const tin = s.trans, kin = seg(t, s.t0, s.t0 + 0.4), nx = S.slides[i + 1], kout = nx ? seg(t, nx.t0 - 0.3, nx.t0) : 0;
+  if (tin === 'spin' && kin < 1) { rot += (1 - eo(kin)) * 0.5; zoom *= lerp(0.7, 1, eo(kin)); }
+  if (nx && nx.trans === 'spin' && kout > 0) { rot -= eio(kout) * 0.5; zoom *= lerp(1, 1.3, eio(kout)); }
+  if (tin === 'zoomthrough' && kin < 1) zoom *= lerp(0.55, 1, eo(kin));
+  if (nx && nx.trans === 'zoomthrough' && kout > 0) zoom *= lerp(1, 2.6, kout * kout);
+  if (tin === 'stamp' && kin < 1) { zoom *= lerp(1.35, 1, E.back(kin, 2.2)); const k = 1 - kin; sx += Math.sin(t * 90) * 16 * k; sy_ += Math.cos(t * 77) * 12 * k; }
   if (MO === 'drift') { zoom *= lerp(1.0, 1.06, u); x += Math.sin(t * 0.7) * 10; rot = Math.sin(t * 0.5) * 0.008; }
   if (s.kind === 'cta') zoom = lerp(0.96, 1.0, eo(seg(t, s.t0, s.t0 + 0.8)));
   const sc = K[kindOf(s)];
@@ -516,17 +524,39 @@ function chrome(g, t) {
   if (S.tag) T(g, S.tag, x0, y + 42, 26, { wt: 700, fam: 'mono', color: PAL.mute });
 }
 
+// ───────── per-cut overlay transitions (5 Dec 2026): wipe · iris · glitch · whip · flash · slice ─────────
+function cutFx(g, t) {
+  S.slides.forEach(s => { const k = s.trans; if (!k) return; const a = t - s.t0; if (a < -0.3 || a > 0.35) return;
+    g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
+    if (k === 'wipe') { const p = a < 0 ? eio(seg(a, -0.26, 0)) : 1 - eio(seg(a, 0, 0.26)), x0 = a < 0 ? 0 : W * (1 - p);
+      g.fillStyle = ACC; g.fillRect(x0, 0, W * p, H); g.fillStyle = 'rgba(0,0,0,.25)'; g.fillRect(a < 0 ? W * p - 24 : x0, 0, 24, H); }
+    if (k === 'iris') { const p = a < 0 ? 1 - eio(seg(a, -0.28, 0)) : eio(seg(a, 0, 0.3)), r = 20 + p * 1200;
+      g.fillStyle = '#05060A'; g.beginPath(); g.rect(0, 0, W, H); g.arc(W / 2, H * 0.45, r, 0, TAU, true); g.fill('evenodd');
+      g.strokeStyle = ACC; g.lineWidth = 8; g.beginPath(); g.arc(W / 2, H * 0.45, r, 0, TAU); g.stroke(); }
+    if (k === 'glitch' && a > -0.14 && a < 0.2) { const [c2, g2] = E.buf('fx'); g2.drawImage(g.canvas, 0, 0);
+      for (let b = 0; b < 9; b++) { const y = (hash(b + Math.floor(t * 30)) % 1) * H, h = 30 + (hash(b * 7 + 3) % 1) * 140, dx = ((hash(b * 13 + Math.floor(t * 40)) % 1) - 0.5) * 160;
+        g.drawImage(c2, 0, y, W, h, dx, y, W, h); }
+      g.globalCompositeOperation = 'screen'; g.fillStyle = 'rgba(255,0,80,.12)'; g.fillRect(8, 0, W, H); g.fillStyle = 'rgba(0,220,255,.12)'; g.fillRect(-8, 0, W, H); }
+    if (k === 'whip' && a > -0.16 && a < 0.16) { const [c2, g2] = E.buf('fx'); g2.drawImage(g.canvas, 0, 0); const p = 1 - Math.abs(a) / 0.16;
+      for (let j = 1; j <= 6; j++) { g.globalAlpha = 0.16 * p; g.drawImage(c2, (a < 0 ? -1 : 1) * j * 40 * p, 0); }
+      g.globalAlpha = 0.5 * p; g.fillStyle = '#FFFFFF'; for (let j = 0; j < 7; j++) g.fillRect(0, (hash(j * 5) % 1) * H, W, 3); }
+    if (k === 'flash' && a >= 0 && a < 0.18) { g.fillStyle = `rgba(255,255,255,${0.6 * (1 - a / 0.18)})`; g.fillRect(0, 0, W, H); }
+    if (k === 'slice') { const p = a < 0 ? eio(seg(a, -0.25, 0)) : 1 - eio(seg(a, 0, 0.25)); g.fillStyle = ACC;
+      for (let j = 0; j < 6; j++) { const w = W * p * (1 + j * 0.08); if (j % 2) g.fillRect(W - w, j * H / 6, w, H / 6 + 1); else g.fillRect(0, j * H / 6, w, H / 6 + 1); } }
+    g.restore(); });
+}
+
 // ───────── public: init, render, events ─────────
 export function init(spec) {
   S = spec; S.caps = S.caps || [];
   const MO = ST.motion || 'vertical';
-  S.slides.forEach((s, i) => { s.i = i; s.Y = MO === 'horizontal' ? 860 : 860 + i * SLOT; s.X = MO === 'horizontal' ? i * 1400 : 0; s.words = s.words || []; if (!(s.ln > 0)) { s.st = s.t0 + 0.2; s.ln = Math.max(0.5, s.t1 - s.t0 - 0.6); }
+  S.slides.forEach((s, i) => { s.trans = i === 0 ? null : (s.transition || (ST.cuts && ST.cuts.length ? ST.cuts[(i - 1) % ST.cuts.length] : null)); s.i = i; s.Y = MO === 'horizontal' ? 860 : 860 + i * SLOT; s.X = MO === 'horizontal' ? i * 1400 : 0; s.words = s.words || []; if (!(s.ln > 0)) { s.st = s.t0 + 0.2; s.ln = Math.max(0.5, s.t1 - s.t0 - 0.6); }
     s._ev = K[kindOf(s)].plan(s) || []; });
   return S.dur;
 }
 export function events() {
   const ev = [];
-  S.slides.forEach((s, i) => { if (i > 0) ev.push({ t: s.t0 - 0.2, type: 'move' }); s._ev.forEach(([type, t, x]) => ev.push({ t: Math.round(t * 1000) / 1000, type, ...(x || {}) })); });
+  S.slides.forEach((s, i) => { if (i > 0) ev.push({ t: s.t0 - (s.trans ? 0.1 : 0.2), type: ({ wipe: 'whoosh', iris: 'crt', glitch: 'glitch', whip: 'whoosh', flash: 'snap', slice: 'fly', spin: 'move', zoomthrough: 'whoosh', stamp: 'land' })[s.trans] || 'move' }); s._ev.forEach(([type, t, x]) => ev.push({ t: Math.round(t * 1000) / 1000, type, ...(x || {}) })); });
   return ev.filter(e => e.t >= 0 && e.t < S.dur).sort((a, b) => a.t - b.t);
 }
 export function render(g, t) {
@@ -536,11 +566,12 @@ export function render(g, t) {
   const o0 = cam.proj(0, 0, 0); if (ST.grid !== false) E.grid(g, { ox: o0.x, oy: o0.y, scale: cam.zoom, module: ST.grid_module || 48 });
   cam.apply(g, 0);
   const hardCut = ST.motion === 'zoom' || ST.motion === 'cut';
-  S.slides.forEach(s => { const pad = hardCut ? 0 : 0.5; if (t >= s.t0 - pad && t < s.t1 + pad) { g.save(); if (s.X) g.translate(s.X, 0); K[kindOf(s)].draw(g, s, t, s.Y); g.restore(); } });
+  S.slides.forEach((s, i) => { const nx = S.slides[i + 1], pad = hardCut ? 0 : 0.5, p0 = s.trans ? 0 : pad, p1 = nx && nx.trans ? 0 : pad; if (t >= s.t0 - p0 && t < s.t1 + p1) { g.save(); if (s.X) g.translate(s.X, 0); K[kindOf(s)].draw(g, s, t, s.Y); g.restore(); } });
   if (hardCut) { const s = S.slides.find(s => t >= s.t0 && t < s.t1); const f = s && s.i > 0 ? 1 - seg(t, s.t0, s.t0 + 0.14) : 0;
     if (f > 0) { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = `rgba(255,255,255,${0.22 * f})`; g.fillRect(0, 0, W, H); g.restore(); } }
   g.setTransform(1, 0, 0, 1, 0, 0);
   E.vignette(g, 0.5);
+  cutFx(g, t);
   chrome(g, t);
   drawCaption(g, t);
 }
