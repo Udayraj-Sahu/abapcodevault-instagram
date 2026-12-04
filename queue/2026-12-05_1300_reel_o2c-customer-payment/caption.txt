@@ -1,0 +1,9 @@
+She paid yesterday. SAP still says unpaid? (F-28 incoming payment explained)
+
+The bank shows the money, but the invoice stays an open item until someone clears it. F-28 posts Dr bank / Cr customer and links the payment to the invoice with a clearing document, so dunning stops. Many companies automate this with the electronic bank statement (FF_5 / FEBAN) and search strings that read the invoice number.
+
+Next in the series: the whole Order to Cash flow in one reel.
+
+Send this to the accountant who still matches payments by hand.
+
+#sapabap #sapfico #s4hana #sapdeveloper

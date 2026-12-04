@@ -1,0 +1,9 @@
+Interviewer asks: explain Order to Cash. Most freshers stop at two steps (SAP VA01 to F-28 explained)
+
+The five steps: sales order VA01, delivery VL01N, post goods issue, billing VF01, incoming payment F-28. Goods issue and billing each post to finance automatically, and VA03 > Document flow shows the whole chain in one screen.
+
+Next in the series: Procure to Pay, how a company buys.
+
+Send this to someone with an SAP interview this week.
+
+#sapabap #sapsd #sapinterview #s4hana #sapdeveloper

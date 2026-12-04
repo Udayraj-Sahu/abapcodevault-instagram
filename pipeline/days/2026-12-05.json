@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-05",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "series": "o2c",
+   "episode": 7,
+   "tag": "SAP ORDER TO CASH",
+   "time": "13:00",
+   "slug": "o2c-customer-payment",
+   "voice": "af_bella",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#FF4D4D",
+    "bg": "plum",
+    "captions": "boxed",
+    "motion": "tilt",
+    "sfx": "standard",
+    "voice": "af_bella",
+    "pace": "calm",
+    "grid": true,
+    "cuts": [
+     "zoomthrough",
+     "stamp",
+     "whip",
+     "wipe"
+    ],
+    "cast_seed": "5109c716"
+   },
+   "devices": [
+    "whatsapp chat hook",
+    "bank credit sms",
+    "sap screen fill",
+    "open-items pick + not-assigned bar",
+    "rubber stamp CLEARED",
+    "crossed-out reminder",
+    "statement lines drawn onto invoices"
+   ],
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "She paid yesterday. SAP still says unpaid. Here's what happens inside SAP.",
+     "spoken": "She paid yesterday. SAP still says unpaid. Here's what happens inside SAP."
+    },
+    {
+     "kind": "scene",
+     "scene": "bank",
+     "voiceover": "Rohan checks the bank. Four lakh forty-eight thousand, from FreshKart, with the invoice number. The money is in. But in SAP, that same invoice is still open, unpaid.",
+     "spoken": "Rohan checks the bank. 4 lakh 48 thousand, from FreshKart, with the invoice number. The money is in. But in SAP, that same invoice is still open, unpaid."
+    },
+    {
+     "kind": "scene",
+     "scene": "f28",
+     "voiceover": "So he opens tee code F twenty-eight, post incoming payments. The bank account. The amount that arrived. The customer, FreshKart. Then, process open items, and SAP searches.",
+     "spoken": "So he opens T-code F-28, post incoming payments. The bank account. The amount that arrived. The customer, FreshKart. Then, process open items, and SAP searches."
+    },
+    {
+     "kind": "scene",
+     "scene": "match",
+     "voiceover": "SAP lists every open invoice FreshKart has. He picks the one she paid. Not assigned, zero. It matches to the rupee. Then he posts it, and it's done.",
+     "spoken": "SAP lists every open invoice FreshKart has. He picks the one she paid. Not assigned, zero. It matches to the rupee. Then he posts it, and it's done."
+    },
+    {
+     "kind": "scene",
+     "scene": "behind",
+     "voiceover": "Behind that one click, SAP does four things. Money in the bank goes up. FreshKart's balance drops to zero. The invoice gets stamped cleared, with a clearing number. And the reminders stop for good.",
+     "spoken": "Behind that one click, SAP does four things. Money in the bank goes up. FreshKart's balance drops to zero. The invoice gets stamped cleared, with a clearing number. And the reminders stop for good."
+    },
+    {
+     "kind": "scene",
+     "scene": "built",
+     "voiceover": "Next month, Rohan won't even do this. A program reads the bank statement every night. It finds each invoice number, and clears it by itself. I built that. Send this to the accountant who still matches payments by hand.",
+     "spoken": "Next month, Rohan won't even do this. A program reads the bank statement every night. It finds each invoice number, and clears it by itself. I built that. Send this to the accountant who still matches payments by hand."
+    }
+   ],
+   "caption": "She paid yesterday. SAP still says unpaid? (F-28 incoming payment explained)\n\nThe bank shows the money, but the invoice stays an open item until someone clears it. F-28 posts Dr bank / Cr customer and links the payment to the invoice with a clearing document, so dunning stops. Many companies automate this with the electronic bank statement (FF_5 / FEBAN) and search strings that read the invoice number.\n\nNext in the series: the whole Order to Cash flow in one reel.\n\nSend this to the accountant who still matches payments by hand.",
+   "hashtags": [
+    "#sapabap",
+    "#sapfico",
+    "#s4hana",
+    "#sapdeveloper"
+   ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "sap_story",
+   "hook_formula": "interviewer",
+   "series": "o2c",
+   "episode": 8,
+   "tag": "SAP ORDER TO CASH",
+   "time": "18:30",
+   "slug": "o2c-recap-interview",
+   "voice": "bm_daniel",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#A78BFA",
+    "bg": "teal",
+    "captions": "lower",
+    "motion": "cut",
+    "sfx": "minimal",
+    "voice": "bm_daniel",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [
+     "slice",
+     "spin",
+     "iris",
+     "flash"
+    ],
+    "cast_seed": "29b18d4c"
+   },
+   "devices": [
+    "interview desk + speech bubble",
+    "strike-through wrong answer",
+    "five empty slots",
+    "vertical metro-line timeline",
+    "document flow tree window",
+    "developer pins dropped on a chain"
+   ],
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: explain Order to Cash. Aditi freezes, and the clock is running.",
+     "spoken": "Interviewer asks: explain Order to Cash. Aditi freezes, and the clock is running."
+    },
+    {
+     "kind": "scene",
+     "scene": "wrong",
+     "voiceover": "Most freshers say: sales order, then invoice. Two steps. The real answer has five, and each one changes something in the books.",
+     "spoken": "Most freshers say: sales order, then invoice. Two steps. The real answer has five, and each one changes something in the books."
+    },
+    {
+     "kind": "scene",
+     "scene": "steps12",
+     "voiceover": "One, the sales order, V A zero one. Who buys, what, at what price, by when. No stock moves yet. Two, the delivery, V L zero one N. The warehouse picks five hundred brake pads.",
+     "spoken": "One, the sales order, VA01. Who buys, what, at what price, by when. No stock moves yet. Two, the delivery, VL01N. The warehouse picks 500 brake pads."
+    },
+    {
+     "kind": "scene",
+     "scene": "steps345",
+     "voiceover": "Three, post goods issue. Stock drops, and finance gets its first entry, cost of goods sold. Four, billing, V F zero one. The invoice goes out with G S T, and the customer owes money. Five, the payment, F twenty-eight. Money in, invoice cleared, story closed.",
+     "spoken": "Three, post goods issue. Stock drops, and finance gets its first entry, cost of goods sold. Four, billing, VF01. The invoice goes out with GST, and the customer owes money. Five, the payment, F-28. Money in, invoice cleared, story closed."
+    },
+    {
+     "kind": "scene",
+     "scene": "docflow",
+     "voiceover": "Now the line that gets you hired. Every step is linked. Open the document flow, and you see the whole chain, from order to payment, on one screen.",
+     "spoken": "Now the line that gets you hired. Every step is linked. Open the document flow, and you see the whole chain, from order to payment, on one screen."
+    },
+    {
+     "kind": "scene",
+     "scene": "dev",
+     "voiceover": "So where does a developer fit? The order often arrives as an I doc. The invoice prints from a form. The payment clears from a bank file. Developers build those links. Send this to someone with an SAP interview this week.",
+     "spoken": "So where does a developer fit? The order often arrives as an IDoc. The invoice prints from a form. The payment clears from a bank file. Developers build those links. Send this to someone with an SAP interview this week."
+    }
+   ],
+   "caption": "Interviewer asks: explain Order to Cash. Most freshers stop at two steps (SAP VA01 to F-28 explained)\n\nThe five steps: sales order VA01, delivery VL01N, post goods issue, billing VF01, incoming payment F-28. Goods issue and billing each post to finance automatically, and VA03 > Document flow shows the whole chain in one screen.\n\nNext in the series: Procure to Pay, how a company buys.\n\nSend this to someone with an SAP interview this week.",
+   "hashtags": [
+    "#sapabap",
+    "#sapsd",
+    "#sapinterview",
+    "#s4hana",
+    "#sapdeveloper"
+   ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "series": "p2p",
+   "episode": 1,
+   "tag": "SAP PROCURE TO PAY",
+   "time": "21:15",
+   "slug": "p2p-purchase-requisition",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#FFD23F",
+    "bg": "wine",
+    "captions": "kinetic",
+    "motion": "drift",
+    "sfx": "standard",
+    "voice": "am_michael",
+    "pace": "calm",
+    "grid": true,
+    "cuts": [
+     "whip",
+     "stamp",
+     "zoomthrough",
+     "wipe"
+    ],
+    "cast_seed": "1ff1d7fc"
+   },
+   "devices": [
+    "drum-stack stock gauge + calendar",
+    "paper chit vs SAP document split screen",
+    "item grid filling cell by cell",
+    "NO stamps on three cards",
+    "receipt printer",
+    "phone approval tap + ripple"
+   ],
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Two drums of dye left. Monday needs forty. Here's what happens inside SAP.",
+     "spoken": "2 drums of dye left. Monday needs 40. Here's what happens inside SAP."
+    },
+    {
+     "kind": "scene",
+     "scene": "chit",
+     "voiceover": "In a small shop, someone scribbles it on a chit. In SAP, the store asks for it properly, with a trail. That's called a purchase requisition.",
+     "spoken": "In a small shop, someone scribbles it on a chit. In SAP, the store asks for it properly, with a trail. That's called a purchase requisition."
+    },
+    {
+     "kind": "scene",
+     "scene": "me51n",
+     "voiceover": "Imran opens tee code M E fifty-one N. Material, reactive blue dye. Quantity, forty drums. Plant, Surat. Delivery date, Monday. He hits save, and it gets a number.",
+     "spoken": "Imran opens T-code ME51N. Material, reactive blue dye. Quantity, 40 drums. Plant, Surat. Delivery date, Monday. He hits save, and it gets a number."
+    },
+    {
+     "kind": "scene",
+     "scene": "notorder",
+     "voiceover": "Here's what freshers miss. A requisition is not an order. No vendor sees it. No money moves. No stock changes. It just waits for a buyer.",
+     "spoken": "Here's what freshers miss. A requisition is not an order. No vendor sees it. No money moves. No stock changes. It just waits for a buyer."
+    },
+    {
+     "kind": "scene",
+     "scene": "checks",
+     "voiceover": "Behind the save, SAP checks the dye exists in Surat. It works out the value, two lakh forty thousand. That's over the limit, so the release strategy holds it for approval.",
+     "spoken": "Behind the save, SAP checks the dye exists in Surat. It works out the value, 2 lakh 40 thousand. That's over the limit, so the release strategy holds it for approval."
+    },
+    {
+     "kind": "scene",
+     "scene": "approve",
+     "voiceover": "The plant head opens it on his phone, and approves with one tap. Now a buyer can turn it into an order. That approval message? I built that. Send this to someone who thinks buying starts with a P O.",
+     "spoken": "The plant head opens it on his phone, and approves with one tap. Now a buyer can turn it into an order. That approval message? I built that. Send this to someone who thinks buying starts with a PO."
+    }
+   ],
+   "caption": "2 drums of dye left. Monday needs 40. What happens inside SAP? (ME51N purchase requisition explained)\n\nA purchase requisition is an internal request: no vendor, no accounting entry, no stock change. If MRP is set up, SAP can create it by itself when stock drops below the reorder point. For a service (say, machine repair) the item uses item category D and no stock is involved.\n\nNext in the series: the buyer turns it into a purchase order (ME21N).\n\nSend this to someone who thinks buying starts with a PO.",
+   "hashtags": [
+    "#sapabap",
+    "#sapmm",
+    "#s4hana",
+    "#sapdeveloper"
+   ]
+  }
+ ]
+}

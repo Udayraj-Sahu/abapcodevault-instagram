@@ -1,0 +1,9 @@
+2 drums of dye left. Monday needs 40. What happens inside SAP? (ME51N purchase requisition explained)
+
+A purchase requisition is an internal request: no vendor, no accounting entry, no stock change. If MRP is set up, SAP can create it by itself when stock drops below the reorder point. For a service (say, machine repair) the item uses item category D and no stock is involved.
+
+Next in the series: the buyer turns it into a purchase order (ME21N).
+
+Send this to someone who thinks buying starts with a PO.
+
+#sapabap #sapmm #s4hana #sapdeveloper
