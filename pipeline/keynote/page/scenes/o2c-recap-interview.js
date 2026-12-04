@@ -90,14 +90,14 @@ const steps345 = {
 const FLOW = [[0, 'Sales order', '12011', 'Completed'], [1, 'Outbound delivery', '80004410', 'Completed'], [2, 'Goods issue', '4900021357', 'Completed'], [2, 'Invoice', '90008122', 'Completed'], [3, 'Payment (DZ)', '1400000110', 'Cleared']];
 const docflow = {
   plan(s) { s._l = Math.max(s.t0 + 0.6, cue(s, 'linked', 0.25, s.t0)); s._f = Math.max(s._l + 0.4, cue(s, 'flow', 0.45, s._l)); s._p = Math.max(s._f + 0.8, cue(s, 'payment', 0.8, s._f));
-    return [['pop', s._l], ['whoosh', s._f], ...FLOW.map((_, i) => ['row', s._f + 0.2 + i * (s._p - s._f) / 5]), ['ping', s._p + 0.2]]; },
+    return [['pop', s._l], ['whoosh', s._f], ...FLOW.map((_, i) => ['row', s._l + 0.3 + i * (s._p - s._l) / 5]), ['ping', s._p + 0.2]]; },
   cam(s, t) { const k = ss(seg(t, s._p, s._p + 0.4)); return { zoom: 1 + 0.05 * k, dy: -40 * k }; },
   draw(g, s, t) {
     rich(g, 'The line that gets you *hired*', 540, sy(s, 350), 62, { wt: 800, align: 'center', maxw: CW });
     const la = ss(seg(t, s._l, s._l + 0.3)); chip(g, 'Every step is linked', X0, sy(s, 440), { px: 30, color: ACC, alpha: la, dot: true });
     const C = [X0, sy(s, 500), CW, 640], wa = ss(seg(t, s.t0 + 0.05, s.t0 + 0.35)); if (wa <= 0) return;
     g.save(); g.globalAlpha *= wa; chrome(g, ...C, 'Document Flow · sales order 12011');
-    FLOW.forEach(([lv, name, no, st], i) => { const c = s._f + 0.2 + i * (s._p - s._f) / 5, a = ss(seg(t, c, c + 0.3)); if (a <= 0) return;
+    FLOW.forEach(([lv, name, no, st], i) => { const c = s._l + 0.3 + i * (s._p - s._l) / 5, a = ss(seg(t, c, c + 0.3)); if (a <= 0) return;
       const y = C[1] + 110 + i * 100, x = C[0] + 40 + lv * 46; g.save(); g.globalAlpha *= a;
       if (lv > 0) { g.strokeStyle = '#9AA3B5'; g.lineWidth = 3; g.beginPath(); g.moveTo(x - 26, y - 60); g.lineTo(x - 26, y); g.lineTo(x - 6, y); g.stroke(); }
       T(g, name, x, y, fitPx(g, name, 32, 380 - lv * 46, 700), { wt: 700, color: '#1A1E28' });

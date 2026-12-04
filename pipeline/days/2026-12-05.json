@@ -153,8 +153,8 @@
     {
      "kind": "scene",
      "scene": "docflow",
-     "voiceover": "Now the line that gets you hired. Every step is linked. Open the document flow, and you see the whole chain, from order to payment, on one screen.",
-     "spoken": "Now the line that gets you hired. Every step is linked. Open the document flow, and you see the whole chain, from order to payment, on one screen."
+     "voiceover": "Now the line that gets you hired. Every step is linked. Open the document flow. You see the whole chain, from order to payment, on one screen.",
+     "spoken": "Now the line that gets you hired. Every step is linked. Open the document flow. You see the whole chain, from order to payment, on one screen."
     },
     {
      "kind": "scene",
