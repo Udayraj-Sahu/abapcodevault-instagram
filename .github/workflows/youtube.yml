@@ -1,0 +1,40 @@
+name: Upload to YouTube Shorts
+
+# Runs after every Instagram publish run (and on demand): uploads reels that are live on Instagram
+# but not yet on YouTube (scripts/youtube.py, log in youtube.json).
+on:
+  workflow_run:
+    workflows: ["Publish to Instagram"]
+    types: [completed]
+  workflow_dispatch:
+
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Upload new reels as Shorts
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 scripts/youtube.py
+      - name: Save the log
+        if: always()
+        run: |
+          git config user.name "abapcodevault-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add youtube.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Log YouTube uploads"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 10; done

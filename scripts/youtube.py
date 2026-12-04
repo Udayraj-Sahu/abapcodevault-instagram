@@ -1,0 +1,116 @@
+"""Upload each reel to YouTube Shorts right after it is live on Instagram (user request, 5 Dec 2026).
+
+Secrets (GitHub repo secrets): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (OAuth with the
+https://www.googleapis.com/auth/youtube.upload scope, for the channel that should own the Shorts).
+
+For every key in published.json (posted on Instagram) that is not yet in youtube.json and was published in the
+last 3 days, it uploads queue/<folder>/reel.mp4 with the caption's first line as the title and the caption +
+hashtags as the description, then records the video id and the privacy status YouTube reports.
+
+Note: videos uploaded from an UNVERIFIED Google API project are locked to private by YouTube. If the first
+upload comes back private, stop and get the project audited (or use the YouTube app) before uploading more.
+Never prints secrets.
+"""
+import datetime as dt
+import json
+import os
+import sys
+import urllib.parse
+import urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+LOG = os.path.join(ROOT, "youtube.json")
+MAX_AGE_DAYS = 3
+
+
+def http(method, url, data=None, headers=None):
+    req = urllib.request.Request(url, data=data, method=method, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            return r.status, dict(r.headers), r.read()
+    except urllib.error.HTTPError as e:
+        return e.code, dict(e.headers), e.read()
+
+
+def access_token():
+    body = urllib.parse.urlencode({
+        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+    code, _, out = http("POST", "https://oauth2.googleapis.com/token", body, {"Content-Type": "application/x-www-form-urlencoded"})
+    if code != 200:
+        sys.exit(f"YouTube token refresh failed ({code}): {out[:300]!r}")
+    return json.loads(out)["access_token"]
+
+
+def metadata(folder):
+    cap = open(os.path.join(folder, "caption.txt"), encoding="utf-8").read().strip()
+    lines = [l for l in cap.splitlines() if l.strip()]
+    title = (lines[0] if lines else "SAP ABAP tip").strip()
+    if len(title) > 90:
+        title = title[:87].rsplit(" ", 1)[0] + "..."
+    title += " #shorts"
+    desc = cap + "\n\nMore SAP ABAP tips: Instagram @abapcodevault"
+    tags = [w.strip("#") for w in cap.split() if w.startswith("#")][:10] + ["SAP ABAP", "SAP", "ABAP"]
+    return {"snippet": {"title": title[:100], "description": desc[:4900], "tags": tags, "categoryId": "27",
+                        "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}}
+
+
+def upload(token, folder):
+    meta = json.dumps(metadata(folder)).encode()
+    url = "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status"
+    size = os.path.getsize(os.path.join(folder, "reel.mp4"))
+    code, h, out = http("POST", url, meta, {"Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8",
+                                            "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
+    loc = h.get("Location") or h.get("location")
+    if code != 200 or not loc:
+        raise RuntimeError(f"start upload failed ({code}): {out[:300]!r}")
+    data = open(os.path.join(folder, "reel.mp4"), "rb").read()
+    code, _, out = http("PUT", loc, data, {"Authorization": f"Bearer {token}", "Content-Type": "video/mp4"})
+    if code not in (200, 201):
+        raise RuntimeError(f"upload failed ({code}): {out[:300]!r}")
+    v = json.loads(out)
+    return v["id"], v.get("status", {}).get("privacyStatus"), v.get("status", {}).get("uploadStatus")
+
+
+def main():
+    for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
+        if not os.environ.get(k):
+            print(f"{k} not set: YouTube upload skipped")
+            return
+    published = json.load(open(os.path.join(ROOT, "published.json"), encoding="utf-8"))
+    log = json.load(open(LOG, encoding="utf-8")) if os.path.exists(LOG) else {}
+    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=5, minutes=30)))
+    todo = []
+    for key, v in published.items():
+        if key in log or "_reel_" not in key:
+            continue
+        try:
+            when = dt.datetime.fromisoformat(v.get("published_at", ""))
+        except ValueError:
+            continue
+        folder = os.path.join(ROOT, "queue", key)
+        if (now - when).days <= MAX_AGE_DAYS and os.path.exists(os.path.join(folder, "reel.mp4")):
+            todo.append((when, key, folder))
+    if not todo:
+        print("nothing new for YouTube")
+        return
+    token = access_token()
+    failed = 0
+    for _, key, folder in sorted(todo):
+        try:
+            vid, privacy, status = upload(token, folder)
+            log[key] = {"video_id": vid, "privacy": privacy, "upload_status": status, "uploaded_at": now.isoformat(timespec="seconds")}
+            print(f"{key}: https://youtube.com/shorts/{vid} ({privacy}, {status})")
+            if privacy != "public":
+                print(f"WARNING: YouTube set {key} to {privacy}. An unverified Google API project locks uploads to private; get the project audited.")
+        except Exception as e:
+            failed += 1
+            print(f"{key}: FAILED {e}")
+        json.dump(log, open(LOG, "w", encoding="utf-8"), indent=1)
+    if failed:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
