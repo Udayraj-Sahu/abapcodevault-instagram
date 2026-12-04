@@ -2,7 +2,7 @@
 // laptop) and Consultant (navy blazer, glasses, clipboard). Moods: neutral, happy, shock, dead, cry, sad, smug, angry, sweat.
 import * as E from './engine.js';
 const { TAU, rr } = E;
-const ACC = '#B7F34A';
+const ACC = (globalThis.STYLE || {}).accent || '#B7F34A';   // per-reel style pack (5 Dec 2026)
 const T = (g, s, x, y, px, o = {}) => { const { wt = 700, color = '#E8EAF0', align = 'center', alpha = 1 } = o; g.save(); g.globalAlpha *= alpha; g.font = E.font(px, wt); g.fillStyle = color; g.textAlign = align; g.textBaseline = 'middle'; g.fillText(s, x, y); g.restore(); };
 // ───────── characters (original designs) ─────────
 // dev: dark hoodie, lime headphones, laptop. con: navy blazer, white shirt, glasses, clipboard.

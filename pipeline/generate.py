@@ -2063,7 +2063,7 @@ def make_motion_reel(p, slides, folder, handle, accent):
             if snd is not None and b["t"] < durations[i]:
                 a = int((st0 + b["t"]) * sr)
                 mix[a:a + len(snd)] += snd[: max(0, len(mix) - a)]
-    if live and not p.get("no_music"):
+    if live and p.get("music"):   # background music off by default since 5 Dec 2026 (user); "music": true brings it back
         music = synth_music(total, sr)
         mix[: len(voice)] += 0.55 * duck_under(voice, music, sr)
         if len(music) > len(voice):

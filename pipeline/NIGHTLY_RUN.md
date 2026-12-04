@@ -6,6 +6,8 @@ VIRAL PLAN (user decision 1 Dec 2026, overrides everything older): read pipeline
 
 PRIORITY: the user must receive the day's 3 reels by about 3 AM (well before the 1 PM post). Do steps 2-11 FIRST, and only then the improvement of step 12; if the improvement changes the engine, re-render the day's reels, re-queue, push and send the updated files.
 
+NO TWO REELS ALIKE (user rule, 5 Dec 2026; VIRAL_PLAN section 10): before building each reel run `python3 pipeline/pick_style.py --take <slug>` and use its style pack ("style", "voice", "pace" on the reel), design the scenes with different devices from the previous reel ("devices" list), no background music; once a reel has >= 20,000 views lock its style (section 10.5).
+
 SAP STORY (user decision 3 Dec 2026, overrides all pillar rules above): ALL THREE reels (13:00, 18:30, 21:15) are the next three episodes of the SAP Story series, in order (VIRAL_PLAN.md section 9; season + next episode in state.json viral.story). Build each with custom scenes like pipeline/keynote/page/scenes/o2c-sales-order.js / o2c-edi-idoc.js / o2c-delivery.js (reuse gui()); "pillar": "sap_story" on every reel. After queueing, set viral.story.next_episode to the episode after the last one made (move to the next season after its recap). No quiz / cheat_sheet / interview / career / mistake_fix reels.
 
 Steps (step 1, cloning the repo, is in the scheduled task's own prompt):

@@ -108,7 +108,10 @@ def _add(buf, x, at, g=1.0, pan=0.0):
     buf[s:e, 0] += x[:e-s] * g * l * 1.41; buf[s:e, 1] += x[:e-s] * g * r * 1.41
 
 
-def build_mix(dur, voice, vsr, slides, events, seed):
+MUSIC_GAIN = 0.0   # was .24 until 5 Dec 2026 (user: remove the background music)
+
+
+def build_mix(dur, voice, vsr, slides, events, seed, sfx="standard"):
     from math import gcd
     N = int(dur * SR) + SR
     music, fol, vo = (np.zeros((N, 2), np.float32) for _ in range(3))
@@ -150,7 +153,10 @@ def build_mix(dur, voice, vsr, slides, events, seed):
          "flip": lambda: (whoosh(.2, .5), .3), "draw": lambda: (_hp(_noise(.8)) * _env(.8, .3) * .25, .2), "bump": lambda: (thump(.9, 80), .6),
          "crt": lambda: (sine_drop(.6), .35), "loop": lambda: (shimmer(.7), .3), "shimmer": lambda: (shimmer(.6), .25), "zero": lambda: (np.zeros(10), 0),
          "ping": lambda: (marimba(hz(rng.choice([sc[3] + 12, sc[4] + 12, sc[1] + 12])), .4, .45, rng.uniform(-45, 45)), .25)}
+    # per-reel sound-effect pack (5 Dec 2026): standard | punchy (louder, heavier hits) | soft (quiet, airy) | minimal (only key hits)
+    KEEP_MIN = {"pop", "press", "ping", "tick", "land", "snap", "notify", "error"}
     for e in events:
+        if sfx == "minimal" and e["type"] not in KEEP_MIN: continue
         f = S.get(e["type"])
         if f:
             x, g = f(); _add(fol, np.asarray(x, np.float32), e["t"], g, rng.uniform(-.25, .25))
@@ -176,7 +182,8 @@ def build_mix(dur, voice, vsr, slides, events, seed):
     for e in events:
         if e["type"] == "zero":
             a, b = int(e["t"] * SR), int((e["t"] + e.get("d", .45)) * SR); music[a:b] = 0; fol[a:b] = 0
-    mix = vo + music * .24 + fol * .5
+    # background music removed by the user (5 Dec 2026): voice + sound effects only. Set MUSIC_GAIN > 0 to bring it back.
+    mix = vo + music * MUSIC_GAIN + fol * {"punchy": .75, "soft": .3, "minimal": .5}.get(sfx, .5)
     mix = mix[:int(dur * SR)]
     return mix / max(1e-6, np.abs(mix).max()) * .89
 
@@ -197,7 +204,7 @@ def make_keynote_reel(p, slides, durations, speech, vo_wav, folder, handle, word
     dur = round(t + 0.1, 3)
     tag = p.get("tag", "")
     scenes = p.get("scenes") or f"scenes/{p.get('slug', 'reel')}.js"
-    spec = {"scenes": scenes if os.path.exists(os.path.join(KEY, "page", scenes)) else None, "dur": dur, "slides": spec_slides, "caps": caption_chunks(spec_slides, 22 if (p.get("caption_style") == "kinetic" or p.get("mode") == "viral") else 28), "caption_style": p.get("caption_style") or ("kinetic" if p.get("mode") == "viral" else None), "series": p.get("series_card"), "handle": handle,
+    spec = {"scenes": scenes if os.path.exists(os.path.join(KEY, "page", scenes)) else None, "dur": dur, "slides": spec_slides, "caps": caption_chunks(spec_slides, 22 if (p.get("caption_style") == "kinetic" or p.get("mode") == "viral") else 28), "caption_style": p.get("caption_style") or ("kinetic" if p.get("mode") == "viral" else None), "style": p.get("style") or {}, "series": p.get("series_card"), "handle": handle,
             "tag": (tag.upper() if tag else "") if p.get("mode") != "viral" else "", "comment": p.get("comment_word", "")}
     os.makedirs(os.path.join(KEY, "page", "jobs"), exist_ok=True)
     job = f"jobs/{p.get('slug', 'reel')}.json"
@@ -212,7 +219,7 @@ def make_keynote_reel(p, slides, durations, speech, vo_wav, folder, handle, word
     voice, vsr = sf.read(vo_wav, dtype="float32") if vo_wav else (np.zeros(1, np.float32), 24000)
     if voice.ndim > 1: voice = voice.mean(1)
     seed = sum(map(ord, p.get("slug", "x")))
-    mix = build_mix(dur, voice, vsr, spec_slides, events, seed)
+    mix = build_mix(dur, voice, vsr, spec_slides, events, seed, (p.get("style") or {}).get("sfx", "standard"))
     mix_wav = os.path.join(folder, "_mix.wav"); sf.write(mix_wav, mix, SR)
     # two-pass loudness to -14 LUFS
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", mix_wav, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],

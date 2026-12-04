@@ -1,5 +1,7 @@
 # Viral plan (user decision 1 Dec 2026): the rulebook for every reel from 2 Dec
 
+**5 Dec 2026 (user): NO TWO REELS ALIKE until one reaches 20,000 views. Every reel differs from the previous reel in every aspect (colour, background, captions, motion, sound effects, voice, pace, scene designs and animations), no background music. Rules in section 10; they override any older fixed-style rule (lime accent, am_michael voice, kinetic captions).**
+
 **3 Dec 2026 update (user, final): ALL THREE daily reels (13:00, 18:30, 21:15) are SAP STORY episodes: "how SAP runs a business" (an order comes in → what happens inside SAP). Rules in section 9; it overrides the pillar tables, hook rotation and quiz/cheat-sheet/interview/career rules below (keep the first-second, voice, caption and visual rules).**
 
 Why: after 72 lesson reels the account had 9 followers, median ~80 views, ~90% of viewers skipping in the first
@@ -180,3 +182,32 @@ Day-file: "pillar": "sap_story", "hook_formula": "what_happens" (or another fitt
 Caption: line 1 = spoken hook + "(VA01 ... explained)"; 2-3 lines with one extra fact; "Next in the series: <next
 step>." is allowed here (caption only); then the send / comment CTA; hashtags #sapabap + #sapsd / #sapmm / #sapfico +
 #s4hana / #sapdeveloper.
+
+## 10. No two reels alike until one hits 20,000 views (user rule, 5 Dec 2026)
+Why: we don't know yet which look and sound makes a reel go viral, so every reel tests a new one. The SAP Story content
+format stays (section 9); everything about how it looks and sounds changes from reel to reel.
+
+1. STYLE PACK (engine-enforced): for every reel run `python3 pipeline/pick_style.py --take <slug>` and put the printed
+   object in the reel's day-file entry as "style"; also set the reel's "voice" = style.voice and "pace" = style.pace.
+   The picker guarantees each reel differs from the previous one in every dimension and the combination is new:
+   accent colour (10) · background theme (midnight, navy, plum, forest, ember, graphite, teal, wine) · grid on/off ·
+   captions (kinetic, word = one big word at a time, boxed = word chips, lower = lower third, toast) · motion between
+   scenes (vertical scroll, horizontal swipe, zoom = jump cut + punch-in + flash, cut = hard cut + shake, tilt, drift)
+   · sound effects (standard, punchy, soft, minimal) · voice (17 English voices, male/female, US/UK) · pace.
+2. NO BACKGROUND MUSIC: voice + sound effects only (keynote_reel.py MUSIC_GAIN = 0; generate.py plays music only if a
+   post sets "music": true). Never turn music back on unless the user asks.
+3. SCENE DESIGN IS ALSO NEW EVERY REEL (the writer's job, not the picker's): the hook frame's layout, the visual
+   metaphor, how elements enter (slide in, scale pop, typewriter, draw-on line, flip, stamp, stack, split screen,
+   zoom-through, phone mock-up, chat bubbles, whiteboard sketch, receipt print, map/route, timeline...), the "SAP
+   checks" moment and the developer reveal must each look different from the previous reel's. Before writing scenes,
+   look at the previous reel's scene file and pick different devices. Write which devices you used in the day-file
+   entry as "devices": [...] and never reuse the previous reel's list.
+4. LOG + LEARN: style_log in state.json keeps every reel's pack. Each night, next to the insights, write one line in
+   viral.log: which style packs / devices got the best watch time, skip rate and views so far.
+5. 20,000-VIEW LOCK: when insights show any reel with >= 20,000 views, set state.json viral.locked_style to that
+   reel's style pack (from style_log) and viral.locked_format to {"slug", "devices", "duration", "hook"}; from then on
+   pick_style.py returns the locked pack and every reel copies that format (only the story content changes; small
+   improvements allowed, no big style changes). Tell the user in the nightly message: "<slug> crossed 20K views; all
+   reels now use its style".
+6. Keep improving every night (NIGHTLY_RUN step 12) - improvements now also add NEW options to the picker (a new
+   caption style, motion, theme or sound pack) so the variety keeps growing.

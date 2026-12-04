@@ -7,8 +7,15 @@ const { W, H, PAL, clamp, lerp, seg, ss, eo, eio, back, hash, TAU, rr, font, rgb
 let S = null;                          // spec
 const SLOT = 1900;                     // world distance between slides (1900: the next slide never peeks in at the bottom edge)
 const X0 = 70, CW = 940;               // content column (world x)
-const ACC = '#B7F34A';
+// per-reel style pack (5 Dec 2026, user: every reel looks and sounds different until one goes viral)
+const ST = globalThis.STYLE || {};
+const ACC = ST.accent || '#B7F34A';
 E.setAccent(ACC);
+const THEMES = {   // background presets: bg0 (edge), bg1 (centre lift), cool (corner glow)
+  midnight: ['#0A0B0F', '#151822', '#3B4CCA'], navy: ['#060A16', '#13224A', '#2E6BFF'], plum: ['#0D0812', '#2A1438', '#A34BD6'],
+  forest: ['#050C09', '#10281D', '#1FA37A'], ember: ['#0F0805', '#2C1408', '#E0662B'], graphite: ['#0E0E0F', '#27282B', '#8A8F99'],
+  teal: ['#041011', '#0E2E31', '#19B5C2'], wine: ['#100509', '#30101B', '#D2386C'] };
+if (THEMES[ST.bg]) { const [b0, b1, c] = THEMES[ST.bg]; E.PAL.bg0 = b0; E.PAL.bg1 = b1; E.PAL.cool = c; }
 
 // ───────── text helpers ─────────
 function T(g, s, x, y, px, o = {}) {
@@ -429,25 +436,33 @@ K.fallback = {
 const kindOf = s => s.kind === 'scene' && K['scene:' + s.scene] ? 'scene:' + s.scene : K[s.kind] ? s.kind : 'fallback';
 
 // ───────── camera: track down the stack, a gentle push inside each slide ─────────
+// motion styles (style pack, 5 Dec 2026): vertical (scroll down) · horizontal (swipe sideways) · zoom (jump cut + punch-in)
+// · cut (hard cut + shake) · tilt (vertical with a roll) · drift (slow push-in and sway)
 function camAt(t) {
   const n = S.slides.length; let i = 0; while (i < n - 1 && t >= S.slides[i + 1].t0) i++;
-  const s = S.slides[i]; let y = s.Y, x = 540;
-  const prev = S.slides[i - 1]; const tr = 0.5;
-  if (prev && t < s.t0 + tr / 2) { const p = eio(seg(t, s.t0 - tr / 2, s.t0 + tr / 2)); y = lerp(prev.Y, s.Y, p); }
-  const nxt = S.slides[i + 1]; if (nxt && t > nxt.t0 - tr / 2) { const p = eio(seg(t, nxt.t0 - tr / 2, nxt.t0 + tr / 2)); y = lerp(s.Y, nxt.Y, p); }
+  const MO = ST.motion || 'vertical', hard = MO === 'zoom' || MO === 'cut';
+  const s = S.slides[i]; let y = s.Y, x = 540 + s.X, rot = 0, sx = 0, sy_ = 0;
+  const prev = S.slides[i - 1]; const tr = MO === 'horizontal' ? 0.42 : 0.5;
+  if (!hard) {
+    if (prev && t < s.t0 + tr / 2) { const p = eio(seg(t, s.t0 - tr / 2, s.t0 + tr / 2)); y = lerp(prev.Y, s.Y, p); x = lerp(540 + prev.X, 540 + s.X, p); if (MO === 'tilt') rot = Math.sin(p * Math.PI) * 0.06; }
+    const nxt = S.slides[i + 1]; if (nxt && t > nxt.t0 - tr / 2) { const p = eio(seg(t, nxt.t0 - tr / 2, nxt.t0 + tr / 2)); y = lerp(s.Y, nxt.Y, p); x = lerp(540 + s.X, 540 + nxt.X, p); if (MO === 'tilt') rot = Math.sin(p * Math.PI) * 0.06; }
+  }
   const u = seg(t, s.t0, s.t1);
   let zoom = i === 0 ? lerp(1.05, 1.0, eo(u)) : lerp(1.0, 1.035, u);
+  if (MO === 'zoom' && i > 0) zoom *= lerp(1.22, 1.0, eo(seg(t, s.t0, s.t0 + 0.32)));
+  if (MO === 'cut' && i > 0) { const k = 1 - seg(t, s.t0, s.t0 + 0.3); sx = Math.sin(t * 95) * 18 * k; sy_ = Math.cos(t * 81) * 14 * k; }
+  if (MO === 'drift') { zoom *= lerp(1.0, 1.06, u); x += Math.sin(t * 0.7) * 10; rot = Math.sin(t * 0.5) * 0.008; }
   if (s.kind === 'cta') zoom = lerp(0.96, 1.0, eo(seg(t, s.t0, s.t0 + 0.8)));
   const sc = K[kindOf(s)];
-  if (sc.cam && t >= s.t0 && t < s.t1) { const c = sc.cam(s, t) || {}; return E.camera({ x: x + (c.dx || 0), y: y - 40 + (c.dy || 0), zoom: zoom * (c.zoom || 1), rot: c.rot || 0, sx: c.sx || 0, sy: c.sy || 0 }); }
-  return E.camera({ x, y: y - 40, zoom });
+  if (sc.cam && t >= s.t0 && t < s.t1) { const c = sc.cam(s, t) || {}; return E.camera({ x: x + (c.dx || 0), y: y - 40 + (c.dy || 0), zoom: zoom * (c.zoom || 1), rot: rot + (c.rot || 0), sx: sx + (c.sx || 0), sy: sy_ + (c.sy || 0) }); }
+  return E.camera({ x, y: y - 40, zoom, rot, sx, sy: sy_ });
 }
 
 // ───────── captions + chrome ─────────
-function kineticCaption(g, t, c) {   // big centred bold captions, spoken word in the accent colour (viral-style test 1 Dec)
+function kineticCaption(g, t, c, y0 = 1530, px0 = 76) {   // big centred bold captions, spoken word in the accent colour (viral-style test 1 Dec)
   let hl = -1; if (c.w) c.w.forEach(([a], i) => { if (t >= a - 0.03) hl = i; });
   const words = c.text.toUpperCase().split(' '); const bk = seg(t, c.t0 - 0.04, c.t0 + 0.2), sc = bk >= 1 ? 1 : 0.8 + 0.2 * E.back(bk, 2.6);
-  const px = fitPx(g, c.text.toUpperCase(), 76, 940, 700), y = 1530;
+  const px = fitPx(g, c.text.toUpperCase(), px0, 940, 700), y = y0;
   g.save(); g.font = font(px, 700); const sp = g.measureText(' ').width, ws = words.map(w => g.measureText(w).width);
   const tot = ws.reduce((a, b) => a + b, 0) + sp * (words.length - 1); let x = 540 - tot / 2;
   g.translate(540, y); g.scale(sc, sc); g.translate(-540, -y); g.textBaseline = 'middle';
@@ -455,9 +470,32 @@ function kineticCaption(g, t, c) {   // big centred bold captions, spoken word i
     g.fillStyle = i === hl ? ACC : '#F4F6FA'; g.fillText(w, x, y); x += ws[i] + sp; });
   g.restore();
 }
+function wordCaption(g, t, c) {   // one big word at a time, punched in (style pack 'word')
+  if (!c.w || !c.w.length) return kineticCaption(g, t, c);
+  let i = -1; c.w.forEach(([a], k) => { if (t >= a - 0.03) i = k; }); if (i < 0) return;
+  const w = c.text.split(' ')[i]; if (!w) return; const a0 = c.w[i][0], k = seg(t, a0 - 0.03, a0 + 0.12), sc = 0.7 + 0.3 * E.back(k, 2.8);
+  const px = fitPx(g, w.toUpperCase(), 118, 900, 800), y = 1540;
+  g.save(); g.translate(540, y); g.scale(sc, sc); g.font = font(px, 800); g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.lineWidth = px * 0.16; g.lineJoin = 'round'; g.strokeStyle = 'rgba(5,6,9,.92)'; g.strokeText(w.toUpperCase(), 0, 0);
+  g.fillStyle = i % 3 === 1 ? ACC : '#F4F6FA'; g.fillText(w.toUpperCase(), 0, 0); g.restore();
+}
+function boxedCaption(g, t, c) {   // words on solid accent-coloured chips, spoken word inverted (style pack 'boxed')
+  let hl = -1; if (c.w) c.w.forEach(([a], i) => { if (t >= a - 0.03) hl = i; });
+  const words = c.text.split(' '), px = fitPx(g, c.text, 54, 860, 700), y = 1540;
+  g.save(); g.font = font(px, 700); const ws = words.map(w => g.measureText(w).width), pad = 14, sp = 10;
+  const tot = ws.reduce((a, b) => a + b + pad * 2, 0) + sp * (words.length - 1); let x = 540 - tot / 2;
+  const bk = seg(t, c.t0 - 0.04, c.t0 + 0.2); g.globalAlpha *= Math.min(1, bk * 3);
+  words.forEach((w, i) => { const bw = ws[i] + pad * 2, on = i === hl; g.fillStyle = on ? ACC : 'rgba(10,11,15,.88)'; rr(g, x, y - px * 0.75, bw, px * 1.5, 12); g.fill();
+    g.fillStyle = on ? '#0A0B0F' : '#F4F6FA'; g.textBaseline = 'middle'; g.fillText(w, x + pad, y + 2); x += bw + sp; });
+  g.restore();
+}
 function drawCaption(g, t) {
   const c = S.caps.find(c => t >= c.t0 - 0.04 && t < c.t1); if (!c) return;
-  if (S.caption_style === 'kinetic') return kineticCaption(g, t, c);
+  const cs = ST.captions || S.caption_style;
+  if (cs === 'word') return wordCaption(g, t, c);
+  if (cs === 'lower') return kineticCaption(g, t, c, 1700, 64);
+  if (cs === 'boxed') return boxedCaption(g, t, c);
+  if (cs === 'kinetic') return kineticCaption(g, t, c);
   // active word (spoken now) lights in the accent colour, karaoke-style (typography improvement 25 Nov)
   let hl = -1; if (c.w) c.w.forEach(([a], i) => { if (t >= a - 0.03) hl = i; });
   // caption bounce (animation improvement 29 Nov): each new chunk lands like a sticker, 0.86 -> overshoot -> 1.0 in 0.26 s
@@ -481,7 +519,8 @@ function chrome(g, t) {
 // ───────── public: init, render, events ─────────
 export function init(spec) {
   S = spec; S.caps = S.caps || [];
-  S.slides.forEach((s, i) => { s.i = i; s.Y = 860 + i * SLOT; s.words = s.words || []; if (!(s.ln > 0)) { s.st = s.t0 + 0.2; s.ln = Math.max(0.5, s.t1 - s.t0 - 0.6); }
+  const MO = ST.motion || 'vertical';
+  S.slides.forEach((s, i) => { s.i = i; s.Y = MO === 'horizontal' ? 860 : 860 + i * SLOT; s.X = MO === 'horizontal' ? i * 1400 : 0; s.words = s.words || []; if (!(s.ln > 0)) { s.st = s.t0 + 0.2; s.ln = Math.max(0.5, s.t1 - s.t0 - 0.6); }
     s._ev = K[kindOf(s)].plan(s) || []; });
   return S.dur;
 }
@@ -494,9 +533,12 @@ export function render(g, t) {
   const cam = camAt(t);
   g.setTransform(1, 0, 0, 1, 0, 0);
   E.bg(g, { cy: H * 0.3 });
-  const o0 = cam.proj(0, 0, 0); E.grid(g, { ox: o0.x, oy: o0.y, scale: cam.zoom, module: 48 });
+  const o0 = cam.proj(0, 0, 0); if (ST.grid !== false) E.grid(g, { ox: o0.x, oy: o0.y, scale: cam.zoom, module: ST.grid_module || 48 });
   cam.apply(g, 0);
-  S.slides.forEach(s => { if (t >= s.t0 - 0.5 && t < s.t1 + 0.5) { g.save(); K[kindOf(s)].draw(g, s, t, s.Y); g.restore(); } });
+  const hardCut = ST.motion === 'zoom' || ST.motion === 'cut';
+  S.slides.forEach(s => { const pad = hardCut ? 0 : 0.5; if (t >= s.t0 - pad && t < s.t1 + pad) { g.save(); if (s.X) g.translate(s.X, 0); K[kindOf(s)].draw(g, s, t, s.Y); g.restore(); } });
+  if (hardCut) { const s = S.slides.find(s => t >= s.t0 && t < s.t1); const f = s && s.i > 0 ? 1 - seg(t, s.t0, s.t0 + 0.14) : 0;
+    if (f > 0) { g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = `rgba(255,255,255,${0.22 * f})`; g.fillRect(0, 0, W, H); g.restore(); } }
   g.setTransform(1, 0, 0, 1, 0, 0);
   E.vignette(g, 0.5);
   chrome(g, t);
