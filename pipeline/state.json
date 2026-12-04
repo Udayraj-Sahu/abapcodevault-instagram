@@ -594,7 +594,8 @@
    "2026-12-03 12:31: user: from today ALL three reels are SAP Story. Ep 1 moved to 13:00; bapi-vs-badi and the integer quiz unqueued (kept for later); Ep 2 at 17:00, Ep 3 at 21:30 today.",
    "2026-12-03: user: all three daily reels are SAP Story from today. Today 13:00 ep1 VA01, 17:00 ep2 EDI/IDoc, 21:30 ep3 delivery. From 4 Dec: 13:00/18:30/21:15 = ep 4 (PGI), 5 (billing), 6 (invoice form).",
    "2026-12-04: insights (3 story reels, hours old): sap_story median skip 62% / watch 10.6 s vs ~90% / ~2.5 s for the old lessons; n<5 so no hook retirement or rotation change; keep all 3 slots on SAP Story. Queued O2C ep 4 PGI, 5 billing, 6 invoice PDF; next ep 7 payment F-28.",
-   "2026-12-05: user rule: no two reels alike (colour, background, captions, motion, sfx, voice, pace, scene devices) until one reel reaches 20,000 views, then lock that style; background music removed."
+   "2026-12-05: user rule: no two reels alike (colour, background, captions, motion, sfx, voice, pace, scene devices) until one reel reaches 20,000 views, then lock that style; background music removed.",
+   "2026-12-05: user: make characters more authentic -> nightly improvement priority (NIGHTLY_RUN step 12, 5 steps)."
   ],
   "story": {
    "started": "2026-12-03",
@@ -654,6 +655,7 @@
   "style_log": [],
   "locked_style": null,
   "locked_format": null,
-  "lock_views": 20000
+  "lock_views": 20000,
+  "char_upgrade_step": 0
  }
 }
