@@ -1,15 +1,18 @@
-# Reel insights (updated 2026-12-05 04:05 IST)
+# Reel insights (updated 2026-12-06 03:53 IST)
 
-Followers: 9  ·  reels tracked: 79
+Followers: 10  ·  reels tracked: 82
 
 | Reel | Views | Reach | Avg watch (s) | Skip rate | Likes | Comments | Shares (sends) | Saves |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-04_2115 o2c-invoice-form | 6 | 6 | 9.2 | 83% | 0 | 0 |  |  |
-| 2026-12-04_1830 o2c-billing | 16 | 11 | 4.5 | 58% | 0 | 0 |  |  |
-| 2026-12-04_1300 o2c-goods-issue | 10 | 6 | 2.3 | 100% | 0 | 0 |  |  |
-| 2026-12-03_2130 o2c-delivery | 16 | 13 | 4.9 | 85% | 0 | 0 |  |  |
+| 2026-12-05_2115 p2p-purchase-requisition | 10 | 6 | 15.3 | 71% | 0 | 0 |  |  |
+| 2026-12-05_1830 o2c-recap-interview | 71 | 48 | 7.3 | 68% | 3 | 0 |  |  |
+| 2026-12-05_1300 o2c-customer-payment | 17 | 14 | 8.0 | 59% | 1 | 0 |  |  |
+| 2026-12-04_2115 o2c-invoice-form | 13 | 10 | 6.4 | 83% | 0 | 0 |  |  |
+| 2026-12-04_1830 o2c-billing | 42 | 30 | 3.2 | 69% | 1 | 0 |  |  |
+| 2026-12-04_1300 o2c-goods-issue | 11 | 6 | 2.2 | 100% | 0 | 0 |  |  |
+| 2026-12-03_2130 o2c-delivery | 17 | 13 | 4.4 | 86% | 0 | 0 |  |  |
 | 2026-12-03_1700 o2c-edi-idoc | 18 | 9 | 14.0 | 67% | 0 | 0 |  |  |
-| 2026-12-03_1300 o2c-sales-order | 25 | 15 | 9.3 | 76% | 0 | 0 |  | 1 |
+| 2026-12-03_1300 o2c-sales-order | 25 | 15 | 8.8 | 76% | 0 | 0 |  | 1 |
 | 2026-12-02_2115 dev-qa-prd-meme |  |  |  |  | 0 | 0 |  |  |
 | 2026-12-02_1830 ecc-2027-what-it-means | 54 | 25 | 5.6 | 76% | 0 | 0 |  |  |
 | 2026-12-02_1300 tcodes-seniors-use | 98 | 71 | 2.9 | 87% | 1 | 0 |  |  |
@@ -85,8 +88,8 @@ Followers: 9  ·  reels tracked: 79
 | 2026-11-11_2100 find-error-message-source | 190 | 162 | 2.8 | 88% | 2 | 0 |  | 2 |
 
 ## Averages
-- Views per reel: 73
-- Average watch time: 3.5 s
+- Views per reel: 72
+- Average watch time: 3.6 s
 - Shares (sends) per reel: 0.04 · saves per reel: 0.15
 
 ## By pillar (medians)
@@ -95,7 +98,7 @@ Followers: 9  ·  reels tracked: 79
 |---|---|---|---|---|---|---|
 | cheat_sheet | 1 | 98 | 87% | 2.9 | 0.0 | 0.0 |
 | career | 1 | 54 | 76% | 5.6 | 0.0 | 0.0 |
-| sap_story | 6 | 16 | 83% | 9.2 | 0.0 | 0.0 |
+| sap_story | 9 | 17 | 71% | 7.3 | 0.0 | 0.0 |
 | meme | 1 |  |  |  |  |  |
 
 ## By hook formula (medians)
@@ -103,8 +106,9 @@ Followers: 9  ·  reels tracked: 79
 | hook formula | Reels | Views | Skip rate | Avg watch (s) | Sends/1k reach | Saves/1k reach |
 |---|---|---|---|---|---|---|
 | numbered | 1 | 98 | 87% | 2.9 | 0.0 | 0.0 |
+| interviewer | 1 | 71 | 68% | 7.3 | 0.0 | 0.0 |
 | deadline | 1 | 54 | 76% | 5.6 | 0.0 | 0.0 |
-| what_happens | 6 | 16 | 83% | 9.2 | 0.0 | 0.0 |
+| what_happens | 8 | 17 | 76% | 8.0 | 0.0 | 0.0 |
 | expect_reality | 1 |  |  |  |  |  |
 
 _Metrics Instagram did not return for reels: comments, follows, ig_reels_avg_watch_time, ig_reels_video_view_total_time, likes, profile_visits, reach, reels_skip_rate, saved, shares, total_interactions, views_
