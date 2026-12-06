@@ -22,7 +22,10 @@ export function castLook(role = 'staff', seed = 'x') {
   const base = { skin: P('sk', SKIN), hair: P('hc', HAIR), color: P('c1', CLOTH), color2: P('c2', CLOTH), glasses: r % 3 === 0, beard: r % 5 === 1, tall: 0.92 + (r % 17) / 100, wide: 0.9 + (r % 13) / 60, earrings: false };
   const fem = r % 2 === 0;
   base.hairStyle = fem ? P('hf', ['long', 'bun', 'ponytail', 'curly', 'long']) : P('hm', ['short', 'side', 'spiky', 'curly', 'bald', 'short']);
+  base.moustache = !fem && (r % 7 === 2 || r % 7 === 4 || base.beard);   // char step 2: moustache option (common for Indian men)
+  base.lashes = fem;
   if (fem) { base.beard = false; base.earrings = r % 4 === 0; }
+  if (['boss', 'ceo', 'auditor'].includes(role) && r % 3 !== 1) base.greyHair = true;   // salt-and-pepper for senior roles
   const R = {
     dev:        { outfit: P('o', ['hoodie', 'tee', 'sweater']), prop: 'laptop' },
     intern:     { outfit: P('o', ['tee', 'shirt', 'sweater']), prop: P('p', ['phone', 'tablet', 'clipboard']) },
@@ -40,6 +43,25 @@ export function castLook(role = 'staff', seed = 'x') {
     staff:      { outfit: P('o', ['shirt', 'tee', 'sweater']), prop: 'none' },
   }[role] || {};
   return { ...base, ...R };
+}
+
+const shade = (hex, k) => { const n = parseInt(hex.slice(1), 16), f = v => Math.max(0, Math.min(255, Math.round(v * k)));
+  return `rgb(${f(n >> 16)},${f((n >> 8) & 255)},${f(n & 255)})`; };
+// char step 2 (face): eyebrows always (shaped by mood), a small nose, lashes and moustache options
+function features(g, t, mood, ex, L) {
+  const brow = L.greyHair ? '#5E6068' : (L.hair === '#C9A15A' ? '#7A5A2A' : '#1E1A1A');
+  g.strokeStyle = brow; g.lineWidth = 4.5; g.lineCap = 'round';
+  if (mood !== 'shock' && mood !== 'angry') {
+    const lift = { sad: [5, -4], cry: [5, -4], dead: [0, 0], think: [-6, 2], smug: [-3, 1], happy: [-2, -2], sweat: [3, -3] }[mood] || [0, 0];
+    [-1, 1].forEach(sd => { const ix = sd * 8 + ex, ox = sd * 26 + ex, lf = sd > 0 && mood === 'think' ? -6 : lift[0];
+      g.beginPath(); g.moveTo(ix, -13 + lf * 0.2 + lift[1]); g.quadraticCurveTo(sd * 17 + ex, -19 + lf * 0.5, ox, -14 + lf); g.stroke(); });
+  }
+  if (L.lashes && !['dead', 'shock'].includes(mood)) { g.strokeStyle = '#14161C'; g.lineWidth = 2.5;
+    [-1, 1].forEach(sd => { const cx = sd * 16 + ex; g.beginPath(); g.moveTo(cx + sd * 4, -1); g.lineTo(cx + sd * 9, -5); g.moveTo(cx + sd * 6, 1); g.lineTo(cx + sd * 11, -1); g.stroke(); }); }
+  g.strokeStyle = shade(L.skin, 0.72); g.lineWidth = 3; g.beginPath(); g.moveTo(ex * 0.7 + 1, 2); g.quadraticCurveTo(ex * 0.7 + 6, 12, ex * 0.7 - 2, 13); g.stroke();
+  if (L.moustache && mood !== 'shock') { g.fillStyle = L.greyHair ? '#6B6D74' : L.hair; g.beginPath();
+    g.moveTo(ex * 0.5, 16); g.quadraticCurveTo(-10 + ex * 0.5, 13, -17 + ex * 0.5, 21); g.quadraticCurveTo(-8 + ex * 0.5, 19, ex * 0.5, 20);
+    g.quadraticCurveTo(8 + ex * 0.5, 19, 17 + ex * 0.5, 21); g.quadraticCurveTo(10 + ex * 0.5, 13, ex * 0.5, 16); g.fill(); }
 }
 
 function face(g, t, mood, ex, skin, happy) {
@@ -78,6 +100,8 @@ function hair(g, L, behind) {
   if (st === 'bun') { g.arc(0, -14, 47, Math.PI, Math.PI * 2); g.fill(); g.beginPath(); g.arc(0, -62, 20, 0, TAU); g.fill(); return; }
   if (st === 'cap') { g.fillStyle = L.color2; g.arc(0, -14, 49, Math.PI, Math.PI * 2); g.fill(); rr(g, -6, -22, 70, 12, 6); g.fill(); return; }
   g.arc(0, -14, 47, Math.PI, Math.PI * 2); g.fill();   // short / long / ponytail top
+  if (L.greyHair) { g.strokeStyle = 'rgba(235,235,240,.55)'; g.lineWidth = 2.5; for (let k = 0; k < 7; k++) { const a = Math.PI * (1.12 + k * 0.11);
+    g.beginPath(); g.moveTo(Math.cos(a) * 26, -14 + Math.sin(a) * 26); g.lineTo(Math.cos(a) * 44, -14 + Math.sin(a) * 44); g.stroke(); } }
 }
 
 /** Draw one character. */
@@ -141,13 +165,16 @@ export function character(g, x, y, s, t, L, o = {}) {
   if (pr === 'keys') { g.strokeStyle = '#C9CEDA'; g.lineWidth = 4; g.beginPath(); g.arc(-80, 40, 10, 0, TAU); g.moveTo(-80, 50); g.lineTo(-80, 70); g.stroke(); }
   // head
   g.translate(0, -96);
+  if (L.greyHair && L.hair !== '#8C8C8C') L = { ...L, hair: '#4A4B52' };   // salt-and-pepper base
   hair(g, L, true);
-  g.fillStyle = L.skin; g.beginPath(); g.arc(0, 0, 46, 0, TAU); g.fill();
+  g.fillStyle = L.skin; [-1, 1].forEach(sd => { g.beginPath(); g.ellipse(sd * 45, 6, 9, 13, 0, 0, TAU); g.fill(); });   // ears (char step 2)
+  g.fillStyle = shade(L.skin, 0.8); [-1, 1].forEach(sd => { g.beginPath(); g.ellipse(sd * 46, 6, 4, 7, 0, 0, TAU); g.fill(); });
+  g.fillStyle = L.skin; g.beginPath(); g.ellipse(0, 1, 44, 49, 0, 0, TAU); g.fill();   // slightly oval head
   if (L.beard) { g.fillStyle = L.hair; g.beginPath(); g.arc(0, 8, 44, 0.15 * Math.PI, 0.85 * Math.PI); g.quadraticCurveTo(0, 30, 38, 20); g.fill(); }
   hair(g, L, false);
   if (L.helmet) { g.fillStyle = '#F2C230'; g.beginPath(); g.arc(0, -12, 50, Math.PI, Math.PI * 2); g.fill(); rr(g, -58, -16, 116, 12, 6); g.fill(); }
-  if (L.earrings) { g.fillStyle = ACC; g.beginPath(); g.arc(-46, 14, 5, 0, TAU); g.arc(46, 14, 5, 0, TAU); g.fill(); }
-  face(g, t, mood, ex, L.skin, happy);
+  if (L.earrings) { g.fillStyle = ACC; g.beginPath(); g.arc(-46, 20, 5, 0, TAU); g.arc(46, 20, 5, 0, TAU); g.fill(); }
+  face(g, t, mood, ex, L.skin, happy); features(g, t, mood, ex, L);
   if (L.glasses) { g.strokeStyle = '#14161C'; g.lineWidth = 3; g.beginPath(); g.arc(-16 + ex, 4, 12, 0, TAU); g.moveTo(28 + ex, 4); g.arc(16 + ex, 4, 12, 0, TAU); g.moveTo(-4 + ex, 4); g.lineTo(4 + ex, 4); g.stroke(); }
   if (o.talk) { const k = (Math.sin(t * 18) + 1) / 2; g.fillStyle = '#14161C'; g.beginPath(); g.ellipse(ex * 0.5, 22, 7, 3 + k * 6, 0, 0, TAU); g.fill(); }
   g.restore();
