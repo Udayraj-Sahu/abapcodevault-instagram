@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-06",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "sap_story",
+   "hook_formula": "what_happens",
+   "series": "p2p",
+   "episode": 2,
+   "tag": "SAP PROCURE TO PAY",
+   "time": "21:15",
+   "slug": "p2p-purchase-order",
+   "voice": "bm_george",
+   "voice_lang": "en",
+   "pace": "fast",
+   "style": {
+    "accent": "#FF5FA2",
+    "bg": "midnight",
+    "captions": "lower",
+    "motion": "tilt",
+    "sfx": "minimal",
+    "voice": "bm_george",
+    "pace": "fast",
+    "grid": false,
+    "cuts": [
+     "glitch",
+     "flash",
+     "spin",
+     "slice"
+    ],
+    "cast_seed": "30419bc4"
+   },
+   "devices": [
+    "WhatsApp chat storm + wall clock",
+    "vendor quote bar race",
+    "PR card flips into PO card",
+    "header/item two-panel screen with typewriter",
+    "approval ladder with climbing PO token",
+    "envelope flying along a route to the vendor"
+   ],
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Six PM. No bearings, and the line stops tomorrow. Here's what happens inside SAP.",
+     "spoken": "6 PM. No bearings, and the line stops tomorrow. Here's what happens inside SAP."
+    },
+    {
+     "kind": "scene",
+     "scene": "quotes",
+     "voiceover": "Priya, the buyer, has three quotes. Rathi Steel, nine lakh. Mehta, eight point one. Kumar Bearings, seven point two. She picks Kumar.",
+     "spoken": "Priya, the buyer, has three quotes. Rathi Steel, 9 lakh. Mehta, 8.1. Kumar Bearings, 7.2. She picks Kumar."
+    },
+    {
+     "kind": "scene",
+     "scene": "flip",
+     "voiceover": "She doesn't type it again. She pulls the approved requisition into a purchase order. Same item, same quantity, now with a vendor and a price.",
+     "spoken": "She doesn't type it again. She pulls the approved requisition into a purchase order. Same item, same quantity, now with a vendor and a price."
+    },
+    {
+     "kind": "scene",
+     "scene": "me21n",
+     "voiceover": "Tee code M E twenty-one N. Vendor, Kumar. Purchasing org, one thousand. Net price, three sixty a piece. Delivery, Friday. She hits save.",
+     "spoken": "T code M E 21 N. Vendor, Kumar. Purchasing org, one thousand. Net price, three sixty a piece. Delivery, Friday. She hits save."
+    },
+    {
+     "kind": "scene",
+     "scene": "ladder",
+     "voiceover": "Seven lakh is over her limit. So the release strategy sends it up. The purchase manager approves. Then the plant head. Only now is the order real.",
+     "spoken": "7 lakh is over her limit. So the release strategy sends it up. The purchase manager approves. Then the plant head. Only now is the order real."
+    },
+    {
+     "kind": "scene",
+     "scene": "send",
+     "voiceover": "On release, SAP emails the PO to Kumar Bearings as a PDF. That PDF and the email? I built that. Send this to a buyer who still emails Excel sheets.",
+     "spoken": "On release, SAP emails the PO to Kumar Bearings as a PDF. That PDF and the email? I built that. Send this to a buyer who still emails Excel sheets."
+    }
+   ],
+   "caption": "6 PM. No bearings, and the line stops tomorrow. What happens inside SAP? (ME21N purchase order explained)\n\nA purchase order is the legal promise to the vendor. Created with reference to the requisition, it copies material and quantity and adds supplier, price and delivery date. If its value crosses a limit, the release strategy blocks it until each approver releases it (ME29N). Only a released PO is sent to the vendor, usually by output type NEU.\n\nNext in the series: the bearings arrive - goods receipt in MIGO.\n\nSend this to a buyer who still emails Excel sheets.",
+   "hashtags": [
+    "#sapabap",
+    "#sapmm",
+    "#s4hana",
+    "#sapdeveloper"
+   ]
+  }
+ ]
+}

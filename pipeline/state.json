@@ -605,7 +605,7 @@
    "started": "2026-12-03",
    "slot": "all",
    "season": "p2p",
-   "next_episode": 2,
+   "next_episode": 3,
    "done": [
     {
      "date": "2026-12-03",
@@ -669,6 +669,13 @@
      "episode": 1,
      "slug": "p2p-purchase-requisition",
      "topic": "purchase requisition ME51N"
+    },
+    {
+     "date": "2026-12-06",
+     "series": "p2p",
+     "episode": 2,
+     "slug": "p2p-purchase-order",
+     "topic": "purchase order ME21N + release"
     }
    ],
    "slots": [
@@ -736,6 +743,26 @@
       "wipe"
      ],
      "cast_seed": "1ff1d7fc"
+    }
+   },
+   {
+    "slug": "p2p-purchase-order",
+    "style": {
+     "accent": "#FF5FA2",
+     "bg": "midnight",
+     "captions": "lower",
+     "motion": "tilt",
+     "sfx": "minimal",
+     "voice": "bm_george",
+     "pace": "fast",
+     "grid": false,
+     "cuts": [
+      "glitch",
+      "flash",
+      "spin",
+      "slice"
+     ],
+     "cast_seed": "30419bc4"
     }
    }
   ],

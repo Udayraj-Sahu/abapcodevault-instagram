@@ -1,0 +1,9 @@
+6 PM. No bearings, and the line stops tomorrow. What happens inside SAP? (ME21N purchase order explained)
+
+A purchase order is the legal promise to the vendor. Created with reference to the requisition, it copies material and quantity and adds supplier, price and delivery date. If its value crosses a limit, the release strategy blocks it until each approver releases it (ME29N). Only a released PO is sent to the vendor, usually by output type NEU.
+
+Next in the series: the bearings arrive - goods receipt in MIGO.
+
+Send this to a buyer who still emails Excel sheets.
+
+#sapabap #sapmm #s4hana #sapdeveloper
