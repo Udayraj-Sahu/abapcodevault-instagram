@@ -1,0 +1,7 @@
+Interviewer asks: how does an IDoc get into SAP? Most freshers say it's just a file (SAP IDoc inbound explained)
+
+The path: EDI / middleware > port > partner profile WE20 > process code (ORDE calls IDOC_INPUT_ORDERS) > status 53 and a sales order. WE02 / WE05 show every IDoc with its status records; 51 is an error you can fix and reprocess with BD87.
+
+Send this to someone who still thinks it's just a file.
+
+#sapabap #sapsd #sapinterview #s4hana #sapdeveloper

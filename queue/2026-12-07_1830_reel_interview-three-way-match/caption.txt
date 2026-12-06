@@ -1,0 +1,7 @@
+Interviewer asks: what's a three-way match? Most freshers check only the invoice (SAP MIRO explained)
+
+Purchase order, goods receipt and vendor invoice must agree on quantity and price. If the invoice is outside the tolerance limits, MIRO posts it with payment block R, and it stays unpaid until someone releases it (MRBR).
+
+Send this to a friend preparing for an MM interview.
+
+#sapabap #sapmm #sapinterview #s4hana #sapdeveloper

@@ -587,7 +587,20 @@
    "expect_reality",
    "pov"
   ],
-  "breakouts": [],
+  "breakouts": [
+   {
+    "folder": "2026-12-05_1830_reel_o2c-recap-interview",
+    "views": 582,
+    "saves": 18,
+    "shares": 5,
+    "seen": "2026-12-06",
+    "follow_ups": [
+     "interview-procure-to-pay",
+     "interview-three-way-match",
+     "interview-idoc-inbound"
+    ]
+   }
+  ],
   "log": [
    "2026-12-01: switched to the viral plan; baseline median views ~80, skip rate ~90%, sends ~0.04/reel (68 lesson reels)",
    "2026-12-01 night: no viral-plan reels measured yet (first ones post 2 Dec); old lesson baseline median ~80 views, ~90% skip. Decision: standard Wed rotation, first tests of numbered, deadline, expect_reality; nothing retired.",
@@ -599,7 +612,11 @@
    "2026-12-04: insights (3 story reels, hours old): sap_story median skip 62% / watch 10.6 s vs ~90% / ~2.5 s for the old lessons; n<5 so no hook retirement or rotation change; keep all 3 slots on SAP Story. Queued O2C ep 4 PGI, 5 billing, 6 invoice PDF; next ep 7 payment F-28.",
    "2026-12-05: user rule: no two reels alike (colour, background, captions, motion, sfx, voice, pace, scene devices) until one reel reaches 20,000 views, then lock that style; background music removed.",
    "2026-12-05: user: make characters more authentic -> nightly improvement priority (NIGHTLY_RUN step 12, 5 steps).",
-   "2026-12-05: insights REPORT.md not refreshed since 3 Dec 22:57 (no data for the 4 Dec reels yet); no hook/rotation decision; style-pack learning not possible yet. Queued O2C ep 7 F-28, ep 8 recap (interview frame, hook interviewer), P2P ep 1 ME51N; next P2P ep 2 PO ME21N."
+   "2026-12-05: insights REPORT.md not refreshed since 3 Dec 22:57 (no data for the 4 Dec reels yet); no hook/rotation decision; style-pack learning not possible yet. Queued O2C ep 7 F-28, ep 8 recap (interview frame, hook interviewer), P2P ep 1 ME51N; next P2P ep 2 PO ME21N.",
+   {
+    "date": "2026-12-06",
+    "note": "Breakout: O2C interview recap 582 views / 18 saves / 5 shares vs 10-110 for story episodes. 7 Dec = 3 interview follow-ups; from then 2 of 3 daily reels use the interview format (VIRAL_PLAN 11)."
+   }
   ],
   "story": {
    "started": "2026-12-03",
@@ -763,6 +780,66 @@
       "slice"
      ],
      "cast_seed": "30419bc4"
+    }
+   },
+   {
+    "slug": "interview-procure-to-pay",
+    "style": {
+     "accent": "#B7F34A",
+     "bg": "forest",
+     "captions": "word",
+     "motion": "drift",
+     "sfx": "soft",
+     "voice": "bf_emma",
+     "pace": "calm",
+     "grid": true,
+     "cuts": [
+      "stamp",
+      "whip",
+      "iris",
+      "wipe"
+     ],
+     "cast_seed": "2a40ff62"
+    }
+   },
+   {
+    "slug": "interview-three-way-match",
+    "style": {
+     "accent": "#2EE6A6",
+     "bg": "navy",
+     "captions": "lower",
+     "motion": "vertical",
+     "sfx": "standard",
+     "voice": "am_echo",
+     "pace": "snappy",
+     "grid": false,
+     "cuts": [
+      "glitch",
+      "zoomthrough",
+      "spin",
+      "flash"
+     ],
+     "cast_seed": "31c6d08a"
+    }
+   },
+   {
+    "slug": "interview-idoc-inbound",
+    "style": {
+     "accent": "#FF8A3D",
+     "bg": "plum",
+     "captions": "kinetic",
+     "motion": "horizontal",
+     "sfx": "punchy",
+     "voice": "bm_daniel",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [
+      "slice",
+      "stamp",
+      "iris",
+      "wipe"
+     ],
+     "cast_seed": "89bdc41c"
     }
    }
   ],

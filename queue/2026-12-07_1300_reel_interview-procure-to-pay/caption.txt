@@ -1,0 +1,7 @@
+Interviewer asks: explain Procure to Pay. Most freshers stop at two steps (SAP ME51N to F110 explained)
+
+The five steps: purchase requisition ME51N, purchase order ME21N, goods receipt MIGO (movement 101), vendor invoice MIRO, payment run F110. Goods receipt and invoice each post to finance automatically through the GR/IR account, and ME23N > PO history shows the whole chain on one tab.
+
+Send this to someone with an SAP interview this week.
+
+#sapabap #sapmm #sapinterview #s4hana #sapdeveloper

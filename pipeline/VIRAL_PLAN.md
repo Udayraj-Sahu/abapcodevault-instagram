@@ -234,3 +234,18 @@ format stays (section 9); everything about how it looks and sounds changes from 
    reels now use its style".
 6. Keep improving every night (NIGHTLY_RUN step 12) - improvements now also add NEW options to the picker (a new
    caption style, motion, theme or sound pack) so the variety keeps growing.
+
+## 11. First breakout: the "Interviewer asks" format (6 Dec 2026)
+o2c-recap-interview (5 Dec 18:30): 582 views, reach 438, 15 likes, 5 shares, 18 saves, 58% skip, 12.5 s average watch,
+about 6x every other reel. The step-by-step SAP Story episodes got 10-110 views and almost no saves or shares.
+What worked: the hook is an interview question ("Interviewer asks: explain X"), a named fresher freezes, "most
+freshers say <short wrong answer>", then the full answer as N numbered steps, one real SAP screen as "the line that
+gets you hired", where the developer fits, and "Send this to someone with an SAP interview this week". People save
+it to study and send it to friends with interviews.
+Rule from 7 Dec: at least TWO of the three daily reels use this format (pillar "interview", hook_formula
+"interviewer"), built with pipeline/keynote/page/scenes/_interview.js (makeInterview(config): question, wrong answer,
+steps [[tcode, name, what]], step cue words, proof screen rows, developer pins). See interview-procure-to-pay.js,
+interview-three-way-match.js and interview-idoc-inbound.js. The style pack still changes every reel (section 10); the
+structure stays. Topics: SAP process flows and classic interview questions a fresher gets asked (O2C, P2P, R2R,
+three-way match, IDoc, BAPI vs BAdI, user exit vs BAdI, SELECT in a loop, ALV, smartform vs Adobe form, RFC, LUW,
+lock objects, update task, CDS). The third slot may continue the SAP Story season. Re-check after a week of numbers.
