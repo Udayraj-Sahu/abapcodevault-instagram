@@ -21,6 +21,10 @@ import urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LOG = os.path.join(ROOT, "youtube.json")
 MAX_AGE_DAYS = 3
+# Backfill (user, 6 Dec): upload ALL reels published on Instagram that are not on YouTube yet, oldest first,
+# at most BACKFILL_PER_RUN per run so the channel isn't flooded (runs after every Instagram post).
+BACKFILL = True
+BACKFILL_PER_RUN = 4
 
 
 def http(method, url, data=None, headers=None):
@@ -90,14 +94,17 @@ def main():
         except ValueError:
             continue
         folder = os.path.join(ROOT, "queue", key)
-        if (now - when).days <= MAX_AGE_DAYS and os.path.exists(os.path.join(folder, "reel.mp4")):
+        if (BACKFILL or (now - when).days <= MAX_AGE_DAYS) and os.path.exists(os.path.join(folder, "reel.mp4")):
             todo.append((when, key, folder))
     if not todo:
         print("nothing new for YouTube")
         return
     token = access_token()
     failed = 0
-    for _, key, folder in sorted(todo):
+    todo = sorted(todo)
+    recent = [x for x in todo if (now - x[0]).days <= MAX_AGE_DAYS]
+    old = [x for x in todo if x not in recent][:BACKFILL_PER_RUN]
+    for _, key, folder in recent + old:   # newest reels first, then a few old ones
         try:
             vid, privacy, status = upload(token, folder)
             log[key] = {"video_id": vid, "privacy": privacy, "upload_status": status, "uploaded_at": now.isoformat(timespec="seconds")}
