@@ -1,0 +1,8 @@
+Interviewer asks: explain Hire to Retire. Most freshers stop at two steps (SAP HCM PA40 to payroll explained)
+
+The five stops: hiring action PA40, master data PA30 (infotypes like basic pay and bank details), time PA61, the payroll run (PC00_M40_CALC for India), and the leaving action in PA40. Payroll reads every infotype to turn gross pay into net pay.
+
+Which infotype holds basic pay? Comment the number.
+Send this to someone with an SAP interview this week.
+
+#sapabap #saphcm #sapinterview #s4hana #sapdeveloper

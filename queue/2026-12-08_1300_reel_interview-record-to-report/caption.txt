@@ -1,0 +1,8 @@
+Interviewer asks: explain Record to Report. Most freshers stop at two steps (SAP FB50 to F.01 explained)
+
+The five stops: journal entry FB50, accruals FBS1, depreciation run AFAB, close the posting period in OB52, financial statements F.01. Because every posting has an equal debit and credit, the balance sheet always balances.
+
+Which step would you forget? Comment the T-code.
+Send this to someone with an SAP interview this week.
+
+#sapabap #sapfico #sapinterview #s4hana #sapdeveloper

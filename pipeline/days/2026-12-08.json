@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-08",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "series": "standalone",
+   "tag": "SAP INTERVIEW",
+   "time": "13:00",
+   "slug": "interview-record-to-report",
+   "voice": "bm_george",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#FF4D4D",
+    "bg": "teal",
+    "captions": "toast",
+    "motion": "zoom",
+    "sfx": "minimal",
+    "voice": "bm_george",
+    "pace": "calm",
+    "grid": false,
+    "cuts": [
+     "flash",
+     "spin",
+     "whip",
+     "glitch"
+    ],
+    "cast_seed": "0f8e677b"
+   },
+   "devices": [
+    "interview desk + speech bubble",
+    "strike-through wrong answer + empty slots",
+    "metro-line timeline",
+    "real SAP screen proof",
+    "developer pins on the chain"
+   ],
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: explain Record to Report. Aditi freezes, and the clock is running.",
+     "spoken": "Interviewer asks: explain Record to Report. Aditi freezes, and the clock is running."
+    },
+    {
+     "kind": "scene",
+     "scene": "wrong",
+     "voiceover": "Most freshers say: post entries, then print the balance sheet. Two steps. The real answer has five, and three of them happen at month-end.",
+     "spoken": "Most freshers say: post entries, then print the balance sheet. Two steps. The real answer has five, and three of them happen at month-end."
+    },
+    {
+     "kind": "scene",
+     "scene": "stepsA",
+     "voiceover": "One, the journal entry, F B fifty. Every posting has a debit and a credit. Two, accruals, F B S one. Costs land in the month they belong to.",
+     "spoken": "One, the journal entry, FB50. Every posting has a debit and a credit. Two, accruals, FBS1. Costs land in the month they belong to."
+    },
+    {
+     "kind": "scene",
+     "scene": "stepsB",
+     "voiceover": "Three, depreciation, A F A B. Assets lose value every month. Four, close the posting period in O B fifty-two, so nobody posts into last month. Five, the financial statements, F dot zero one. Balance sheet, and profit and loss.",
+     "spoken": "Three, depreciation, AFAB. Assets lose value every month. Four, close the posting period in OB52, so nobody posts into last month. Five, the financial statements, F.01. Balance sheet, and profit and loss."
+    },
+    {
+     "kind": "scene",
+     "scene": "hire",
+     "voiceover": "Now the line that gets you hired. Open the balance sheet. Assets on one side, liabilities and equity on the other. The difference is zero, because every entry had a debit and a credit.",
+     "spoken": "Now the line that gets you hired. Open the balance sheet. Assets on one side, liabilities and equity on the other. The difference is zero, because every entry had a debit and a credit."
+    },
+    {
+     "kind": "scene",
+     "scene": "dev",
+     "voiceover": "So where does a developer fit? Journal entries come in through an Excel upload. Month-end runs as batch jobs. And management wants its own report. Developers build those. Which step would you forget? Comment the tee code. Send this to someone with an SAP interview this week.",
+     "spoken": "So where does a developer fit? Journal entries come in through an Excel upload. Month-end runs as batch jobs. And management wants its own report. Developers build those. Which step would you forget? Comment the T-code. Send this to someone with an SAP interview this week."
+    }
+   ],
+   "caption": "Interviewer asks: explain Record to Report. Most freshers stop at two steps (SAP FB50 to F.01 explained)\n\nThe five stops: journal entry FB50, accruals FBS1, depreciation run AFAB, close the posting period in OB52, financial statements F.01. Because every posting has an equal debit and credit, the balance sheet always balances.\n\nWhich step would you forget? Comment the T-code.\nSend this to someone with an SAP interview this week.",
+   "hashtags": [
+    "#sapabap",
+    "#sapfico",
+    "#sapinterview",
+    "#s4hana",
+    "#sapdeveloper"
+   ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "series": "standalone",
+   "tag": "SAP INTERVIEW",
+   "time": "18:30",
+   "slug": "interview-hire-to-retire",
+   "voice": "am_echo",
+   "voice_lang": "en",
+   "pace": "fast",
+   "style": {
+    "accent": "#7CB8FF",
+    "bg": "ember",
+    "captions": "boxed",
+    "motion": "vertical",
+    "sfx": "standard",
+    "voice": "am_echo",
+    "pace": "fast",
+    "grid": true,
+    "cuts": [
+     "wipe",
+     "slice",
+     "stamp",
+     "zoomthrough"
+    ],
+    "cast_seed": "7d1d5ac4"
+   },
+   "devices": [
+    "interview desk + speech bubble",
+    "strike-through wrong answer + empty slots",
+    "metro-line timeline",
+    "real SAP screen proof",
+    "developer pins on the chain"
+   ],
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: explain Hire to Retire. Vikram freezes, and the clock is running.",
+     "spoken": "Interviewer asks: explain Hire to Retire. Vikram freezes, and the clock is running."
+    },
+    {
+     "kind": "scene",
+     "scene": "wrong",
+     "voiceover": "Most freshers say: hire them, then pay the salary. Two steps. The real answer has five, and payroll reads every one of them.",
+     "spoken": "Most freshers say: hire them, then pay the salary. Two steps. The real answer has five, and payroll reads every one of them."
+    },
+    {
+     "kind": "scene",
+     "scene": "stepsA",
+     "voiceover": "One, the hiring action in P A forty. SAP creates the personnel number. Two, master data in P A thirty. Basic pay and bank details, each one an info type.",
+     "spoken": "One, the hiring action in PA40. SAP creates the personnel number. Two, master data in PA30. Basic pay and bank details, each one an infotype."
+    },
+    {
+     "kind": "scene",
+     "scene": "stepsB",
+     "voiceover": "Three, time in P A sixty-one. Leave and attendance. Four, the payroll run. Gross to net, with P F and tax deducted. Five, the leaving action, back in P A forty. Full and final settlement.",
+     "spoken": "Three, time in PA61. Leave and attendance. Four, the payroll run. Gross to net, with PF and tax deducted. Five, the leaving action, back in PA40. Full and final settlement."
+    },
+    {
+     "kind": "scene",
+     "scene": "hire",
+     "voiceover": "Now the line that gets you hired. The payslip comes from the info types. Gross pay, minus P F and tax, gives the net pay.",
+     "spoken": "Now the line that gets you hired. The payslip comes from the infotypes. Gross pay, minus PF and tax, gives the net pay."
+    },
+    {
+     "kind": "scene",
+     "scene": "dev",
+     "voiceover": "So where does a developer fit? New joiners come in through an upload. The payslip is a form. And full and final settlement needs custom reports. Developers build those. Which info type holds basic pay? Comment the number. Send this to someone with an SAP interview this week.",
+     "spoken": "So where does a developer fit? New joiners come in through an upload. The payslip is a form. And full and final settlement needs custom reports. Developers build those. Which infotype holds basic pay? Comment the number. Send this to someone with an SAP interview this week."
+    }
+   ],
+   "caption": "Interviewer asks: explain Hire to Retire. Most freshers stop at two steps (SAP HCM PA40 to payroll explained)\n\nThe five stops: hiring action PA40, master data PA30 (infotypes like basic pay and bank details), time PA61, the payroll run (PC00_M40_CALC for India), and the leaving action in PA40. Payroll reads every infotype to turn gross pay into net pay.\n\nWhich infotype holds basic pay? Comment the number.\nSend this to someone with an SAP interview this week.",
+   "hashtags": [
+    "#sapabap",
+    "#saphcm",
+    "#sapinterview",
+    "#s4hana",
+    "#sapdeveloper"
+   ]
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "series": "standalone",
+   "tag": "SAP INTERVIEW",
+   "time": "21:15",
+   "slug": "interview-sales-order-save",
+   "voice": "am_fenrir",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#A78BFA",
+    "bg": "midnight",
+    "captions": "kinetic",
+    "motion": "horizontal",
+    "sfx": "soft",
+    "voice": "am_fenrir",
+    "pace": "calm",
+    "grid": false,
+    "cuts": [
+     "whip",
+     "glitch",
+     "iris",
+     "flash"
+    ],
+    "cast_seed": "434e52db"
+   },
+   "devices": [
+    "interview desk + speech bubble",
+    "strike-through wrong answer + empty slots",
+    "metro-line timeline",
+    "real SAP screen proof",
+    "developer pins on the chain"
+   ],
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: you save an order. What happens? Neha freezes.",
+     "spoken": "Interviewer asks: you save an order. What happens? Neha freezes."
+    },
+    {
+     "kind": "scene",
+     "scene": "wrong",
+     "voiceover": "Most freshers say: it gets a number. That's it. The real answer has five checks, and one of them can block the order.",
+     "spoken": "Most freshers say: it gets a number. That's it. The real answer has five checks, and one of them can block the order."
+    },
+    {
+     "kind": "scene",
+     "scene": "stepsA",
+     "voiceover": "One, pricing. SAP reads the condition records, P R zero zero, and adds tax. Two, availability. SAP checks stock and confirms a delivery date.",
+     "spoken": "One, pricing. SAP reads the condition records, PR00, and adds tax. Two, availability. SAP checks stock and confirms a delivery date."
+    },
+    {
+     "kind": "scene",
+     "scene": "stepsB",
+     "voiceover": "Three, the credit check. Over the customer's limit? The order is blocked, and finance releases it in V K M one. Four, the incompletion log. Missing data, and the order is flagged incomplete. Five, the order number, and the document flow starts.",
+     "spoken": "Three, the credit check. Over the customer's limit? The order is blocked, and finance releases it in VKM1. Four, the incompletion log. Missing data, and the order is flagged incomplete. Five, the order number, and the document flow starts."
+    },
+    {
+     "kind": "scene",
+     "scene": "hire",
+     "voiceover": "Now the line that gets you hired. Open the order in V A zero three. It's priced, the date is confirmed, but the credit status is blocked. Nothing ships until finance releases it.",
+     "spoken": "Now the line that gets you hired. Open the order in VA03. It's priced, the date is confirmed, but the credit status is blocked. Nothing ships until finance releases it."
+    },
+    {
+     "kind": "scene",
+     "scene": "dev",
+     "voiceover": "So where does a developer fit? Custom pricing routines, checks in the save exit, and the order confirmation form. Developers build those. Which tee code releases a credit block? Comment it. Send this to someone with an SAP interview this week.",
+     "spoken": "So where does a developer fit? Custom pricing routines, checks in the save exit, and the order confirmation form. Developers build those. Which T-code releases a credit block? Comment it. Send this to someone with an SAP interview this week."
+    }
+   ],
+   "caption": "Interviewer asks: you save an order. What happens? Most freshers say it just gets a number (SAP VA01 explained)\n\nOn the way to a number, VA01 runs pricing (condition records), the availability check, the credit check, and the incompletion log. A credit block keeps the order from being delivered until finance releases it.\n\nWhich T-code releases a credit block? Comment it.\nSend this to someone with an SAP interview this week.",
+   "hashtags": [
+    "#sapabap",
+    "#sapsd",
+    "#sapinterview",
+    "#s4hana",
+    "#sapdeveloper"
+   ]
+  }
+ ]
+}

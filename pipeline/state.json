@@ -1,855 +1,922 @@
 {
-  "handle": "@abapcodevault",
-  "mode": "reels_only",
-  "last_queued_date": "2026-12-07",
-  "history": [
-    "4 ABAP 7.40 syntax tricks (old vs new)",
-    "sy-subrc cheat sheet",
-    "FOR ALL ENTRIES empty-table trap",
-    "Interview: Standard vs Sorted vs Hashed tables",
-    "Top 10 developer T-codes",
-    "ALV in 10 lines with CL_SALV_TABLE",
-    "SELECT inside LOOP: why it kills performance + fix",
-    "SD tables cheat sheet (VBAK, VBAP, LIKP, VBRK...)",
-    "Interview: Domain vs Data element",
-    "Debugging trick: /h and breakpoint at statement MESSAGE",
-    "ALV in 5 lines with CL_SALV_TABLE (reel)",
-    "VALUE #( ) operator quiz (reel)",
-    "Interview: STANDARD vs SORTED vs HASHED (reel)",
-    "Course 3.1 DDIC basics",
-    "Course 3.2 Domain part 1: Definition tab",
-    "Course announcement (12 Nov 1 PM)",
-    "Course roadmap: 13 modules (12 Nov 7:30 PM)",
-    "domain-what-why",
-    "select-in-loop",
-    "domain-where-used",
-    "domain-create",
-    "domain-format-block",
-    "faq-where-to-start",
-    "domain-dates-money",
-    "domain-output-characteristics",
-    "domain-fixed-values",
-    "value-operator-quiz",
-    "domain-intervals",
-    "domain-value-table",
-    "domain-key-points",
-    "itab-types-interview",
-    "domain-mistakes-interview",
-    "data-element-what-why",
-    "data-element-where-used",
-    "bapi-x-structure-trap",
-    "data-element-create",
-    "data-element-data-type-tab",
-    "Course 3.2 Data element part 5 Field Label tab",
-    "FOR ALL ENTRIES empty driver table (myth/fact reel)",
-    "Course 3.2 Data element part 6 Search help",
-    "Course 3.2 Data element part 7 Parameter ID (SET/GET)",
-    "Course 3.2 Data element part 8 Documentation = F1 help",
-    "Leading zeros bug: ALPHA conversion",
-    "Course 3.2 Data element part 9 Key points",
-    "Course 3.2 Data element part 10 Mistakes + interview",
-    "Course 3.2 Data element part 11 Recap quiz",
-    "Short dump in production: 5-step checklist (ST22)",
-    "Course 3.3 Tables part 1 What a database table is + why",
-    "Course 3.3 Tables part 2 Where a table connects (field, data element, domain, SE16N)",
-    "Course 3.3 Tables part 3 Transparent, pooled, cluster (BSEG ECC vs S/4HANA)",
-    "FAQ: How can I get an SAP system to practise ABAP for free? (BTP trial, Docker trial discontinued)",
-    "Course 3.3 Tables part 4 Create a table click by click (ZTAIRLINE)",
-    "Course 3.3 Tables part 5 Delivery Class (A/C + L,G,E,S,W, VBAK/T001)",
-    "Course 3.3 Tables part 6 Data Browser/Table View Maint.",
-    "Lock objects: ENQUEUE and DEQUEUE",
-    "Course 3.3 Tables part 7 Fields tab (SCARR)",
-    "Course 3.3 Tables part 8 Primary key and MANDT",
-    "Course 3.3 Tables part 9 Currency/Quantity fields (VBAK NETWR->WAERK, VBAP KWMENG->VRKME)",
-    "Forgetting BAPI_TRANSACTION_COMMIT",
-    "Course 3.3 Tables part 10 Technical settings: data class + size category (MARA/VBAK/T001)",
-    "Course 3.3 Tables part 11 Buffering (T001 yes, VBAK no)",
-    "Course 3.3 Tables part 12 Log data changes (rec/client, DBTABLOG, SCU3)",
-    "Interview: SELECT SINGLE vs UP TO 1 ROWS",
-    "Course 3.3 Tables part 13 Foreign key and check table (ZTAIRLINE-COUNTRY -> T005)",
-    "Course 3.3 Tables part 14 Cardinality (1/C left, 1/C/N/CN right)",
-    "Course 3.3 Tables part 15 Include vs append structures (ZS_ADDRESS, ZAVBAK-ZZPRIORITY)",
-    "READ TABLE without BINARY SEARCH on a sorted table",
-    "Course 3.3 Tables part 16 Table key points (keys first, MANDT, data elements, SCARR)",
-    "Course 3.3 Tables part 17 Table mistakes + interview (transparent table, check vs value table)",
-    "Course 3.3 Tables part 18 Recap quiz (delivery class, buffering, reference field, ZTAIRLINE)",
-    "FAQ: Classic ABAP or RAP first? (basics, SQL, CDS, then RAP)",
-    "Course 3.4 Structures part 1 What + why (ZS_CUSTOMER, component)",
-    "Course 3.4 Structures part 2 Where used (work area, BAPISDHD1, .INCLUDE, Where-Used List)",
-    "Course 3.4 Structures part 3 Create a structure in SE11 (Data type > Structure, $TMP)",
-    "GUI_UPLOAD doesn't work in background: why + fix",
-    "Course 3.4 Structures part 4 Components tab (KUNNR, NAME1_GP, ORT01_GP, LAND1)",
-    "Course 3.4 Structures part 5 Enhancement category (Extras, 4 categories, ZS_CUSTOMER)",
-    "Course 3.4 Structures part 6 Structures in code (ls_customer-name, CLEAR, MOVE-CORRESPONDING)",
-    "Hide/show fields with MODIF ID",
-    "Course 3.4 Structures part 7 Flat structures (ZS_ADDRESS 113 chars, STRING not flat)",
-    "Course 3.4 Structures part 8 Nested structures (ZS_VENDOR-ADDRESS, ls_vendor-address-city)",
-    "Cheat sheet: 5 T-codes seniors use (SAT, SE16H, SM50, SCI, SE39)",
-    "Career: ECC mainstream support ends 2027 (SAP dates, ATC custom code, CDS/RAP/clean core)",
-    "Meme: DEV works, QA works, PRD TSV_TNEW_PAGE_ALLOC_FAILED (tested with 12 rows)",
-    "SAP Story O2C ep 1: sales order VA01",
-    "SAP Story O2C ep 2: EDI / IDoc ORDERS05 order intake",
-    "SAP Story O2C ep 3: delivery VL01N + picking",
-    "SAP Story O2C ep 4: post goods issue VL02N (601, COGS/inventory entry, vehicle-number check)",
-    "SAP Story O2C ep 5: billing VF01 (F2, GST 18%, customer/revenue/GST entry, e-invoice IRN)",
-    "SAP Story O2C ep 6: invoice PDF (output RD00, print program, Adobe form SFP)",
-    "SAP Story O2C ep 7: customer payment F-28 (Pune dairy / FreshKart, clearing doc, bank statement auto-match)",
-    "SAP Story O2C ep 8: Order to Cash recap as interview question (5 steps, document flow, dev links)",
-    "SAP Story P2P ep 1: purchase requisition ME51N (Surat textile mill dye, not an order, release strategy)"
+ "handle": "@abapcodevault",
+ "mode": "reels_only",
+ "last_queued_date": "2026-12-08",
+ "history": [
+  "4 ABAP 7.40 syntax tricks (old vs new)",
+  "sy-subrc cheat sheet",
+  "FOR ALL ENTRIES empty-table trap",
+  "Interview: Standard vs Sorted vs Hashed tables",
+  "Top 10 developer T-codes",
+  "ALV in 10 lines with CL_SALV_TABLE",
+  "SELECT inside LOOP: why it kills performance + fix",
+  "SD tables cheat sheet (VBAK, VBAP, LIKP, VBRK...)",
+  "Interview: Domain vs Data element",
+  "Debugging trick: /h and breakpoint at statement MESSAGE",
+  "ALV in 5 lines with CL_SALV_TABLE (reel)",
+  "VALUE #( ) operator quiz (reel)",
+  "Interview: STANDARD vs SORTED vs HASHED (reel)",
+  "Course 3.1 DDIC basics",
+  "Course 3.2 Domain part 1: Definition tab",
+  "Course announcement (12 Nov 1 PM)",
+  "Course roadmap: 13 modules (12 Nov 7:30 PM)",
+  "domain-what-why",
+  "select-in-loop",
+  "domain-where-used",
+  "domain-create",
+  "domain-format-block",
+  "faq-where-to-start",
+  "domain-dates-money",
+  "domain-output-characteristics",
+  "domain-fixed-values",
+  "value-operator-quiz",
+  "domain-intervals",
+  "domain-value-table",
+  "domain-key-points",
+  "itab-types-interview",
+  "domain-mistakes-interview",
+  "data-element-what-why",
+  "data-element-where-used",
+  "bapi-x-structure-trap",
+  "data-element-create",
+  "data-element-data-type-tab",
+  "Course 3.2 Data element part 5 Field Label tab",
+  "FOR ALL ENTRIES empty driver table (myth/fact reel)",
+  "Course 3.2 Data element part 6 Search help",
+  "Course 3.2 Data element part 7 Parameter ID (SET/GET)",
+  "Course 3.2 Data element part 8 Documentation = F1 help",
+  "Leading zeros bug: ALPHA conversion",
+  "Course 3.2 Data element part 9 Key points",
+  "Course 3.2 Data element part 10 Mistakes + interview",
+  "Course 3.2 Data element part 11 Recap quiz",
+  "Short dump in production: 5-step checklist (ST22)",
+  "Course 3.3 Tables part 1 What a database table is + why",
+  "Course 3.3 Tables part 2 Where a table connects (field, data element, domain, SE16N)",
+  "Course 3.3 Tables part 3 Transparent, pooled, cluster (BSEG ECC vs S/4HANA)",
+  "FAQ: How can I get an SAP system to practise ABAP for free? (BTP trial, Docker trial discontinued)",
+  "Course 3.3 Tables part 4 Create a table click by click (ZTAIRLINE)",
+  "Course 3.3 Tables part 5 Delivery Class (A/C + L,G,E,S,W, VBAK/T001)",
+  "Course 3.3 Tables part 6 Data Browser/Table View Maint.",
+  "Lock objects: ENQUEUE and DEQUEUE",
+  "Course 3.3 Tables part 7 Fields tab (SCARR)",
+  "Course 3.3 Tables part 8 Primary key and MANDT",
+  "Course 3.3 Tables part 9 Currency/Quantity fields (VBAK NETWR->WAERK, VBAP KWMENG->VRKME)",
+  "Forgetting BAPI_TRANSACTION_COMMIT",
+  "Course 3.3 Tables part 10 Technical settings: data class + size category (MARA/VBAK/T001)",
+  "Course 3.3 Tables part 11 Buffering (T001 yes, VBAK no)",
+  "Course 3.3 Tables part 12 Log data changes (rec/client, DBTABLOG, SCU3)",
+  "Interview: SELECT SINGLE vs UP TO 1 ROWS",
+  "Course 3.3 Tables part 13 Foreign key and check table (ZTAIRLINE-COUNTRY -> T005)",
+  "Course 3.3 Tables part 14 Cardinality (1/C left, 1/C/N/CN right)",
+  "Course 3.3 Tables part 15 Include vs append structures (ZS_ADDRESS, ZAVBAK-ZZPRIORITY)",
+  "READ TABLE without BINARY SEARCH on a sorted table",
+  "Course 3.3 Tables part 16 Table key points (keys first, MANDT, data elements, SCARR)",
+  "Course 3.3 Tables part 17 Table mistakes + interview (transparent table, check vs value table)",
+  "Course 3.3 Tables part 18 Recap quiz (delivery class, buffering, reference field, ZTAIRLINE)",
+  "FAQ: Classic ABAP or RAP first? (basics, SQL, CDS, then RAP)",
+  "Course 3.4 Structures part 1 What + why (ZS_CUSTOMER, component)",
+  "Course 3.4 Structures part 2 Where used (work area, BAPISDHD1, .INCLUDE, Where-Used List)",
+  "Course 3.4 Structures part 3 Create a structure in SE11 (Data type > Structure, $TMP)",
+  "GUI_UPLOAD doesn't work in background: why + fix",
+  "Course 3.4 Structures part 4 Components tab (KUNNR, NAME1_GP, ORT01_GP, LAND1)",
+  "Course 3.4 Structures part 5 Enhancement category (Extras, 4 categories, ZS_CUSTOMER)",
+  "Course 3.4 Structures part 6 Structures in code (ls_customer-name, CLEAR, MOVE-CORRESPONDING)",
+  "Hide/show fields with MODIF ID",
+  "Course 3.4 Structures part 7 Flat structures (ZS_ADDRESS 113 chars, STRING not flat)",
+  "Course 3.4 Structures part 8 Nested structures (ZS_VENDOR-ADDRESS, ls_vendor-address-city)",
+  "Cheat sheet: 5 T-codes seniors use (SAT, SE16H, SM50, SCI, SE39)",
+  "Career: ECC mainstream support ends 2027 (SAP dates, ATC custom code, CDS/RAP/clean core)",
+  "Meme: DEV works, QA works, PRD TSV_TNEW_PAGE_ALLOC_FAILED (tested with 12 rows)",
+  "SAP Story O2C ep 1: sales order VA01",
+  "SAP Story O2C ep 2: EDI / IDoc ORDERS05 order intake",
+  "SAP Story O2C ep 3: delivery VL01N + picking",
+  "SAP Story O2C ep 4: post goods issue VL02N (601, COGS/inventory entry, vehicle-number check)",
+  "SAP Story O2C ep 5: billing VF01 (F2, GST 18%, customer/revenue/GST entry, e-invoice IRN)",
+  "SAP Story O2C ep 6: invoice PDF (output RD00, print program, Adobe form SFP)",
+  "SAP Story O2C ep 7: customer payment F-28 (Pune dairy / FreshKart, clearing doc, bank statement auto-match)",
+  "SAP Story O2C ep 8: Order to Cash recap as interview question (5 steps, document flow, dev links)",
+  "SAP Story P2P ep 1: purchase requisition ME51N (Surat textile mill dye, not an order, release strategy)",
+  "interview-record-to-report",
+  "interview-hire-to-retire",
+  "interview-sales-order-save"
+ ],
+ "recent_formats": {
+  "reel": [
+   "three_things",
+   "before_after",
+   "bug_hunt",
+   "live_coding",
+   "quiz",
+   "interview_chat",
+   "course_lesson",
+   "course_lesson",
+   "announcement",
+   "course_roadmap",
+   "course_lesson",
+   "before_after",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "faq",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "quiz",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "interview_chat",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "bug_hunt",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "myth_fact",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "before_after",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "story",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "faq",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "before_after",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "bug_hunt",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "interview_chat",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "myth_fact",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "faq",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "story",
+   "course_lesson",
+   "course_lesson",
+   "course_lesson",
+   "before_after",
+   "course_lesson",
+   "course_lesson"
   ],
-  "recent_formats": {
-    "reel": [
-      "three_things",
-      "before_after",
-      "bug_hunt",
-      "live_coding",
-      "quiz",
-      "interview_chat",
-      "course_lesson",
-      "course_lesson",
-      "announcement",
-      "course_roadmap",
-      "course_lesson",
-      "before_after",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "faq",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "quiz",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "interview_chat",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "bug_hunt",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "myth_fact",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "before_after",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "story",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "faq",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "before_after",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "bug_hunt",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "interview_chat",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "myth_fact",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "faq",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "story",
-      "course_lesson",
-      "course_lesson",
-      "course_lesson",
-      "before_after",
-      "course_lesson",
-      "course_lesson"
-    ],
-    "carousel": [],
-    "post": [],
-    "cover": []
+  "carousel": [],
+  "post": [],
+  "cover": []
+ },
+ "course": {
+  "about": "9 AM, 5 PM and 7:30 PM reels teach pipeline/syllabus.json in order. 'next' = the next lesson to start; 'pending_parts' = planned remaining parts of the current lesson (do these first, in order). Domain was re-split to 12 parts on 15 Nov (old part 5 became parts 5 + 6). Tables (3.3) planned on 20 Nov as 18 parts (deep-dive map). Structures & table types (3.4) planned on 28 Nov as 16 parts (deep-dive map).",
+  "next": {
+   "section": 3,
+   "lesson": 5
   },
-  "course": {
-    "about": "9 AM, 5 PM and 7:30 PM reels teach pipeline/syllabus.json in order. 'next' = the next lesson to start; 'pending_parts' = planned remaining parts of the current lesson (do these first, in order). Domain was re-split to 12 parts on 15 Nov (old part 5 became parts 5 + 6). Tables (3.3) planned on 20 Nov as 18 parts (deep-dive map). Structures & table types (3.4) planned on 28 Nov as 16 parts (deep-dive map).",
-    "next": {
-      "section": 3,
-      "lesson": 5
-    },
-    "pending_parts": [
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 9,
-        "parts": 16,
-        "title": "Deep structures",
-        "focus": "Map Q6: string, internal table or reference inside a structure; what changes (no plain byte copy, cannot be used everywhere)."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 10,
-        "parts": 16,
-        "title": "Table type: what + why",
-        "focus": "Map Q1-Q3 for table types: DDIC type for an internal table; needed for global FM/method parameters."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 11,
-        "parts": 16,
-        "title": "Create a table type: Line Type tab",
-        "focus": "Map Q4/Q5: SE11 > Data type > Table type; Line Type tab (line type = structure ZS_..., or predefined / reference type)."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 12,
-        "parts": 16,
-        "title": "Initialization and Access tab",
-        "focus": "Map Q5: access mode Standard / Sorted / Hashed / Index / Not specified; what each means in short."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 13,
-        "parts": 16,
-        "title": "Primary Key tab",
-        "focus": "Map Q5: key definition (standard key, row type, key components, not specified) and key category unique / non-unique."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 14,
-        "parts": 16,
-        "title": "Structures & table types key points",
-        "focus": "Map Q7."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 15,
-        "parts": 16,
-        "title": "Structures & table types mistakes + interview",
-        "focus": "Map Q8+Q9: changing a used structure, header lines, default key pitfall, flat vs deep; interview Q&A."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 16,
-        "parts": 16,
-        "title": "Structures & table types recap quiz",
-        "focus": "Map Q10: recap + quiz end card."
-      }
-    ],
-    "done": [
-      "3.1 DDIC basics",
-      "3.2 part 1 Domain Definition tab",
-      "3.2 Domain part 2 What a domain is and why we need it",
-      "3.2 Domain part 3 Where a domain is used",
-      "3.2 Domain part 4 Create a domain step by step",
-      "3.2 Domain part 5 Format block: Data Type, No. Characters, Decimal Places (CHAR, NUMC, DEC)",
-      "3.2 Domain part 6 Data types for dates, times, money (DATS, TIMS, CURR, QUAN)",
-      "3.2 Domain part 7 Output Characteristics (Output Length, Convers. Routine, Sign, Lower Case)",
-      "3.2 Domain part 8 Value Range tab: single values (fixed values)",
-      "3.2 Domain part 9 Value Range tab: intervals",
-      "3.2 Domain part 10 Value table: why it exists",
-      "3.2 Domain part 11 Domain key points",
-      "3.2 Domain part 12 Domain mistakes + interview questions",
-      "3.2 Data element part 1 What + why",
-      "3.2 Data element part 2 Where it's used",
-      "3.2 Data element part 3 Create a data element, click by click",
-      "3.2 Data element part 4 Data Type tab: domain vs predefined type",
-      "3.2 Data element part 5 Field Label tab",
-      "3.2 Data element part 6 Search help on a data element",
-      "3.2 Data element part 7 Parameter ID (SET/GET)",
-      "3.2 Data element part 8 Documentation = F1 help",
-      "3.2 Data element part 9 Data element key points",
-      "3.2 Data element part 10 Data element mistakes + interview",
-      "3.2 Data element part 11 Recap quiz",
-      "3.3 Tables part 1 What a database table is + why",
-      "3.3 Tables part 2 Where a table connects",
-      "3.3 Tables part 3 Transparent, pooled, cluster",
-      "3.3 Tables part 4 Create a table, click by click",
-      "3.3 Tables part 5 Delivery Class",
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 6,
-        "parts": 18,
-        "title": "Data Browser/Table View Maint.",
-        "focus": "Map Q5: Delivery and Maintenance tab field: Display/Maintenance Allowed, Allowed with Restrictions, Not Allowed; effect in SE16N / SM30."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 7,
-        "parts": 18,
-        "title": "Fields tab",
-        "focus": "Map Q5: Fields tab columns Field, Key, Initial Values, Data element; Data Element vs Predefined Type button; real example SCARR fields."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 8,
-        "parts": 18,
-        "title": "Primary key and MANDT",
-        "focus": "Map Q5/Q7: primary key = unique row; Key checkbox; MANDT first for client-dependent tables; what a duplicate key insert does (sy-subrc 4)."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 9,
-        "parts": 18,
-        "title": "Currency/Quantity Fields tab",
-        "focus": "Map Q5: CURR/QUAN fields need a reference table + reference field (CUKY/UNIT); example VBAK NETWR -> WAERK; activation error without it."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 10,
-        "parts": 18,
-        "title": "Technical Settings: data class + size category",
-        "focus": "Map Q5: SE11 Technical Settings; Data Class APPL0 (master), APPL1 (transaction), APPL2 (organisation/customizing); Size Category 0-9 = expected rows."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 11,
-        "parts": 18,
-        "title": "Buffering",
-        "focus": "Map Q6: Buffering not allowed / allowed but switched off / switched on; Single records, Generic area (No. of key fields), Fully buffered; why (fewer DB reads) and when not (data that changes often)."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 12,
-        "parts": 18,
-        "title": "Log data changes",
-        "focus": "Map Q6: Technical Settings Log Data Changes flag; needs profile parameter rec/client; where to see logs (SCU3); when to use."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 13,
-        "parts": 18,
-        "title": "Foreign key and check table",
-        "focus": "Map Q6: Entry help/check tab, foreign key dialog, check table, check required, error message when the value is not in the check table; example T005 for LAND1."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 14,
-        "parts": 18,
-        "title": "Cardinality",
-        "focus": "Map Q6: foreign key cardinality left/right (1:N, 1:CN, C:N ...) in plain words with one example."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 15,
-        "parts": 18,
-        "title": "Include vs append structures",
-        "focus": "Map Q6: .INCLUDE (reuse a structure in many tables) vs .APPEND (add customer fields to an SAP table without modification); ZZ field names."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 16,
-        "parts": 18,
-        "title": "Table key points",
-        "focus": "Map Q7: the key rules of tables in one reel."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 17,
-        "parts": 18,
-        "title": "Table mistakes + interview",
-        "focus": "Map Q8+Q9: common mistakes (no MANDT, wrong delivery class, buffering a changing table, missing reference field) + interview Q&A."
-      },
-      {
-        "syllabus": "3.3",
-        "topic": "Tables",
-        "part": 18,
-        "parts": 18,
-        "title": "Tables recap quiz",
-        "focus": "Map Q10: recap the whole topic + quiz end card."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 1,
-        "parts": 16,
-        "title": "What a structure is + why",
-        "focus": "Map Q1+Q2: a structure groups fields under one name and holds no data; loose fields vs one variable; component."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 2,
-        "parts": 16,
-        "title": "Where structures are used",
-        "focus": "Map Q3: program work area, function module/BAPI parameter (BAPISDHD1), table .INCLUDE; Where-Used List before changing."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 3,
-        "parts": 16,
-        "title": "Create a structure in SE11",
-        "focus": "Map Q4: SE11 > Data type radio > name ZS_... > Create > Structure; short description; every click."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 4,
-        "parts": 16,
-        "title": "The Components tab",
-        "focus": "Map Q5: Component, Typing Method, Component Type (data element) vs Predefined Type button; Data Type, Length, Short Description; activate."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 5,
-        "parts": 16,
-        "title": "Enhancement category",
-        "focus": "Map Q5/Q6: Extras > Enhancement Category before activation (Cannot Be Enhanced, Can Be Enhanced (Character-Type / Character-Type or Numeric / Deep)); the warning if not set."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 6,
-        "parts": 16,
-        "title": "Structures in code",
-        "focus": "Map Q5: DATA ls TYPE zs_x, component selector (hyphen), CLEAR, MOVE-CORRESPONDING basics; one real example."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 7,
-        "parts": 16,
-        "title": "Flat structures",
-        "focus": "Map Q6: only fixed-length elementary components; example ZS_ADDRESS."
-      },
-      {
-        "syllabus": "3.4",
-        "topic": "Structures & table types",
-        "part": 8,
-        "parts": 16,
-        "title": "Nested structures",
-        "focus": "Map Q6: a component that is itself a structure; ls-address-city; example."
-      }
-    ],
-    "terms": [
-      "Data Dictionary (DDIC)",
-      "domain",
-      "data type",
-      "length",
-      "conversion routine",
-      "technical shape (domain)",
-      "data element",
-      "Where-Used List",
-      "package",
-      "Local Object ($TMP)",
-      "FOR ALL ENTRIES",
-      "decimal places",
-      "CHAR",
-      "NUMC",
-      "DEC (packed number)",
-      "DATS",
-      "TIMS",
-      "CURR",
-      "QUAN",
-      "currency key (CUKY)",
-      "unit field (UNIT)",
-      "Output Characteristics",
-      "output length",
-      "Sign flag",
-      "Lower Case flag",
-      "RAP (newest programming model)",
-      "fixed value (single value)",
-      "Value Range tab",
-      "F4 help (value help)",
-      "interval (Lower Limit / Upper Limit)",
-      "value table",
-      "check table",
-      "foreign key",
-      "SE14 (database utility)",
-      "INT4",
-      "FLTP",
-      "internal table",
-      "STANDARD/SORTED/HASHED table",
-      "field label",
-      "Dictionary Ref (selection texts)",
-      "X structure (BAPI change flags)",
-      "BAPI_TRANSACTION_COMMIT",
-      "predefined type",
-      "reference type",
-      "Short/Medium/Long/Heading labels (10/20/40/55)",
-      "search help",
-      "search help parameter",
-      "Parameter ID",
-      "SAP memory",
-      "SET/GET PARAMETER",
-      "driver table (FOR ALL ENTRIES)",
-      "documentation (F1 help)",
-      "Performance Assistant",
-      "ALPHA = IN (string template)",
-      "database table",
-      "SE16N (shows a table's rows)",
-      "short dump / runtime error (ST22)",
-      "transparent table",
-      "pooled table / table pool",
-      "cluster table / table cluster",
-      "customer namespace (Z/Y)",
-      "package",
-      "Technical Settings",
-      "delivery class",
-      "client copy",
-      "Data Browser/Table View Maint. (SE16/SM30 access)",
-      "table view maintenance (SM30)",
-      "Fields tab",
-      "primary key / key field",
-      "MANDT (client field)",
-      "lock object (EZ/EY)",
-      "ENQUEUE_/DEQUEUE_ function modules",
-      "SM12 (lock entries)",
-      "reference field / reference table (Currency/Quantity Fields tab)",
-      "data class (APPL0/APPL1/APPL2)",
-      "size category (0-9)",
-      "table buffer",
-      "buffering types (single records, generic area, fully buffered)",
-      "Log data changes (table logging)",
-      "profile parameter rec/client",
-      "DBTABLOG (change log table)",
-      "SCU3 (table history)",
-      "Check required (foreign key)",
-      "foreign key table / field assignment",
-      "cardinality (left 1/C, right 1/C/N/CN)",
-      "structure (group of fields, holds no data)",
-      ".INCLUDE (include structure)",
-      "append structure",
-      "modification",
-      "ZZ/YY customer field prefix",
-      "Activate (creates the database table)",
-      "component (field of a structure)",
-      "work area",
-      "Data type option (SE11) / Create Type popup",
-      "Local Object ($TMP)",
-      "Typing Method (Types)",
-      "Component Type (data element)",
-      "Predefined Type button",
-      "enhancement category (Extras > Enhancement Category)",
-      "Not classified / Cannot Be Enhanced / Character-Type / Character-Type or Numeric / Deep",
-      "application server (AL11)",
-      "OPEN DATASET / READ DATASET / CLOSE DATASET",
-      "SY-BATCH",
-      "component selector (hyphen)",
-      "CLEAR",
-      "MOVE-CORRESPONDING (same-name fields)",
-      "flat structure (only fixed-length fields)",
-      "fixed-length types (CHAR, NUMC, DATS, TIMS, INT4, DEC)",
-      "STRING (grows, not fixed)",
-      "nested structure (structure as a component)",
-      "MODIF ID / screen-group1",
-      "LOOP AT SCREEN / MODIFY SCREEN",
-      "AT SELECTION-SCREEN OUTPUT",
-      "USER-COMMAND (radio button)"
+  "pending_parts": [
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 9,
+    "parts": 16,
+    "title": "Deep structures",
+    "focus": "Map Q6: string, internal table or reference inside a structure; what changes (no plain byte copy, cannot be used everywhere)."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 10,
+    "parts": 16,
+    "title": "Table type: what + why",
+    "focus": "Map Q1-Q3 for table types: DDIC type for an internal table; needed for global FM/method parameters."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 11,
+    "parts": 16,
+    "title": "Create a table type: Line Type tab",
+    "focus": "Map Q4/Q5: SE11 > Data type > Table type; Line Type tab (line type = structure ZS_..., or predefined / reference type)."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 12,
+    "parts": 16,
+    "title": "Initialization and Access tab",
+    "focus": "Map Q5: access mode Standard / Sorted / Hashed / Index / Not specified; what each means in short."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 13,
+    "parts": 16,
+    "title": "Primary Key tab",
+    "focus": "Map Q5: key definition (standard key, row type, key components, not specified) and key category unique / non-unique."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 14,
+    "parts": 16,
+    "title": "Structures & table types key points",
+    "focus": "Map Q7."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 15,
+    "parts": 16,
+    "title": "Structures & table types mistakes + interview",
+    "focus": "Map Q8+Q9: changing a used structure, header lines, default key pitfall, flat vs deep; interview Q&A."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 16,
+    "parts": 16,
+    "title": "Structures & table types recap quiz",
+    "focus": "Map Q10: recap + quiz end card."
+   }
+  ],
+  "done": [
+   "3.1 DDIC basics",
+   "3.2 part 1 Domain Definition tab",
+   "3.2 Domain part 2 What a domain is and why we need it",
+   "3.2 Domain part 3 Where a domain is used",
+   "3.2 Domain part 4 Create a domain step by step",
+   "3.2 Domain part 5 Format block: Data Type, No. Characters, Decimal Places (CHAR, NUMC, DEC)",
+   "3.2 Domain part 6 Data types for dates, times, money (DATS, TIMS, CURR, QUAN)",
+   "3.2 Domain part 7 Output Characteristics (Output Length, Convers. Routine, Sign, Lower Case)",
+   "3.2 Domain part 8 Value Range tab: single values (fixed values)",
+   "3.2 Domain part 9 Value Range tab: intervals",
+   "3.2 Domain part 10 Value table: why it exists",
+   "3.2 Domain part 11 Domain key points",
+   "3.2 Domain part 12 Domain mistakes + interview questions",
+   "3.2 Data element part 1 What + why",
+   "3.2 Data element part 2 Where it's used",
+   "3.2 Data element part 3 Create a data element, click by click",
+   "3.2 Data element part 4 Data Type tab: domain vs predefined type",
+   "3.2 Data element part 5 Field Label tab",
+   "3.2 Data element part 6 Search help on a data element",
+   "3.2 Data element part 7 Parameter ID (SET/GET)",
+   "3.2 Data element part 8 Documentation = F1 help",
+   "3.2 Data element part 9 Data element key points",
+   "3.2 Data element part 10 Data element mistakes + interview",
+   "3.2 Data element part 11 Recap quiz",
+   "3.3 Tables part 1 What a database table is + why",
+   "3.3 Tables part 2 Where a table connects",
+   "3.3 Tables part 3 Transparent, pooled, cluster",
+   "3.3 Tables part 4 Create a table, click by click",
+   "3.3 Tables part 5 Delivery Class",
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 6,
+    "parts": 18,
+    "title": "Data Browser/Table View Maint.",
+    "focus": "Map Q5: Delivery and Maintenance tab field: Display/Maintenance Allowed, Allowed with Restrictions, Not Allowed; effect in SE16N / SM30."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 7,
+    "parts": 18,
+    "title": "Fields tab",
+    "focus": "Map Q5: Fields tab columns Field, Key, Initial Values, Data element; Data Element vs Predefined Type button; real example SCARR fields."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 8,
+    "parts": 18,
+    "title": "Primary key and MANDT",
+    "focus": "Map Q5/Q7: primary key = unique row; Key checkbox; MANDT first for client-dependent tables; what a duplicate key insert does (sy-subrc 4)."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 9,
+    "parts": 18,
+    "title": "Currency/Quantity Fields tab",
+    "focus": "Map Q5: CURR/QUAN fields need a reference table + reference field (CUKY/UNIT); example VBAK NETWR -> WAERK; activation error without it."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 10,
+    "parts": 18,
+    "title": "Technical Settings: data class + size category",
+    "focus": "Map Q5: SE11 Technical Settings; Data Class APPL0 (master), APPL1 (transaction), APPL2 (organisation/customizing); Size Category 0-9 = expected rows."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 11,
+    "parts": 18,
+    "title": "Buffering",
+    "focus": "Map Q6: Buffering not allowed / allowed but switched off / switched on; Single records, Generic area (No. of key fields), Fully buffered; why (fewer DB reads) and when not (data that changes often)."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 12,
+    "parts": 18,
+    "title": "Log data changes",
+    "focus": "Map Q6: Technical Settings Log Data Changes flag; needs profile parameter rec/client; where to see logs (SCU3); when to use."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 13,
+    "parts": 18,
+    "title": "Foreign key and check table",
+    "focus": "Map Q6: Entry help/check tab, foreign key dialog, check table, check required, error message when the value is not in the check table; example T005 for LAND1."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 14,
+    "parts": 18,
+    "title": "Cardinality",
+    "focus": "Map Q6: foreign key cardinality left/right (1:N, 1:CN, C:N ...) in plain words with one example."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 15,
+    "parts": 18,
+    "title": "Include vs append structures",
+    "focus": "Map Q6: .INCLUDE (reuse a structure in many tables) vs .APPEND (add customer fields to an SAP table without modification); ZZ field names."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 16,
+    "parts": 18,
+    "title": "Table key points",
+    "focus": "Map Q7: the key rules of tables in one reel."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 17,
+    "parts": 18,
+    "title": "Table mistakes + interview",
+    "focus": "Map Q8+Q9: common mistakes (no MANDT, wrong delivery class, buffering a changing table, missing reference field) + interview Q&A."
+   },
+   {
+    "syllabus": "3.3",
+    "topic": "Tables",
+    "part": 18,
+    "parts": 18,
+    "title": "Tables recap quiz",
+    "focus": "Map Q10: recap the whole topic + quiz end card."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 1,
+    "parts": 16,
+    "title": "What a structure is + why",
+    "focus": "Map Q1+Q2: a structure groups fields under one name and holds no data; loose fields vs one variable; component."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 2,
+    "parts": 16,
+    "title": "Where structures are used",
+    "focus": "Map Q3: program work area, function module/BAPI parameter (BAPISDHD1), table .INCLUDE; Where-Used List before changing."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 3,
+    "parts": 16,
+    "title": "Create a structure in SE11",
+    "focus": "Map Q4: SE11 > Data type radio > name ZS_... > Create > Structure; short description; every click."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 4,
+    "parts": 16,
+    "title": "The Components tab",
+    "focus": "Map Q5: Component, Typing Method, Component Type (data element) vs Predefined Type button; Data Type, Length, Short Description; activate."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 5,
+    "parts": 16,
+    "title": "Enhancement category",
+    "focus": "Map Q5/Q6: Extras > Enhancement Category before activation (Cannot Be Enhanced, Can Be Enhanced (Character-Type / Character-Type or Numeric / Deep)); the warning if not set."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 6,
+    "parts": 16,
+    "title": "Structures in code",
+    "focus": "Map Q5: DATA ls TYPE zs_x, component selector (hyphen), CLEAR, MOVE-CORRESPONDING basics; one real example."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 7,
+    "parts": 16,
+    "title": "Flat structures",
+    "focus": "Map Q6: only fixed-length elementary components; example ZS_ADDRESS."
+   },
+   {
+    "syllabus": "3.4",
+    "topic": "Structures & table types",
+    "part": 8,
+    "parts": 16,
+    "title": "Nested structures",
+    "focus": "Map Q6: a component that is itself a structure; ls-address-city; example."
+   }
+  ],
+  "terms": [
+   "Data Dictionary (DDIC)",
+   "domain",
+   "data type",
+   "length",
+   "conversion routine",
+   "technical shape (domain)",
+   "data element",
+   "Where-Used List",
+   "package",
+   "Local Object ($TMP)",
+   "FOR ALL ENTRIES",
+   "decimal places",
+   "CHAR",
+   "NUMC",
+   "DEC (packed number)",
+   "DATS",
+   "TIMS",
+   "CURR",
+   "QUAN",
+   "currency key (CUKY)",
+   "unit field (UNIT)",
+   "Output Characteristics",
+   "output length",
+   "Sign flag",
+   "Lower Case flag",
+   "RAP (newest programming model)",
+   "fixed value (single value)",
+   "Value Range tab",
+   "F4 help (value help)",
+   "interval (Lower Limit / Upper Limit)",
+   "value table",
+   "check table",
+   "foreign key",
+   "SE14 (database utility)",
+   "INT4",
+   "FLTP",
+   "internal table",
+   "STANDARD/SORTED/HASHED table",
+   "field label",
+   "Dictionary Ref (selection texts)",
+   "X structure (BAPI change flags)",
+   "BAPI_TRANSACTION_COMMIT",
+   "predefined type",
+   "reference type",
+   "Short/Medium/Long/Heading labels (10/20/40/55)",
+   "search help",
+   "search help parameter",
+   "Parameter ID",
+   "SAP memory",
+   "SET/GET PARAMETER",
+   "driver table (FOR ALL ENTRIES)",
+   "documentation (F1 help)",
+   "Performance Assistant",
+   "ALPHA = IN (string template)",
+   "database table",
+   "SE16N (shows a table's rows)",
+   "short dump / runtime error (ST22)",
+   "transparent table",
+   "pooled table / table pool",
+   "cluster table / table cluster",
+   "customer namespace (Z/Y)",
+   "package",
+   "Technical Settings",
+   "delivery class",
+   "client copy",
+   "Data Browser/Table View Maint. (SE16/SM30 access)",
+   "table view maintenance (SM30)",
+   "Fields tab",
+   "primary key / key field",
+   "MANDT (client field)",
+   "lock object (EZ/EY)",
+   "ENQUEUE_/DEQUEUE_ function modules",
+   "SM12 (lock entries)",
+   "reference field / reference table (Currency/Quantity Fields tab)",
+   "data class (APPL0/APPL1/APPL2)",
+   "size category (0-9)",
+   "table buffer",
+   "buffering types (single records, generic area, fully buffered)",
+   "Log data changes (table logging)",
+   "profile parameter rec/client",
+   "DBTABLOG (change log table)",
+   "SCU3 (table history)",
+   "Check required (foreign key)",
+   "foreign key table / field assignment",
+   "cardinality (left 1/C, right 1/C/N/CN)",
+   "structure (group of fields, holds no data)",
+   ".INCLUDE (include structure)",
+   "append structure",
+   "modification",
+   "ZZ/YY customer field prefix",
+   "Activate (creates the database table)",
+   "component (field of a structure)",
+   "work area",
+   "Data type option (SE11) / Create Type popup",
+   "Local Object ($TMP)",
+   "Typing Method (Types)",
+   "Component Type (data element)",
+   "Predefined Type button",
+   "enhancement category (Extras > Enhancement Category)",
+   "Not classified / Cannot Be Enhanced / Character-Type / Character-Type or Numeric / Deep",
+   "application server (AL11)",
+   "OPEN DATASET / READ DATASET / CLOSE DATASET",
+   "SY-BATCH",
+   "component selector (hyphen)",
+   "CLEAR",
+   "MOVE-CORRESPONDING (same-name fields)",
+   "flat structure (only fixed-length fields)",
+   "fixed-length types (CHAR, NUMC, DATS, TIMS, INT4, DEC)",
+   "STRING (grows, not fixed)",
+   "nested structure (structure as a component)",
+   "MODIF ID / screen-group1",
+   "LOOP AT SCREEN / MODIFY SCREEN",
+   "AT SELECTION-SCREEN OUTPUT",
+   "USER-COMMAND (radio button)"
+  ]
+ },
+ "improve_next": {
+  "visual": "typography",
+  "audio": "sound/timing"
+ },
+ "faq_done": [
+  "Where should a fresher start learning SAP ABAP, and in what order?",
+  "How can I get an SAP system to practise ABAP for free?",
+  "Should I learn classic ABAP or jump straight to ABAP on HANA / RAP?"
+ ],
+ "notes_link_live": false,
+ "viral": {
+  "started": "2026-12-02",
+  "rotation": {
+   "13:00": "interview",
+   "18:30": "interview",
+   "21:15": "interview"
+  },
+  "retired_hooks": [
+   "expect_reality",
+   "pov"
+  ],
+  "breakouts": [
+   {
+    "folder": "2026-12-05_1830_reel_o2c-recap-interview",
+    "views": 582,
+    "saves": 18,
+    "shares": 5,
+    "seen": "2026-12-06",
+    "follow_ups": [
+     "interview-procure-to-pay",
+     "interview-three-way-match",
+     "interview-idoc-inbound"
     ]
-  },
-  "improve_next": {
-    "visual": "typography",
-    "audio": "sound/timing"
-  },
-  "faq_done": [
-    "Where should a fresher start learning SAP ABAP, and in what order?",
-    "How can I get an SAP system to practise ABAP for free?",
-    "Should I learn classic ABAP or jump straight to ABAP on HANA / RAP?"
+   }
   ],
-  "notes_link_live": false,
-  "viral": {
-    "started": "2026-12-02",
-    "rotation": {
-      "13:00": "sap_story",
-      "18:30": "sap_story",
-      "21:15": "sap_story"
+  "log": [
+   "2026-12-01: switched to the viral plan; baseline median views ~80, skip rate ~90%, sends ~0.04/reel (68 lesson reels)",
+   "2026-12-01 night: no viral-plan reels measured yet (first ones post 2 Dec); old lesson baseline median ~80 views, ~90% skip. Decision: standard Wed rotation, first tests of numbered, deadline, expect_reality; nothing retired.",
+   "2026-12-02: user dropped memes; 21:15 slot is now a code quiz. Nightly + backup runs failed (usage limit); 3 Dec reels made in the chat session.",
+   "2026-12-03: user switched the 18:30 slot to the SAP Story series (how SAP runs a business); Ep 1 sales order VA01 queued for today 18:30, replacing select-star-two-fields.",
+   "2026-12-03: user set today only to 13:00 / 17:00 / 21:30 (Ep 1 moved to 17:00, quiz to 21:30); from 4 Dec back to 13:00 / 18:30 / 21:15.",
+   "2026-12-03 12:31: user: from today ALL three reels are SAP Story. Ep 1 moved to 13:00; bapi-vs-badi and the integer quiz unqueued (kept for later); Ep 2 at 17:00, Ep 3 at 21:30 today.",
+   "2026-12-03: user: all three daily reels are SAP Story from today. Today 13:00 ep1 VA01, 17:00 ep2 EDI/IDoc, 21:30 ep3 delivery. From 4 Dec: 13:00/18:30/21:15 = ep 4 (PGI), 5 (billing), 6 (invoice form).",
+   "2026-12-04: insights (3 story reels, hours old): sap_story median skip 62% / watch 10.6 s vs ~90% / ~2.5 s for the old lessons; n<5 so no hook retirement or rotation change; keep all 3 slots on SAP Story. Queued O2C ep 4 PGI, 5 billing, 6 invoice PDF; next ep 7 payment F-28.",
+   "2026-12-05: user rule: no two reels alike (colour, background, captions, motion, sfx, voice, pace, scene devices) until one reel reaches 20,000 views, then lock that style; background music removed.",
+   "2026-12-05: user: make characters more authentic -> nightly improvement priority (NIGHTLY_RUN step 12, 5 steps).",
+   "2026-12-05: insights REPORT.md not refreshed since 3 Dec 22:57 (no data for the 4 Dec reels yet); no hook/rotation decision; style-pack learning not possible yet. Queued O2C ep 7 F-28, ep 8 recap (interview frame, hook interviewer), P2P ep 1 ME51N; next P2P ep 2 PO ME21N.",
+   {
+    "date": "2026-12-06",
+    "note": "Breakout: O2C interview recap 582 views / 18 saves / 5 shares vs 10-110 for story episodes. 7 Dec = 3 interview follow-ups; from then 2 of 3 daily reels use the interview format (VIRAL_PLAN 11)."
+   },
+   {
+    "date": "2026-12-07",
+    "note": "Main 2:07 AM run: all 3 slots for 7 Dec were already queued on 6 Dec (interview follow-ups to the O2C recap breakout, VIRAL_PLAN 11) and kept unchanged. Insights 6 Dec 22:25: p2p-purchase-order 46 views/21% skip after ~1 h, too early to judge; decision: keep 2-of-3 interview format, SAP Story continues with P2P ep 3 in one slot from 8 Dec."
+   },
+   {
+    "date": "2026-12-08",
+    "note": "Insights 7 Dec 23:51: interview-procure-to-pay 1,911 views / 63 saves / 17 shares / 62% skip (breakout, ~25x the old median); idoc-inbound 597, three-way-match 375; all interview reels 62-65% skip vs 65-89% for story episodes; comments still 0. Decision: all 3 slots interview (VIRAL_PLAN 11.1), comment question added to every reel; queued R2R, H2R, VA01 save. Style: forest/bf_emma/calm/word captions (PTP) best so far."
+   }
+  ],
+  "story": {
+   "started": "2026-12-03",
+   "slot": "all",
+   "season": "p2p",
+   "next_episode": 3,
+   "done": [
+    {
+     "date": "2026-12-03",
+     "series": "o2c",
+     "episode": 1,
+     "slug": "o2c-sales-order",
+     "topic": "sales order VA01"
     },
-    "retired_hooks": [
-      "expect_reality",
-      "pov"
-    ],
-    "breakouts": [
-      {
-        "folder": "2026-12-05_1830_reel_o2c-recap-interview",
-        "views": 582,
-        "saves": 18,
-        "shares": 5,
-        "seen": "2026-12-06",
-        "follow_ups": [
-          "interview-procure-to-pay",
-          "interview-three-way-match",
-          "interview-idoc-inbound"
-        ]
-      }
-    ],
-    "log": [
-      "2026-12-01: switched to the viral plan; baseline median views ~80, skip rate ~90%, sends ~0.04/reel (68 lesson reels)",
-      "2026-12-01 night: no viral-plan reels measured yet (first ones post 2 Dec); old lesson baseline median ~80 views, ~90% skip. Decision: standard Wed rotation, first tests of numbered, deadline, expect_reality; nothing retired.",
-      "2026-12-02: user dropped memes; 21:15 slot is now a code quiz. Nightly + backup runs failed (usage limit); 3 Dec reels made in the chat session.",
-      "2026-12-03: user switched the 18:30 slot to the SAP Story series (how SAP runs a business); Ep 1 sales order VA01 queued for today 18:30, replacing select-star-two-fields.",
-      "2026-12-03: user set today only to 13:00 / 17:00 / 21:30 (Ep 1 moved to 17:00, quiz to 21:30); from 4 Dec back to 13:00 / 18:30 / 21:15.",
-      "2026-12-03 12:31: user: from today ALL three reels are SAP Story. Ep 1 moved to 13:00; bapi-vs-badi and the integer quiz unqueued (kept for later); Ep 2 at 17:00, Ep 3 at 21:30 today.",
-      "2026-12-03: user: all three daily reels are SAP Story from today. Today 13:00 ep1 VA01, 17:00 ep2 EDI/IDoc, 21:30 ep3 delivery. From 4 Dec: 13:00/18:30/21:15 = ep 4 (PGI), 5 (billing), 6 (invoice form).",
-      "2026-12-04: insights (3 story reels, hours old): sap_story median skip 62% / watch 10.6 s vs ~90% / ~2.5 s for the old lessons; n<5 so no hook retirement or rotation change; keep all 3 slots on SAP Story. Queued O2C ep 4 PGI, 5 billing, 6 invoice PDF; next ep 7 payment F-28.",
-      "2026-12-05: user rule: no two reels alike (colour, background, captions, motion, sfx, voice, pace, scene devices) until one reel reaches 20,000 views, then lock that style; background music removed.",
-      "2026-12-05: user: make characters more authentic -> nightly improvement priority (NIGHTLY_RUN step 12, 5 steps).",
-      "2026-12-05: insights REPORT.md not refreshed since 3 Dec 22:57 (no data for the 4 Dec reels yet); no hook/rotation decision; style-pack learning not possible yet. Queued O2C ep 7 F-28, ep 8 recap (interview frame, hook interviewer), P2P ep 1 ME51N; next P2P ep 2 PO ME21N.",
-      {
-        "date": "2026-12-06",
-        "note": "Breakout: O2C interview recap 582 views / 18 saves / 5 shares vs 10-110 for story episodes. 7 Dec = 3 interview follow-ups; from then 2 of 3 daily reels use the interview format (VIRAL_PLAN 11)."
-      },
-      {
-        "date": "2026-12-07",
-        "note": "Main 2:07 AM run: all 3 slots for 7 Dec were already queued on 6 Dec (interview follow-ups to the O2C recap breakout, VIRAL_PLAN 11) and kept unchanged. Insights 6 Dec 22:25: p2p-purchase-order 46 views/21% skip after ~1 h, too early to judge; decision: keep 2-of-3 interview format, SAP Story continues with P2P ep 3 in one slot from 8 Dec."
-      }
-    ],
-    "story": {
-      "started": "2026-12-03",
-      "slot": "all",
-      "season": "p2p",
-      "next_episode": 3,
-      "done": [
-        {
-          "date": "2026-12-03",
-          "series": "o2c",
-          "episode": 1,
-          "slug": "o2c-sales-order",
-          "topic": "sales order VA01"
-        },
-        {
-          "date": "2026-12-03",
-          "series": "o2c",
-          "episode": 2,
-          "slug": "o2c-edi-idoc",
-          "topic": "EDI / IDoc order intake"
-        },
-        {
-          "date": "2026-12-03",
-          "series": "o2c",
-          "episode": 3,
-          "slug": "o2c-delivery",
-          "topic": "delivery VL01N + picking"
-        },
-        {
-          "date": "2026-12-04",
-          "series": "o2c",
-          "episode": 4,
-          "slug": "o2c-goods-issue",
-          "topic": "post goods issue VL02N"
-        },
-        {
-          "date": "2026-12-04",
-          "series": "o2c",
-          "episode": 5,
-          "slug": "o2c-billing",
-          "topic": "billing VF01"
-        },
-        {
-          "date": "2026-12-04",
-          "series": "o2c",
-          "episode": 6,
-          "slug": "o2c-invoice-form",
-          "topic": "invoice PDF output + Adobe form"
-        },
-        {
-          "date": "2026-12-05",
-          "series": "o2c",
-          "episode": 7,
-          "slug": "o2c-customer-payment",
-          "topic": "customer payment F-28"
-        },
-        {
-          "date": "2026-12-05",
-          "series": "o2c",
-          "episode": 8,
-          "slug": "o2c-recap-interview",
-          "topic": "Order to Cash recap (interview)"
-        },
-        {
-          "date": "2026-12-05",
-          "series": "p2p",
-          "episode": 1,
-          "slug": "p2p-purchase-requisition",
-          "topic": "purchase requisition ME51N"
-        },
-        {
-          "date": "2026-12-06",
-          "series": "p2p",
-          "episode": 2,
-          "slug": "p2p-purchase-order",
-          "topic": "purchase order ME21N + release"
-        }
-      ],
-      "slots": [
-        "13:00",
-        "18:30",
-        "21:15"
-      ]
+    {
+     "date": "2026-12-03",
+     "series": "o2c",
+     "episode": 2,
+     "slug": "o2c-edi-idoc",
+     "topic": "EDI / IDoc order intake"
     },
-    "style_log": [
-      {
-        "slug": "o2c-customer-payment",
-        "style": {
-          "accent": "#FF4D4D",
-          "bg": "plum",
-          "captions": "boxed",
-          "motion": "tilt",
-          "sfx": "standard",
-          "voice": "af_bella",
-          "pace": "calm",
-          "grid": true,
-          "cuts": [
-            "zoomthrough",
-            "stamp",
-            "whip",
-            "wipe"
-          ],
-          "cast_seed": "5109c716"
-        }
-      },
-      {
-        "slug": "o2c-recap-interview",
-        "style": {
-          "accent": "#A78BFA",
-          "bg": "teal",
-          "captions": "lower",
-          "motion": "cut",
-          "sfx": "minimal",
-          "voice": "bm_daniel",
-          "pace": "snappy",
-          "grid": false,
-          "cuts": [
-            "slice",
-            "spin",
-            "iris",
-            "flash"
-          ],
-          "cast_seed": "29b18d4c"
-        }
-      },
-      {
-        "slug": "p2p-purchase-requisition",
-        "style": {
-          "accent": "#FFD23F",
-          "bg": "wine",
-          "captions": "kinetic",
-          "motion": "drift",
-          "sfx": "standard",
-          "voice": "am_michael",
-          "pace": "calm",
-          "grid": true,
-          "cuts": [
-            "whip",
-            "stamp",
-            "zoomthrough",
-            "wipe"
-          ],
-          "cast_seed": "1ff1d7fc"
-        }
-      },
-      {
-        "slug": "p2p-purchase-order",
-        "style": {
-          "accent": "#FF5FA2",
-          "bg": "midnight",
-          "captions": "lower",
-          "motion": "tilt",
-          "sfx": "minimal",
-          "voice": "bm_george",
-          "pace": "fast",
-          "grid": false,
-          "cuts": [
-            "glitch",
-            "flash",
-            "spin",
-            "slice"
-          ],
-          "cast_seed": "30419bc4"
-        }
-      },
-      {
-        "slug": "interview-procure-to-pay",
-        "style": {
-          "accent": "#B7F34A",
-          "bg": "forest",
-          "captions": "word",
-          "motion": "drift",
-          "sfx": "soft",
-          "voice": "bf_emma",
-          "pace": "calm",
-          "grid": true,
-          "cuts": [
-            "stamp",
-            "whip",
-            "iris",
-            "wipe"
-          ],
-          "cast_seed": "2a40ff62"
-        }
-      },
-      {
-        "slug": "interview-three-way-match",
-        "style": {
-          "accent": "#2EE6A6",
-          "bg": "navy",
-          "captions": "lower",
-          "motion": "vertical",
-          "sfx": "standard",
-          "voice": "am_echo",
-          "pace": "snappy",
-          "grid": false,
-          "cuts": [
-            "glitch",
-            "zoomthrough",
-            "spin",
-            "flash"
-          ],
-          "cast_seed": "31c6d08a"
-        }
-      },
-      {
-        "slug": "interview-idoc-inbound",
-        "style": {
-          "accent": "#FF8A3D",
-          "bg": "plum",
-          "captions": "kinetic",
-          "motion": "horizontal",
-          "sfx": "punchy",
-          "voice": "bm_daniel",
-          "pace": "fast",
-          "grid": true,
-          "cuts": [
-            "slice",
-            "stamp",
-            "iris",
-            "wipe"
-          ],
-          "cast_seed": "89bdc41c"
-        }
-      }
-    ],
-    "locked_style": null,
-    "locked_format": null,
-    "lock_views": 20000,
-    "char_upgrade_step": 2
-  }
+    {
+     "date": "2026-12-03",
+     "series": "o2c",
+     "episode": 3,
+     "slug": "o2c-delivery",
+     "topic": "delivery VL01N + picking"
+    },
+    {
+     "date": "2026-12-04",
+     "series": "o2c",
+     "episode": 4,
+     "slug": "o2c-goods-issue",
+     "topic": "post goods issue VL02N"
+    },
+    {
+     "date": "2026-12-04",
+     "series": "o2c",
+     "episode": 5,
+     "slug": "o2c-billing",
+     "topic": "billing VF01"
+    },
+    {
+     "date": "2026-12-04",
+     "series": "o2c",
+     "episode": 6,
+     "slug": "o2c-invoice-form",
+     "topic": "invoice PDF output + Adobe form"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "o2c",
+     "episode": 7,
+     "slug": "o2c-customer-payment",
+     "topic": "customer payment F-28"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "o2c",
+     "episode": 8,
+     "slug": "o2c-recap-interview",
+     "topic": "Order to Cash recap (interview)"
+    },
+    {
+     "date": "2026-12-05",
+     "series": "p2p",
+     "episode": 1,
+     "slug": "p2p-purchase-requisition",
+     "topic": "purchase requisition ME51N"
+    },
+    {
+     "date": "2026-12-06",
+     "series": "p2p",
+     "episode": 2,
+     "slug": "p2p-purchase-order",
+     "topic": "purchase order ME21N + release"
+    }
+   ],
+   "slots": [
+    "13:00",
+    "18:30",
+    "21:15"
+   ]
+  },
+  "style_log": [
+   {
+    "slug": "o2c-customer-payment",
+    "style": {
+     "accent": "#FF4D4D",
+     "bg": "plum",
+     "captions": "boxed",
+     "motion": "tilt",
+     "sfx": "standard",
+     "voice": "af_bella",
+     "pace": "calm",
+     "grid": true,
+     "cuts": [
+      "zoomthrough",
+      "stamp",
+      "whip",
+      "wipe"
+     ],
+     "cast_seed": "5109c716"
+    }
+   },
+   {
+    "slug": "o2c-recap-interview",
+    "style": {
+     "accent": "#A78BFA",
+     "bg": "teal",
+     "captions": "lower",
+     "motion": "cut",
+     "sfx": "minimal",
+     "voice": "bm_daniel",
+     "pace": "snappy",
+     "grid": false,
+     "cuts": [
+      "slice",
+      "spin",
+      "iris",
+      "flash"
+     ],
+     "cast_seed": "29b18d4c"
+    }
+   },
+   {
+    "slug": "p2p-purchase-requisition",
+    "style": {
+     "accent": "#FFD23F",
+     "bg": "wine",
+     "captions": "kinetic",
+     "motion": "drift",
+     "sfx": "standard",
+     "voice": "am_michael",
+     "pace": "calm",
+     "grid": true,
+     "cuts": [
+      "whip",
+      "stamp",
+      "zoomthrough",
+      "wipe"
+     ],
+     "cast_seed": "1ff1d7fc"
+    }
+   },
+   {
+    "slug": "p2p-purchase-order",
+    "style": {
+     "accent": "#FF5FA2",
+     "bg": "midnight",
+     "captions": "lower",
+     "motion": "tilt",
+     "sfx": "minimal",
+     "voice": "bm_george",
+     "pace": "fast",
+     "grid": false,
+     "cuts": [
+      "glitch",
+      "flash",
+      "spin",
+      "slice"
+     ],
+     "cast_seed": "30419bc4"
+    }
+   },
+   {
+    "slug": "interview-procure-to-pay",
+    "style": {
+     "accent": "#B7F34A",
+     "bg": "forest",
+     "captions": "word",
+     "motion": "drift",
+     "sfx": "soft",
+     "voice": "bf_emma",
+     "pace": "calm",
+     "grid": true,
+     "cuts": [
+      "stamp",
+      "whip",
+      "iris",
+      "wipe"
+     ],
+     "cast_seed": "2a40ff62"
+    }
+   },
+   {
+    "slug": "interview-three-way-match",
+    "style": {
+     "accent": "#2EE6A6",
+     "bg": "navy",
+     "captions": "lower",
+     "motion": "vertical",
+     "sfx": "standard",
+     "voice": "am_echo",
+     "pace": "snappy",
+     "grid": false,
+     "cuts": [
+      "glitch",
+      "zoomthrough",
+      "spin",
+      "flash"
+     ],
+     "cast_seed": "31c6d08a"
+    }
+   },
+   {
+    "slug": "interview-idoc-inbound",
+    "style": {
+     "accent": "#FF8A3D",
+     "bg": "plum",
+     "captions": "kinetic",
+     "motion": "horizontal",
+     "sfx": "punchy",
+     "voice": "bm_daniel",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [
+      "slice",
+      "stamp",
+      "iris",
+      "wipe"
+     ],
+     "cast_seed": "89bdc41c"
+    }
+   },
+   {
+    "slug": "interview-record-to-report",
+    "style": {
+     "accent": "#FF4D4D",
+     "bg": "teal",
+     "captions": "toast",
+     "motion": "zoom",
+     "sfx": "minimal",
+     "voice": "bm_george",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "flash",
+      "spin",
+      "whip",
+      "glitch"
+     ],
+     "cast_seed": "0f8e677b"
+    }
+   },
+   {
+    "slug": "interview-hire-to-retire",
+    "style": {
+     "accent": "#7CB8FF",
+     "bg": "ember",
+     "captions": "boxed",
+     "motion": "vertical",
+     "sfx": "standard",
+     "voice": "am_echo",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [
+      "wipe",
+      "slice",
+      "stamp",
+      "zoomthrough"
+     ],
+     "cast_seed": "7d1d5ac4"
+    }
+   },
+   {
+    "slug": "interview-sales-order-save",
+    "style": {
+     "accent": "#A78BFA",
+     "bg": "midnight",
+     "captions": "kinetic",
+     "motion": "horizontal",
+     "sfx": "soft",
+     "voice": "am_fenrir",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "whip",
+      "glitch",
+      "iris",
+      "flash"
+     ],
+     "cast_seed": "434e52db"
+    }
+   }
+  ],
+  "locked_style": null,
+  "locked_format": null,
+  "lock_views": 20000,
+  "char_upgrade_step": 2
+ }
 }
