@@ -51,6 +51,7 @@ def access_token():
 
 def metadata(folder):
     cap = open(os.path.join(folder, "caption.txt"), encoding="utf-8").read().strip()
+    cap = cap.replace("<", "‹").replace(">", "→")   # YouTube rejects < and > in titles and descriptions
     lines = [l for l in cap.splitlines() if l.strip()]
     title = (lines[0] if lines else "SAP ABAP tip").strip()
     if len(title) > 90:
