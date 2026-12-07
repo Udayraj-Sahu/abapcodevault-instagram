@@ -13,6 +13,8 @@ const ACC = (globalThis.STYLE || {}).accent || '#B7F34A';
 const SKIN = ['#F1D3BC', '#E3B894', '#C98E66', '#A46A45', '#7B4A2E', '#5C3720'];
 const HAIR = ['#1A1A1E', '#2E211B', '#4A3326', '#6B4A2B', '#8C8C8C', '#C9A15A', '#3B2A4A'];
 const CLOTH = ['#1F2D52', '#2E3646', '#7A2E3B', '#2F5D50', '#5B4B8A', '#8A5A2B', '#33415C', '#6E2C5E', '#25484F', '#4E5D2F', '#B54A3C', '#D9D3C7'];
+const PANTS = ['#1F2A44', '#B49E74', '#1C1D22', '#3D5A80', '#4A4E58'];   // navy, khaki, black, denim, charcoal (char step 3)
+const OUT = 'rgba(8,10,16,.55)';   // thin dark outline
 const H = s => { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
 const pickS = (arr, seed, k) => arr[(H(seed + ':' + k)) % arr.length];
 
@@ -108,11 +110,21 @@ function hair(g, L, behind) {
 export function character(g, x, y, s, t, L, o = {}) {
   const { mood = 'neutral', pose = 'stand', alpha = 1, label = '', labelColor = ACC } = o; const happy = mood === 'happy' ? 1 : 0;
   const ex = (o.look || 0) * 6, bob = Math.sin(t * 3.2 + (H(L.color + L.skin) % 7)) * 4 * s;
+  // ground shadow (char step 3): stays on the floor while the body bobs, shrinks a little as it rises
+  g.save(); g.globalAlpha *= alpha * 0.32; g.fillStyle = '#000'; g.beginPath();
+  g.ellipse(x, y + 160 * s * (L.tall || 1), 62 * s * (L.wide || 1) * (1 - bob / (s * 60)), 11 * s, 0, 0, TAU); g.fill(); g.restore();
   g.save(); g.globalAlpha *= alpha; g.translate(x, y + bob); g.scale(s * (L.wide || 1), s * (L.tall || 1));
-  // legs + shoes
-  g.strokeStyle = L.outfit === 'kurta' ? '#D9D3C7' : '#2A3140'; g.lineWidth = 16; g.lineCap = 'round';
-  g.beginPath(); g.moveTo(-20, 70); g.lineTo(-22, 150); g.moveTo(20, 70); g.lineTo(22, 150); g.stroke();
-  g.fillStyle = '#11141B'; rr(g, -40, 142, 34, 16, 8); g.fill(); rr(g, 6, 142, 34, 16, 8); g.fill();
+  // legs + shoes (char step 3): trousers in their own colour, thin dark outline, shoes with a toe and a sole
+  const pants = L.pants || (L.outfit === 'kurta' ? '#D9D3C7' : PANTS[H(L.color + L.skin + L.hair) % PANTS.length]);
+  g.lineCap = 'round'; g.strokeStyle = OUT; g.lineWidth = 20; g.beginPath(); g.moveTo(-20, 70); g.lineTo(-22, 148); g.moveTo(20, 70); g.lineTo(22, 148); g.stroke();
+  g.strokeStyle = pants; g.lineWidth = 16; g.beginPath(); g.moveTo(-20, 70); g.lineTo(-22, 148); g.moveTo(20, 70); g.lineTo(22, 148); g.stroke();
+  g.strokeStyle = shade(pants, 0.78); g.lineWidth = 2; g.beginPath(); g.moveTo(-17, 90); g.lineTo(-18, 140); g.moveTo(23, 90); g.lineTo(24, 140); g.stroke();   // crease on the shaded side
+  const shoe = L.shoes || (H(L.hair + L.color2) % 3 === 0 ? '#5A3A24' : '#15171C');
+  [-1, 1].forEach(sd => { g.save(); g.scale(sd, 1); const sh = new Path2D();   // heel at the inside, rounded toe pointing out
+    sh.moveTo(8, 160); sh.lineTo(8, 146); sh.quadraticCurveTo(12, 139, 26, 139); sh.quadraticCurveTo(44, 140, 47, 152); sh.quadraticCurveTo(48, 160, 42, 160); sh.closePath();
+    g.fillStyle = shoe; g.fill(sh); g.strokeStyle = OUT; g.lineWidth = 2; g.stroke(sh);
+    g.fillStyle = 'rgba(255,255,255,.16)'; g.beginPath(); g.ellipse(32, 145, 7, 3, -0.2, 0, TAU); g.fill();   // toe shine (light from top-left)
+    g.fillStyle = 'rgba(0,0,0,.35)'; g.fillRect(8, 157, 38, 3); g.restore(); });
   // neck (char step 1, 5 Dec 2026: real proportions)
   g.fillStyle = L.skin; rr(g, -13, -60, 26, 28, 8); g.fill(); g.fillStyle = 'rgba(0,0,0,.12)'; g.fillRect(-13, -42, 26, 6);
   // tapered torso: wide rounded shoulders, narrower waist (kurta: longer, flared hem)
@@ -120,7 +132,7 @@ export function character(g, x, y, s, t, L, o = {}) {
   const torso = new Path2D(); torso.moveTo(-40, -42); torso.quadraticCurveTo(-60, -42, -60, -22); torso.lineTo(-hw, hem - 10);
   torso.quadraticCurveTo(-hw, hem, -hw + 10, hem); torso.lineTo(hw - 10, hem); torso.quadraticCurveTo(hw, hem, hw, hem - 10);
   torso.lineTo(60, -22); torso.quadraticCurveTo(60, -42, 40, -42); torso.closePath();
-  g.fillStyle = body; g.fill(torso);
+  g.fillStyle = body; g.fill(torso); g.strokeStyle = OUT; g.lineWidth = 2.5; g.stroke(torso);
   if (kurta) { g.strokeStyle = 'rgba(255,255,255,.25)'; g.lineWidth = 3; g.beginPath(); g.moveTo(0, -40); g.lineTo(0, 20); g.stroke(); }
   g.save(); g.clip(torso);   // outfit details stay inside the tapered torso
   if (L.outfit === 'blazer') { g.fillStyle = '#E8ECF4'; g.beginPath(); g.moveTo(-20, -40); g.lineTo(0, 10); g.lineTo(20, -40); g.closePath(); g.fill();
@@ -131,15 +143,21 @@ export function character(g, x, y, s, t, L, o = {}) {
   if (L.outfit === 'vest') { g.fillStyle = '#F2C230'; rr(g, -58, -40, 40, 120, 18); g.fill(); rr(g, 18, -40, 40, 120, 18); g.fill(); g.fillStyle = '#E8ECF4'; g.fillRect(-58, 18, 40, 8); g.fillRect(18, 18, 40, 8); }
   if (L.outfit === 'apron') { g.fillStyle = '#E8DCC8'; rr(g, -40, -10, 80, 96, 12); g.fill(); g.fillStyle = L.color2; rr(g, -16, 20, 32, 22, 6); g.fill(); }
   if (L.outfit === 'uniform') { g.fillStyle = L.color2; g.fillRect(-58, -6, 116, 10); g.fillStyle = '#F2C230'; rr(g, 22, -24, 22, 14, 3); g.fill(); }
+  if (['tee', 'hoodie', 'sweater'].includes(L.outfit)) { g.strokeStyle = shade(body, 0.7); g.lineWidth = 7; g.beginPath(); g.arc(0, -44, 18, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke(); }   // ribbed neckline
   if (L.outfit === 'sweater') { g.strokeStyle = 'rgba(255,255,255,.14)'; g.lineWidth = 4; for (let k = 0; k < 3; k++) { g.beginPath(); g.moveTo(-50, -8 + k * 26); g.lineTo(50, -8 + k * 26); g.stroke(); } }
   if (L.outfit === 'saree-top') { g.fillStyle = L.color2; g.beginPath(); g.moveTo(-58, -30); g.lineTo(40, -40); g.lineTo(58, 70); g.lineTo(30, 80); g.closePath(); g.fill(); }
+  const lit = g.createLinearGradient(-60, -42, 50, hem); lit.addColorStop(0, 'rgba(255,255,255,.13)'); lit.addColorStop(0.45, 'rgba(255,255,255,0)'); lit.addColorStop(1, 'rgba(0,0,0,.22)');
+  g.fillStyle = lit; g.fillRect(-70, -50, 140, hem + 60);   // soft shading, light from top-left (char step 3)
   g.restore();
   // arms by pose: two-part arms (upper arm + forearm bending at the elbow) and hands with a thumb (char step 1)
   const sleeve = L.outfit === 'vest' ? '#E8ECF4' : body, w = Math.sin(t * 12) * 0.45;
   const arm = (side, a1, a2, l1 = 40, l2 = 38) => { g.save(); g.translate(side * 52, -26); g.rotate(a1); g.lineCap = 'round';
+    g.strokeStyle = OUT; g.lineWidth = 25; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, l1); g.stroke();
     g.strokeStyle = sleeve; g.lineWidth = 21; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, l1); g.stroke();
     g.translate(0, l1); g.rotate(a2 - a1);
+    g.strokeStyle = OUT; g.lineWidth = 21; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, l2); g.stroke();
     g.strokeStyle = L.outfit === 'tee' ? L.skin : sleeve; g.lineWidth = 17; g.beginPath(); g.moveTo(0, 0); g.lineTo(0, l2); g.stroke();
+    if (['blazer', 'shirt'].includes(L.outfit)) { g.strokeStyle = '#E8ECF4'; g.lineWidth = 17; g.lineCap = 'butt'; g.beginPath(); g.moveTo(0, l2 - 7); g.lineTo(0, l2 - 1); g.stroke(); g.lineCap = 'round'; }   // shirt cuff
     g.fillStyle = L.skin; g.beginPath(); g.ellipse(0, l2 + 7, 9.5, 11.5, 0, 0, TAU); g.fill();
     g.beginPath(); g.ellipse(-side * 8, l2 + 1, 4, 7.5, side * 0.6, 0, TAU); g.fill();
     g.strokeStyle = 'rgba(0,0,0,.18)'; g.lineWidth = 1.5; g.beginPath(); g.moveTo(-6, l2 + 12); g.lineTo(6, l2 + 12); g.stroke(); g.restore(); };
@@ -169,7 +187,9 @@ export function character(g, x, y, s, t, L, o = {}) {
   hair(g, L, true);
   g.fillStyle = L.skin; [-1, 1].forEach(sd => { g.beginPath(); g.ellipse(sd * 45, 6, 9, 13, 0, 0, TAU); g.fill(); });   // ears (char step 2)
   g.fillStyle = shade(L.skin, 0.8); [-1, 1].forEach(sd => { g.beginPath(); g.ellipse(sd * 46, 6, 4, 7, 0, 0, TAU); g.fill(); });
-  g.fillStyle = L.skin; g.beginPath(); g.ellipse(0, 1, 44, 49, 0, 0, TAU); g.fill();   // slightly oval head
+  g.fillStyle = L.skin; g.beginPath(); g.ellipse(0, 1, 44, 49, 0, 0, TAU); g.fill(); g.strokeStyle = OUT; g.lineWidth = 2.5; g.stroke();   // slightly oval head + outline
+  { const hl = g.createRadialGradient(-16, -18, 6, 0, 1, 52); hl.addColorStop(0, 'rgba(255,255,255,.10)'); hl.addColorStop(0.6, 'rgba(255,255,255,0)'); hl.addColorStop(1, 'rgba(0,0,0,.10)');
+    g.fillStyle = hl; g.beginPath(); g.ellipse(0, 1, 44, 49, 0, 0, TAU); g.fill(); }   // soft face shading (char step 3)
   if (L.beard) { g.fillStyle = L.hair; g.beginPath(); g.arc(0, 8, 44, 0.15 * Math.PI, 0.85 * Math.PI); g.quadraticCurveTo(0, 30, 38, 20); g.fill(); }
   hair(g, L, false);
   if (L.helmet) { g.fillStyle = '#F2C230'; g.beginPath(); g.arc(0, -12, 50, Math.PI, Math.PI * 2); g.fill(); rr(g, -58, -16, 116, 12, 6); g.fill(); }
