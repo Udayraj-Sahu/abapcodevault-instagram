@@ -249,3 +249,16 @@ interview-three-way-match.js and interview-idoc-inbound.js. The style pack still
 structure stays. Topics: SAP process flows and classic interview questions a fresher gets asked (O2C, P2P, R2R,
 three-way match, IDoc, BAPI vs BAdI, user exit vs BAdI, SELECT in a loop, ALV, smartform vs Adobe form, RFC, LUW,
 lock objects, update task, CDS). The third slot may continue the SAP Story season. Re-check after a week of numbers.
+
+### 11.1 All three reels are interview reels (user decision 7 Dec 2026)
+7 Dec results (11 h): interview-procure-to-pay 1,911 views / 63 saves / 17 shares; interview-idoc-inbound 597 views
+(2.5 h old); interview-three-way-match 375 views. Every interview reel beat every story episode. So from 8 Dec ALL
+THREE daily reels use this format; the SAP Story series is paused. Re-check after a week (14 Dec).
+Topic order, big process questions first (skip any already published): explain Record to Report (R2R); explain Hire to
+Retire (H2R); what happens when you save a sales order (VA01: pricing, availability check, credit check, document
+flow); explain Plan to Produce / production order flow; explain the month-end close; explain Asset life cycle (acquire,
+depreciate AFAB, retire); then technical classics: BAPI vs BAdI, user exit vs BAdI vs enhancement point, how an ALV
+report is built, what is an LUW / update task, lock objects, RFC types, SmartForm vs Adobe Form, how a CDS view works.
+Comment question (zero comments so far on every reel): the last voice line before the send prompt asks one easy
+question answered with a T-code or a number, e.g. "Which step do freshers forget? Comment the T-code." Put the same
+question as the caption's last line, before the send prompt.
