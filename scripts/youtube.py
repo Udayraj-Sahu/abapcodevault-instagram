@@ -12,7 +12,7 @@ upload comes back private, stop and get the project audited (or use the YouTube 
 Never prints secrets.
 """
 import datetime as dt
-import json
+import json, subprocess
 import os
 import sys
 import urllib.parse
@@ -25,6 +25,9 @@ MAX_AGE_DAYS = 3
 # at most BACKFILL_PER_RUN per run so the channel isn't flooded (runs after every Instagram post).
 BACKFILL = True
 BACKFILL_PER_RUN = 4
+# YouTube API quota: 10,000 units a day and one upload costs 1,600, so at most 6 uploads a day.
+# The workflow runs after each of the 3 daily Instagram posts: 2 uploads per run (newest first) = 6 a day.
+MAX_PER_RUN = 2
 
 
 def http(method, url, data=None, headers=None):
@@ -77,6 +80,25 @@ def upload(token, folder):
     return v["id"], v.get("status", {}).get("privacyStatus"), v.get("status", {}).get("uploadStatus")
 
 
+def video(folder):
+    """Return the path of reel.mp4, restoring it from git history when prune_media.py already deleted it
+    after the Instagram post (the workflow checks out full history, blobs fetched on demand)."""
+    path = os.path.join(folder, "reel.mp4")
+    if os.path.exists(path):
+        return path
+    rel = os.path.relpath(path, ROOT)
+    try:
+        c = subprocess.run(["git", "log", "-1", "--format=%H", "--diff-filter=D", "--", rel], cwd=ROOT,
+                           capture_output=True, text=True, check=True).stdout.strip()
+        if not c:
+            return None
+        blob = subprocess.run(["git", "show", f"{c}^:{rel}"], cwd=ROOT, capture_output=True, check=True).stdout
+    except subprocess.CalledProcessError:
+        return None
+    open(path, "wb").write(blob)
+    return path
+
+
 def main():
     for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
         if not os.environ.get(k):
@@ -94,7 +116,7 @@ def main():
         except ValueError:
             continue
         folder = os.path.join(ROOT, "queue", key)
-        if (BACKFILL or (now - when).days <= MAX_AGE_DAYS) and os.path.exists(os.path.join(folder, "reel.mp4")):
+        if BACKFILL or (now - when).days <= MAX_AGE_DAYS:
             todo.append((when, key, folder))
     if not todo:
         print("nothing new for YouTube")
@@ -104,7 +126,14 @@ def main():
     todo = sorted(todo)
     recent = [x for x in todo if (now - x[0]).days <= MAX_AGE_DAYS]
     old = [x for x in todo if x not in recent][:BACKFILL_PER_RUN]
-    for _, key, folder in recent + old:   # newest reels first, then a few old ones
+    done = 0
+    for _, key, folder in sorted(recent, reverse=True) + old:   # newest reels first, then the oldest ones
+        if done >= MAX_PER_RUN:
+            break
+        if not video(folder):
+            print(f"{key}: no reel.mp4 in the repo history, skipped")
+            continue
+        done += 1
         try:
             vid, privacy, status = upload(token, folder)
             log[key] = {"video_id": vid, "privacy": privacy, "upload_status": status, "uploaded_at": now.isoformat(timespec="seconds")}
@@ -114,6 +143,9 @@ def main():
         except Exception as e:
             failed += 1
             print(f"{key}: FAILED {e}")
+            if "quotaExceeded" in str(e):
+                print("YouTube daily quota used up; the next run continues.")
+                break
         json.dump(log, open(LOG, "w", encoding="utf-8"), indent=1)
     if failed:
         sys.exit(1)

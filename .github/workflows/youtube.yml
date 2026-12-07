@@ -23,6 +23,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
+          filter: blob:none
       - name: Upload new reels as Shorts
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
