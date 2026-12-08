@@ -912,6 +912,26 @@
      ],
      "cast_seed": "434e52db"
     }
+   },
+   {
+    "slug": "interview-idoc-outbound",
+    "style": {
+     "accent": "#FFD23F",
+     "bg": "wine",
+     "captions": "word",
+     "motion": "drift",
+     "sfx": "minimal",
+     "voice": "am_onyx",
+     "pace": "snappy",
+     "grid": true,
+     "cuts": [
+      "spin",
+      "wipe",
+      "stamp",
+      "zoomthrough"
+     ],
+     "cast_seed": "20ba5398"
+    }
    }
   ],
   "locked_style": null,

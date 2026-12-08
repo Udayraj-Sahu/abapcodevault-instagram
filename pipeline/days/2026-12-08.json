@@ -176,27 +176,28 @@
    "series": "standalone",
    "tag": "SAP INTERVIEW",
    "time": "21:15",
-   "slug": "interview-sales-order-save",
-   "voice": "am_fenrir",
+   "slug": "interview-idoc-outbound",
+   "voice": "am_onyx",
    "voice_lang": "en",
-   "pace": "calm",
+   "pace": "snappy",
    "style": {
-    "accent": "#A78BFA",
-    "bg": "midnight",
-    "captions": "kinetic",
-    "motion": "horizontal",
-    "sfx": "soft",
-    "voice": "am_fenrir",
-    "pace": "calm",
-    "grid": false,
+    "accent": "#FFD23F",
+    "bg": "wine",
+    "captions": "word",
+    "motion": "drift",
+    "sfx": "minimal",
+    "voice": "am_onyx",
+    "pace": "snappy",
+    "grid": true,
     "cuts": [
-     "whip",
-     "glitch",
-     "iris",
-     "flash"
+     "spin",
+     "wipe",
+     "stamp",
+     "zoomthrough"
     ],
-    "cast_seed": "434e52db"
+    "cast_seed": "20ba5398"
    },
+   "request": "follower request",
    "devices": [
     "interview desk + speech bubble",
     "strike-through wrong answer + empty slots",
@@ -208,44 +209,44 @@
     {
      "kind": "scene",
      "scene": "hook",
-     "voiceover": "Interviewer asks: you save an order. What happens? Neha freezes.",
-     "spoken": "Interviewer asks: you save an order. What happens? Neha freezes."
+     "voiceover": "Interviewer asks: how does an I doc leave SAP? Arjun freezes.",
+     "spoken": "Interviewer asks: how does an IDoc leave SAP? Arjun freezes."
     },
     {
      "kind": "scene",
      "scene": "wrong",
-     "voiceover": "Most freshers say: it gets a number. That's it. The real answer has five checks, and one of them can block the order.",
-     "spoken": "Most freshers say: it gets a number. That's it. The real answer has five checks, and one of them can block the order."
+     "voiceover": "Most freshers say: SAP just sends it. Wrong. The real answer has five stops, and it can get stuck at any of them.",
+     "spoken": "Most freshers say: SAP just sends it. Wrong. The real answer has five stops, and it can get stuck at any of them."
     },
     {
      "kind": "scene",
      "scene": "stepsA",
-     "voiceover": "One, pricing. SAP reads the condition records, P R zero zero, and adds tax. Two, availability. SAP checks stock and confirms a delivery date.",
-     "spoken": "One, pricing. SAP reads the condition records, PR00, and adds tax. Two, availability. SAP checks stock and confirms a delivery date."
+     "voiceover": "One, the buyer saves a purchase order. Output type N E U, with medium E D I. Two, message control creates the output record, and finds the vendor.",
+     "spoken": "One, the buyer saves a purchase order. Output type NEU, with medium EDI. Two, message control creates the output record, and finds the vendor."
     },
     {
      "kind": "scene",
      "scene": "stepsB",
-     "voiceover": "Three, the credit check. Over the customer's limit? The order is blocked, and finance releases it in V K M one. Four, the incompletion log. Missing data, and the order is flagged incomplete. Five, the order number, and the document flow starts.",
-     "spoken": "Three, the credit check. Over the customer's limit? The order is blocked, and finance releases it in VKM1. Four, the incompletion log. Missing data, and the order is flagged incomplete. Five, the order number, and the document flow starts."
+     "voiceover": "Three, SAP reads the partner profile in W E twenty. Message type orders, and the port. Four, the process code runs a function module that fills every segment. Five, status three. Passed to the port, and on to the vendor.",
+     "spoken": "Three, SAP reads the partner profile in WE 20. Message type ORDERS, and the port. Four, the process code runs a function module that fills every segment. Five, status 3. Passed to the port, and on to the vendor."
     },
     {
      "kind": "scene",
      "scene": "hire",
-     "voiceover": "Now the line that gets you hired. Open the order in V A zero three. It's priced, the date is confirmed, but the credit status is blocked. Nothing ships until finance releases it.",
-     "spoken": "Now the line that gets you hired. Open the order in VA03. It's priced, the date is confirmed, but the credit status is blocked. Nothing ships until finance releases it."
+     "voiceover": "Now the line that gets you hired. Open W E zero two. Status thirty means ready, not sent. The partner profile says collect, so a background job sends them later.",
+     "spoken": "Now the line that gets you hired. Open WE 02. Status 30 means ready, not sent. The partner profile says collect, so a background job sends them later."
     },
     {
      "kind": "scene",
      "scene": "dev",
-     "voiceover": "So where does a developer fit? Custom pricing routines, checks in the save exit, and the order confirmation form. Developers build those. Which tee code releases a credit block? Comment it. Send this to someone with an SAP interview this week.",
-     "spoken": "So where does a developer fit? Custom pricing routines, checks in the save exit, and the order confirmation form. Developers build those. Which T-code releases a credit block? Comment it. Send this to someone with an SAP interview this week."
+     "voiceover": "So where does a developer fit? Output routines, a user exit for custom segments, and fixing the failed ones. Developers own this. Which status means sent? Comment the number. Send this to someone learning EDI.",
+     "spoken": "So where does a developer fit? Output routines, a user exit for custom segments, and fixing the failed ones. Developers own this. Which status means sent? Comment the number. Send this to someone learning EDI."
     }
    ],
-   "caption": "Interviewer asks: you save an order. What happens? Most freshers say it just gets a number (SAP VA01 explained)\n\nOn the way to a number, VA01 runs pricing (condition records), the availability check, the credit check, and the incompletion log. A credit block keeps the order from being delivered until finance releases it.\n\nWhich T-code releases a credit block? Comment it.\nSend this to someone with an SAP interview this week.",
+   "caption": "Interviewer asks: how does an IDoc leave SAP? Most freshers say SAP just sends it (SAP outbound IDoc explained)\n\nThe path for a purchase order: output type NEU with medium EDI > output record (NAST) > partner profile WE20 (message type ORDERS, basic type ORDERS05, port) > process code ME10 calls IDOC_OUTPUT_ORDERS > status 03, passed to the port. Status 30 means ready but not sent: with 'collect IDocs' in WE20, report RSEOUT00 (or WE14) sends them. 02 is a port error; custom segments go in user exit EXIT_SAPLEINM_002.\n\nRequested by a follower. Which status means sent? Comment the number.\n\nSend this to someone learning EDI.",
    "hashtags": [
     "#sapabap",
-    "#sapsd",
+    "#sapidoc",
     "#sapinterview",
     "#s4hana",
     "#sapdeveloper"
