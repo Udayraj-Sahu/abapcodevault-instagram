@@ -1,9 +1,0 @@
-Interviewer asks: how does an IDoc leave SAP? Most freshers say SAP just sends it (SAP outbound IDoc explained)
-
-The path for a purchase order: output type NEU with medium EDI > output record (NAST) > partner profile WE20 (message type ORDERS, basic type ORDERS05, port) > process code ME10 calls IDOC_OUTPUT_ORDERS > status 03, passed to the port. Status 30 means ready but not sent: with 'collect IDocs' in WE20, report RSEOUT00 (or WE14) sends them. 02 is a port error; custom segments go in user exit EXIT_SAPLEINM_002.
-
-Requested by a follower. Which status means sent? Comment the number.
-
-Send this to someone learning EDI.
-
-#sapabap #sapidoc #sapinterview #s4hana #sapdeveloper

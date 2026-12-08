@@ -780,3 +780,26 @@ Every reel must be visually original, educationally valuable, emotionally engagi
 Never make two reels feel like the same video with different text.
 
 The viewer should stop scrolling, enjoy watching, understand the subject, and remember what they learned.
+---
+
+# 7. OUR ADAPTATIONS FOR @abapcodevault (user decisions, 8 Dec 2026; these win over the text above)
+
+1. **Hook stays "Interviewer asks: …"** (it is what brings the views: 1,911 views on explain Procure to Pay). It uses the
+   exact words an interviewer says, technical name included ("explain outbound IDoc"), then "Most freshers say …".
+   Only the opening VISUALS change per reel (Engines 1-3); the spoken hook pattern stays.
+2. **The topic's own term is explained first**, within the first ~8 seconds, in plain words; show its opposite when one
+   exists (outbound vs inbound, header vs item, sync vs async). The recap repeats the exact topic term.
+3. **Idea first, then the term.** Every technical word: plain idea in simple words, then "that's called <term>", in the
+   same sentence. On screen: two-layer labels, the plain meaning big, the term + T-code small under it. T-codes are
+   shown, not spoken, unless the interview answer needs them. One new term per scene, about 6 per reel at most;
+   more = a 2-part series. One analogy per reel, used from start to end.
+4. **No photographs or downloaded images** (this setup cannot fetch them): every asset is drawn in code - editorial,
+   cut-paper, illustrated, infographic, typographic treatments. 2.5D depth with pipeline/keynote/page/scenes/_depth.js.
+5. **No three.js / real 3D.** No music (voice + light sound effects only). No top progress bar.
+6. **Length:** never over 90 seconds, never speed up the voice; interview reels up to ~260 words.
+7. **Light paperwork:** Engine outputs live as data in the day file, not long documents: each reel carries a
+   "creative" block (concept, metaphor, art, palette, hook_type, first_frame, camera [...], transitions [...],
+   typography, scenes [...]). scripts/repetition_check.py checks it against pipeline/creative_history.json before
+   rendering and saves it after queueing.
+8. Reference build: pipeline/keynote/page/scenes/interview-idoc-outbound-25d.js (one continuous FILM drawn in screen
+   space; the slide scenes only provide cue times; each shot has its own camera path and transition).

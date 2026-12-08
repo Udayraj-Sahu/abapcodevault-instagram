@@ -1,0 +1,48 @@
+{
+ "type": "reel",
+ "publish_date": "2026-12-08",
+ "publish_time": "21:15",
+ "pillar": "interview",
+ "hook_formula": "interviewer",
+ "creative": {
+  "concept": "SAP's post office",
+  "metaphor": "letter / post office (IDoc = letter, output record = stamp, partner profile = address book, segments = pages, port = post box, background job = mail collection)",
+  "art": "editorial cut-paper on deep navy",
+  "palette": [
+   "#0E1A2B",
+   "#F2E8D5",
+   "#D9483B",
+   "#C9A25B",
+   "#2F9E8F"
+  ],
+  "hook_type": "interview question + visual contradiction (letter returned to sender)",
+  "first_frame": "sealed envelope centre-low, headline top, paper corners in the foreground",
+  "camera": [
+   "push-in",
+   "pull-back from object",
+   "static comparison then push",
+   "horizontal track",
+   "vertical track",
+   "static wide then push",
+   "pull-back reveal"
+  ],
+  "transitions": [
+   "match cut",
+   "flash cut",
+   "whip pan",
+   "whip pan vertical",
+   "iris through slot",
+   "pull-back"
+  ],
+  "typography": "word-by-word kinetic headlines, giant brass step numbers, two-layer labels (meaning big, term small)",
+  "scenes": [
+   "hook",
+   "foundation: IDoc + outbound vs inbound",
+   "why: PDF vs IDoc",
+   "desk: PO + stamp",
+   "sorter: address book, pages, post box",
+   "tip: post box + collection clock",
+   "recap: route map"
+  ]
+ }
+}

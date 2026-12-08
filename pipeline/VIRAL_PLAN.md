@@ -262,3 +262,8 @@ report is built, what is an LUW / update task, lock objects, RFC types, SmartFor
 Comment question (zero comments so far on every reel): the last voice line before the send prompt asks one easy
 question answered with a T-code or a number, e.g. "Which step do freshers forget? Comment the T-code." Put the same
 question as the caption's last line, before the send prompt.
+
+### 11.2 Build change (8 Dec 2026)
+The makeInterview() template is retired: every interview reel is now built with the cinematic 2.5D engine
+(pipeline/REEL_ENGINE_RULES.md, beginner-first script, own creative direction per reel, repetition check). The
+"Interviewer asks" hook, the wrong-answer beat, the hire line and the comment question stay.

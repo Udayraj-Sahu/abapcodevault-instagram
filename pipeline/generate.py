@@ -846,7 +846,7 @@ def script_lint(p):
 
 
 VIRAL_PILLARS = ["quiz", "mistake_fix", "cheat_sheet", "interview", "career", "sap_story", "meme"]   # meme dropped by the user 2 Dec (kept only so old day files lint)
-VIRAL_MAX_WORDS = {"quiz": 70, "meme": 25, "mistake_fix": 90, "cheat_sheet": 100, "interview": 200, "career": 150, "sap_story": 200}
+VIRAL_MAX_WORDS = {"quiz": 70, "meme": 25, "mistake_fix": 90, "cheat_sheet": 100, "interview": 260, "career": 150, "sap_story": 200}
 
 
 SCRIPT_CUE_LAST = 3  # a sync word among the last 3 words of a slide lands ~1 s before the cut: too late to be seen (28 Nov)

@@ -176,81 +176,137 @@
    "series": "standalone",
    "tag": "SAP INTERVIEW",
    "time": "21:15",
-   "slug": "interview-idoc-outbound",
+   "slug": "interview-idoc-outbound-25d",
    "voice": "am_onyx",
    "voice_lang": "en",
    "pace": "snappy",
    "style": {
-    "accent": "#FFD23F",
+    "accent": "#D9483B",
     "bg": "wine",
-    "captions": "word",
-    "motion": "drift",
+    "captions": "lower",
+    "motion": "vertical",
     "sfx": "minimal",
     "voice": "am_onyx",
     "pace": "snappy",
-    "grid": true,
-    "cuts": [
-     "spin",
-     "wipe",
-     "stamp",
-     "zoomthrough"
-    ],
+    "grid": false,
+    "cuts": [],
     "cast_seed": "20ba5398"
    },
    "request": "follower request",
    "devices": [
-    "interview desk + speech bubble",
-    "strike-through wrong answer + empty slots",
-    "metro-line timeline",
-    "real SAP screen proof",
-    "developer pins on the chain"
+    "2.5D post office analogy: letter = IDoc, stamp = output record, address book = partner profile, pages = segments, post box = port, collection = background job"
    ],
    "slides": [
     {
      "kind": "scene",
      "scene": "hook",
-     "voiceover": "Interviewer asks: how does an I doc leave SAP? Arjun freezes.",
-     "spoken": "Interviewer asks: how does an IDoc leave SAP? Arjun freezes."
+     "voiceover": "Interviewer asks: explain outbound I doc. Most freshers say: SAP just sends it. Wrong.",
+     "spoken": "Interviewer asks: explain outbound IDoc. Most freshers say: SAP just sends it. Wrong."
     },
     {
      "kind": "scene",
-     "scene": "wrong",
-     "voiceover": "Most freshers say: SAP just sends it. Wrong. The real answer has five stops, and it can get stuck at any of them.",
-     "spoken": "Most freshers say: SAP just sends it. Wrong. The real answer has five stops, and it can get stuck at any of them."
+     "scene": "what",
+     "voiceover": "First, two simple words. An I doc is a letter that SAP sends to another company's computer. Outbound means it goes out of SAP. Inbound means it comes in.",
+     "spoken": "First, two simple words. An IDoc is a letter that SAP sends to another company's computer. Outbound means it goes out of SAP. Inbound means it comes in."
     },
     {
      "kind": "scene",
-     "scene": "stepsA",
-     "voiceover": "One, the buyer saves a purchase order. Output type N E U, with medium E D I. Two, message control creates the output record, and finds the vendor.",
-     "spoken": "One, the buyer saves a purchase order. Output type NEU, with medium EDI. Two, message control creates the output record, and finds the vendor."
+     "scene": "why",
+     "voiceover": "Why a letter, and not an email? A P D F needs someone to type it in. An I doc has the same format every time, so the vendor's system books it automatically.",
+     "spoken": "Why a letter, and not an email? A PDF needs someone to type it in. An IDoc has the same format every time, so the vendor's system books it automatically."
     },
     {
      "kind": "scene",
-     "scene": "stepsB",
-     "voiceover": "Three, SAP reads the partner profile in W E twenty. Message type orders, and the port. Four, the process code runs a function module that fills every segment. Five, status three. Passed to the port, and on to the vendor.",
-     "spoken": "Three, SAP reads the partner profile in WE 20. Message type ORDERS, and the port. Four, the process code runs a function module that fills every segment. Five, status 3. Passed to the port, and on to the vendor."
+     "scene": "s1",
+     "voiceover": "Step one: the buyer saves a purchase order, and SAP notes how to send it. Computer to computer. That's called E D I.",
+     "spoken": "Step one: the buyer saves a purchase order, and SAP notes how to send it. Computer to computer. That's called EDI."
     },
     {
      "kind": "scene",
-     "scene": "hire",
-     "voiceover": "Now the line that gets you hired. Open W E zero two. Status thirty means ready, not sent. The partner profile says collect, so a background job sends them later.",
-     "spoken": "Now the line that gets you hired. Open WE 02. Status 30 means ready, not sent. The partner profile says collect, so a background job sends them later."
+     "scene": "s2",
+     "voiceover": "Step two: SAP puts a stamp on it that says: this letter must go out. That stamp is called the output record.",
+     "spoken": "Step two: SAP puts a stamp on it that says: this letter must go out. That stamp is called the output record."
     },
     {
      "kind": "scene",
-     "scene": "dev",
-     "voiceover": "So where does a developer fit? Output routines, a user exit for custom segments, and fixing the failed ones. Developers own this. Which status means sent? Comment the number. Send this to someone learning EDI.",
-     "spoken": "So where does a developer fit? Output routines, a user exit for custom segments, and fixing the failed ones. Developers own this. Which status means sent? Comment the number. Send this to someone learning EDI."
+     "scene": "s3",
+     "voiceover": "Step three: SAP checks its address book. Who the vendor is, which letter type, and which door to use. The book is called the partner profile, and the door is called the port.",
+     "spoken": "Step three: SAP checks its address book. Who the vendor is, which letter type, and which door to use. The book is called the partner profile, and the door is called the port."
+    },
+    {
+     "kind": "scene",
+     "scene": "s4",
+     "voiceover": "Step four: a program fills the letter with the order details, in small blocks. One for the header, one for the vendor, one for each item. These blocks are called segments.",
+     "spoken": "Step four: a program fills the letter with the order details, in small blocks. One for the header, one for the vendor, one for each item. These blocks are called segments."
+    },
+    {
+     "kind": "scene",
+     "scene": "s5",
+     "voiceover": "Step five: SAP drops the letter through the door. Status three means: sent.",
+     "spoken": "Step five: SAP drops the letter through the door. Status 3 means: sent."
+    },
+    {
+     "kind": "scene",
+     "scene": "tip",
+     "voiceover": "Here's the line that gets you hired. Status thirty means ready, but not sent. The letter waits in the box until the collection comes. That collection is a background job.",
+     "spoken": "Here's the line that gets you hired. Status 30 means ready, but not sent. The letter waits in the box until the collection comes. That collection is a background job."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So that's an outbound I doc: order, output, partner profile, segments, send. Which status means sent? Comment the number. Send this to a friend learning EDI.",
+     "spoken": "So that's an outbound IDoc: order, output, partner profile, segments, send. Which status means sent? Comment the number. Send this to a friend learning EDI."
     }
    ],
-   "caption": "Interviewer asks: how does an IDoc leave SAP? Most freshers say SAP just sends it (SAP outbound IDoc explained)\n\nThe path for a purchase order: output type NEU with medium EDI > output record (NAST) > partner profile WE20 (message type ORDERS, basic type ORDERS05, port) > process code ME10 calls IDOC_OUTPUT_ORDERS > status 03, passed to the port. Status 30 means ready but not sent: with 'collect IDocs' in WE20, report RSEOUT00 (or WE14) sends them. 02 is a port error; custom segments go in user exit EXIT_SAPLEINM_002.\n\nRequested by a follower. Which status means sent? Comment the number.\n\nSend this to someone learning EDI.",
+   "caption": "Interviewer asks: explain outbound IDoc. Most freshers say SAP just sends it (explained from zero)\n\nIDoc = a standard electronic letter SAP sends to another company's system. Outbound = going out of SAP; inbound = coming in. For a purchase order: 1) PO saved with output medium EDI (ME21N), 2) output record (NAST), 3) partner profile WE20: partner, message type ORDERS, port, 4) the IDoc is filled with segments (E1EDK01 header, E1EDKA1 partners, E1EDP01 items), 5) passed to the port: status 03 = sent. Status 30 = ready but not sent yet; a background job (RSEOUT00) sends collected IDocs.\n\nRequested by a follower. Which status means sent? Comment the number.\n\nSend this to a friend learning EDI.",
    "hashtags": [
     "#sapabap",
     "#sapidoc",
     "#sapinterview",
     "#s4hana",
     "#sapdeveloper"
-   ]
+   ],
+   "creative": {
+    "concept": "SAP's post office",
+    "metaphor": "letter / post office (IDoc = letter, output record = stamp, partner profile = address book, segments = pages, port = post box, background job = mail collection)",
+    "art": "editorial cut-paper on deep navy",
+    "palette": [
+     "#0E1A2B",
+     "#F2E8D5",
+     "#D9483B",
+     "#C9A25B",
+     "#2F9E8F"
+    ],
+    "hook_type": "interview question + visual contradiction (letter returned to sender)",
+    "first_frame": "sealed envelope centre-low, headline top, paper corners in the foreground",
+    "camera": [
+     "push-in",
+     "pull-back from object",
+     "static comparison then push",
+     "horizontal track",
+     "vertical track",
+     "static wide then push",
+     "pull-back reveal"
+    ],
+    "transitions": [
+     "match cut",
+     "flash cut",
+     "whip pan",
+     "whip pan vertical",
+     "iris through slot",
+     "pull-back"
+    ],
+    "typography": "word-by-word kinetic headlines, giant brass step numbers, two-layer labels (meaning big, term small)",
+    "scenes": [
+     "hook",
+     "foundation: IDoc + outbound vs inbound",
+     "why: PDF vs IDoc",
+     "desk: PO + stamp",
+     "sorter: address book, pages, post box",
+     "tip: post box + collection clock",
+     "recap: route map"
+    ]
+   }
   }
  ]
 }

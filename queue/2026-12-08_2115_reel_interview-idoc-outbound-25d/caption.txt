@@ -1,0 +1,9 @@
+Interviewer asks: explain outbound IDoc. Most freshers say SAP just sends it (explained from zero)
+
+IDoc = a standard electronic letter SAP sends to another company's system. Outbound = going out of SAP; inbound = coming in. For a purchase order: 1) PO saved with output medium EDI (ME21N), 2) output record (NAST), 3) partner profile WE20: partner, message type ORDERS, port, 4) the IDoc is filled with segments (E1EDK01 header, E1EDKA1 partners, E1EDP01 items), 5) passed to the port: status 03 = sent. Status 30 = ready but not sent yet; a background job (RSEOUT00) sends collected IDocs.
+
+Requested by a follower. Which status means sent? Comment the number.
+
+Send this to a friend learning EDI.
+
+#sapabap #sapidoc #sapinterview #s4hana #sapdeveloper

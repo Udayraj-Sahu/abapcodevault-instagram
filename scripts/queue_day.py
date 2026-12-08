@@ -35,7 +35,7 @@ def post_meta(date):
     if not os.path.exists(p):
         return {}
     spec = json.load(open(p, encoding="utf-8"))
-    keep = ("pillar", "hook_formula", "hook", "collaborators", "trial", "format")
+    keep = ("pillar", "hook_formula", "hook", "collaborators", "trial", "format", "creative")
     return {x.get("slug"): {k: x[k] for k in keep if k in x} for x in spec.get("posts", [])}
 
 
