@@ -51,3 +51,6 @@ export const TR = {
   iris(g, k, x = CX, y = CY, draw) { /* reveal next shot through a growing circle: draw(g) paints the next shot */ g.save(); g.beginPath(); g.arc(x, y, eio(k) * 1500, 0, Math.PI * 2); g.clip(); draw(g); g.restore(); },
   flash(g, k) { const a = Math.max(0, 1 - k * 3); if (a > 0) { g.save(); g.fillStyle = `rgba(255,248,235,${a * 0.5})`; g.fillRect(0, 0, W, H); g.restore(); } },
 };
+
+// morph (8 Dec 2026): blend between two shapes' point lists (same length), so one object can become the next idea
+export const morph = (A, B, k) => A.map((p, i) => [p[0] + (B[i][0] - p[0]) * k, p[1] + (B[i][1] - p[1]) * k]);

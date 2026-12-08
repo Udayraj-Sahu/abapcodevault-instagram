@@ -806,9 +806,15 @@ The viewer should stop scrolling, enjoy watching, understand the subject, and re
    flash / torn in half / erased / shattered; entrances: drop with shadow / slide / unfold / draw-on / grow from a point /
    flip / pour in; emphasis: highlight sweep / circle drawn / underline / colour flip / zoom punch / spotlight.
    Shared code may be reused only when the reel's own look restyles it.
-9. **Light paperwork:** Engine outputs live as data in the day file, not long documents: each reel carries a
+9. **Morphing objects and one continuous journey (user, 8 Dec 2026, learned from a premium DSA explainer):**
+   - Prefer transitions where an object BECOMES the next idea (the PO sheet folds into the envelope, cells rise into a
+     tree, folders slide into a payslip) over cutting to a new picture. Use morph() in _depth.js for shape changes.
+   - Prefer one continuous world per reel: lay the scenes out as places on one big canvas (a desk, a route, a building,
+     a map) and let the camera travel between them, instead of separate disconnected shots. Hard cuts only where they
+     add impact. The journey and the morphs must fit the topic and change from reel to reel (Engine 3 still applies).
+10. **Light paperwork:** Engine outputs live as data in the day file, not long documents: each reel carries a
    "creative" block (concept, metaphor, art, palette, hook_type, first_frame, camera [...], transitions [...],
    typography, scenes [...]). scripts/repetition_check.py checks it against pipeline/creative_history.json before
    rendering and saves it after queueing.
-10. Reference build: pipeline/keynote/page/scenes/interview-idoc-outbound-25d.js (one continuous FILM drawn in screen
+11. Reference build: pipeline/keynote/page/scenes/interview-idoc-outbound-25d.js (one continuous FILM drawn in screen
    space; the slide scenes only provide cue times; each shot has its own camera path and transition).
