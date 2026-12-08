@@ -42,7 +42,75 @@
     "sorter: address book, pages, post box",
     "tip: post box + collection clock",
     "recap: route map"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "push-in, then tilt up and down with the tossed letter",
+     "from": "dolly -0.25, y 40",
+     "to": "dolly 0.14, y 30 (tilt to y -140 at the toss)",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "what",
+     "move": "pull-back from the letter (match cut)",
+     "from": "dolly 0.30, y 260",
+     "to": "dolly 0.02, y 160",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "why",
+     "move": "static comparison, then push toward the IDoc side",
+     "from": "dolly -0.05, x 0",
+     "to": "dolly 0.12, x 120",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "desk",
+     "move": "horizontal track along the desk",
+     "from": "x -120, dolly 0.05",
+     "to": "x 980, dolly 0.18",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "sorter",
+     "move": "vertical track down the sorting line",
+     "from": "y -60, dolly 0.10",
+     "to": "y 2200, dolly 0.20",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tip",
+     "move": "static wide, then push-in",
+     "from": "dolly -0.15",
+     "to": "dolly 0.08",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "pull-back reveal over the route map, then drift",
+     "from": "dolly 0.40",
+     "to": "dolly -0.04",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
    ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "checked in chat on 8 Dec 2026: every term explained in plain words first, facts checked (statuses 03/30, WE20, infotypes, PA40/PA30/PA61)"
   }
  },
  {
@@ -84,7 +152,67 @@
     "stages on passport pages with stamps",
     "tip: folders feed the payslip",
     "recap: fanned stamped pages"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "rotating push-in on the closed passport",
+     "from": "dolly -0.30, rot 3 deg",
+     "to": "dolly 0.12, rot -1 deg",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "life",
+     "move": "horizontal track along the life line",
+     "from": "x -500",
+     "to": "x 520",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "open",
+     "move": "pull-back as the passport opens",
+     "from": "dolly 0.25, y 260",
+     "to": "dolly 0.05, y 200",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "stages",
+     "move": "a different move per page: push-in, diagonal drift, push-out, drift + push, rotating drift",
+     "from": "dolly 0.02 / x -120 / dolly 0.18 / x -150 / rot 2 deg",
+     "to": "dolly 0.14 / x 60 / dolly 0.04 / dolly 0.16 / rot -1 deg",
+     "easing": "ease-in-out (page 4 ease-out)",
+     "speed": "slow"
+    },
+    {
+     "shot": "tip",
+     "move": "static, then push-in on 'wrong salary'",
+     "from": "dolly -0.05",
+     "to": "dolly 0.14, x 80",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "pull-back over the fanned pages",
+     "from": "dolly 0.35",
+     "to": "dolly -0.04",
+     "easing": "ease-out",
+     "speed": "medium"
+    }
    ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "checked in chat on 8 Dec 2026: every term explained in plain words first, facts checked (statuses 03/30, WE20, infotypes, PA40/PA30/PA61)"
   }
  }
 ]

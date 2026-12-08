@@ -2,7 +2,11 @@
 """Engine 3 - Repetition Checker (REEL_ENGINE_RULES.md, 8 Dec 2026).
 
 Every reel in a day file carries a "creative" block (its fingerprint):
-  concept, metaphor, art, palette [hex...], hook_type, first_frame, camera [...], transitions [...], typography, scenes [...]
+  concept, metaphor, art, palette [hex...], hook_type, first_frame, camera [...], transitions [...], typography, scenes [...],
+  camera_paths [{shot, move, from, to, easing, speed}]   (Engine 2C: one entry per shot, e.g. move "push-in",
+                from "dolly -0.3 rot 3deg", to "dolly 0.12", easing "ease-out", speed "slow")
+And a "quality" block per reel (Engine 4I learning check + 5G report), every answer true:
+  beginner_can_follow, terms_explained, logical_order, example_accurate, visuals_teach, facts_correct, learns_something
   check  pipeline/days/DATE.json   compare each reel with the saved history (and with the other reels of the same day);
                                     exit 1 if a reel is missing its block or is too similar to a saved reel
   save   pipeline/days/DATE.json   append the day's fingerprints to pipeline/creative_history.json (after queueing)
@@ -15,6 +19,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HIST = os.path.join(ROOT, "pipeline", "creative_history.json")
 FIELDS = ["concept", "metaphor", "art", "hook_type", "first_frame", "typography"]
 LISTS = ["camera", "transitions", "scenes"]
+QUALITY = ["beginner_can_follow", "terms_explained", "logical_order", "example_accurate", "visuals_teach", "facts_correct", "learns_something"]
+PATH_KEYS = ["shot", "move", "from", "to", "easing", "speed"]
+
+
+def path_sig(c):   # camera path signature: move + easing + speed per shot, in order
+    return [f"{str(p.get('move','')).lower()}|{str(p.get('easing','')).lower()}|{str(p.get('speed','')).lower()}" for p in c.get("camera_paths") or []]
 LIMIT = 0.55          # overall similarity above this = too close
 WINDOW = 45           # compare with the last 45 saved reels (about two weeks)
 
@@ -44,8 +54,9 @@ def score(x, y):
     parts = {f: jac(words(x.get(f, "")), words(y.get(f, ""))) for f in FIELDS}
     parts.update({f: seq(x.get(f), y.get(f)) for f in LISTS})
     parts["palette"] = palette(x.get("palette"), y.get("palette"))
+    parts["camera_paths"] = seq(path_sig(x), path_sig(y))
     w = {"concept": 2, "metaphor": 2, "first_frame": 1.5, "camera": 1.5, "transitions": 1, "scenes": 1.5, "hook_type": 0.5,
-         "art": 1, "typography": 0.5, "palette": 1}
+         "art": 1, "typography": 0.5, "palette": 1, "camera_paths": 1.5}
     total = sum(parts[k] * w[k] for k in w) / sum(w.values())
     worst = sorted(((v, k) for k, v in parts.items()), reverse=True)[:3]
     return total, worst
@@ -68,7 +79,16 @@ def check(day):
         c = p.get("creative")
         if not c:
             print(f"FAIL {p.get('slug')}: no 'creative' block (Engine 1 must define the reel's visual identity)"); bad += 1; continue
-        others = [(h.get("slug"), h["creative"]) for h in hist] + [(q.get("slug"), q.get("creative") or {}) for q in posts[:i]]
+        miss = [f"camera_paths[{i}].{k}" for i, cp in enumerate(c.get("camera_paths") or []) for k in PATH_KEYS if not cp.get(k)]
+        if not c.get("camera_paths"):
+            print(f"FAIL {p.get('slug')}: no camera_paths (Engine 2C: start, end, easing, speed for every shot)"); bad += 1; continue
+        if miss:
+            print(f"FAIL {p.get('slug')}: camera path details missing: {', '.join(miss[:6])}"); bad += 1; continue
+        q = p.get("quality") or {}
+        no = [k for k in QUALITY if q.get(k) is not True]
+        if no:
+            print(f"FAIL {p.get('slug')}: learning quality check not passed: {', '.join(no)} (Engine 4I: revise the script, then set it true)"); bad += 1; continue
+        others = [(h.get("slug"), h["creative"]) for h in hist if h.get("slug") != p.get("slug")] + [(q.get("slug"), q.get("creative") or {}) for q in posts[:i]]
         best = max(((score(c, o)[0], s, score(c, o)[1]) for s, o in others), default=(0, None, []), key=lambda r: r[0])
         if best[1] and best[0] > LIMIT:
             print(f"FAIL {p.get('slug')}: {best[0]:.2f} similar to {best[1]} (closest: {', '.join(k for _, k in best[2])}) - revise concept / camera / scenes"); bad += 1
@@ -82,7 +102,7 @@ def save(day):
     have = {h.get("slug") for h in hist}
     for p in d.get("posts", []):
         if p.get("creative") and p.get("slug") not in have:
-            hist.append({"date": d.get("date"), "slug": p.get("slug"), "topic": p.get("caption", "").split("\n")[0][:120], "creative": p["creative"]})
+            hist.append({"date": d.get("date"), "slug": p.get("slug"), "topic": p.get("caption", "").split("\n")[0][:120], "creative": p["creative"], "quality": p.get("quality")})
     json.dump(hist, open(HIST, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"saved: {len(hist)} reels in creative history")
 

@@ -797,9 +797,10 @@ The viewer should stop scrolling, enjoy watching, understand the subject, and re
    cut-paper, illustrated, infographic, typographic treatments. 2.5D depth with pipeline/keynote/page/scenes/_depth.js.
 5. **No three.js / real 3D.** No music (voice + light sound effects only). **No whoosh sounds, ever** - not on scene changes, not anywhere (the mixer drops whoosh / move / fly / soft / flip). No top progress bar.
 6. **Length:** never over 90 seconds, never speed up the voice; interview reels up to ~260 words.
-7. **Light paperwork:** Engine outputs live as data in the day file, not long documents: each reel carries a
+7. **Camera paths and the learning check are written down, not just coded:** every reel's creative block has camera_paths (per shot: move, from, to, easing, speed) and a quality block with the 7 Engine 4I questions answered true; the repetition checker refuses a reel without them.
+8. **Light paperwork:** Engine outputs live as data in the day file, not long documents: each reel carries a
    "creative" block (concept, metaphor, art, palette, hook_type, first_frame, camera [...], transitions [...],
    typography, scenes [...]). scripts/repetition_check.py checks it against pipeline/creative_history.json before
    rendering and saves it after queueing.
-8. Reference build: pipeline/keynote/page/scenes/interview-idoc-outbound-25d.js (one continuous FILM drawn in screen
+9. Reference build: pipeline/keynote/page/scenes/interview-idoc-outbound-25d.js (one continuous FILM drawn in screen
    space; the slide scenes only provide cue times; each shot has its own camera path and transition).
