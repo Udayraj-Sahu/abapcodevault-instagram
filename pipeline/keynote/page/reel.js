@@ -513,14 +513,8 @@ function drawCaption(g, t) {
   g.restore();
 }
 function chrome(g, t) {
-  // segmented progress (one segment per slide) + series tag
-  const n = S.slides.length, x0 = 60, x1 = 1020, gap = 8, w = (x1 - x0 - gap * (n - 1)) / n, y = 214;
-  S.slides.forEach((s, i) => { const x = x0 + i * (w + gap); g.fillStyle = 'rgba(255,255,255,.12)'; rr(g, x, y, w, 6, 3); g.fill();
-    const p = clamp((t - s.t0) / (s.t1 - s.t0)); if (p > 0) { g.fillStyle = ACC; rr(g, x, y, w * p, 6, 3); g.fill(); }
-    // cut marker (cuts improvement 1 Dec): on every cut the finished segment flashes and a light dot pops at the new segment's start
-    const k = seg(t, s.t1 - 0.05, s.t1 + 0.4); if (i < n - 1 && k > 0 && k < 1) { const f = 1 - eo(k);
-      g.save(); g.globalAlpha *= f; g.fillStyle = '#FFFFFF'; rr(g, x, y - 1, w, 8, 4); g.fill(); g.restore();
-      E.glow(g, x + w + gap, y + 3, 34, ACC, 0.8 * f); } });
+  // top progress bar removed (user, 8 Dec 2026); only the series tag remains
+  const x0 = 60, y = 214;
   if (S.tag) T(g, S.tag, x0, y + 42, 26, { wt: 700, fam: 'mono', color: PAL.mute });
 }
 
@@ -562,8 +556,10 @@ export function events() {
 export function render(g, t) {
   const cam = camAt(t);
   g.setTransform(1, 0, 0, 1, 0, 0);
-  E.bg(g, { cy: H * 0.3 });
-  const o0 = cam.proj(0, 0, 0); if (ST.grid !== false) E.grid(g, { ox: o0.x, oy: o0.y, scale: cam.zoom, module: ST.grid_module || 48 });
+  if (globalThis.FILM) globalThis.FILM.draw(g, t);   // 2.5D film layer (8 Dec 2026): one continuous shot list drawn in screen space; slides only add cues
+  else if (globalThis.WORLD3D) g.drawImage(globalThis.WORLD3D.frame(t), 0, 0, W, H);   // 3D layer (8 Dec 2026): a scene module set a three.js world; 2D slides draw on top
+  else { E.bg(g, { cy: H * 0.3 });
+  const o0 = cam.proj(0, 0, 0); if (ST.grid !== false) E.grid(g, { ox: o0.x, oy: o0.y, scale: cam.zoom, module: ST.grid_module || 48 }); }
   cam.apply(g, 0);
   const hardCut = ST.motion === 'zoom' || ST.motion === 'cut';
   S.slides.forEach((s, i) => { const nx = S.slides[i + 1], pad = hardCut ? 0 : 0.5, p0 = s.trans ? 0 : pad, p1 = nx && nx.trans ? 0 : pad; if (t >= s.t0 - p0 && t < s.t1 + p1) { g.save(); if (s.X) g.translate(s.X, 0); K[kindOf(s)].draw(g, s, t, s.Y); g.restore(); } });
