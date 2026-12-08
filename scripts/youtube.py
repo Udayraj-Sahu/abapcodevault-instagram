@@ -144,6 +144,10 @@ def main():
         except Exception as e:
             failed += 1
             print(f"{key}: FAILED {e}")
+            if "uploadLimitExceeded" in str(e) or "exceeded the number of videos" in str(e):
+                failed -= 1
+                print("YouTube channel upload limit reached for now (verify the channel at youtube.com/verify to raise it); the next run continues.")
+                break
             if "quotaExceeded" in str(e):
                 print("YouTube daily quota used up; the next run continues.")
                 break
