@@ -6,7 +6,7 @@
 // along a life timeline (foundation), page opens (analogy), alternating push / tilt / focus pull per page (stages),
 // static then push (tip), pull-back over fanned pages (recap). Transitions: hard cut, page turn, diagonal wipe, pull-back.
 import { H_ } from '../reel.js';
-import { clamp, seg, lerp, eio, eo, back, W, H, CX, CY, camAt, layer, lift, flat, rr, txt, grain, keyLight, vignette, cached } from './_depth.js';
+import { clamp, seg, lerp, eio, eo, back, W, H, CX, CY, camAt, layer, lift, flat, rr, txt, grain, keyLight, vignette } from './_depth.js';
 const { cue, seqCues } = H_;
 const LEATHER = '#13261F', LEATHER2 = '#1B3329', PAGE = '#F3ECDD', PAGE2 = '#E6DCC6', INK = '#1E1B16', ORANGE = '#E2572B', TEAL = '#2F6F6A', GOLD = '#D4A84B', RED = '#C8402E', GRN = '#3E9C62';
 const C = {}, TAU = Math.PI * 2;
@@ -14,9 +14,8 @@ const C = {}, TAU = Math.PI * 2;
 // ───────── kit ─────────
 function desk(g, cam) {   // dark green leather with a faint stitched border pattern (drawn once)
   g.fillStyle = LEATHER; g.fillRect(0, 0, W, H);
-  const tile = cached('leather', 320, 320, c => { c.globalAlpha = 0.06; c.fillStyle = '#9FC7A8'; let s = 7;
-    for (let i = 0; i < 900; i++) { s = (s * 16807) % 2147483647; const x = s % 320; s = (s * 16807) % 2147483647; const y = s % 320; c.fillRect(x, y, 2, 2); } });
-  layer(g, cam, 3.5, g2 => { g2.fillStyle = g2.createPattern(tile, 'repeat'); g2.fillRect(-3000, -3000, 6000, 6000);
+  layer(g, cam, 3.5, g2 => { g2.save(); g2.globalAlpha = 0.06; g2.fillStyle = '#9FC7A8'; let sd = 7;   // leather grain dots, drawn every frame
+    for (let i = 0; i < 6000; i++) { sd = (sd * 16807) % 2147483647; const x = sd % 2400 - 1200; sd = (sd * 16807) % 2147483647; const y = sd % 3600 - 1800; g2.fillRect(x, y, 2, 2); } g2.restore();
     g2.globalAlpha = 0.18; g2.strokeStyle = GOLD; g2.lineWidth = 3; g2.setLineDash([18, 14]); rr(g2, -700, -1300, 1400, 2600, 40); g2.stroke(); g2.setLineDash([]); }, { dof: 0 });
 }
 function lamp(g) { keyLight(g, { x: 900, y: 180, r: 1500, warm: 'rgba(255,214,150,0.18)' }); }

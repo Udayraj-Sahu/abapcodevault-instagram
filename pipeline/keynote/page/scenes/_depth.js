@@ -40,11 +40,6 @@ export function grain(g, t, a = 0.06) {   // pre-rendered paper/film grain tile,
   g.save(); g.globalAlpha = a; g.globalCompositeOperation = 'overlay'; const f = Math.floor(t * 24);
   g.translate(-(f * 37) % 256, -(f * 61) % 256); g.fillStyle = g.createPattern(GRAIN, 'repeat'); g.fillRect(0, 0, W + 256, H + 256); g.restore();
 }
-// draw-once cache: static artwork drawn into an offscreen canvas the first time, reused after
-const CACHE = new Map();
-export function cached(key, w, h, draw) {
-  let c = CACHE.get(key); if (!c) { c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d')); CACHE.set(key, c); } return c;
-}
 export function keyLight(g, { x = 220, y = 260, r = 1500, warm = 'rgba(255,226,180,0.16)' } = {}) {   // warm key from the upper left + cool falloff
   const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, warm); gr.addColorStop(1, 'rgba(0,0,0,0)');
   g.save(); g.globalCompositeOperation = 'screen'; g.fillStyle = gr; g.fillRect(0, 0, W, H); g.restore();
