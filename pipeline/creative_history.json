@@ -100,7 +100,15 @@
      "easing": "ease-out",
      "speed": "slow"
     }
-   ]
+   ],
+   "animations": {
+    "headline_reveal": "word by word, each word slides up and fades in",
+    "wrong_answer": "red strike-through line drawn across the quote, letter tossed up and stamped RETURN TO SENDER",
+    "object_entrance": "cut-paper objects slide and settle with soft drop shadows, letter flies along an arc",
+    "emphasis": "rubber stamp slams with a light flash, glow on the port slot",
+    "labels": "two-layer step labels: giant brass number, plain meaning big, term small in red mono",
+    "numbers": "giant outline step numbers far behind (parallax)"
+   }
   },
   "quality": {
    "beginner_can_follow": true,
@@ -202,7 +210,15 @@
      "easing": "ease-out",
      "speed": "medium"
     }
-   ]
+   ],
+   "animations": {
+    "headline_reveal": "word by word, each word slides up and fades in",
+    "wrong_answer": "orange strike-through line drawn across the quote",
+    "object_entrance": "passport opens and pages turn over, folders slide down one by one, calendar ticks fill in",
+    "emphasis": "ink stamps land with scale-down and a warm flash",
+    "labels": "two-layer stage labels: gold number, plain meaning big, term small in mono",
+    "numbers": "payslip numbers count up from zero"
+   }
   },
   "quality": {
    "beginner_can_follow": true,

@@ -5,6 +5,7 @@ Every reel in a day file carries a "creative" block (its fingerprint):
   concept, metaphor, art, palette [hex...], hook_type, first_frame, camera [...], transitions [...], typography, scenes [...],
   camera_paths [{shot, move, from, to, easing, speed}]   (Engine 2C: one entry per shot, e.g. move "push-in",
                 from "dolly -0.3 rot 3deg", to "dolly 0.12", easing "ease-out", speed "slow")
+  animations {headline_reveal, wrong_answer, object_entrance, emphasis, labels, numbers}   (how things appear and move)
 And a "quality" block per reel (Engine 4I learning check + 5G report), every answer true:
   beginner_can_follow, terms_explained, logical_order, example_accurate, visuals_teach, facts_correct, learns_something
   check  pipeline/days/DATE.json   compare each reel with the saved history (and with the other reels of the same day);
@@ -21,6 +22,13 @@ FIELDS = ["concept", "metaphor", "art", "hook_type", "first_frame", "typography"
 LISTS = ["camera", "transitions", "scenes"]
 QUALITY = ["beginner_can_follow", "terms_explained", "logical_order", "example_accurate", "visuals_teach", "facts_correct", "learns_something"]
 PATH_KEYS = ["shot", "move", "from", "to", "easing", "speed"]
+ANIM_KEYS = ["headline_reveal", "wrong_answer", "object_entrance", "emphasis", "labels", "numbers"]
+ANIM_LIMIT = 0.6   # animation set alone: above this the reel reuses the same motion language
+
+
+def anim_score(x, y):
+    a, b = x.get("animations") or {}, y.get("animations") or {}
+    return sum(jac(words(a.get(k, "")), words(b.get(k, ""))) for k in ANIM_KEYS) / len(ANIM_KEYS)
 
 
 def path_sig(c):   # camera path signature: move + easing + speed per shot, in order
@@ -55,8 +63,9 @@ def score(x, y):
     parts.update({f: seq(x.get(f), y.get(f)) for f in LISTS})
     parts["palette"] = palette(x.get("palette"), y.get("palette"))
     parts["camera_paths"] = seq(path_sig(x), path_sig(y))
+    parts["animations"] = anim_score(x, y)
     w = {"concept": 2, "metaphor": 2, "first_frame": 1.5, "camera": 1.5, "transitions": 1, "scenes": 1.5, "hook_type": 0.5,
-         "art": 1, "typography": 0.5, "palette": 1, "camera_paths": 1.5}
+         "art": 1, "typography": 0.5, "palette": 1, "camera_paths": 1.5, "animations": 1.5}
     total = sum(parts[k] * w[k] for k in w) / sum(w.values())
     worst = sorted(((v, k) for k, v in parts.items()), reverse=True)[:3]
     return total, worst
@@ -84,12 +93,22 @@ def check(day):
             print(f"FAIL {p.get('slug')}: no camera_paths (Engine 2C: start, end, easing, speed for every shot)"); bad += 1; continue
         if miss:
             print(f"FAIL {p.get('slug')}: camera path details missing: {', '.join(miss[:6])}"); bad += 1; continue
+        am = [k for k in ANIM_KEYS if not (c.get("animations") or {}).get(k)]
+        if am:
+            print(f"FAIL {p.get('slug')}: animations not defined: {', '.join(am)} (how headlines, the wrong answer, objects, emphasis, labels and numbers appear)"); bad += 1; continue
         q = p.get("quality") or {}
         no = [k for k in QUALITY if q.get(k) is not True]
         if no:
             print(f"FAIL {p.get('slug')}: learning quality check not passed: {', '.join(no)} (Engine 4I: revise the script, then set it true)"); bad += 1; continue
         others = [(h.get("slug"), h["creative"]) for h in hist if h.get("slug") != p.get("slug")] + [(q.get("slug"), q.get("creative") or {}) for q in posts[:i]]
         best = max(((score(c, o)[0], s, score(c, o)[1]) for s, o in others), default=(0, None, []), key=lambda r: r[0])
+        recent = [o for _, o in others][-3:]   # the 3 most recent reels: headline reveal and wrong-answer removal must be new
+        same = [k for k in ("headline_reveal", "wrong_answer") for o in recent if jac(words((c.get("animations") or {}).get(k, "")), words((o.get("animations") or {}).get(k, ""))) > 0.6]
+        if same:
+            print(f"FAIL {p.get('slug')}: {', '.join(sorted(set(same)))} same as one of the last 3 reels - pick another style"); bad += 1; continue
+        worst_anim = max(((anim_score(c, o), s2) for s2, o in others), default=(0, None))
+        if worst_anim[1] and worst_anim[0] > ANIM_LIMIT:
+            print(f"FAIL {p.get('slug')}: animations {worst_anim[0]:.2f} like {worst_anim[1]} - change how headlines / the wrong answer / objects / emphasis appear"); bad += 1; continue
         if best[1] and best[0] > LIMIT:
             print(f"FAIL {p.get('slug')}: {best[0]:.2f} similar to {best[1]} (closest: {', '.join(k for _, k in best[2])}) - revise concept / camera / scenes"); bad += 1
         else:

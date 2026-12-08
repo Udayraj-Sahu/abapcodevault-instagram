@@ -798,9 +798,17 @@ The viewer should stop scrolling, enjoy watching, understand the subject, and re
 5. **No three.js / real 3D.** No music (voice + light sound effects only). **No whoosh sounds, ever** - not on scene changes, not anywhere (the mixer drops whoosh / move / fly / soft / flip). No top progress bar.
 6. **Length:** never over 90 seconds, never speed up the voice; interview reels up to ~260 words.
 7. **Camera paths and the learning check are written down, not just coded:** every reel's creative block has camera_paths (per shot: move, from, to, easing, speed) and a quality block with the 7 Engine 4I questions answered true; the repetition checker refuses a reel without them.
-8. **Light paperwork:** Engine outputs live as data in the day file, not long documents: each reel carries a
+8. **Originality of motion, not only of scenes (user, 8 Dec 2026):** every reel records its animations (headline_reveal,
+   wrong_answer, object_entrance, emphasis, labels, numbers). The headline reveal and the way the wrong answer is removed
+   must differ from each of the last 3 reels; the whole animation set must not match any recent reel. Pick what fits the
+   topic, e.g. headlines: word by word / typewriter / mask slide / scale-in / split lines / hand-written / stamped /
+   letters falling into place; wrong answer: strike-through / stamped WRONG / crumpled and thrown / crossed out / buzzer
+   flash / torn in half / erased / shattered; entrances: drop with shadow / slide / unfold / draw-on / grow from a point /
+   flip / pour in; emphasis: highlight sweep / circle drawn / underline / colour flip / zoom punch / spotlight.
+   Shared code may be reused only when the reel's own look restyles it.
+9. **Light paperwork:** Engine outputs live as data in the day file, not long documents: each reel carries a
    "creative" block (concept, metaphor, art, palette, hook_type, first_frame, camera [...], transitions [...],
    typography, scenes [...]). scripts/repetition_check.py checks it against pipeline/creative_history.json before
    rendering and saves it after queueing.
-9. Reference build: pipeline/keynote/page/scenes/interview-idoc-outbound-25d.js (one continuous FILM drawn in screen
+10. Reference build: pipeline/keynote/page/scenes/interview-idoc-outbound-25d.js (one continuous FILM drawn in screen
    space; the slide scenes only provide cue times; each shot has its own camera path and transition).
