@@ -155,7 +155,9 @@ def build_mix(dur, voice, vsr, slides, events, seed, sfx="standard"):
          "ping": lambda: (marimba(hz(rng.choice([sc[3] + 12, sc[4] + 12, sc[1] + 12])), .4, .45, rng.uniform(-45, 45)), .25)}
     # per-reel sound-effect pack (5 Dec 2026): standard | punchy (louder, heavier hits) | soft (quiet, airy) | minimal (only key hits)
     KEEP_MIN = {"pop", "press", "ping", "tick", "land", "snap", "notify", "error"}
+    NO_WHOOSH = {"whoosh", "move", "fly", "soft", "flip"}   # user, 8 Dec 2026: no whoosh sounds at all (they sound cheap), incl. scene changes
     for e in events:
+        if e["type"] in NO_WHOOSH: continue
         if sfx == "minimal" and e["type"] not in KEEP_MIN: continue
         f = S.get(e["type"])
         if f:

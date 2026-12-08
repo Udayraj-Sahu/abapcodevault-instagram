@@ -795,7 +795,7 @@ The viewer should stop scrolling, enjoy watching, understand the subject, and re
    more = a 2-part series. One analogy per reel, used from start to end.
 4. **No photographs or downloaded images** (this setup cannot fetch them): every asset is drawn in code - editorial,
    cut-paper, illustrated, infographic, typographic treatments. 2.5D depth with pipeline/keynote/page/scenes/_depth.js.
-5. **No three.js / real 3D.** No music (voice + light sound effects only). No top progress bar.
+5. **No three.js / real 3D.** No music (voice + light sound effects only). **No whoosh sounds, ever** - not on scene changes, not anywhere (the mixer drops whoosh / move / fly / soft / flip). No top progress bar.
 6. **Length:** never over 90 seconds, never speed up the voice; interview reels up to ~260 words.
 7. **Light paperwork:** Engine outputs live as data in the day file, not long documents: each reel carries a
    "creative" block (concept, metaphor, art, palette, hook_type, first_frame, camera [...], transitions [...],
