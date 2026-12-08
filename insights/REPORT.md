@@ -1,59 +1,59 @@
-# Reel insights (updated 2026-12-07 23:51 IST)
+# Reel insights (updated 2026-12-08 10:00 IST)
 
-Followers: 63  ·  reels tracked: 86
+Followers: 202  ·  reels tracked: 86
 
 | Reel | Views | Reach | Avg watch (s) | Skip rate | Likes | Comments | Shares (sends) | Saves |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07_2115 interview-idoc-inbound | 597 | 443 | 7.8 | 64% | 8 | 0 | 7 | 17 |
-| 2026-12-07_1830 interview-three-way-match | 375 | 291 | 8.7 | 65% | 11 | 0 | 4 | 8 |
-| 2026-12-07_1300 interview-procure-to-pay | 1911 | 1608 | 11.9 | 62% | 56 | 0 | 17 | 63 |
-| 2026-12-06_2115 p2p-purchase-order | 194 | 140 | 7.9 | 70% | 4 | 0 | 1 |  |
-| 2026-12-05_2115 p2p-purchase-requisition | 145 | 93 | 7.6 | 65% | 1 | 0 |  | 1 |
-| 2026-12-05_1830 o2c-recap-interview | 607 | 454 | 13.0 | 57% | 15 | 0 | 5 | 21 |
-| 2026-12-05_1300 o2c-customer-payment | 60 | 41 | 6.6 | 69% | 2 | 0 |  |  |
-| 2026-12-04_2115 o2c-invoice-form | 25 | 18 | 13.8 | 57% | 1 | 0 |  | 1 |
-| 2026-12-04_1830 o2c-billing | 57 | 41 | 7.5 | 69% | 1 | 0 |  |  |
-| 2026-12-04_1300 o2c-goods-issue | 20 | 14 | 2.4 | 89% | 0 | 0 |  |  |
-| 2026-12-03_2130 o2c-delivery | 27 | 21 | 6.4 | 86% | 0 | 0 |  | 1 |
-| 2026-12-03_1700 o2c-edi-idoc | 34 | 16 | 17.8 | 60% | 1 | 0 |  |  |
-| 2026-12-03_1300 o2c-sales-order | 38 | 23 | 12.6 | 73% | 1 | 0 |  | 1 |
+| 2026-12-07_2115 interview-idoc-inbound | 4900 | 3499 | 14.8 | 54% | 102 | 0 | 58 | 209 |
+| 2026-12-07_1830 interview-three-way-match | 1746 | 1436 | 9.2 | 66% | 44 | 0 | 14 | 44 |
+| 2026-12-07_1300 interview-procure-to-pay | 3446 | 2823 | 12.9 | 60% | 99 | 0 | 41 | 140 |
+| 2026-12-06_2115 p2p-purchase-order | 251 | 185 | 7.6 | 66% | 4 | 0 | 2 |  |
+| 2026-12-05_2115 p2p-purchase-requisition | 190 | 128 | 8.1 | 65% | 1 | 0 | 1 | 1 |
+| 2026-12-05_1830 o2c-recap-interview | 668 | 500 | 13.3 | 56% | 16 | 0 | 5 | 21 |
+| 2026-12-05_1300 o2c-customer-payment | 90 | 68 | 6.3 | 63% | 2 | 0 |  |  |
+| 2026-12-04_2115 o2c-invoice-form | 64 | 53 | 11.0 | 62% | 1 | 0 |  | 1 |
+| 2026-12-04_1830 o2c-billing | 82 | 63 | 6.0 | 68% | 1 | 0 |  |  |
+| 2026-12-04_1300 o2c-goods-issue | 41 | 31 | 3.9 | 81% | 0 | 0 |  |  |
+| 2026-12-03_2130 o2c-delivery | 53 | 38 | 6.4 | 70% | 1 | 0 |  | 1 |
+| 2026-12-03_1700 o2c-edi-idoc | 58 | 35 | 11.9 | 64% | 1 | 0 |  |  |
+| 2026-12-03_1300 o2c-sales-order | 62 | 40 | 10.7 | 70% | 2 | 0 |  | 1 |
 | 2026-12-02_2115 dev-qa-prd-meme |  |  |  |  | 0 | 0 |  |  |
-| 2026-12-02_1830 ecc-2027-what-it-means | 61 | 30 | 6.7 | 72% | 0 | 0 |  |  |
-| 2026-12-02_1300 tcodes-seniors-use | 104 | 75 | 3.5 | 84% | 1 | 0 |  |  |
-| 2026-12-01_1930 structure-nested | 24 | 12 | 12.8 | 73% | 0 | 0 |  |  |
-| 2026-12-01_1700 structure-flat | 26 | 16 | 5.9 | 86% | 0 | 0 |  |  |
-| 2026-12-01_1300 modif-id-toggle | 62 | 47 | 4.8 | 93% | 0 | 0 |  |  |
-| 2026-12-01_0900 structure-code | 57 | 39 | 4.9 | 87% | 0 | 0 |  |  |
-| 2026-11-30_1930 structure-enhancement-category | 21 | 14 | 5.2 | 89% | 0 | 0 |  |  |
-| 2026-11-30_1700 structure-components-tab | 85 | 57 | 3.2 | 87% | 1 | 0 |  |  |
-| 2026-11-30_1300 gui-upload-background | 91 | 75 | 2.7 | 89% | 0 | 0 |  |  |
-| 2026-11-30_0900 structure-create | 95 | 84 | 2.9 | 93% | 0 | 0 |  |  |
-| 2026-11-29_1930 structure-where-used | 37 | 23 | 6.6 | 82% | 0 | 0 |  |  |
-| 2026-11-29_1700 structure-what-why | 118 | 56 | 2.1 | 91% | 0 | 0 |  |  |
-| 2026-11-29_1300 faq-classic-or-rap | 111 | 85 | 2.4 | 86% | 1 | 0 |  |  |
-| 2026-11-29_0900 table-recap-quiz | 143 | 125 | 2.1 | 98% | 0 | 0 |  | 1 |
-| 2026-11-28_1930 table-mistakes-interview | 114 | 66 | 2.5 | 86% | 2 | 0 |  |  |
-| 2026-11-28_1700 table-key-points | 29 | 24 | 1.4 | 93% | 2 | 0 |  |  |
-| 2026-11-28_1300 binary-search-unsorted | 68 | 27 | 1.5 | 89% | 0 | 0 |  |  |
-| 2026-11-28_0900 table-include-append | 53 | 37 | 1.8 | 90% | 0 | 0 |  | 1 |
-| 2026-11-27_1930 table-cardinality | 42 | 26 | 1.7 | 95% | 1 | 0 |  |  |
-| 2026-11-27_1700 table-foreign-key | 29 | 20 | 2.3 | 92% | 0 | 0 |  | 1 |
-| 2026-11-27_1300 select-single-vs-up-to | 50 | 43 | 4.2 | 88% | 0 | 0 |  |  |
-| 2026-11-27_0900 table-log-data-changes | 29 | 15 | 1.6 | 88% | 0 | 0 |  |  |
-| 2026-11-26_1930 table-buffering | 33 | 22 | 3.5 | 93% | 0 | 0 |  |  |
-| 2026-11-26_1700 table-technical-settings | 83 | 37 | 1.8 | 95% | 1 | 0 |  |  |
-| 2026-11-26_1300 bapi-missing-commit | 30 | 17 | 5.5 | 83% | 0 | 0 |  |  |
-| 2026-11-26_0900 table-currency-quantity | 89 | 78 | 2.8 | 84% | 0 | 0 |  |  |
-| 2026-11-25_1930 table-primary-key-mandt | 22 | 15 | 4.0 | 78% | 0 | 0 |  |  |
-| 2026-11-25_1700 table-fields-tab | 24 | 18 | 3.5 | 80% | 0 | 0 |  |  |
-| 2026-11-25_1300 lock-objects-enqueue | 47 | 26 | 5.1 | 79% | 0 | 0 | 1 |  |
-| 2026-11-25_0900 table-data-browser-setting | 34 | 28 | 3.7 | 93% | 0 | 0 |  |  |
-| 2026-11-22_1930 table-delivery-class | 56 | 27 | 5.3 | 88% | 1 | 1 |  |  |
-| 2026-11-22_1700 table-create | 17 | 9 | 11.5 | 75% | 0 | 1 |  |  |
-| 2026-11-22_1300 faq-free-practice-system | 81 | 29 | 3.4 | 90% | 0 | 1 |  |  |
-| 2026-11-22_0900 table-types | 20 | 12 | 4.4 | 88% | 0 | 0 |  |  |
-| 2026-11-21_1930 table-where-used | 23 | 15 | 5.1 | 90% | 1 | 0 |  |  |
-| 2026-11-21_1700 table-what-why | 11 | 4 | 10.4 | 56% | 0 | 0 |  |  |
+| 2026-12-02_1830 ecc-2027-what-it-means | 86 | 45 | 8.3 | 67% | 0 | 0 |  | 1 |
+| 2026-12-02_1300 tcodes-seniors-use | 123 | 87 | 5.1 | 80% | 3 | 0 |  | 1 |
+| 2026-12-01_1930 structure-nested | 36 | 20 | 10.1 | 68% | 0 | 0 |  |  |
+| 2026-12-01_1700 structure-flat | 35 | 22 | 5.4 | 82% | 0 | 0 |  |  |
+| 2026-12-01_1300 modif-id-toggle | 67 | 51 | 4.7 | 92% | 0 | 0 |  |  |
+| 2026-12-01_0900 structure-code | 62 | 43 | 4.6 | 88% | 0 | 0 |  |  |
+| 2026-11-30_1930 structure-enhancement-category | 24 | 17 | 4.6 | 90% | 0 | 0 |  |  |
+| 2026-11-30_1700 structure-components-tab | 88 | 60 | 3.1 | 88% | 1 | 0 |  |  |
+| 2026-11-30_1300 gui-upload-background | 96 | 77 | 2.9 | 87% | 0 | 0 |  | 1 |
+| 2026-11-30_0900 structure-create | 97 | 86 | 2.9 | 92% | 0 | 0 |  |  |
+| 2026-11-29_1930 structure-where-used | 41 | 27 | 6.5 | 75% | 1 | 0 |  |  |
+| 2026-11-29_1700 structure-what-why | 120 | 58 | 2.1 | 89% | 0 | 0 |  |  |
+| 2026-11-29_1300 faq-classic-or-rap | 113 | 87 | 2.4 | 87% | 1 | 0 |  |  |
+| 2026-11-29_0900 table-recap-quiz | 151 | 132 | 2.6 | 96% | 0 | 0 |  | 1 |
+| 2026-11-28_1930 table-mistakes-interview | 120 | 70 | 3.1 | 86% | 2 | 0 |  |  |
+| 2026-11-28_1700 table-key-points | 32 | 26 | 1.8 | 88% | 2 | 0 |  | 1 |
+| 2026-11-28_1300 binary-search-unsorted | 70 | 30 | 1.5 | 88% | 0 | 0 |  |  |
+| 2026-11-28_0900 table-include-append | 55 | 39 | 3.6 | 91% | 0 | 0 |  | 1 |
+| 2026-11-27_1930 table-cardinality | 44 | 28 | 3.3 | 90% | 1 | 0 |  |  |
+| 2026-11-27_1700 table-foreign-key | 30 | 21 | 4.1 | 88% | 0 | 0 |  | 1 |
+| 2026-11-27_1300 select-single-vs-up-to | 51 | 44 | 4.5 | 86% | 0 | 0 |  |  |
+| 2026-11-27_0900 table-log-data-changes | 32 | 18 | 4.4 | 83% | 0 | 0 |  |  |
+| 2026-11-26_1930 table-buffering | 35 | 24 | 4.8 | 90% | 0 | 0 |  |  |
+| 2026-11-26_1700 table-technical-settings | 84 | 38 | 2.4 | 94% | 1 | 0 |  |  |
+| 2026-11-26_1300 bapi-missing-commit | 31 | 18 | 5.5 | 80% | 0 | 0 |  |  |
+| 2026-11-26_0900 table-currency-quantity | 97 | 82 | 3.5 | 84% | 0 | 0 |  |  |
+| 2026-11-25_1930 table-primary-key-mandt | 27 | 19 | 3.7 | 74% | 1 | 0 |  |  |
+| 2026-11-25_1700 table-fields-tab | 28 | 21 | 3.5 | 77% | 0 | 0 |  |  |
+| 2026-11-25_1300 lock-objects-enqueue | 48 | 27 | 4.9 | 79% | 0 | 0 | 1 |  |
+| 2026-11-25_0900 table-data-browser-setting | 38 | 32 | 3.5 | 91% | 0 | 0 |  |  |
+| 2026-11-22_1930 table-delivery-class | 57 | 28 | 6.2 | 86% | 1 | 1 |  |  |
+| 2026-11-22_1700 table-create | 19 | 11 | 10.6 | 71% | 0 | 1 |  |  |
+| 2026-11-22_1300 faq-free-practice-system | 82 | 30 | 3.4 | 89% | 0 | 1 |  |  |
+| 2026-11-22_0900 table-types | 21 | 13 | 5.8 | 82% | 0 | 0 |  |  |
+| 2026-11-21_1930 table-where-used | 24 | 16 | 5.1 | 85% | 1 | 0 |  |  |
+| 2026-11-21_1700 table-what-why | 12 | 5 | 9.6 | 60% | 0 | 0 |  |  |
 | 2026-11-21_1300 st22-dump-checklist | 35 | 26 | 2.7 | 97% | 0 | 0 |  |  |
 | 2026-11-21_0900 data-element-recap-quiz | 40 | 19 | 6.1 | 83% | 0 | 0 |  |  |
 | 2026-11-20_1930 data-element-mistakes-interview | 71 | 31 | 1.8 | 96% | 0 | 0 |  | 1 |
@@ -76,44 +76,44 @@ Followers: 63  ·  reels tracked: 86
 | 2026-11-16_1700 domain-intervals | 96 | 72 | 2.4 | 89% | 0 | 0 |  |  |
 | 2026-11-16_1300 value-operator-quiz | 142 | 121 | 1.4 | 92% | 0 | 0 |  |  |
 | 2026-11-16_0900 domain-fixed-values | 110 | 80 | 3.0 | 87% | 0 | 0 |  |  |
-| 2026-11-15_1930 domain-output-characteristics | 116 | 102 | 1.7 | 92% | 0 | 0 |  |  |
+| 2026-11-15_1930 domain-output-characteristics | 116 | 103 | 1.7 | 92% | 0 | 0 |  |  |
 | 2026-11-15_1700 domain-dates-money | 114 | 88 | 3.1 | 92% | 0 | 0 |  |  |
 | 2026-11-15_1300 faq-where-to-start | 121 | 99 | 2.7 | 90% | 1 | 0 |  | 1 |
 | 2026-11-15_0900 domain-format-block | 119 | 100 | 2.6 | 93% | 0 | 0 |  |  |
 | 2026-11-14_1930 domain-create | 114 | 99 | 2.1 | 93% | 0 | 0 |  |  |
 | 2026-11-14_1700 domain-where-used | 122 | 108 | 2.3 | 87% | 0 | 0 |  |  |
 | 2026-11-14_1300 select-in-loop | 107 | 82 | 2.1 | 90% | 0 | 0 |  |  |
-| 2026-11-14_0900 domain-what-why | 119 | 108 | 1.8 | 91% | 0 | 0 |  |  |
-| 2026-11-13_1930 domain-definition-tab | 118 | 101 | 3.4 | 81% | 0 | 0 |  | 1 |
-| 2026-11-13_1300 salv-alv-5-lines | 117 | 102 | 3.1 | 90% | 0 | 0 | 1 |  |
-| 2026-11-13_0900 ddic-basics | 153 | 107 | 4.4 | 87% | 1 | 0 |  |  |
-| 2026-11-12_1930 course-roadmap | 141 | 105 | 4.4 | 90% | 0 | 0 |  | 1 |
-| 2026-11-12_1300 course-announcement | 228 | 120 | 3.3 | 91% | 1 | 0 | 1 |  |
-| 2026-11-11_2100 find-error-message-source | 190 | 162 | 2.8 | 88% | 2 | 0 |  | 2 |
+| 2026-11-14_0900 domain-what-why | 120 | 109 | 1.9 | 90% | 0 | 0 |  |  |
+| 2026-11-13_1930 domain-definition-tab | 119 | 102 | 3.6 | 80% | 0 | 0 |  | 1 |
+| 2026-11-13_1300 salv-alv-5-lines | 119 | 103 | 3.3 | 89% | 0 | 0 | 1 |  |
+| 2026-11-13_0900 ddic-basics | 155 | 108 | 4.6 | 87% | 1 | 0 |  |  |
+| 2026-11-12_1930 course-roadmap | 143 | 107 | 4.6 | 89% | 0 | 0 |  | 1 |
+| 2026-11-12_1300 course-announcement | 230 | 122 | 3.3 | 91% | 1 | 0 | 1 |  |
+| 2026-11-11_2100 find-error-message-source | 194 | 165 | 2.9 | 88% | 2 | 0 |  | 2 |
 
 ## Averages
-- Views per reel: 115
-- Average watch time: 4.3 s
-- Shares (sends) per reel: 0.44 · saves per reel: 1.46
+- Views per reel: 206
+- Average watch time: 4.5 s
+- Shares (sends) per reel: 1.46 · saves per reel: 5.09
 
 ## By pillar (medians)
 
 | pillar | Reels | Views | Skip rate | Avg watch (s) | Sends/1k reach | Saves/1k reach |
 |---|---|---|---|---|---|---|
-| interview | 3 | 597 | 64% | 8.7 | 13.7 | 38.4 |
-| cheat_sheet | 1 | 104 | 84% | 3.5 | 0.0 | 0.0 |
-| career | 1 | 61 | 72% | 6.7 | 0.0 | 0.0 |
-| sap_story | 10 | 57 | 69% | 7.9 | 0.0 | 10.8 |
+| interview | 3 | 3446 | 60% | 12.9 | 14.5 | 49.6 |
+| cheat_sheet | 1 | 123 | 80% | 5.1 | 0.0 | 11.5 |
+| career | 1 | 86 | 67% | 8.3 | 0.0 | 22.2 |
+| sap_story | 10 | 82 | 66% | 8.1 | 0.0 | 7.8 |
 | meme | 1 |  |  |  |  |  |
 
 ## By hook formula (medians)
 
 | hook formula | Reels | Views | Skip rate | Avg watch (s) | Sends/1k reach | Saves/1k reach |
 |---|---|---|---|---|---|---|
-| interviewer | 4 | 607 | 64% | 11.9 | 13.7 | 39.2 |
-| numbered | 1 | 104 | 84% | 3.5 | 0.0 | 0.0 |
-| deadline | 1 | 61 | 72% | 6.7 | 0.0 | 0.0 |
-| what_happens | 9 | 38 | 69% | 7.6 | 0.0 | 0.0 |
+| interviewer | 4 | 3446 | 60% | 13.3 | 14.5 | 49.6 |
+| numbered | 1 | 123 | 80% | 5.1 | 0.0 | 11.5 |
+| deadline | 1 | 86 | 67% | 8.3 | 0.0 | 22.2 |
+| what_happens | 9 | 64 | 66% | 7.6 | 0.0 | 0.0 |
 | expect_reality | 1 |  |  |  |  |  |
 
 _Metrics Instagram did not return for reels: comments, follows, ig_reels_avg_watch_time, ig_reels_video_view_total_time, likes, profile_visits, reach, reels_skip_rate, saved, shares, total_interactions, views_
