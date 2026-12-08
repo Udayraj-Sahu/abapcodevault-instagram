@@ -7,17 +7,18 @@
 // (steps 3-5), static then push (hire), pull-back reveal (developer). Transitions: match cut, whip pan, iris through the
 // post-box slot, pull-back. Every shot is drawn here; the slide scenes only provide cue times.
 import { H_ } from '../reel.js';
-import { clamp, seg, lerp, eio, eo, back, W, H, CX, CY, camAt, layer, lift, flat, rr, txt, grain, keyLight, vignette, TR } from './_depth.js';
+import { clamp, seg, lerp, eio, eo, back, W, H, CX, CY, camAt, layer, lift, flat, rr, txt, grain, keyLight, vignette, TR, cached } from './_depth.js';
 const { cue, seqCues } = H_;
 const NAVY = '#0E1A2B', NAVY2 = '#16263D', CREAM = '#F2E8D5', CREAM2 = '#E4D6BB', RED = '#D9483B', BRASS = '#C9A25B', TEAL = '#2F9E8F', INK = '#1B2433', GRN = '#3DBE7A', AMB = '#E8A33A';
 const C = {};
 const TAU = Math.PI * 2;
 
 // ───────── drawing kit (cut-paper objects, drawn around their own centre) ─────────
-function wallpaper(g, cam, t, tint = NAVY) {   // far background: gradient wall + faint postal pattern (d = 4)
+function wallpaper(g, cam, t, tint = NAVY) {   // far background: gradient wall + faint postal pattern (d = 4), pattern drawn once and reused
   g.fillStyle = tint; g.fillRect(0, 0, W, H);
-  layer(g, cam, 4, g2 => { g2.globalAlpha = 0.07; g2.strokeStyle = CREAM; g2.lineWidth = 3;
-    for (let y = -3000; y < 3000; y += 220) for (let x = -3000; x < 3000; x += 220) { const o = (Math.floor(y / 220) % 2) * 110; g2.beginPath(); g2.moveTo(x + o - 40, y); g2.lineTo(x + o, y + 26); g2.lineTo(x + o + 40, y); g2.stroke(); } }, { dof: 0 });
+  const tile = cached('chev', 440, 440, c => { c.globalAlpha = 0.07; c.strokeStyle = CREAM; c.lineWidth = 3;
+    for (let y = 0; y < 440; y += 220) for (let x = -220; x < 660; x += 220) { const o = (y / 220 % 2) * 110; c.beginPath(); c.moveTo(x + o - 40, y + 90); c.lineTo(x + o, y + 116); c.lineTo(x + o + 40, y + 90); c.stroke(); } });
+  layer(g, cam, 4, g2 => { g2.fillStyle = g2.createPattern(tile, 'repeat'); g2.fillRect(-3000, -3000, 6000, 6000); }, { dof: 0 });
 }
 function bigNum(g, cam, n, x, y, a = 1) {   // huge outline step number far behind (d = 2.6) for depth
   if (a <= 0) return; layer(g, cam, 2.6, g2 => { g2.globalAlpha = 0.14 * a; g2.lineWidth = 6; g2.strokeStyle = CREAM; g2.font = '900 900px InterTight'; g2.textAlign = 'center'; g2.textBaseline = 'middle'; g2.strokeText(n, x, y); }, { dof: 0 });
