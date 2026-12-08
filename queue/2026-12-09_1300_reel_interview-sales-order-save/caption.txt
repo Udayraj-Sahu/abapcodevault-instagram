@@ -1,8 +1,0 @@
-Interviewer asks: you save an order. What happens? Most freshers say it just gets a number (SAP VA01 explained)
-
-On the way to a number, VA01 runs pricing (condition records), the availability check, the credit check, and the incompletion log. A credit block keeps the order from being delivered until finance releases it.
-
-Which T-code releases a credit block? Comment it.
-Send this to someone with an SAP interview this week.
-
-#sapabap #sapsd #sapinterview #s4hana #sapdeveloper
