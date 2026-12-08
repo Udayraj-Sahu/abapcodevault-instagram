@@ -1,0 +1,9 @@
+Interviewer asks: explain Hire to Retire. Most freshers say hire, then pay salary (SAP HCM explained from zero)
+
+Hire to Retire = everything a company does for one employee, from the first day to the last (SAP HR / HCM). Stages: hiring action (PA40) creates the personnel number; employee details live in infotypes (PA30: basic pay, bank details, address); time and leave (PA61); the monthly payroll run (PC00_M40_CALC for India) turns gross pay into net pay; the leaving action (PA40) and full and final settlement. Payroll reads the infotypes: wrong infotype, wrong salary.
+
+Which infotype holds basic pay? Comment the number.
+
+Send this to a friend with an HR interview.
+
+#sapabap #saphcm #sapinterview #s4hana #sapdeveloper

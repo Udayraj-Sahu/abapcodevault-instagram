@@ -1,0 +1,44 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-08",
+  "publish_time": "18:30",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The employee passport",
+    "metaphor": "passport with a stamp for each stage of the job (joined, details, time, paid, settled)",
+    "art": "dark green leather desk, cream passport pages, gold foil, ink stamps",
+    "palette": [
+      "#13261F",
+      "#F3ECDD",
+      "#E2572B",
+      "#2F6F6A",
+      "#D4A84B"
+    ],
+    "hook_type": "interview question + struck-out fresher answer over a closed passport",
+    "first_frame": "closed green passport with gold foil, slightly rotated, headline top, out-of-focus gold pen in the foreground",
+    "camera": [
+      "rotating push-in",
+      "horizontal track along a life line",
+      "pull-back as the passport opens",
+      "alternating push, drift and focus per page",
+      "static then push",
+      "pull-back over fanned pages"
+    ],
+    "transitions": [
+      "hard cut",
+      "page turn",
+      "diagonal wipe",
+      "pull-back"
+    ],
+    "typography": "word-by-word headlines, gold stage numbers, two-layer labels (plain meaning big, SAP term small), ink stamp lettering",
+    "scenes": [
+      "hook",
+      "foundation: one employee, first day to last",
+      "analogy: passport opens",
+      "stages on passport pages with stamps",
+      "tip: folders feed the payslip",
+      "recap: fanned stamped pages"
+    ]
+  }
+}

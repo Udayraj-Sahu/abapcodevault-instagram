@@ -92,89 +92,6 @@
    "hook_formula": "interviewer",
    "series": "standalone",
    "tag": "SAP INTERVIEW",
-   "time": "18:30",
-   "slug": "interview-hire-to-retire",
-   "voice": "am_echo",
-   "voice_lang": "en",
-   "pace": "fast",
-   "style": {
-    "accent": "#7CB8FF",
-    "bg": "ember",
-    "captions": "boxed",
-    "motion": "vertical",
-    "sfx": "standard",
-    "voice": "am_echo",
-    "pace": "fast",
-    "grid": true,
-    "cuts": [
-     "wipe",
-     "slice",
-     "stamp",
-     "zoomthrough"
-    ],
-    "cast_seed": "7d1d5ac4"
-   },
-   "devices": [
-    "interview desk + speech bubble",
-    "strike-through wrong answer + empty slots",
-    "metro-line timeline",
-    "real SAP screen proof",
-    "developer pins on the chain"
-   ],
-   "slides": [
-    {
-     "kind": "scene",
-     "scene": "hook",
-     "voiceover": "Interviewer asks: explain Hire to Retire. Vikram freezes, and the clock is running.",
-     "spoken": "Interviewer asks: explain Hire to Retire. Vikram freezes, and the clock is running."
-    },
-    {
-     "kind": "scene",
-     "scene": "wrong",
-     "voiceover": "Most freshers say: hire them, then pay the salary. Two steps. The real answer has five, and payroll reads every one of them.",
-     "spoken": "Most freshers say: hire them, then pay the salary. Two steps. The real answer has five, and payroll reads every one of them."
-    },
-    {
-     "kind": "scene",
-     "scene": "stepsA",
-     "voiceover": "One, the hiring action in P A forty. SAP creates the personnel number. Two, master data in P A thirty. Basic pay and bank details, each one an info type.",
-     "spoken": "One, the hiring action in PA40. SAP creates the personnel number. Two, master data in PA30. Basic pay and bank details, each one an infotype."
-    },
-    {
-     "kind": "scene",
-     "scene": "stepsB",
-     "voiceover": "Three, time in P A sixty-one. Leave and attendance. Four, the payroll run. Gross to net, with P F and tax deducted. Five, the leaving action, back in P A forty. Full and final settlement.",
-     "spoken": "Three, time in PA61. Leave and attendance. Four, the payroll run. Gross to net, with PF and tax deducted. Five, the leaving action, back in PA40. Full and final settlement."
-    },
-    {
-     "kind": "scene",
-     "scene": "hire",
-     "voiceover": "Now the line that gets you hired. The payslip comes from the info types. Gross pay, minus P F and tax, gives the net pay.",
-     "spoken": "Now the line that gets you hired. The payslip comes from the infotypes. Gross pay, minus PF and tax, gives the net pay."
-    },
-    {
-     "kind": "scene",
-     "scene": "dev",
-     "voiceover": "So where does a developer fit? New joiners come in through an upload. The payslip is a form. And full and final settlement needs custom reports. Developers build those. Which info type holds basic pay? Comment the number. Send this to someone with an SAP interview this week.",
-     "spoken": "So where does a developer fit? New joiners come in through an upload. The payslip is a form. And full and final settlement needs custom reports. Developers build those. Which infotype holds basic pay? Comment the number. Send this to someone with an SAP interview this week."
-    }
-   ],
-   "caption": "Interviewer asks: explain Hire to Retire. Most freshers stop at two steps (SAP HCM PA40 to payroll explained)\n\nThe five stops: hiring action PA40, master data PA30 (infotypes like basic pay and bank details), time PA61, the payroll run (PC00_M40_CALC for India), and the leaving action in PA40. Payroll reads every infotype to turn gross pay into net pay.\n\nWhich infotype holds basic pay? Comment the number.\nSend this to someone with an SAP interview this week.",
-   "hashtags": [
-    "#sapabap",
-    "#saphcm",
-    "#sapinterview",
-    "#s4hana",
-    "#sapdeveloper"
-   ]
-  },
-  {
-   "type": "reel",
-   "mode": "viral",
-   "pillar": "interview",
-   "hook_formula": "interviewer",
-   "series": "standalone",
-   "tag": "SAP INTERVIEW",
    "time": "21:15",
    "slug": "interview-idoc-outbound-25d",
    "voice": "am_onyx",
@@ -305,6 +222,138 @@
      "sorter: address book, pages, post box",
      "tip: post box + collection clock",
      "recap: route map"
+    ]
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "series": "standalone",
+   "tag": "SAP INTERVIEW",
+   "time": "18:30",
+   "slug": "interview-hire-to-retire-25d",
+   "voice": "am_onyx",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#E2572B",
+    "bg": "forest",
+    "captions": "lower",
+    "motion": "vertical",
+    "sfx": "soft",
+    "voice": "am_onyx",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "h2r25"
+   },
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: explain Hire to Retire. Most freshers say: hire, then pay salary. That's too short.",
+     "spoken": "Interviewer asks: explain Hire to Retire. Most freshers say: hire, then pay salary. That's too short."
+    },
+    {
+     "kind": "scene",
+     "scene": "life",
+     "voiceover": "First, the simple idea. Hire to Retire is everything a company does for one employee, from the first day to the last. In SAP, this lives in H R, also called H C M.",
+     "spoken": "First, the simple idea. Hire to Retire is everything a company does for one employee, from the first day to the last. In SAP, this lives in HR, also called HCM."
+    },
+    {
+     "kind": "scene",
+     "scene": "open",
+     "voiceover": "Think of it like a passport. Every stage of the job adds a stamp, and SAP keeps all the stamps in one place.",
+     "spoken": "Think of it like a passport. Every stage of the job adds a stamp, and SAP keeps all the stamps in one place."
+    },
+    {
+     "kind": "scene",
+     "scene": "s1",
+     "voiceover": "Stage one: joining. HR records the new person, and SAP gives them an employee number. That step is called the hiring action.",
+     "spoken": "Stage one: joining. HR records the new person, and SAP gives them an employee number. That step is called the hiring action."
+    },
+    {
+     "kind": "scene",
+     "scene": "s2",
+     "voiceover": "Stage two: details. Salary, bank account, address. SAP keeps each kind of detail in its own folder, called an info type.",
+     "spoken": "Stage two: details. Salary, bank account, address. SAP keeps each kind of detail in its own folder, called an infotype."
+    },
+    {
+     "kind": "scene",
+     "scene": "s3",
+     "voiceover": "Stage three: time. Leave and attendance are recorded every day, because pay depends on them.",
+     "spoken": "Stage three: time. Leave and attendance are recorded every day, because pay depends on them."
+    },
+    {
+     "kind": "scene",
+     "scene": "s4",
+     "voiceover": "Stage four: salary. Every month SAP takes the gross salary, takes away P F and tax, and gets the net pay. That monthly run is called payroll.",
+     "spoken": "Stage four: salary. Every month SAP takes the gross salary, takes away PF and tax, and gets the net pay. That monthly run is called payroll."
+    },
+    {
+     "kind": "scene",
+     "scene": "s5",
+     "voiceover": "Stage five: leaving. When the person resigns or retires, SAP records the exit and pays the final dues. That's called the full and final settlement.",
+     "spoken": "Stage five: leaving. When the person resigns or retires, SAP records the exit and pays the final dues. That's called the full and final settlement."
+    },
+    {
+     "kind": "scene",
+     "scene": "tip",
+     "voiceover": "Here's the line that gets you hired. Payroll doesn't invent numbers. It reads the info types. Wrong info type, wrong salary.",
+     "spoken": "Here's the line that gets you hired. Payroll doesn't invent numbers. It reads the infotypes. Wrong infotype, wrong salary."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So that's Hire to Retire: join, details, time, payroll, exit. Which info type holds basic pay? Comment the number. Send this to a friend with an HR interview.",
+     "spoken": "So that's Hire to Retire: join, details, time, payroll, exit. Which infotype holds basic pay? Comment the number. Send this to a friend with an HR interview."
+    }
+   ],
+   "caption": "Interviewer asks: explain Hire to Retire. Most freshers say hire, then pay salary (SAP HCM explained from zero)\n\nHire to Retire = everything a company does for one employee, from the first day to the last (SAP HR / HCM). Stages: hiring action (PA40) creates the personnel number; employee details live in infotypes (PA30: basic pay, bank details, address); time and leave (PA61); the monthly payroll run (PC00_M40_CALC for India) turns gross pay into net pay; the leaving action (PA40) and full and final settlement. Payroll reads the infotypes: wrong infotype, wrong salary.\n\nWhich infotype holds basic pay? Comment the number.\n\nSend this to a friend with an HR interview.",
+   "hashtags": [
+    "#sapabap",
+    "#saphcm",
+    "#sapinterview",
+    "#s4hana",
+    "#sapdeveloper"
+   ],
+   "creative": {
+    "concept": "The employee passport",
+    "metaphor": "passport with a stamp for each stage of the job (joined, details, time, paid, settled)",
+    "art": "dark green leather desk, cream passport pages, gold foil, ink stamps",
+    "palette": [
+     "#13261F",
+     "#F3ECDD",
+     "#E2572B",
+     "#2F6F6A",
+     "#D4A84B"
+    ],
+    "hook_type": "interview question + struck-out fresher answer over a closed passport",
+    "first_frame": "closed green passport with gold foil, slightly rotated, headline top, out-of-focus gold pen in the foreground",
+    "camera": [
+     "rotating push-in",
+     "horizontal track along a life line",
+     "pull-back as the passport opens",
+     "alternating push, drift and focus per page",
+     "static then push",
+     "pull-back over fanned pages"
+    ],
+    "transitions": [
+     "hard cut",
+     "page turn",
+     "diagonal wipe",
+     "pull-back"
+    ],
+    "typography": "word-by-word headlines, gold stage numbers, two-layer labels (plain meaning big, SAP term small), ink stamp lettering",
+    "scenes": [
+     "hook",
+     "foundation: one employee, first day to last",
+     "analogy: passport opens",
+     "stages on passport pages with stamps",
+     "tip: folders feed the payslip",
+     "recap: fanned stamped pages"
     ]
    }
   }
