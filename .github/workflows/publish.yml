@@ -58,14 +58,22 @@ jobs:
           ONLY: ${{ inputs.only }}
           DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
         run: python scripts/publish.py
+      - name: Upload the same reel to YouTube Shorts (right after Instagram)
+        if: ${{ !inputs.dry_run }}
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/youtube.py
       - name: Save published log
         if: always()
         run: |
-          if [ -n "$(git status --porcelain published.json)" ]; then
+          if [ -n "$(git status --porcelain published.json youtube.json)" ]; then
             git config user.name "abapcodevault-bot"
             git config user.email "abapcodevault-bot@users.noreply.github.com"
             python scripts/prune_media.py
-            git add published.json queue
+            git add published.json queue youtube.json 2>/dev/null || git add published.json queue
             git commit -m "Log published posts"
             git pull --rebase
             git push

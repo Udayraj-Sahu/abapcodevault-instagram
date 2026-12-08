@@ -6,8 +6,8 @@ on:
   workflow_run:
     workflows: ["Publish to Instagram"]
     types: [completed]
-  # The keeper loop starts most Instagram publish runs with GITHUB_TOKEN, and GitHub does not fire workflow_run for
-  # those, so YouTube also runs on its own schedule 15 minutes after each slot (13:15, 18:45, 21:30 IST).
+  # The new reel goes to YouTube inside the publish run itself, right after Instagram (publish.yml). This workflow is
+  # the backup and the backlog uploader: after publish runs, and on a schedule 15 minutes after each slot.
   schedule:
     - cron: "45 7 * * *"
     - cron: "15 13 * * *"
