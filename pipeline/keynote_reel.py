@@ -215,7 +215,7 @@ def make_keynote_reel(p, slides, durations, speech, vo_wav, folder, handle, word
     _node(["core/render/events.mjs", "page", "--size", "1080x1920", "--q", q, "--out", ev_path])
     events = json.load(open(ev_path))["ev"]
     vid = os.path.join(folder, "_video.mp4")
-    _node(["core/render/video.mjs", "page", "--fps", str(FPS), "--workers", str(max(2, min(4, os.cpu_count() or 2))), "--size", "1080x1920", "--q", q, "--out", vid])
+    _node(["core/render/video.mjs", "page", "--fps", str(FPS), "--workers", "4", "--size", "1080x1920", "--q", q, "--out", vid])
     voice, vsr = sf.read(vo_wav, dtype="float32") if vo_wav else (np.zeros(1, np.float32), 24000)
     if voice.ndim > 1: voice = voice.mean(1)
     seed = sum(map(ord, p.get("slug", "x")))
