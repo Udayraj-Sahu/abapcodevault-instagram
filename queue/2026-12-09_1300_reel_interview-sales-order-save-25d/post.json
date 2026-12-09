@@ -1,0 +1,103 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-09",
+  "publish_time": "13:00",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The order receipt",
+    "metaphor": "food-delivery app order: tap place order, the app checks price, availability and payment, then prints a receipt",
+    "art": "charcoal night kitchen, cream thermal receipt, tomato red, mint and amber, warm printer lamp from above",
+    "palette": [
+      "#17171B",
+      "#FBF7EF",
+      "#E8483B",
+      "#3DBE8B",
+      "#F2A93B"
+    ],
+    "hook_type": "interview question typed out + the fresher answer torn in half",
+    "first_frame": "phone with a food-delivery style order screen, centre, typed headline above, dark charcoal room",
+    "camera": [
+      "slow push-in on the phone",
+      "tilt down as the button becomes paper",
+      "vertical journey down the printing receipt",
+      "pull-back to the document chain",
+      "push-in on the credit block",
+      "pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the phone",
+        "from": "dolly -0.15, y 160",
+        "to": "dolly 0.02, y 120",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "what",
+        "move": "hold, then tilt down from phone to printer as the button morphs into paper",
+        "from": "y 160",
+        "to": "y 1060, dolly -0.05",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "checks",
+        "move": "vertical track down the receipt, line by line, slight alternating roll",
+        "from": "y 1180, dolly 0.08",
+        "to": "y 1560, dolly 0.12, roll \u00b11 deg",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "saved",
+        "move": "down to the stamp, then pull-back to reveal the document chain",
+        "from": "y 1880, dolly 0.12",
+        "to": "y 2300, dolly -0.12",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tip",
+        "move": "rise back to the stamp, push-in on the credit block",
+        "from": "y 1880, dolly 0.05",
+        "to": "dolly 0.16",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over the whole receipt",
+        "from": "dolly -0.35",
+        "to": "dolly -0.4",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "morph: button stretches into receipt paper",
+      "continuous camera journey",
+      "stamp impact",
+      "receipt grows into the document chain"
+    ],
+    "typography": "monospace typewriter headlines with a red block cursor, receipt-printer lines, two-layer step labels (plain question big, SAP term small)",
+    "animations": {
+      "headline_reveal": "typewriter, letter by letter in monospace with a blinking red block cursor",
+      "wrong_answer": "the quote is torn in half, both halves fall and spin away",
+      "object_entrance": "receipt lines print character by character, paper grows downward, chain cards rise in",
+      "emphasis": "ink highlighter sweep behind each finished receipt line, credit gauge fills",
+      "labels": "red monospace step numbers left, plain question big, SAP term small",
+      "numbers": "receipt values printed in monospace, credit usage gauge"
+    },
+    "scenes": [
+      "hook: phone order + torn fresher answer",
+      "idea: sales order = customer order, food-app analogy",
+      "morph: button becomes receipt",
+      "checks: pricing, availability, credit print on the receipt",
+      "saved stamp + document chain",
+      "tip: credit block, truck held at a barrier",
+      "recap: 4 step cards"
+    ]
+  }
+}

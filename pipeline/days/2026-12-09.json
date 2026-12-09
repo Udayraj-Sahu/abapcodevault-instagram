@@ -1,0 +1,587 @@
+{
+ "date": "2026-12-09",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "series": "standalone",
+   "tag": "SAP INTERVIEW",
+   "time": "13:00",
+   "slug": "interview-sales-order-save-25d",
+   "voice": "bm_george",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#E8483B",
+    "bg": "charcoal",
+    "captions": "lower",
+    "motion": "vertical",
+    "sfx": "soft",
+    "voice": "bm_george",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "so25"
+   },
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: what happens when you save a sales order? Most freshers say: it just saves the data. Not even close.",
+     "spoken": "Interviewer asks: what happens when you save a sales order? Most freshers say: it just saves the data. Not even close."
+    },
+    {
+     "kind": "scene",
+     "scene": "what",
+     "voiceover": "First, the simple idea. A sales order is a customer's order, written into SAP. Think of a food delivery app. When you tap place order, it checks a few things in one second. SAP does the same.",
+     "spoken": "First, the simple idea. A sales order is a customer's order, written into SAP. Think of a food delivery app. When you tap place order, it checks a few things in one second. SAP does the same."
+    },
+    {
+     "kind": "scene",
+     "scene": "price",
+     "voiceover": "Check one: what does it cost? SAP finds the customer's price and discount. That's called pricing.",
+     "spoken": "Check one: what does it cost? SAP finds the customer's price and discount. That's called pricing."
+    },
+    {
+     "kind": "scene",
+     "scene": "stock",
+     "voiceover": "Check two: is the item there, and when can it ship? SAP checks the stock and confirms a date. That's called the availability check.",
+     "spoken": "Check two: is the item there, and when can it ship? SAP checks the stock and confirms a date. That's called the availability check."
+    },
+    {
+     "kind": "scene",
+     "scene": "credit",
+     "voiceover": "Check three: can the customer pay? SAP compares the order with their credit limit. That's the credit check.",
+     "spoken": "Check three: can the customer pay? SAP compares the order with their credit limit. That's the credit check."
+    },
+    {
+     "kind": "scene",
+     "scene": "saved",
+     "voiceover": "Then SAP saves it and gives it an order number. Every next step, the delivery and the invoice, links back to this order. That chain is called document flow.",
+     "spoken": "Then SAP saves it and gives it an order number. Every next step, the delivery and the invoice, links back to this order. That chain is called document flow."
+    },
+    {
+     "kind": "scene",
+     "scene": "tip",
+     "voiceover": "Here's the line that gets you hired. If the credit check fails, the order still saves. It just gets a credit block, so nothing ships until someone releases it.",
+     "spoken": "Here's the line that gets you hired. If the credit check fails, the order still saves. It just gets a credit block, so nothing ships until someone releases it."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So, saving a sales order: price, stock, credit, save. What's the T code to create one? Comment it. Send this to a friend with an S D interview.",
+     "spoken": "So, saving a sales order: price, stock, credit, save. What's the T-code to create one? Comment it. Send this to a friend with an SD interview."
+    }
+   ],
+   "caption": "Interviewer asks: what happens when you save a sales order? Most freshers say it just saves the data (SAP SD explained from zero)\n\nWhen a sales order is saved, SAP runs checks in one go: pricing (condition records: price, discounts, taxes), the availability check (ATP: confirms quantity and date, creates schedule lines), and the credit check (against the customer's credit limit). Then it saves the order with a number and starts the document flow: order, delivery, invoice. If the credit check fails, the order is still saved but gets a credit block, so no delivery until it is released.\n\nWhat's the T-code to create one? Comment it.\n\nSend this to a friend with an SD interview.",
+   "hashtags": [
+    "#sapabap",
+    "#sapsd",
+    "#sapinterview",
+    "#s4hana",
+    "#sapdeveloper"
+   ],
+   "creative": {
+    "concept": "The order receipt",
+    "metaphor": "food-delivery app order: tap place order, the app checks price, availability and payment, then prints a receipt",
+    "art": "charcoal night kitchen, cream thermal receipt, tomato red, mint and amber, warm printer lamp from above",
+    "palette": [
+     "#17171B",
+     "#FBF7EF",
+     "#E8483B",
+     "#3DBE8B",
+     "#F2A93B"
+    ],
+    "hook_type": "interview question typed out + the fresher answer torn in half",
+    "first_frame": "phone with a food-delivery style order screen, centre, typed headline above, dark charcoal room",
+    "camera": [
+     "slow push-in on the phone",
+     "tilt down as the button becomes paper",
+     "vertical journey down the printing receipt",
+     "pull-back to the document chain",
+     "push-in on the credit block",
+     "pull-back recap"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push-in on the phone",
+      "from": "dolly -0.15, y 160",
+      "to": "dolly 0.02, y 120",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "what",
+      "move": "hold, then tilt down from phone to printer as the button morphs into paper",
+      "from": "y 160",
+      "to": "y 1060, dolly -0.05",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "checks",
+      "move": "vertical track down the receipt, line by line, slight alternating roll",
+      "from": "y 1180, dolly 0.08",
+      "to": "y 1560, dolly 0.12, roll ±1 deg",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "saved",
+      "move": "down to the stamp, then pull-back to reveal the document chain",
+      "from": "y 1880, dolly 0.12",
+      "to": "y 2300, dolly -0.12",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "tip",
+      "move": "rise back to the stamp, push-in on the credit block",
+      "from": "y 1880, dolly 0.05",
+      "to": "dolly 0.16",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the whole receipt",
+      "from": "dolly -0.35",
+      "to": "dolly -0.4",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "morph: button stretches into receipt paper",
+     "continuous camera journey",
+     "stamp impact",
+     "receipt grows into the document chain"
+    ],
+    "typography": "monospace typewriter headlines with a red block cursor, receipt-printer lines, two-layer step labels (plain question big, SAP term small)",
+    "animations": {
+     "headline_reveal": "typewriter, letter by letter in monospace with a blinking red block cursor",
+     "wrong_answer": "the quote is torn in half, both halves fall and spin away",
+     "object_entrance": "receipt lines print character by character, paper grows downward, chain cards rise in",
+     "emphasis": "ink highlighter sweep behind each finished receipt line, credit gauge fills",
+     "labels": "red monospace step numbers left, plain question big, SAP term small",
+     "numbers": "receipt values printed in monospace, credit usage gauge"
+    },
+    "scenes": [
+     "hook: phone order + torn fresher answer",
+     "idea: sales order = customer order, food-app analogy",
+     "morph: button becomes receipt",
+     "checks: pricing, availability, credit print on the receipt",
+     "saved stamp + document chain",
+     "tip: credit block, truck held at a barrier",
+     "recap: 4 step cards"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "food-app analogy maps 1:1 to price / availability / credit / save; ATP, credit block and document flow checked; VA01 is the answer to the comment question"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "series": "standalone",
+   "tag": "SAP INTERVIEW",
+   "time": "18:30",
+   "slug": "interview-plan-to-produce-25d",
+   "voice": "bf_emma",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#FFD34E",
+    "bg": "blueprint",
+    "captions": "lower",
+    "motion": "vertical",
+    "sfx": "soft",
+    "voice": "bf_emma",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "pp25"
+   },
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: explain Plan to Produce. Most freshers say: you make a production order. That's one step out of five.",
+     "spoken": "Interviewer asks: explain Plan to Produce. Most freshers say: you make a production order. That's one step out of five."
+    },
+    {
+     "kind": "scene",
+     "scene": "idea",
+     "voiceover": "First, the simple idea. Plan to Produce is how a factory decides what to make, makes it, and puts it in stock. Think of a bakery that gets an order for a hundred cakes.",
+     "spoken": "First, the simple idea. Plan to Produce is how a factory decides what to make, makes it, and puts it in stock. Think of a bakery that gets an order for a hundred cakes."
+    },
+    {
+     "kind": "scene",
+     "scene": "s1",
+     "voiceover": "Step one: plan. SAP checks what's needed and what's already there, then suggests what to make and what to buy. That's called M R P.",
+     "spoken": "Step one: plan. SAP checks what's needed and what's already there, then suggests what to make and what to buy. That's called MRP."
+    },
+    {
+     "kind": "scene",
+     "scene": "s2",
+     "voiceover": "Step two: the plan becomes a production order, a job card with two lists. The ingredient list, called the B O M. And the recipe steps, called the routing.",
+     "spoken": "Step two: the plan becomes a production order, a job card with two lists. The ingredient list, called the BOM. And the recipe steps, called the routing."
+    },
+    {
+     "kind": "scene",
+     "scene": "s3",
+     "voiceover": "Step three: take the ingredients out of the store.",
+     "spoken": "Step three: take the ingredients out of the store."
+    },
+    {
+     "kind": "scene",
+     "scene": "gi",
+     "voiceover": "In SAP, that's a goods issue. The stock goes down, and the cost goes onto the order.",
+     "spoken": "In SAP, that's a goods issue. The stock goes down, and the cost goes onto the order."
+    },
+    {
+     "kind": "scene",
+     "scene": "s4",
+     "voiceover": "Step four: bake, and report the work done, the time and the quantity. That's called a confirmation.",
+     "spoken": "Step four: bake, and report the work done, the time and the quantity. That's called a confirmation."
+    },
+    {
+     "kind": "scene",
+     "scene": "s5",
+     "voiceover": "Step five: the finished cakes go onto the shelf. That's a goods receipt.",
+     "spoken": "Step five: the finished cakes go onto the shelf. That's a goods receipt."
+    },
+    {
+     "kind": "scene",
+     "scene": "tip",
+     "voiceover": "Here's the line that gets you hired. The B O M says what goes in. The routing says how, and where. Freshers mix them up all the time.",
+     "spoken": "Here's the line that gets you hired. The BOM says what goes in. The routing says how, and where. Freshers mix them up all the time."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So, Plan to Produce: plan, order, issue, confirm, receive. Which T code shows stock and requirements together? Comment it. Send this to a friend with a P P interview.",
+     "spoken": "So, Plan to Produce: plan, order, issue, confirm, receive. Which T-code shows stock and requirements together? Comment it. Send this to a friend with a PP interview."
+    }
+   ],
+   "caption": "Interviewer asks: explain Plan to Produce. Most freshers say you make a production order (SAP PP explained from zero)\n\nPlan to Produce: MRP (MD01 / MD04) works out what to make and what to buy; the planned order becomes a production order (CO01 / CO40) carrying the BOM (what goes in) and the routing (how and where); components are issued with a goods issue (MIGO, movement 261), which puts the cost on the order; the work is confirmed (CO11N); the finished goods are received into stock (movement 101).\n\nWhich T-code shows stock and requirements together? Comment it.\n\nSend this to a friend with a PP interview.",
+   "hashtags": [
+    "#sapabap",
+    "#sappp",
+    "#sapinterview",
+    "#s4hana",
+    "#sapdeveloper"
+   ],
+   "creative": {
+    "concept": "The bakery blueprint",
+    "metaphor": "a bakery with an order for 100 cakes: plan, job card with ingredient list and recipe steps, take ingredients from the store, bake and report, cakes onto the shelf",
+    "art": "blueprint blue paper with white technical line drawings, yellow marker, pale cyan notes, faint grid, cool light",
+    "palette": [
+     "#133B66",
+     "#EAF4FF",
+     "#FFD34E",
+     "#9FD6FF",
+     "#FF8FA3"
+    ],
+    "hook_type": "interview question hand-written + the fresher answer crossed out with a hand-drawn X",
+    "first_frame": "wide view of the whole blueprint floor plan, slightly rotated, hand-written headline above",
+    "camera": [
+     "slow wide establishing drift",
+     "horizontal travel station to station with alternating roll",
+     "push-in on the job card",
+     "return to the job card for the tip",
+     "pull-back to the whole plan"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "wide establishing drift over the whole plan",
+      "from": "x 1800, dolly -0.55, rot 2 deg",
+      "to": "x 1700, dolly -0.5",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "steps",
+      "move": "horizontal travel left to right between 5 stations, alternating roll, pausing at each",
+      "from": "x 0, dolly 0.10",
+      "to": "x 3600, dolly 0.12",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "oven",
+      "move": "push-in while baking",
+      "from": "dolly 0.10",
+      "to": "dolly 0.18, rot -1 deg",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "tip",
+      "move": "fast travel back to the job card and push-in",
+      "from": "x 3650",
+      "to": "x 900, dolly 0.26",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "recap",
+      "move": "pull-back to the whole plan",
+      "from": "x 900, dolly 0.26",
+      "to": "x 1800, dolly -0.55",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     }
+    ],
+    "transitions": [
+     "continuous travel across one floor plan",
+     "morph: BOM lines become ingredient jars flying to the oven",
+     "morph: cakes become stock boxes",
+     "hand-drawn circles"
+    ],
+    "typography": "hand-written reveal headlines with a moving pen nib, yellow highlighted words, blueprint callouts with leader lines, two-layer step labels",
+    "animations": {
+     "headline_reveal": "hand-written: text revealed left to right behind a moving yellow pen nib",
+     "wrong_answer": "crossed out with a big hand-drawn pink X, then the correction is hand-written below",
+     "object_entrance": "blueprint line drawings draw on stroke by stroke, list items appear line by line",
+     "emphasis": "hand-drawn circles around the BOM and routing columns, callout leader lines",
+     "labels": "yellow step numbers, plain meaning revealed by a wipe, SAP term + T-code small in cyan mono",
+     "numbers": "hand-written confirmed counter 0 to 80 cakes"
+    },
+    "scenes": [
+     "hook: whole blueprint + crossed-out answer",
+     "idea: decide, make, stock; bakery with 100 cakes",
+     "MRP planning board",
+     "production order job card: BOM + routing",
+     "store room: jars fly to the oven (goods issue)",
+     "oven: bake + confirmation counter",
+     "cakes become stock boxes (goods receipt)",
+     "tip: BOM vs routing circled",
+     "recap: 5 stations circled"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "bakery maps to MRP, production order, BOM, routing, GI 261, CO11N, GR 101; MD04 is the comment answer; goods issue puts cost on the order (correct)"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "series": "standalone",
+   "tag": "SAP INTERVIEW",
+   "time": "21:15",
+   "slug": "interview-month-end-close-25d",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#E3B341",
+    "bg": "burgundy",
+    "captions": "lower",
+    "motion": "vertical",
+    "sfx": "soft",
+    "voice": "am_michael",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "mec25"
+   },
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: what happens at month end close? Most freshers say: you just run the reports. That skips the real work.",
+     "spoken": "Interviewer asks: what happens at month end close? Most freshers say: you just run the reports. That skips the real work."
+    },
+    {
+     "kind": "scene",
+     "scene": "idea",
+     "voiceover": "First, the simple idea. Month end close means finishing the month's accounts, so the numbers are complete and correct. Think of closing your own home accounts at the end of the month.",
+     "spoken": "First, the simple idea. Month end close means finishing the month's accounts, so the numbers are complete and correct. Think of closing your own home accounts at the end of the month."
+    },
+    {
+     "kind": "scene",
+     "scene": "s1",
+     "voiceover": "Step one: write down bills you owe but haven't paid yet, like this month's electricity. In accounting, that's called an accrual.",
+     "spoken": "Step one: write down bills you owe but haven't paid yet, like this month's electricity. In accounting, that's called an accrual."
+    },
+    {
+     "kind": "scene",
+     "scene": "s2",
+     "voiceover": "Step two: spread big purchases over time. A machine that lasts five years costs a little every month. That's called depreciation, and in SAP a run called A F A B posts it.",
+     "spoken": "Step two: spread big purchases over time. A machine that lasts five years costs a little every month. That's called depreciation, and in SAP a run called AFAB posts it."
+    },
+    {
+     "kind": "scene",
+     "scene": "s3",
+     "voiceover": "Step three: match your notebook with the bank statement. Every payment must appear in both. That's called bank reconciliation.",
+     "spoken": "Step three: match your notebook with the bank statement. Every payment must appear in both. That's called bank reconciliation."
+    },
+    {
+     "kind": "scene",
+     "scene": "s4",
+     "voiceover": "Step four: lock the month, so nobody posts into it by mistake. That's called closing the posting period.",
+     "spoken": "Step four: lock the month, so nobody posts into it by mistake. That's called closing the posting period."
+    },
+    {
+     "kind": "scene",
+     "scene": "s5",
+     "voiceover": "Step five: make the month's report card. Profit and loss, and the balance sheet. Those are the financial statements.",
+     "spoken": "Step five: make the month's report card. Profit and loss, and the balance sheet. Those are the financial statements."
+    },
+    {
+     "kind": "scene",
+     "scene": "tip",
+     "voiceover": "Here's the line that gets you hired. Closing a period deletes nothing. It only stops new postings into that month, and it can be reopened if needed.",
+     "spoken": "Here's the line that gets you hired. Closing a period deletes nothing. It only stops new postings into that month, and it can be reopened if needed."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So, month end close: accruals, depreciation, bank, lock, report. Which T code opens and closes posting periods? Comment it. Send this to a friend with an F I interview.",
+     "spoken": "So, month end close: accruals, depreciation, bank, lock, report. Which T-code opens and closes posting periods? Comment it. Send this to a friend with an FI interview."
+    }
+   ],
+   "caption": "Interviewer asks: what happens at month-end close? Most freshers say you just run the reports (SAP FI explained from zero)\n\nMonth-end close finishes the month's accounts so the numbers are complete and correct: post accruals for costs incurred but not yet invoiced or paid; run depreciation for assets (AFAB); reconcile the bank; close the posting period so no new postings go into that month (OB52, it can be reopened); then produce the financial statements (profit and loss, balance sheet).\n\nWhich T-code opens and closes posting periods? Comment it.\n\nSend this to a friend with an FI interview.",
+   "hashtags": [
+    "#sapabap",
+    "#sapfico",
+    "#sapinterview",
+    "#s4hana",
+    "#sapdeveloper"
+   ],
+   "creative": {
+    "concept": "The month on the wall",
+    "metaphor": "closing your own home accounts at the end of the month: note unpaid bills, spread a big purchase, match notebook and bank, lock the month, write the report",
+    "art": "deep burgundy wall, cream paper calendar, mustard, coral, sage and sky sticky notes, soft window light from the right",
+    "palette": [
+     "#2B1218",
+     "#F5EEDF",
+     "#E3B341",
+     "#F07A5E",
+     "#8DBF9A"
+    ],
+    "hook_type": "interview question stamped word by word + the fresher answer crumpled into a ball and thrown away",
+    "first_frame": "extreme close-up of day 31 on a cream December wall calendar, burgundy wall, stamped headline above",
+    "camera": [
+     "close-up push on day 31",
+     "pull-back reveal of the whole calendar",
+     "diagonal hops day to day with alternating roll",
+     "fold-down follow into the folder",
+     "spotlight hold then push",
+     "pull-back recap"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push on the day-31 square",
+      "from": "dolly 0.55 on day 31",
+      "to": "dolly 0.62",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "idea",
+      "move": "pull-back reveal of the full month",
+      "from": "dolly 0.62 on day 31",
+      "to": "dolly -0.25 centre",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "steps",
+      "move": "diagonal hops from day 27 to day 30, alternating roll, small drift while each note is read",
+      "from": "day 27, dolly 0.32, roll -1 deg",
+      "to": "day 30, dolly 0.38, roll +1 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "report",
+      "move": "pull back to centre as the month folds into a folder",
+      "from": "day 30",
+      "to": "centre, dolly 0",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "tip",
+      "move": "spotlight hold on the padlock, then push-in",
+      "from": "dolly 0",
+      "to": "dolly 0.24",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "recap",
+      "move": "pull-back",
+      "from": "dolly 0.24",
+      "to": "dolly -0.34",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "continuous travel across one wall calendar",
+     "sticky notes peel on",
+     "morph: the month page folds into a locked folder",
+     "folder opens into report cards",
+     "spotlight"
+    ],
+    "typography": "heavy stamped headlines word by word, mustard highlights, sticky-note handwriting-style labels, split-flap numbers",
+    "animations": {
+     "headline_reveal": "stamped word by word: each word drops in large, lands with a small tilt like an ink stamp",
+     "wrong_answer": "the quote card crumples into a paper ball and is thrown off screen",
+     "object_entrance": "sticky notes peel on from above with a lifting shadow, report cards slide out of the folder",
+     "emphasis": "spotlight darkens everything except the padlock",
+     "labels": "mustard step numbers that land with a scale, plain meaning big, SAP term small in mono",
+     "numbers": "split-flap counter for depreciation per month, matching lines drawn between notebook and bank"
+    },
+    "scenes": [
+     "hook: day 31 close-up + crumpled answer",
+     "idea: finish the month, home accounts",
+     "accrual sticky note (unpaid bill)",
+     "depreciation note + ₹10,000 per month flip",
+     "bank reconciliation lines matched",
+     "lock note",
+     "month folds into a locked folder, report cards slide out",
+     "tip: spotlight on the padlock, reopen",
+     "recap: 5 sticky notes"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "accrual, depreciation (AFAB), bank reconciliation, posting period close (OB52, can be reopened), financial statements checked; ₹6,00,000/60 months = ₹10,000; Dec 2026 starts on Tuesday"
+   }
+  }
+ ]
+}

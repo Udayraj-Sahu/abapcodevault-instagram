@@ -1,0 +1,9 @@
+Interviewer asks: what happens when you save a sales order? Most freshers say it just saves the data (SAP SD explained from zero)
+
+When a sales order is saved, SAP runs checks in one go: pricing (condition records: price, discounts, taxes), the availability check (ATP: confirms quantity and date, creates schedule lines), and the credit check (against the customer's credit limit). Then it saves the order with a number and starts the document flow: order, delivery, invoice. If the credit check fails, the order is still saved but gets a credit block, so no delivery until it is released.
+
+What's the T-code to create one? Comment it.
+
+Send this to a friend with an SD interview.
+
+#sapabap #sapsd #sapinterview #s4hana #sapdeveloper
