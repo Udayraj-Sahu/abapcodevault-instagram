@@ -1,0 +1,11 @@
+Interviewer asks: explain the asset life cycle in SAP. Most freshers say you buy it, then use it (SAP FI-AA from zero)
+
+An asset is something big the company uses for years, like a delivery van. Its life in the books: create the asset master (AS01: asset class, useful life); acquisition puts the cost on the asset, not into this month's expenses (F-90 with the vendor invoice, or a purchase order with account assignment A); depreciation spreads the cost over the useful life (₹12,00,000 over 5 years = ₹20,000 a month), and the AFAB run posts it; retirement takes it off the books (sale with F-92: sold for ₹5,00,000 at a book value of ₹4,80,000 = ₹20,000 gain).
+
+The line that gets you hired: AFAB doesn't calculate depreciation. The planned values already sit on the asset; the run only posts them to the general ledger.
+
+Which T-code scraps an asset without selling it? Comment it.
+
+Send this to a friend with an FI interview.
+
+#sapabap #sapfico #sapinterview #s4hana #sapdeveloper

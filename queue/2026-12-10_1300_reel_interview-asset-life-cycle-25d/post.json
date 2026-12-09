@@ -1,0 +1,123 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-10",
+  "publish_time": "13:00",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The van's road trip",
+    "metaphor": "a company delivery van's life on one road: record card at the garage, price tag at the showroom, value falling over the years, sold at the buyer's lot",
+    "art": "flat illustrated dusk highway: indigo-to-peach sky, three hill layers at different depths, warm sun, cream cards, teal highway signs, headlight beams",
+    "palette": [
+      "#1D1B3A",
+      "#FF9E6D",
+      "#FFD166",
+      "#1F7A6E",
+      "#F7F3EA"
+    ],
+    "hook_type": "interview question on hinged highway sign panels flipping down + the fresher answer on a roadside board that tips over backwards",
+    "first_frame": "a teal delivery van parked on a dusk highway, hills and a low sun behind, flipping sign-panel headline above",
+    "camera": [
+      "slow push on the parked van",
+      "pull-back to the open road",
+      "truck left to the garage, card rises",
+      "truck right to the showroom with roll",
+      "long track along the years",
+      "truck to the buyer's lot",
+      "pull back between plan card and ledger",
+      "high wide pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push on the parked van",
+        "from": "x -120, dolly 0.12, roll 0.6 deg",
+        "to": "x -60, dolly 0.20",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "idea",
+        "move": "pull-back to the open road",
+        "from": "dolly 0.20",
+        "to": "x 0, dolly -0.32",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "master",
+        "move": "truck to the garage as the record card rises",
+        "from": "x 40, dolly -0.28",
+        "to": "x 0, y -60, dolly 0.12, roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "acquisition",
+        "move": "truck right to the showroom with opposite roll",
+        "from": "x 0, dolly 0.16",
+        "to": "x 1150, dolly 0.10, roll +0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "depreciation",
+        "move": "long lateral track along the years while the gauge drops",
+        "from": "x 1150, dolly 0.14",
+        "to": "x 2500, dolly 0.02",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "retirement",
+        "move": "truck to the buyer's lot and settle",
+        "from": "x 2500",
+        "to": "x 3465, dolly 0.14",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tip",
+        "move": "pull back between the plan card and the ledger, headlight sweep",
+        "from": "x 3465, dolly 0.14",
+        "to": "x 2400, dolly -0.15 then 0.0",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "high wide pull-back over the whole road",
+        "from": "dolly 0.0",
+        "to": "x 1720, y 120, dolly -1.06",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous road: the camera travels garage to showroom to the years to the buyer's lot",
+      "price tag flies onto the record card",
+      "van paint fades as it drives through the years",
+      "headlight beam sweeps onto the tip",
+      "road falls away under four rising signs"
+    ],
+    "typography": "highway-sign typography: white bold on teal panels with an inner white border, yellow numbers in circles, odometer digits in mono",
+    "animations": {
+      "headline_reveal": "hinged highway sign panels flip down one line at a time, darker while turning",
+      "wrong_answer": "the answer is a roadside board that tips over backwards and falls flat",
+      "object_entrance": "cards, signs and milestones rise out of the ground like signposts with a springy overshoot",
+      "emphasis": "a van headlight beam sweeps onto the key object",
+      "labels": "teal highway-sign label with a yellow step circle, plain meaning big, SAP term small in mono",
+      "numbers": "odometer digits roll up into place; a fuel-gauge needle drops as book value falls"
+    },
+    "scenes": [
+      "hook: van at dusk + tipped answer board",
+      "idea: asset = something big used for years",
+      "asset master record card at the garage",
+      "acquisition: price tag lands on the card, expenses struck",
+      "depreciation: years milestones + value gauge + 20,000 a month",
+      "retirement: sold 5 lakh vs book 4.8 lakh = gain",
+      "tip: plan on the asset, AFAB truck posts it to the ledger",
+      "recap: four rising road signs"
+    ]
+  }
+}
