@@ -98,7 +98,12 @@
     "SAP Story P2P ep 1: purchase requisition ME51N (Surat textile mill dye, not an order, release strategy)",
     "interview-record-to-report",
     "interview-hire-to-retire",
-    "interview-sales-order-save"
+    "interview-sales-order-save",
+    {
+      "date": "2026-12-10",
+      "slug": "cds-rap-day01-code-to-data",
+      "topic": "CDS & RAP Day 1: Code-to-Data"
+    }
   ],
   "recent_formats": {
     "reel": [
@@ -939,7 +944,7 @@
     "lock_views": 20000,
     "char_upgrade_step": 3,
     "cds_rap": {
-      "next_day": 1,
+      "next_day": 2,
       "started": "2026-12-10",
       "slot": "10:00"
     }

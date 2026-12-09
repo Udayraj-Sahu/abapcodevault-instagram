@@ -1,0 +1,14 @@
+Code-to-Data in SAP ABAP on HANA: stop pulling a million rows into your program
+
+Day 1 of CDS & RAP Mastery.
+
+Old way (data to code): SELECT * into an internal table, then LOOP and add up totals in ABAP. Every row travels from the database to the application server.
+New way (code to data, also called code pushdown): let SAP HANA do the work with SELECT ... SUM( ) ... GROUP BY, and bring back only the result. HANA keeps data in memory and in columns, so it adds, counts and joins far faster than an ABAP loop.
+
+Rule: move the calculation to the data, not the data to the calculation.
+
+Which of your reports still loops over a million rows? Comment it.
+
+Day 2 tomorrow at 10 AM: the new Open SQL syntax.
+
+#sapabap #abaponhana #s4hana #sapdeveloper #cdsviews

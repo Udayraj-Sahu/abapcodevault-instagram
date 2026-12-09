@@ -559,5 +559,135 @@
    "learns_something": true,
    "notes": "accrual, depreciation (AFAB), bank reconciliation, posting period close (OB52, can be reopened), financial statements checked; ₹6,00,000/60 months = ₹10,000; Dec 2026 starts on Tuesday"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "cds-rap-day01-code-to-data",
+  "topic": "Code-to-Data in SAP ABAP on HANA: stop pulling a million rows into your program",
+  "creative": {
+   "concept": "The warehouse and the desk",
+   "metaphor": "your program is a desk, your data is a warehouse; the old way ships every box to the desk to count them, code to data sends one question and gets one envelope back",
+   "art": "night logistics yard: deep navy sky, distant city lights, sodium-orange lamp posts, kraft cardboard boxes, mint glow for HANA's in-memory columns, cream shipping labels",
+   "palette": [
+    "#0E1A24",
+    "#C89B6A",
+    "#FF9F43",
+    "#5FE3B5",
+    "#F2EBDD"
+   ],
+   "hook_type": "command hook printed out of a label printer over a desk buried in boxes, with a rows odometer at 1,000,000; the bad habit box is taped shut and slides away",
+   "first_frame": "close on a desk buried under cardboard boxes at night, odometer 1,000,000 ROWS TRAVELLING, hook label already printed",
+   "camera": [
+    "slow push on the buried desk",
+    "wide pull-back reveal of desk, belt and warehouse",
+    "tracking shot along the belt from warehouse to desk",
+    "crane push into the warehouse as its wall lifts",
+    "wide truck following the question card and the envelope",
+    "push into the monitor for the code",
+    "lamp-sweep hold",
+    "high wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push on the buried desk",
+     "from": "desk, dolly 0.34",
+     "to": "desk, dolly 0.40",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "idea",
+     "move": "pull-back reveal of the whole yard",
+     "from": "desk, dolly 0.40",
+     "to": "centre, dolly -0.85",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "old",
+     "move": "tracking along the conveyor from the warehouse end to the desk with a slight roll",
+     "from": "x 380, dolly 0.05, roll +0.9 deg",
+     "to": "x -520, dolly 0.12, roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "hana",
+     "move": "crane push into the warehouse as the front wall lifts",
+     "from": "x -520, dolly 0.12",
+     "to": "warehouse, dolly 0.42",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "flip",
+     "move": "wide truck left to right following the question card, holding for the envelope",
+     "from": "x -120, dolly -0.5",
+     "to": "x 120, dolly -0.46",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "code",
+     "move": "push into the desk monitor",
+     "from": "wide",
+     "to": "desk, dolly 0.62",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tip",
+     "move": "pull back to a centred wide and hold under the lamp sweep",
+     "from": "desk, dolly 0.62",
+     "to": "centre, dolly -0.4",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "high wide pull-back",
+     "from": "dolly -0.4",
+     "to": "y 30, dolly -1.05",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous yard: the camera travels desk to belt to warehouse and back",
+    "morph: the pile of boxes becomes one question card",
+    "warehouse wall lifts like a shutter to reveal the column store",
+    "the code panel slides away on tape, the new one prints in"
+   ],
+   "typography": "cream shipping-label strips with dashed print marks, heavy black sans, sodium-orange highlight blocks behind key words, mono for SAP terms and code",
+   "animations": {
+    "headline_reveal": "label printer: each line feeds out of a dark slot as a printed shipping label strip",
+    "wrong_answer": "red packing tape crosses it in an X with RETURN printed on it, then it slides away along the conveyor",
+    "object_entrance": "cardboard boxes drop onto the conveyor with a bounce and ride to the desk",
+    "emphasis": "a sodium lamp sweeps in from the left and lights only the subject",
+    "labels": "luggage tags that swing on a string: plain meaning big, SAP term small in mono",
+    "numbers": "rolling odometer of rows travelling: 0 up to 1,000,000, then down to 12"
+   },
+   "scenes": [
+    "hook: desk buried in boxes, odometer 1,000,000, SELECT * + LOOP box taped and sent back",
+    "idea: desk = application server, warehouse = database, luggage tags",
+    "old: boxes ride the belt and bury the desk, odometer rolls up",
+    "hana: warehouse wall lifts, glowing in-memory columns",
+    "flip: pile morphs into a question card, envelope rides back, odometer rolls down, CODE PUSHDOWN",
+    "code: old SELECT * + LOOP taped, new SELECT SUM GROUP BY prints",
+    "tip: move the calculation to the data, lamp sweep",
+    "recap: 3 luggage tags, comment question, Day 2 chip"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "application server vs database explained before code-to-data; code pushdown named; HANA in-memory column store; SELECT SUM GROUP BY grouped by kunnr and waerk so currencies are not mixed; 7.40+ syntax with @ and inline DATA"
+  }
  }
 ]
