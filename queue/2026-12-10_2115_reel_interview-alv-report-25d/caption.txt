@@ -1,0 +1,11 @@
+Interviewer asks: how do you build an ALV report in SAP? Most freshers say call one function (SAP ABAP explained from zero)
+
+ALV (ABAP List Viewer) is SAP's ready-made table screen: sort, filter, totals and Excel download come for free. Four steps: a selection screen (PARAMETERS / SELECT-OPTIONS) asks what to show; a SELECT fills an internal table; the field catalog defines the columns; then cl_salv_table=>factory( ) creates the ALV and display( ) shows it (wrap factory in TRY ... CATCH cx_salv_msg).
+
+The line that gets you hired: SALV builds the columns from the data dictionary for you. If users must edit cells, use CL_GUI_ALV_GRID.
+
+REUSE_ALV_GRID_DISPLAY or SALV: which one do you use? Comment it.
+
+Send this to a friend with a developer interview.
+
+#sapabap #abapdeveloper #sapinterview #s4hana #sapdeveloper

@@ -1,0 +1,123 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-10",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The stadium scoreboard",
+    "metaphor": "a cricket stadium at night: pick the match (selection screen), the scorer fills the scorebook (internal table), choose the columns (field catalog), put it on the giant scoreboard (ALV display) where sort, filter and totals come free",
+    "art": "night cricket stadium: deep blue-black sky, floodlight towers and beams, crowd dots, striped turf, amber LED dot-matrix scoreboard, team pink, white",
+    "palette": [
+      "#0B1026",
+      "#2E8B57",
+      "#FFB000",
+      "#F4F7FF",
+      "#FF4F8B"
+    ],
+    "hook_type": "interview question lit bulb by bulb on an LED dot-matrix + the fresher answer gets a red OUT! buzzer flash and its bulbs switch off",
+    "first_frame": "giant empty stadium scoreboard showing NO DATA with a blinking amber cursor, floodlights and crowd behind, LED headline above",
+    "camera": [
+      "slow push on the empty scoreboard",
+      "small pull-back as the board fills",
+      "crane down to the scorer's desk",
+      "crane follow along the pouring rows",
+      "crane up to the column strip",
+      "crane up to the scoreboard as the columns fly up",
+      "pull-back for the dictionary and the edit card",
+      "settle on the board recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push on the empty scoreboard",
+        "from": "y -760, dolly 0.12, roll -0.7 deg",
+        "to": "y -770, dolly 0.18, roll 0",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "idea",
+        "move": "small pull-back as the sample table and tools appear, zoom punch on 'free'",
+        "from": "dolly 0.18",
+        "to": "y -700, dolly -0.05",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "selection",
+        "move": "crane down to the scorer's desk with a slight roll",
+        "from": "y -700",
+        "to": "x -150, y 720, dolly 0.20, roll +0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "select",
+        "move": "crane-follow right along the stream of rows into the scorebook",
+        "from": "x -140, y 720, dolly 0.24",
+        "to": "x 40, y 820, dolly 0.0",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "columns",
+        "move": "crane up to the column strip",
+        "from": "y 820",
+        "to": "y 140, dolly 0.12",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "display",
+        "move": "crane up following the columns to the scoreboard, zoom punch on 'display'",
+        "from": "y 140, dolly 0.16",
+        "to": "y -700, dolly -0.15",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tip",
+        "move": "pull-back to make room for the dictionary and edit cards",
+        "from": "dolly -0.13",
+        "to": "y -630, dolly -0.32",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "push back in on the board recap",
+        "from": "dolly -0.30",
+        "to": "y -660, dolly -0.10",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous stadium: board at the top, column strip in the middle, scorer's desk at the bottom",
+      "the selection form is pushed aside by the database drum",
+      "rows pour from the drum into the scorebook",
+      "column chips fly up and become the board's header",
+      "board text switches to the recap"
+    ],
+    "typography": "amber LED dot-matrix headlines and step numbers, white bold plain meaning, mono SAP terms, pink column headers",
+    "animations": {
+      "headline_reveal": "LED dot-matrix: the words light up bulb by bulb from left to right",
+      "wrong_answer": "red OUT! buzzer flash, then the answer's bulbs switch off column by column",
+      "object_entrance": "rows pour out of a database drum like a stream and stack in the scorebook; column chips drop into dashed slots",
+      "emphasis": "zoom punch of the camera on key words",
+      "labels": "scoreboard panel with an LED step number, plain meaning big in white, term small in amber mono",
+      "numbers": "runs tick up from zero as each row lands on the board"
+    },
+    "scenes": [
+      "hook: empty scoreboard NO DATA + OUT! answer",
+      "idea: board fills, sort/filter/total/Excel, stadium analogy",
+      "selection screen form: which match, Execute F8",
+      "database drum pours rows into the scorebook + SELECT code",
+      "column strip: batter, runs, balls, 6s",
+      "columns fly up, board fills + SALV factory code",
+      "tip: dictionary gives column names, CL_GUI_ALV_GRID for editing",
+      "recap: 4 LED rows on the board + comment question"
+    ]
+  }
+}
