@@ -1,4 +1,4 @@
-# Nightly run (2:07 AM IST, backup 2:43 AM IST; moved from 8:34 PM by the user on 3 Dec 2026 to stay clear of daytime usage limits)
+# Nightly run (2:07 AM IST, retry 7:13 AM IST makes only the missing reels after the usage limit resets (user, 9 Dec 2026); moved from 8:34 PM by the user on 3 Dec 2026 to stay clear of daytime usage limits)
 
 You are running the DAILY content pipeline for the Instagram handle @abapcodevault (SAP ABAP tips, owned by Udayraj Sahu). This run happens every night (~2:07 AM IST) and prepares ONLY the 3 reels of the day that has just started (DATE = TODAY in Asia/Kolkata when the run starts before 12:00 IST, otherwise tomorrow), so the user can still change them before the 1 PM post. Never queue reels further ahead than that one day. The user is not watching; do not ask questions.
 
