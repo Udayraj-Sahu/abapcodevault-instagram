@@ -23,7 +23,12 @@ export function layer(g, cam, d, fn, { dof = 1, blurMax = 18 } = {}) {
   const s = 1 / Math.max(0.08, d - cam.dolly);
   const blur = Math.min(blurMax, Math.abs(d - cam.focus) * 9 * dof);
   g.save(); g.translate(CX, CY); g.rotate(cam.rot * (d < 1 ? 1.4 : d > 2 ? 0.4 : 1)); g.scale(s, s); g.translate(-cam.x, -cam.y);
-  if (blur > 0.6) g.filter = `blur(${blur.toFixed(1)}px)`;
+  if (blur > 0.6) {   // cheap depth blur: render this layer at low resolution, then scale it up (smooth) = soft focus
+    g.restore(); const k = Math.max(0.12, Math.min(0.6, 1.6 / blur)), lw = Math.ceil(W * k), lh = Math.ceil(H * k);
+    const off = cached('blur' + lw + 'x' + lh, lw, lh, () => {}); const o = off.getContext('2d'); o.setTransform(1, 0, 0, 1, 0, 0); o.clearRect(0, 0, lw, lh);
+    o.save(); o.scale(k, k); o.translate(CX, CY); o.rotate(cam.rot * (d < 1 ? 1.4 : d > 2 ? 0.4 : 1)); o.scale(s, s); o.translate(-cam.x, -cam.y); fn(o, s); o.restore();
+    g.save(); g.imageSmoothingQuality = 'high'; g.drawImage(off, 0, 0, W, H); g.restore(); return;
+  }
   fn(g, s); g.restore();
 }
 // key light from the upper left: soft drop shadow for a cut-out at height h (px above the surface)
@@ -34,11 +39,16 @@ export function txt(g, s, x, y, px, { wt = 800, fam = 'InterTight', color = '#ff
   g.font = `${wt} ${px}px ${fam}`; g.fillStyle = color; g.textAlign = align; g.textBaseline = base; if (ls) g.letterSpacing = ls + 'px'; g.fillText(s, x, y); if (ls) g.letterSpacing = '0px';
 }
 let GRAIN = null;
-export function grain(g, t, a = 0.06) {   // pre-rendered paper/film grain tile, shifted every frame
+export function grain(g, t, a = 0.06) {   // pre-rendered grain tile, plain alpha blend (cheap), changes 8x a second (also keeps the video small)
   if (!GRAIN) { GRAIN = document.createElement('canvas'); GRAIN.width = GRAIN.height = 256; const c = GRAIN.getContext('2d'); const im = c.createImageData(256, 256); let s = 99;
-    for (let i = 0; i < im.data.length; i += 4) { s = (s * 16807) % 2147483647; const v = s % 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; } c.putImageData(im, 0, 0); }
-  g.save(); g.globalAlpha = a; g.globalCompositeOperation = 'overlay'; const f = Math.floor(t * 24);
+    for (let i = 0; i < im.data.length; i += 4) { s = (s * 16807) % 2147483647; const v = s % 2 ? 255 : 0; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = (s >> 3) % 90; } c.putImageData(im, 0, 0); }
+  g.save(); g.globalAlpha = a * 0.6; const f = Math.floor(t * 8);
   g.translate(-(f * 37) % 256, -(f * 61) % 256); g.fillStyle = g.createPattern(GRAIN, 'repeat'); g.fillRect(0, 0, W + 256, H + 256); g.restore();
+}
+// draw-once cache: static artwork (with its shadows / blur baked in) is drawn into an offscreen canvas the first time
+const CACHE = new Map();
+export function cached(key, w, h, draw) {
+  let c = CACHE.get(key); if (!c) { c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d')); CACHE.set(key, c); } return c;
 }
 export function keyLight(g, { x = 220, y = 260, r = 1500, warm = 'rgba(255,226,180,0.16)' } = {}) {   // warm key from the upper left + cool falloff
   const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, warm); gr.addColorStop(1, 'rgba(0,0,0,0)');
