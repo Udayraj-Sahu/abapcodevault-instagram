@@ -267,3 +267,7 @@ question as the caption's last line, before the send prompt.
 The makeInterview() template is retired: every interview reel is now built with the cinematic 2.5D engine
 (pipeline/REEL_ENGINE_RULES.md, beginner-first script, own creative direction per reel, repetition check). The
 "Interviewer asks" hook, the wrong-answer beat, the hire line and the comment question stay.
+
+
+## 12. CDS & RAP Mastery series at 10:00 IST (user decision 9 Dec 2026)
+From 10 Dec a fourth daily reel at 10:00: the next day of the CDS & RAP Mastery series. Rules, hook formulas (free, not "Interviewer asks") and the 40-day episode plan are in pipeline/CDS_RAP_SERIES.md. The 13:00, 18:30 and 21:15 interview reels are unchanged.

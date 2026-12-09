@@ -5,6 +5,7 @@ on:
     # GitHub starts scheduled runs late or skips them, so we start ~80 min BEFORE each
     # slot and wait (scripts/wait_slot.py), then post on time:
     - cron: "37 2 * * *"     # 8:07 AM IST  -> waits for 9:00 AM post
+    - cron: "17 4 * * *"     # 9:47 AM IST  -> waits for 10:00 AM CDS & RAP reel (10 Dec)
     - cron: "37 6 * * *"     # 12:07 PM IST -> waits for 1:00 PM carousel
     - cron: "7 11 * * *"     # 4:37 PM IST  -> waits for 5:00 PM reel
     - cron: "7 13 * * *"     # 6:37 PM IST  -> waits for 7:30 PM reel
