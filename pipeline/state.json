@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-12-08",
+ "last_queued_date": "2026-12-10",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -103,6 +103,21 @@
    "date": "2026-12-10",
    "slug": "cds-rap-day01-code-to-data",
    "topic": "CDS & RAP Day 1: Code-to-Data"
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "interview-asset-life-cycle-25d",
+   "topic": "Interviewer asks: explain the asset life cycle (FI-AA)"
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "interview-bapi-vs-badi-25d",
+   "topic": "Interviewer asks: BAPI vs BAdI"
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "interview-alv-report-25d",
+   "topic": "Interviewer asks: how do you build an ALV report"
   }
  ],
  "recent_formats": {
@@ -952,6 +967,51 @@
       "zoomthrough"
      ],
      "cast_seed": "20ba5398"
+    }
+   },
+   {
+    "slug": "interview-asset-life-cycle-25d",
+    "style": {
+     "accent": "#FF8A3D",
+     "bg": "plum",
+     "captions": "kinetic",
+     "motion": "horizontal",
+     "sfx": "punchy",
+     "voice": "bm_daniel",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [],
+     "cast_seed": "89bdc41c"
+    }
+   },
+   {
+    "slug": "interview-bapi-vs-badi-25d",
+    "style": {
+     "accent": "#FF8A3D",
+     "bg": "plum",
+     "captions": "kinetic",
+     "motion": "horizontal",
+     "sfx": "punchy",
+     "voice": "bm_daniel",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [],
+     "cast_seed": "89bdc41c"
+    }
+   },
+   {
+    "slug": "interview-alv-report-25d",
+    "style": {
+     "accent": "#FF8A3D",
+     "bg": "plum",
+     "captions": "kinetic",
+     "motion": "horizontal",
+     "sfx": "punchy",
+     "voice": "bm_daniel",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [],
+     "cast_seed": "89bdc41c"
     }
    }
   ],

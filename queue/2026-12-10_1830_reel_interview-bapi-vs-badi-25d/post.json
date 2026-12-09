@@ -1,0 +1,122 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-10",
+  "publish_time": "18:30",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The restaurant",
+    "metaphor": "a restaurant: a BAPI is the order window where your program orders a standard dish (you call SAP, then ring the bell to commit); a BAdI is an empty slot in the kitchen's own recipe where SAP asks for your special sauce (SAP calls you)",
+    "art": "terracotta brick wall, dark wood counter and floor, black chalkboards with chalk lettering, cream order tickets, butter yellow and mint accents, warm pendant lamps",
+    "palette": [
+      "#C2573A",
+      "#2A1F1A",
+      "#1E2422",
+      "#FFC94A",
+      "#7ED3B2"
+    ],
+    "hook_type": "interview question in falling letters over a chalk 'BAPI vs BAdI' special board + the fresher answer wiped off a chalkboard with a duster",
+    "first_frame": "close, slightly rotated view of a restaurant chalkboard reading BAPI vs BAdI on a terracotta wall under a pendant lamp, falling-letter headline above",
+    "camera": [
+      "rotating close settle on the chalk sign",
+      "pull-back reveal of the whole restaurant wall",
+      "truck left to the order window",
+      "push in on the counter bell",
+      "fast pan right into the kitchen",
+      "push down onto the recipe slot",
+      "pull-back wide recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "rotating close settle on the chalk sign",
+        "from": "y -330, dolly 0.45, roll 1.7 deg",
+        "to": "dolly 0.50, roll 0",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "idea",
+        "move": "pull-back reveal of the whole restaurant wall",
+        "from": "dolly 0.50 on the sign",
+        "to": "y -60, dolly -0.90",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "bapi",
+        "move": "truck left to the order window",
+        "from": "dolly -0.86 centre",
+        "to": "x -900, dolly 0.15, roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "commit",
+        "move": "push in on the counter and the bell",
+        "from": "x -880, dolly 0.18",
+        "to": "x -740, y 40, dolly 0.30",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "badi",
+        "move": "fast accelerating pan right into the kitchen",
+        "from": "x -720",
+        "to": "x 800, dolly 0.12",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "slot",
+        "move": "push down onto the recipe slot",
+        "from": "x 800, y -40, dolly 0.14",
+        "to": "y 50, dolly 0.30, roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tip",
+        "move": "pull-back while the frame dims for the two direction cards",
+        "from": "dolly 0.34",
+        "to": "centre, dolly -0.90",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "slow wide hold",
+        "from": "dolly -0.90",
+        "to": "dolly -0.95",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous restaurant wall: sign, window and kitchen",
+      "order ticket slides through the window and a plate comes back",
+      "fast pan from window to kitchen",
+      "code card slides into the recipe slot",
+      "frame dims into the two direction cards"
+    ],
+    "typography": "chalk lettering on slate, letters drop in one by one, mono order tickets, butter yellow and mint key words",
+    "animations": {
+      "headline_reveal": "letters fall into place one by one from above and bounce",
+      "wrong_answer": "a chalk duster wipes the answer off the chalkboard, leaving a smudge",
+      "object_entrance": "tickets slide through the window, the bell pops onto the counter, the code card slides into the slot",
+      "emphasis": "a hand-drawn chalk circle loops around the bell and the slot",
+      "labels": "chalkboard tag in a wood frame with a yellow step number, plain meaning big, term small in mint mono",
+      "numbers": "no numbers: order number on the returning plate only"
+    },
+    "scenes": [
+      "hook: chalk sign + wiped answer",
+      "idea: two arrows in opposite directions, restaurant",
+      "BAPI: ticket through the window, dish comes back",
+      "other systems order too; the commit bell",
+      "BAdI: recipe board with an empty slot, chef pointer stops",
+      "plug your code in, SAP code untouched seal",
+      "tip: you call SAP vs SAP calls you",
+      "recap: two slate cards + comment question"
+    ]
+  }
+}

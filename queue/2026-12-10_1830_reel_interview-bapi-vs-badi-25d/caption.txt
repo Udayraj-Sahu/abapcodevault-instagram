@@ -1,0 +1,13 @@
+Interviewer asks: BAPI vs BAdI, what's the difference? Most freshers say they're the same thing (SAP ABAP from zero)
+
+A BAPI is a standard, RFC-enabled function module that does one business job, like BAPI_SALESORDER_CREATEFROMDAT2. Your program (or a system outside SAP) calls SAP, then calls BAPI_TRANSACTION_COMMIT so the data is saved.
+
+A BAdI (Business Add-In) is a planned slot inside SAP's standard code. When SAP reaches it, SAP calls your implementation (find it in SE18, implement it in SE19) and the standard code stays unmodified.
+
+The line that gets you hired: with a BAPI you call SAP; with a BAdI, SAP calls you.
+
+You need an extra check when a sales order is saved: BAPI or BAdI? Comment it.
+
+Send this to a friend with a developer interview.
+
+#sapabap #abapdeveloper #sapinterview #s4hana #sapdeveloper

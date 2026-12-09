@@ -689,5 +689,397 @@
    "learns_something": true,
    "notes": "application server vs database explained before code-to-data; code pushdown named; HANA in-memory column store; SELECT SUM GROUP BY grouped by kunnr and waerk so currencies are not mixed; 7.40+ syntax with @ and inline DATA"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "interview-asset-life-cycle-25d",
+  "topic": "Interviewer asks: explain the asset life cycle in SAP. Most freshers say you buy it, then use it (SAP FI-AA from zero)",
+  "creative": {
+   "concept": "The van's road trip",
+   "metaphor": "a company delivery van's life on one road: record card at the garage, price tag at the showroom, value falling over the years, sold at the buyer's lot",
+   "art": "flat illustrated dusk highway: indigo-to-peach sky, three hill layers at different depths, warm sun, cream cards, teal highway signs, headlight beams",
+   "palette": [
+    "#1D1B3A",
+    "#FF9E6D",
+    "#FFD166",
+    "#1F7A6E",
+    "#F7F3EA"
+   ],
+   "hook_type": "interview question on hinged highway sign panels flipping down + the fresher answer on a roadside board that tips over backwards",
+   "first_frame": "a teal delivery van parked on a dusk highway, hills and a low sun behind, flipping sign-panel headline above",
+   "camera": [
+    "slow push on the parked van",
+    "pull-back to the open road",
+    "truck left to the garage, card rises",
+    "truck right to the showroom with roll",
+    "long track along the years",
+    "truck to the buyer's lot",
+    "pull back between plan card and ledger",
+    "high wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push on the parked van",
+     "from": "x -120, dolly 0.12, roll 0.6 deg",
+     "to": "x -60, dolly 0.20",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "idea",
+     "move": "pull-back to the open road",
+     "from": "dolly 0.20",
+     "to": "x 0, dolly -0.32",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "master",
+     "move": "truck to the garage as the record card rises",
+     "from": "x 40, dolly -0.28",
+     "to": "x 0, y -60, dolly 0.12, roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "acquisition",
+     "move": "truck right to the showroom with opposite roll",
+     "from": "x 0, dolly 0.16",
+     "to": "x 1150, dolly 0.10, roll +0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "depreciation",
+     "move": "long lateral track along the years while the gauge drops",
+     "from": "x 1150, dolly 0.14",
+     "to": "x 2500, dolly 0.02",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "retirement",
+     "move": "truck to the buyer's lot and settle",
+     "from": "x 2500",
+     "to": "x 3465, dolly 0.14",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tip",
+     "move": "pull back between the plan card and the ledger, headlight sweep",
+     "from": "x 3465, dolly 0.14",
+     "to": "x 2400, dolly -0.15 then 0.0",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "high wide pull-back over the whole road",
+     "from": "dolly 0.0",
+     "to": "x 1720, y 120, dolly -1.06",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous road: the camera travels garage to showroom to the years to the buyer's lot",
+    "price tag flies onto the record card",
+    "van paint fades as it drives through the years",
+    "headlight beam sweeps onto the tip",
+    "road falls away under four rising signs"
+   ],
+   "typography": "highway-sign typography: white bold on teal panels with an inner white border, yellow numbers in circles, odometer digits in mono",
+   "animations": {
+    "headline_reveal": "hinged highway sign panels flip down one line at a time, darker while turning",
+    "wrong_answer": "the answer is a roadside board that tips over backwards and falls flat",
+    "object_entrance": "cards, signs and milestones rise out of the ground like signposts with a springy overshoot",
+    "emphasis": "a van headlight beam sweeps onto the key object",
+    "labels": "teal highway-sign label with a yellow step circle, plain meaning big, SAP term small in mono",
+    "numbers": "odometer digits roll up into place; a fuel-gauge needle drops as book value falls"
+   },
+   "scenes": [
+    "hook: van at dusk + tipped answer board",
+    "idea: asset = something big used for years",
+    "asset master record card at the garage",
+    "acquisition: price tag lands on the card, expenses struck",
+    "depreciation: years milestones + value gauge + 20,000 a month",
+    "retirement: sold 5 lakh vs book 4.8 lakh = gain",
+    "tip: plan on the asset, AFAB truck posts it to the ledger",
+    "recap: four rising road signs"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "asset master AS01 (class, useful life), acquisition F-90 / PO with account assignment A capitalises, straight-line 12,00,000/60 = 20,000 per month, after 36 months book value 4,80,000, sale 5,00,000 = gain 20,000 (F-92), scrapping ABAVN (comment answer, not shown), AFAB posts planned depreciation (calculated on the asset) to the GL"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "interview-bapi-vs-badi-25d",
+  "topic": "Interviewer asks: BAPI vs BAdI, what's the difference? Most freshers say they're the same thing (SAP ABAP from zero)",
+  "creative": {
+   "concept": "The restaurant",
+   "metaphor": "a restaurant: a BAPI is the order window where your program orders a standard dish (you call SAP, then ring the bell to commit); a BAdI is an empty slot in the kitchen's own recipe where SAP asks for your special sauce (SAP calls you)",
+   "art": "terracotta brick wall, dark wood counter and floor, black chalkboards with chalk lettering, cream order tickets, butter yellow and mint accents, warm pendant lamps",
+   "palette": [
+    "#C2573A",
+    "#2A1F1A",
+    "#1E2422",
+    "#FFC94A",
+    "#7ED3B2"
+   ],
+   "hook_type": "interview question in falling letters over a chalk 'BAPI vs BAdI' special board + the fresher answer wiped off a chalkboard with a duster",
+   "first_frame": "close, slightly rotated view of a restaurant chalkboard reading BAPI vs BAdI on a terracotta wall under a pendant lamp, falling-letter headline above",
+   "camera": [
+    "rotating close settle on the chalk sign",
+    "pull-back reveal of the whole restaurant wall",
+    "truck left to the order window",
+    "push in on the counter bell",
+    "fast pan right into the kitchen",
+    "push down onto the recipe slot",
+    "pull-back wide recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "rotating close settle on the chalk sign",
+     "from": "y -330, dolly 0.45, roll 1.7 deg",
+     "to": "dolly 0.50, roll 0",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "idea",
+     "move": "pull-back reveal of the whole restaurant wall",
+     "from": "dolly 0.50 on the sign",
+     "to": "y -60, dolly -0.90",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "bapi",
+     "move": "truck left to the order window",
+     "from": "dolly -0.86 centre",
+     "to": "x -900, dolly 0.15, roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "commit",
+     "move": "push in on the counter and the bell",
+     "from": "x -880, dolly 0.18",
+     "to": "x -740, y 40, dolly 0.30",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "badi",
+     "move": "fast accelerating pan right into the kitchen",
+     "from": "x -720",
+     "to": "x 800, dolly 0.12",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "slot",
+     "move": "push down onto the recipe slot",
+     "from": "x 800, y -40, dolly 0.14",
+     "to": "y 50, dolly 0.30, roll -0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tip",
+     "move": "pull-back while the frame dims for the two direction cards",
+     "from": "dolly 0.34",
+     "to": "centre, dolly -0.90",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "slow wide hold",
+     "from": "dolly -0.90",
+     "to": "dolly -0.95",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous restaurant wall: sign, window and kitchen",
+    "order ticket slides through the window and a plate comes back",
+    "fast pan from window to kitchen",
+    "code card slides into the recipe slot",
+    "frame dims into the two direction cards"
+   ],
+   "typography": "chalk lettering on slate, letters drop in one by one, mono order tickets, butter yellow and mint key words",
+   "animations": {
+    "headline_reveal": "letters fall into place one by one from above and bounce",
+    "wrong_answer": "a chalk duster wipes the answer off the chalkboard, leaving a smudge",
+    "object_entrance": "tickets slide through the window, the bell pops onto the counter, the code card slides into the slot",
+    "emphasis": "a hand-drawn chalk circle loops around the bell and the slot",
+    "labels": "chalkboard tag in a wood frame with a yellow step number, plain meaning big, term small in mint mono",
+    "numbers": "no numbers: order number on the returning plate only"
+   },
+   "scenes": [
+    "hook: chalk sign + wiped answer",
+    "idea: two arrows in opposite directions, restaurant",
+    "BAPI: ticket through the window, dish comes back",
+    "other systems order too; the commit bell",
+    "BAdI: recipe board with an empty slot, chef pointer stops",
+    "plug your code in, SAP code untouched seal",
+    "tip: you call SAP vs SAP calls you",
+    "recap: two slate cards + comment question"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "BAPI = RFC-enabled standard function module (method of a business object), e.g. BAPI_SALESORDER_CREATEFROMDAT2, needs BAPI_TRANSACTION_COMMIT; BAdI = Business Add-In, enhancement hook in standard code, SE18 definition / SE19 implementation, no modification; extra check at sales order save = BAdI/exit (comment answer)"
+  }
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "interview-alv-report-25d",
+  "topic": "Interviewer asks: how do you build an ALV report in SAP? Most freshers say call one function (SAP ABAP explained from ze",
+  "creative": {
+   "concept": "The stadium scoreboard",
+   "metaphor": "a cricket stadium at night: pick the match (selection screen), the scorer fills the scorebook (internal table), choose the columns (field catalog), put it on the giant scoreboard (ALV display) where sort, filter and totals come free",
+   "art": "night cricket stadium: deep blue-black sky, floodlight towers and beams, crowd dots, striped turf, amber LED dot-matrix scoreboard, team pink, white",
+   "palette": [
+    "#0B1026",
+    "#2E8B57",
+    "#FFB000",
+    "#F4F7FF",
+    "#FF4F8B"
+   ],
+   "hook_type": "interview question lit bulb by bulb on an LED dot-matrix + the fresher answer gets a red OUT! buzzer flash and its bulbs switch off",
+   "first_frame": "giant empty stadium scoreboard showing NO DATA with a blinking amber cursor, floodlights and crowd behind, LED headline above",
+   "camera": [
+    "slow push on the empty scoreboard",
+    "small pull-back as the board fills",
+    "crane down to the scorer's desk",
+    "crane follow along the pouring rows",
+    "crane up to the column strip",
+    "crane up to the scoreboard as the columns fly up",
+    "pull-back for the dictionary and the edit card",
+    "settle on the board recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push on the empty scoreboard",
+     "from": "y -760, dolly 0.12, roll -0.7 deg",
+     "to": "y -770, dolly 0.18, roll 0",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "idea",
+     "move": "small pull-back as the sample table and tools appear, zoom punch on 'free'",
+     "from": "dolly 0.18",
+     "to": "y -700, dolly -0.05",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "selection",
+     "move": "crane down to the scorer's desk with a slight roll",
+     "from": "y -700",
+     "to": "x -150, y 720, dolly 0.20, roll +0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "select",
+     "move": "crane-follow right along the stream of rows into the scorebook",
+     "from": "x -140, y 720, dolly 0.24",
+     "to": "x 40, y 820, dolly 0.0",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "columns",
+     "move": "crane up to the column strip",
+     "from": "y 820",
+     "to": "y 140, dolly 0.12",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "display",
+     "move": "crane up following the columns to the scoreboard, zoom punch on 'display'",
+     "from": "y 140, dolly 0.16",
+     "to": "y -700, dolly -0.15",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tip",
+     "move": "pull-back to make room for the dictionary and edit cards",
+     "from": "dolly -0.13",
+     "to": "y -630, dolly -0.32",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "push back in on the board recap",
+     "from": "dolly -0.30",
+     "to": "y -660, dolly -0.10",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous stadium: board at the top, column strip in the middle, scorer's desk at the bottom",
+    "the selection form is pushed aside by the database drum",
+    "rows pour from the drum into the scorebook",
+    "column chips fly up and become the board's header",
+    "board text switches to the recap"
+   ],
+   "typography": "amber LED dot-matrix headlines and step numbers, white bold plain meaning, mono SAP terms, pink column headers",
+   "animations": {
+    "headline_reveal": "LED dot-matrix: the words light up bulb by bulb from left to right",
+    "wrong_answer": "red OUT! buzzer flash, then the answer's bulbs switch off column by column",
+    "object_entrance": "rows pour out of a database drum like a stream and stack in the scorebook; column chips drop into dashed slots",
+    "emphasis": "zoom punch of the camera on key words",
+    "labels": "scoreboard panel with an LED step number, plain meaning big in white, term small in amber mono",
+    "numbers": "runs tick up from zero as each row lands on the board"
+   },
+   "scenes": [
+    "hook: empty scoreboard NO DATA + OUT! answer",
+    "idea: board fills, sort/filter/total/Excel, stadium analogy",
+    "selection screen form: which match, Execute F8",
+    "database drum pours rows into the scorebook + SELECT code",
+    "column strip: batter, runs, balls, 6s",
+    "columns fly up, board fills + SALV factory code",
+    "tip: dictionary gives column names, CL_GUI_ALV_GRID for editing",
+    "recap: 4 LED rows on the board + comment question"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "selection screen (PARAMETERS/SELECT-OPTIONS), SELECT vbeln, erdat, netwr FROM vbak INTO TABLE @DATA(...) valid 7.40 SP05+, field catalog, cl_salv_table=>factory IMPORTING r_salv_table CHANGING t_table + display( ) (TRY/CATCH cx_salv_msg mentioned in caption), SALV derives columns from DDIC, editable cells need CL_GUI_ALV_GRID, REUSE_ALV_GRID_DISPLAY is the old function"
+  }
  }
 ]
