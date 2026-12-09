@@ -1,0 +1,96 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-09",
+  "publish_time": "18:30",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The bakery blueprint",
+    "metaphor": "a bakery with an order for 100 cakes: plan, job card with ingredient list and recipe steps, take ingredients from the store, bake and report, cakes onto the shelf",
+    "art": "blueprint blue paper with white technical line drawings, yellow marker, pale cyan notes, faint grid, cool light",
+    "palette": [
+      "#133B66",
+      "#EAF4FF",
+      "#FFD34E",
+      "#9FD6FF",
+      "#FF8FA3"
+    ],
+    "hook_type": "interview question hand-written + the fresher answer crossed out with a hand-drawn X",
+    "first_frame": "wide view of the whole blueprint floor plan, slightly rotated, hand-written headline above",
+    "camera": [
+      "slow wide establishing drift",
+      "horizontal travel station to station with alternating roll",
+      "push-in on the job card",
+      "return to the job card for the tip",
+      "pull-back to the whole plan"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "wide establishing drift over the whole plan",
+        "from": "x 1800, dolly -0.55, rot 2 deg",
+        "to": "x 1700, dolly -0.5",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "steps",
+        "move": "horizontal travel left to right between 5 stations, alternating roll, pausing at each",
+        "from": "x 0, dolly 0.10",
+        "to": "x 3600, dolly 0.12",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "oven",
+        "move": "push-in while baking",
+        "from": "dolly 0.10",
+        "to": "dolly 0.18, rot -1 deg",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "tip",
+        "move": "fast travel back to the job card and push-in",
+        "from": "x 3650",
+        "to": "x 900, dolly 0.26",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "recap",
+        "move": "pull-back to the whole plan",
+        "from": "x 900, dolly 0.26",
+        "to": "x 1800, dolly -0.55",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      }
+    ],
+    "transitions": [
+      "continuous travel across one floor plan",
+      "morph: BOM lines become ingredient jars flying to the oven",
+      "morph: cakes become stock boxes",
+      "hand-drawn circles"
+    ],
+    "typography": "hand-written reveal headlines with a moving pen nib, yellow highlighted words, blueprint callouts with leader lines, two-layer step labels",
+    "animations": {
+      "headline_reveal": "hand-written: text revealed left to right behind a moving yellow pen nib",
+      "wrong_answer": "crossed out with a big hand-drawn pink X, then the correction is hand-written below",
+      "object_entrance": "blueprint line drawings draw on stroke by stroke, list items appear line by line",
+      "emphasis": "hand-drawn circles around the BOM and routing columns, callout leader lines",
+      "labels": "yellow step numbers, plain meaning revealed by a wipe, SAP term + T-code small in cyan mono",
+      "numbers": "hand-written confirmed counter 0 to 80 cakes"
+    },
+    "scenes": [
+      "hook: whole blueprint + crossed-out answer",
+      "idea: decide, make, stock; bakery with 100 cakes",
+      "MRP planning board",
+      "production order job card: BOM + routing",
+      "store room: jars fly to the oven (goods issue)",
+      "oven: bake + confirmation counter",
+      "cakes become stock boxes (goods receipt)",
+      "tip: BOM vs routing circled",
+      "recap: 5 stations circled"
+    ]
+  }
+}

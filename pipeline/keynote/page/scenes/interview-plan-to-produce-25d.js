@@ -28,7 +28,7 @@ function handText(g, s, x, y, px, k, { color = LINE, hl = [] } = {}) {   // hand
   s.split(/(\s+)/).forEach(p => { const yel = hl.includes(p.replace(/[^\w]/g, '').toLowerCase()); txt(g, p, xx, y, px, { color: yel ? YEL : color, wt: 800 }); xx += g.measureText(p).width; }); g.restore();
   if (k > 0 && k < 1) { g.save(); g.translate(edge, y + px * 0.2); g.rotate(-0.6); g.fillStyle = YEL; rr(g, -8, -70, 16, 64, 4); g.fill(); g.fillStyle = LINE; g.beginPath(); g.moveTo(-8, -6); g.lineTo(8, -6); g.lineTo(0, 10); g.fill(); g.restore(); } }
 function circleMark(g, x, y, rx, ry, k, col = YEL) { if (k <= 0) return; pen(g, 6, col); g.beginPath(); for (let i = 0; i <= 60 * clamp(k); i++) { const a = -1.9 + i / 60 * TAU * 1.08; g.lineTo(x + Math.cos(a) * rx * (1 + 0.04 * Math.sin(i)), y + Math.sin(a) * ry); } g.stroke(); }
-function callout(g, x, y, tx, ty, s, k, col = CYAN) { if (k <= 0) return; pen(g, 3, col); drawOn(g, k, [[[x, y], [tx, ty]]]); g.save(); g.globalAlpha = seg(k, 0.6, 1); txt(g, s, tx + (tx > x ? 12 : -12), ty, 30, { color: col, wt: 800, align: tx > x ? 'left' : 'right', fam: 'JBMono' }); g.restore(); }
+function callout(g, x, y, tx, ty, s, k, col = CYAN) { if (k <= 0) return; pen(g, 3, col); drawOn(g, k, [[[x, y], [tx, ty]]]); g.save(); g.globalAlpha = seg(k, 0.6, 1); txt(g, s, tx + (tx > x ? 12 : -12), ty + 34, 30, { color: col, wt: 800, align: tx > x ? 'left' : 'right', fam: 'JBMono' }); g.restore(); }
 // stations (world x): board 0, job card 900, store 1800, oven 2700, shelf 3600 - all at y 600
 function board(g, k, t) { pen(g); drawOn(g, k, [box(-300, 300, 600, 420), [[-300, 380], [300, 380]]]); g.save(); g.globalAlpha = seg(k, 0.5, 1); txt(g, 'MRP · PLAN', -270, 342, 30, { color: CYAN, fam: 'JBMono', wt: 900 });
   [['Cakes needed', '100'], ['In stock', '20'], ['Make', '80'], ['Buy flour', '40 kg']].forEach(([a, b], i) => { txt(g, a, -270, 440 + i * 66, 32, { color: LINE, wt: 700 }); txt(g, b, 270, 440 + i * 66, 34, { color: i === 2 ? YEL : LINE, wt: 900, align: 'right', fam: 'JBMono' }); }); g.restore(); }
@@ -54,14 +54,16 @@ function label2(g, n, plain, term, a) { if (a <= 0) return; g.save(); g.globalAl
 function draw(g, t) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
   const cam = camAt([
-    [0, { x: 1800, y: 700, dolly: -0.55, rot: 0.03 }], [C.s2 - 0.3, { x: 1700, y: 700, dolly: -0.5, rot: 0.02 }, 'lin'], [C.s3 - 0.6, { x: 1800, y: 640, dolly: -0.45, rot: -0.02 }],
-    [C.s3 + 0.4, { x: 0, y: 560, dolly: 0.1, rot: 0.02 }], [C.s4 - 0.6, { x: 60, y: 600, dolly: 0.12 }], [C.s4 + 0.6, { x: 900, y: 560, dolly: 0.12, rot: -0.02 }],
-    [C.s5 - 0.6, { x: 940, y: 580, dolly: 0.15 }], [C.s5 + 0.6, { x: 1800, y: 560, dolly: 0.1, rot: 0.02 }], [C.s6 - 0.6, { x: 1880, y: 600, dolly: 0.12 }],
-    [C.s6 + 0.6, { x: 2700, y: 560, dolly: 0.1 }], [C.s7 - 0.6, { x: 2650, y: 600, dolly: 0.18, rot: -0.02 }], [C.s7 + 0.6, { x: 3600, y: 560, dolly: 0.12 }],
-    [C.s8 - 0.5, { x: 3650, y: 600, dolly: 0.14 }], [C.s8 + 0.8, { x: 900, y: 600, dolly: 0.22 }], [C.s9 - 0.3, { x: 900, y: 600, dolly: 0.26 }],
-    [C.s9 + 1.4, { x: 1800, y: 640, dolly: -0.5 }], [C.end, { x: 1800, y: 660, dolly: -0.55 }]], t);
+    [0, { x: 1800, y: 640, dolly: -0.42, rot: 0.03 }], [C.s2 - 0.3, { x: 1700, y: 640, dolly: -0.36, rot: 0.02 }, 'lin'], [C.s3 - 0.6, { x: 1800, y: 620, dolly: -0.4, rot: -0.02 }],
+    [C.s3 + 0.4, { x: 0, y: 560, dolly: 0.1, rot: 0.02 }], [C.s4 - 0.6, { x: 60, y: 600, dolly: 0.12 }],
+    [C.s4 + 0.6, { x: 900, y: 560, dolly: 0.12, rot: -0.02 }], [C.s5 - 0.6, { x: 940, y: 580, dolly: 0.15 }],
+    [C.s5 + 0.6, { x: 1800, y: 560, dolly: 0.1, rot: 0.02 }], [C.s6 + 0.3, { x: 1850, y: 580, dolly: 0.08 }],
+    [C.s6 + 1.8, { x: 2600, y: 560, dolly: 0.05 }], [C.s7 - 0.2, { x: 2700, y: 580, dolly: 0.12 }], [C.s8 - 0.5, { x: 2700, y: 600, dolly: 0.2, rot: -0.02 }],
+    [C.s8 + 0.7, { x: 3600, y: 560, dolly: 0.12 }], [C.s9 - 0.5, { x: 3650, y: 600, dolly: 0.15 }],
+    [C.s9 + 0.8, { x: 900, y: 470, dolly: 0.2 }], [C.s10 - 0.3, { x: 900, y: 480, dolly: 0.24 }],
+    [C.s10 + 1.4, { x: 1800, y: 640, dolly: -0.42 }], [C.end, { x: 1800, y: 660, dolly: -0.45 }]], t);
   sheet(g, cam); keyLight(g, { x: 200, y: 200, r: 1600, warm: 'rgba(200,230,255,0.10)' });
-  const S = [0, 900, 1800, 2700, 3600], on = i => (t > C.s2 ? 1 : 0) * seg(t, C.s2 + 0.3 + i * 0.35, C.s2 + 1.2 + i * 0.35);
+  const S = [0, 900, 1800, 2700, 3600], on = i => seg(t, 0.15 + i * 0.3, 1.0 + i * 0.3);   // the plan draws itself on during the hook
   const bomK = seg(t, C.bomW - 0.1, C.bomW + 1.0), routK = seg(t, C.routW - 0.1, C.routW + 1.0);
   layer(g, cam, 1, g2 => {
     g2.save(); pen(g2, 4, DIM); g2.setLineDash([18, 16]); drawOn(g2, on(0), [[[0, 860], [3600, 860]]]); g2.setLineDash([]); g2.restore();   // the route on the floor plan
@@ -81,7 +83,7 @@ function draw(g, t) {
       if (gr < 0.5 && i < 4) cake(g2, x, y, 0.62); else if (gr >= 0.5) stockBox(g2, x, y, 0.9); }
     // tip: BOM vs routing circled
     if (t > C.s9 - 0.4 && t < C.s10) { g2.save(); g2.translate(S[1], 0); circleMark(g2, -170, 530, 180, 210, seg(t, C.whatW - 0.1, C.whatW + 0.6)); circleMark(g2, 170, 530, 180, 210, seg(t, C.howW - 0.1, C.howW + 0.6), PINK);
-      callout(g2, -170, 760, -260, 880, 'WHAT goes in', seg(t, C.whatW + 0.4, C.whatW + 1.0), YEL); callout(g2, 170, 760, 260, 880, 'HOW + WHERE', seg(t, C.howW + 0.4, C.howW + 1.0), PINK); g2.restore(); }
+      callout(g2, -170, 760, -120, 880, 'WHAT goes in', seg(t, C.whatW + 0.4, C.whatW + 1.0), YEL); callout(g2, 170, 760, 120, 880, 'HOW + WHERE', seg(t, C.howW + 0.4, C.howW + 1.0), PINK); g2.restore(); }
     // recap: stops light up along the route
     if (t > C.s10) S.forEach((x, i) => { const a = seg(t, C.rc[i] - 0.1, C.rc[i] + 0.3); if (a <= 0) return; circleMark(g2, x, 520, 360, 340, a, i === 4 ? '#7CF0B4' : YEL); });
   });

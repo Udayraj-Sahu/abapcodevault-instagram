@@ -1,0 +1,106 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-09",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The month on the wall",
+    "metaphor": "closing your own home accounts at the end of the month: note unpaid bills, spread a big purchase, match notebook and bank, lock the month, write the report",
+    "art": "deep burgundy wall, cream paper calendar, mustard, coral, sage and sky sticky notes, soft window light from the right",
+    "palette": [
+      "#2B1218",
+      "#F5EEDF",
+      "#E3B341",
+      "#F07A5E",
+      "#8DBF9A"
+    ],
+    "hook_type": "interview question stamped word by word + the fresher answer crumpled into a ball and thrown away",
+    "first_frame": "extreme close-up of day 31 on a cream December wall calendar, burgundy wall, stamped headline above",
+    "camera": [
+      "close-up push on day 31",
+      "pull-back reveal of the whole calendar",
+      "diagonal hops day to day with alternating roll",
+      "fold-down follow into the folder",
+      "spotlight hold then push",
+      "pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push on the day-31 square",
+        "from": "dolly 0.55 on day 31",
+        "to": "dolly 0.62",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "idea",
+        "move": "pull-back reveal of the full month",
+        "from": "dolly 0.62 on day 31",
+        "to": "dolly -0.25 centre",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "steps",
+        "move": "diagonal hops from day 27 to day 30, alternating roll, small drift while each note is read",
+        "from": "day 27, dolly 0.32, roll -1 deg",
+        "to": "day 30, dolly 0.38, roll +1 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "report",
+        "move": "pull back to centre as the month folds into a folder",
+        "from": "day 30",
+        "to": "centre, dolly 0",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tip",
+        "move": "spotlight hold on the padlock, then push-in",
+        "from": "dolly 0",
+        "to": "dolly 0.24",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "pull-back",
+        "from": "dolly 0.24",
+        "to": "dolly -0.34",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "continuous travel across one wall calendar",
+      "sticky notes peel on",
+      "morph: the month page folds into a locked folder",
+      "folder opens into report cards",
+      "spotlight"
+    ],
+    "typography": "heavy stamped headlines word by word, mustard highlights, sticky-note handwriting-style labels, split-flap numbers",
+    "animations": {
+      "headline_reveal": "stamped word by word: each word drops in large, lands with a small tilt like an ink stamp",
+      "wrong_answer": "the quote card crumples into a paper ball and is thrown off screen",
+      "object_entrance": "sticky notes peel on from above with a lifting shadow, report cards slide out of the folder",
+      "emphasis": "spotlight darkens everything except the padlock",
+      "labels": "mustard step numbers that land with a scale, plain meaning big, SAP term small in mono",
+      "numbers": "split-flap counter for depreciation per month, matching lines drawn between notebook and bank"
+    },
+    "scenes": [
+      "hook: day 31 close-up + crumpled answer",
+      "idea: finish the month, home accounts",
+      "accrual sticky note (unpaid bill)",
+      "depreciation note + \u20b910,000 per month flip",
+      "bank reconciliation lines matched",
+      "lock note",
+      "month folds into a locked folder, report cards slide out",
+      "tip: spotlight on the padlock, reopen",
+      "recap: 5 sticky notes"
+    ]
+  }
+}

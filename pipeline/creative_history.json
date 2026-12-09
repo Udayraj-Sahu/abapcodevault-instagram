@@ -230,5 +230,334 @@
    "learns_something": true,
    "notes": "checked in chat on 8 Dec 2026: every term explained in plain words first, facts checked (statuses 03/30, WE20, infotypes, PA40/PA30/PA61)"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "interview-sales-order-save-25d",
+  "topic": "Interviewer asks: what happens when you save a sales order? Most freshers say it just saves the data (SAP SD explained f",
+  "creative": {
+   "concept": "The order receipt",
+   "metaphor": "food-delivery app order: tap place order, the app checks price, availability and payment, then prints a receipt",
+   "art": "charcoal night kitchen, cream thermal receipt, tomato red, mint and amber, warm printer lamp from above",
+   "palette": [
+    "#17171B",
+    "#FBF7EF",
+    "#E8483B",
+    "#3DBE8B",
+    "#F2A93B"
+   ],
+   "hook_type": "interview question typed out + the fresher answer torn in half",
+   "first_frame": "phone with a food-delivery style order screen, centre, typed headline above, dark charcoal room",
+   "camera": [
+    "slow push-in on the phone",
+    "tilt down as the button becomes paper",
+    "vertical journey down the printing receipt",
+    "pull-back to the document chain",
+    "push-in on the credit block",
+    "pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-in on the phone",
+     "from": "dolly -0.15, y 160",
+     "to": "dolly 0.02, y 120",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "what",
+     "move": "hold, then tilt down from phone to printer as the button morphs into paper",
+     "from": "y 160",
+     "to": "y 1060, dolly -0.05",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "checks",
+     "move": "vertical track down the receipt, line by line, slight alternating roll",
+     "from": "y 1180, dolly 0.08",
+     "to": "y 1560, dolly 0.12, roll ±1 deg",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "saved",
+     "move": "down to the stamp, then pull-back to reveal the document chain",
+     "from": "y 1880, dolly 0.12",
+     "to": "y 2300, dolly -0.12",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tip",
+     "move": "rise back to the stamp, push-in on the credit block",
+     "from": "y 1880, dolly 0.05",
+     "to": "dolly 0.16",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the whole receipt",
+     "from": "dolly -0.35",
+     "to": "dolly -0.4",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "morph: button stretches into receipt paper",
+    "continuous camera journey",
+    "stamp impact",
+    "receipt grows into the document chain"
+   ],
+   "typography": "monospace typewriter headlines with a red block cursor, receipt-printer lines, two-layer step labels (plain question big, SAP term small)",
+   "animations": {
+    "headline_reveal": "typewriter, letter by letter in monospace with a blinking red block cursor",
+    "wrong_answer": "the quote is torn in half, both halves fall and spin away",
+    "object_entrance": "receipt lines print character by character, paper grows downward, chain cards rise in",
+    "emphasis": "ink highlighter sweep behind each finished receipt line, credit gauge fills",
+    "labels": "red monospace step numbers left, plain question big, SAP term small",
+    "numbers": "receipt values printed in monospace, credit usage gauge"
+   },
+   "scenes": [
+    "hook: phone order + torn fresher answer",
+    "idea: sales order = customer order, food-app analogy",
+    "morph: button becomes receipt",
+    "checks: pricing, availability, credit print on the receipt",
+    "saved stamp + document chain",
+    "tip: credit block, truck held at a barrier",
+    "recap: 4 step cards"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "food-app analogy maps 1:1 to price / availability / credit / save; ATP, credit block and document flow checked; VA01 is the answer to the comment question"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "interview-plan-to-produce-25d",
+  "topic": "Interviewer asks: explain Plan to Produce. Most freshers say you make a production order (SAP PP explained from zero)",
+  "creative": {
+   "concept": "The bakery blueprint",
+   "metaphor": "a bakery with an order for 100 cakes: plan, job card with ingredient list and recipe steps, take ingredients from the store, bake and report, cakes onto the shelf",
+   "art": "blueprint blue paper with white technical line drawings, yellow marker, pale cyan notes, faint grid, cool light",
+   "palette": [
+    "#133B66",
+    "#EAF4FF",
+    "#FFD34E",
+    "#9FD6FF",
+    "#FF8FA3"
+   ],
+   "hook_type": "interview question hand-written + the fresher answer crossed out with a hand-drawn X",
+   "first_frame": "wide view of the whole blueprint floor plan, slightly rotated, hand-written headline above",
+   "camera": [
+    "slow wide establishing drift",
+    "horizontal travel station to station with alternating roll",
+    "push-in on the job card",
+    "return to the job card for the tip",
+    "pull-back to the whole plan"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "wide establishing drift over the whole plan",
+     "from": "x 1800, dolly -0.55, rot 2 deg",
+     "to": "x 1700, dolly -0.5",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "steps",
+     "move": "horizontal travel left to right between 5 stations, alternating roll, pausing at each",
+     "from": "x 0, dolly 0.10",
+     "to": "x 3600, dolly 0.12",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "oven",
+     "move": "push-in while baking",
+     "from": "dolly 0.10",
+     "to": "dolly 0.18, rot -1 deg",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "tip",
+     "move": "fast travel back to the job card and push-in",
+     "from": "x 3650",
+     "to": "x 900, dolly 0.26",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "recap",
+     "move": "pull-back to the whole plan",
+     "from": "x 900, dolly 0.26",
+     "to": "x 1800, dolly -0.55",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    }
+   ],
+   "transitions": [
+    "continuous travel across one floor plan",
+    "morph: BOM lines become ingredient jars flying to the oven",
+    "morph: cakes become stock boxes",
+    "hand-drawn circles"
+   ],
+   "typography": "hand-written reveal headlines with a moving pen nib, yellow highlighted words, blueprint callouts with leader lines, two-layer step labels",
+   "animations": {
+    "headline_reveal": "hand-written: text revealed left to right behind a moving yellow pen nib",
+    "wrong_answer": "crossed out with a big hand-drawn pink X, then the correction is hand-written below",
+    "object_entrance": "blueprint line drawings draw on stroke by stroke, list items appear line by line",
+    "emphasis": "hand-drawn circles around the BOM and routing columns, callout leader lines",
+    "labels": "yellow step numbers, plain meaning revealed by a wipe, SAP term + T-code small in cyan mono",
+    "numbers": "hand-written confirmed counter 0 to 80 cakes"
+   },
+   "scenes": [
+    "hook: whole blueprint + crossed-out answer",
+    "idea: decide, make, stock; bakery with 100 cakes",
+    "MRP planning board",
+    "production order job card: BOM + routing",
+    "store room: jars fly to the oven (goods issue)",
+    "oven: bake + confirmation counter",
+    "cakes become stock boxes (goods receipt)",
+    "tip: BOM vs routing circled",
+    "recap: 5 stations circled"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "bakery maps to MRP, production order, BOM, routing, GI 261, CO11N, GR 101; MD04 is the comment answer; goods issue puts cost on the order (correct)"
+  }
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "interview-month-end-close-25d",
+  "topic": "Interviewer asks: what happens at month-end close? Most freshers say you just run the reports (SAP FI explained from zer",
+  "creative": {
+   "concept": "The month on the wall",
+   "metaphor": "closing your own home accounts at the end of the month: note unpaid bills, spread a big purchase, match notebook and bank, lock the month, write the report",
+   "art": "deep burgundy wall, cream paper calendar, mustard, coral, sage and sky sticky notes, soft window light from the right",
+   "palette": [
+    "#2B1218",
+    "#F5EEDF",
+    "#E3B341",
+    "#F07A5E",
+    "#8DBF9A"
+   ],
+   "hook_type": "interview question stamped word by word + the fresher answer crumpled into a ball and thrown away",
+   "first_frame": "extreme close-up of day 31 on a cream December wall calendar, burgundy wall, stamped headline above",
+   "camera": [
+    "close-up push on day 31",
+    "pull-back reveal of the whole calendar",
+    "diagonal hops day to day with alternating roll",
+    "fold-down follow into the folder",
+    "spotlight hold then push",
+    "pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push on the day-31 square",
+     "from": "dolly 0.55 on day 31",
+     "to": "dolly 0.62",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "idea",
+     "move": "pull-back reveal of the full month",
+     "from": "dolly 0.62 on day 31",
+     "to": "dolly -0.25 centre",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "steps",
+     "move": "diagonal hops from day 27 to day 30, alternating roll, small drift while each note is read",
+     "from": "day 27, dolly 0.32, roll -1 deg",
+     "to": "day 30, dolly 0.38, roll +1 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "report",
+     "move": "pull back to centre as the month folds into a folder",
+     "from": "day 30",
+     "to": "centre, dolly 0",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tip",
+     "move": "spotlight hold on the padlock, then push-in",
+     "from": "dolly 0",
+     "to": "dolly 0.24",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "pull-back",
+     "from": "dolly 0.24",
+     "to": "dolly -0.34",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "continuous travel across one wall calendar",
+    "sticky notes peel on",
+    "morph: the month page folds into a locked folder",
+    "folder opens into report cards",
+    "spotlight"
+   ],
+   "typography": "heavy stamped headlines word by word, mustard highlights, sticky-note handwriting-style labels, split-flap numbers",
+   "animations": {
+    "headline_reveal": "stamped word by word: each word drops in large, lands with a small tilt like an ink stamp",
+    "wrong_answer": "the quote card crumples into a paper ball and is thrown off screen",
+    "object_entrance": "sticky notes peel on from above with a lifting shadow, report cards slide out of the folder",
+    "emphasis": "spotlight darkens everything except the padlock",
+    "labels": "mustard step numbers that land with a scale, plain meaning big, SAP term small in mono",
+    "numbers": "split-flap counter for depreciation per month, matching lines drawn between notebook and bank"
+   },
+   "scenes": [
+    "hook: day 31 close-up + crumpled answer",
+    "idea: finish the month, home accounts",
+    "accrual sticky note (unpaid bill)",
+    "depreciation note + ₹10,000 per month flip",
+    "bank reconciliation lines matched",
+    "lock note",
+    "month folds into a locked folder, report cards slide out",
+    "tip: spotlight on the padlock, reopen",
+    "recap: 5 sticky notes"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "accrual, depreciation (AFAB), bank reconciliation, posting period close (OB52, can be reopened), financial statements checked; ₹6,00,000/60 months = ₹10,000; Dec 2026 starts on Tuesday"
+  }
  }
 ]

@@ -1,0 +1,9 @@
+Interviewer asks: explain Plan to Produce. Most freshers say you make a production order (SAP PP explained from zero)
+
+Plan to Produce: MRP (MD01 / MD04) works out what to make and what to buy; the planned order becomes a production order (CO01 / CO40) carrying the BOM (what goes in) and the routing (how and where); components are issued with a goods issue (MIGO, movement 261), which puts the cost on the order; the work is confirmed (CO11N); the finished goods are received into stock (movement 101).
+
+Which T-code shows stock and requirements together? Comment it.
+
+Send this to a friend with a PP interview.
+
+#sapabap #sappp #sapinterview #s4hana #sapdeveloper

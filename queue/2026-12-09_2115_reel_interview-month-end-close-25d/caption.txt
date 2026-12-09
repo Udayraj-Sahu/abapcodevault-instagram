@@ -1,0 +1,9 @@
+Interviewer asks: what happens at month-end close? Most freshers say you just run the reports (SAP FI explained from zero)
+
+Month-end close finishes the month's accounts so the numbers are complete and correct: post accruals for costs incurred but not yet invoiced or paid; run depreciation for assets (AFAB); reconcile the bank; close the posting period so no new postings go into that month (OB52, it can be reopened); then produce the financial statements (profit and loss, balance sheet).
+
+Which T-code opens and closes posting periods? Comment it.
+
+Send this to a friend with an FI interview.
+
+#sapabap #sapfico #sapinterview #s4hana #sapdeveloper

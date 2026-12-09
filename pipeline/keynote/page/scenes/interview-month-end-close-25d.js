@@ -57,20 +57,20 @@ function draw(g, t) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
   const at = d => { const [x, y] = dayXY(d); return { x: x, y: y + 300 }; };
   const keys = [[0, { x: at(31).x, y: at(31).y, dolly: 0.55 }], [C.s2 - 0.3, { x: at(31).x - 30, y: at(31).y, dolly: 0.62 }, 'lin'], [C.s2 + 1.4, { x: 0, y: 300, dolly: -0.25 }, 'o'], [C.s3 - 0.6, { x: 0, y: 320, dolly: -0.22 }]];
-  [[C.s3, 27], [C.s4, 28], [C.s5, 29], [C.s6, 30]].forEach(([tt, d], i) => { const p = at(d); keys.push([tt + 0.5, { x: p.x, y: p.y - 40, dolly: 0.32, rot: (i % 2 ? 0.02 : -0.02) }, 'io']); keys.push([[C.s4, C.s5, C.s6, C.s7][i] - 0.5, { x: p.x + 20, y: p.y - 20, dolly: 0.38 }]); });
+  [[C.s3, 27], [C.s4, 28], [C.s5, 29], [C.s6, 30]].forEach(([tt, d], i) => { const p = at(d); keys.push([tt + 0.5, { x: p.x, y: p.y - 10, dolly: 0.36, rot: (i % 2 ? 0.02 : -0.02) }, 'io']); keys.push([[C.s4, C.s5, C.s6, C.s7][i] - 0.5, { x: p.x + 20, y: p.y, dolly: 0.42 }]); });
   keys.push([C.s7 + 0.4, { x: 0, y: 300, dolly: -0.05 }, 'io'], [C.s8 - 0.4, { x: 0, y: 260, dolly: 0.0 }], [C.s8 + 0.6, { x: 0, y: 300, dolly: 0.18 }], [C.s9 - 0.2, { x: 0, y: 320, dolly: 0.24 }], [C.s9 + 1.4, { x: 0, y: 300, dolly: -0.3 }, 'o'], [C.end, { x: 0, y: 300, dolly: -0.34 }]);
   const cam = camAt(keys, t);
   wall(g, cam); keyLight(g, { x: 980, y: 300, r: 1600, warm: 'rgba(255,222,180,0.14)' });
   const fold = eio(seg(t, C.s7 + 0.1, C.s7 + 1.2)), reportK = seg(t, C.reportW - 0.1, C.reportW + 0.8);
   layer(g, cam, 1, g2 => { g2.save(); g2.translate(0, 300);
     if (fold < 1) { g2.save(); g2.scale(1, lerp(1, 0.25, fold)); g2.translate(0, lerp(0, 1800, fold * fold)); g2.globalAlpha = 1 - seg(fold, 0.8, 1); calendar(g2, seg(t, C.s2 + 0.6, C.s2 + 2.2), t);
-      NOTES.forEach(([d, col, fn], i) => { const [x, y] = dayXY(d), st = [C.s3, C.s4, C.s5, C.s6, C.s7][i]; g2.save(); g2.translate(x + (i % 2 ? 20 : -20), y + 10); g2.scale(0.46, 0.46); sticky(g2, col, seg(t, st + 0.3, st + 0.9), fn); g2.restore(); }); g2.restore(); }
+      NOTES.forEach(([d, col, fn], i) => { const [x, y] = dayXY(d), st = [C.s3, C.s4, C.s5, C.s6, C.s7][i]; g2.save(); g2.translate(x + (i % 2 ? 20 : -20), y + 10); g2.scale(0.62, 0.62); sticky(g2, col, seg(t, st + 0.3, st + 0.9), fn); g2.restore(); }); g2.restore(); }
     // morph: the month folds down into a locked folder, which opens into the report card
     if (fold > 0) { g2.save(); g2.translate(0, lerp(300, 120, fold)); g2.globalAlpha = seg(fold, 0.5, 1);
       lift(g2, 24); g2.fillStyle = '#C7B898'; rr(g2, -380, -260, 760, 520, 20); g2.fill(); g2.fillStyle = '#B8A784'; rr(g2, -380, -300, 300, 60, { upperLeft: 16, upperRight: 16 }); g2.fill(); flat(g2);
       txt(g2, 'DECEMBER · CLOSED', -330, -180, 40, { color: INK, wt: 900 }); g2.save(); g2.translate(0, 60); padlock(g2, t > C.s8 ? 1 - 0.4 * seg(t, C.reopenW, C.reopenW + 0.6) * (1 - seg(t, C.reopenW + 1.4, C.reopenW + 2.0)) : seg(t, C.lockW - 0.2, C.lockW + 0.3)); g2.restore(); g2.restore(); }
     if (t > C.s7 + 1.0 && t < C.s8) { g2.save(); g2.translate(0, 120); [['Profit & loss', 'Income − costs = ₹8.4 L'], ['Balance sheet', 'What we own + owe']].forEach(([a, b], i) => { const k = clamp(reportK * 2 - i); if (k <= 0) return;
-      g2.save(); g2.translate((i ? 1 : -1) * 260 * eo(k), 520 - 60 * eo(k)); g2.rotate((i ? 1 : -1) * 0.05); lift(g2, 18); g2.fillStyle = PAPER; rr(g2, -220, -150, 440, 300, 16); g2.fill(); flat(g2);
+      g2.save(); g2.translate((i ? 1 : -1) * 260 * eo(k), 330 - 60 * eo(k)); g2.rotate((i ? 1 : -1) * 0.05); lift(g2, 18); g2.fillStyle = PAPER; rr(g2, -220, -150, 440, 300, 16); g2.fill(); flat(g2);
       txt(g2, a, -190, -90, 38, { color: INK, wt: 900 }); txt(g2, b, -190, -30, 28, { color: '#6B5A55', wt: 700 }); g2.fillStyle = i ? SKY : SAGE; for (let j = 0; j < 4; j++) g2.fillRect(-190 + j * 90, 110 - (40 + j * 20 + i * 15), 60, 40 + j * 20 + i * 15); g2.restore(); }); g2.restore(); }
     g2.restore(); });
   // numbers: depreciation per month flips in
