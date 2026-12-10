@@ -1,0 +1,17 @@
+You can't start this program, but you must debug it: an RFC function module called from another system (SAP ABAP external breakpoint for the SM59 RFC user)
+
+The call comes from another system, so you can't start it with F8.
+Try 1: a session breakpoint only works in your own session. It never stops.
+Try 2: an external breakpoint is set for YOUR user by default, but the RFC call logs in as the user from the RFC destination (SM59 on the calling system). Still no stop.
+Fix: Utilities > Settings > ABAP Editor > Debugging, enter that RFC user, then set the external breakpoint and trigger the call. The debugger opens in your session.
+
+3 traps:
+- External breakpoints are only active for two hours
+- The debugger opens in the session where you set them, so stay logged on
+- The RFC user needs debug authorization too
+
+Which T-code shows you that RFC user? Comment it.
+
+Send this to the developer waiting for a breakpoint that never stops.
+
+#sapabap #abapdebugging #sapdeveloper #s4hana #rfc

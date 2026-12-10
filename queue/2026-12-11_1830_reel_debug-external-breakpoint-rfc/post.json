@@ -1,0 +1,121 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-11",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The night-shift security desk",
+    "metaphor": "your SAP system is an office building at night; an RFC call is a courier from the building across the street; a session breakpoint is a camera in your own room, an external breakpoint is the lobby guard watching for your face, and the courier carries the RFC user's badge",
+    "art": "midnight street with a cut-away glass office building, revolving door, guard desk, your lit room upstairs, amber courier, cream ID badges, red alarm accent, blueprint grid lines",
+    "palette": [
+      "#070A14",
+      "#1B2740",
+      "#F3EEE2",
+      "#FF4D4D",
+      "#FFC857"
+    ],
+    "hook_type": "impossible situation statement in flickering neon over your monitor, with a stamped 'NO F8 \u00b7 CALLED BY RFC' frame",
+    "first_frame": "close on your monitor in the lit room upstairs, neon headline 'You can't start this program.' already on, red stamp frame below",
+    "camera": [
+      "slow linear push on your monitor",
+      "pull-back reveal of the street and both buildings",
+      "drop into your room with a slight roll",
+      "tracking along the lobby past the guard",
+      "whip across the street to the other system",
+      "glide back to the guard desk then pull back as the debugger opens",
+      "push into your room for the traps",
+      "high wide pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow linear push on your monitor",
+        "from": "room, dolly 0.42",
+        "to": "room, dolly 0.48",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "idea",
+        "move": "pull-back reveal of the street, the other system and your building",
+        "from": "room, dolly 0.48",
+        "to": "x -420, dolly -0.95",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "session",
+        "move": "drop into your room with a roll from +0.7 to -0.3 deg",
+        "from": "x -500, dolly -0.90",
+        "to": "room, dolly 0.10",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "external",
+        "move": "lateral tracking along the lobby past the guard desk",
+        "from": "x 10, dolly 0.12",
+        "to": "x -100, dolly 0.18",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "badge",
+        "move": "sweep across the street to the courier at the other system",
+        "from": "guard desk",
+        "to": "x -1050, dolly -0.25",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "glide back to the guard desk, then pull back as the debugger opens upstairs",
+        "from": "x -990, dolly -0.25",
+        "to": "x 260, dolly -0.50",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "traps",
+        "move": "push into your room with a roll from -1.1 to +1.1 deg",
+        "from": "dolly -0.45",
+        "to": "room, dolly 0.24",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "high wide pull-back",
+        "from": "room, dolly 0.24",
+        "to": "x -200, dolly -1.06",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous street: the camera travels from your room to the street, the lobby, across to the other system and back",
+      "each failed try is covered by a security shutter rolling down",
+      "the guard's alarm becomes the debugger lighting up on your monitor upstairs"
+    ],
+    "typography": "neon-tube headlines in heavy InterTight with a cold glow, red for the key word; ID badges with plain meaning big and mono term small; mono for T-codes and menu steps",
+    "animations": {
+      "headline_reveal": "neon tubes: each word flickers on with a glow, unlit words faintly visible",
+      "wrong_answer": "a grey security shutter rolls down over the try card and shows NEVER STOPS / WRONG BADGE",
+      "object_entrance": "the courier walks in with a walking bob; menu path chips step in diagonally one by one",
+      "emphasis": "red CCTV focus brackets snap in around the key object",
+      "labels": "cream ID badge hanging from a coloured lanyard clip: plain meaning big, SAP term small in mono",
+      "numbers": "a red digital countdown clock from 2:00:00 ticking down second by second"
+    },
+    "scenes": [
+      "hook: your monitor, neon 'You can't start this program. But you must debug it.', NO F8 \u00b7 CALLED BY RFC stamp",
+      "idea: pull back, other system across the street, courier crosses, RFC badge",
+      "session: camera in your room, session breakpoint, shutter NEVER STOPS",
+      "external: guard watches only your face, courier walks past, shutter WRONG BADGE",
+      "badge: brackets on the courier's badge, SM59 logon user",
+      "fix: menu path Utilities > Settings > ABAP Editor > Debugging > User, guard stops the courier, debugger opens upstairs",
+      "traps: 2:00:00 countdown, stay logged on, debug authorization",
+      "recap: 3 badges, comment the T-code"
+    ]
+  }
+}
