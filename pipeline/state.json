@@ -123,6 +123,11 @@
    "date": "2026-12-11",
    "slug": "cds-rap-day02-new-open-sql",
    "topic": "Old SELECT versus new SELECT: 4 changes in the new Open SQL syntax (SAP ABAP)"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "scenario-order-type-or-ta",
+   "topic": "Client says: BAPI rejects order type OR, but OR works in VA01. SAP BAPI error \"Sales document type OR not defined\", the "
   }
  ],
  "recent_formats": {
@@ -672,6 +677,10 @@
    {
     "date": "2026-12-10",
     "note": "12:17 IST: user said don't lock the style. Lock removed (locked_style/locked_format null, lock rule off in VIRAL_PLAN 10.5 and NIGHTLY_RUN). User: don't re-render; today's queued reels keep the pack they were made with."
+   },
+   {
+    "date": "2026-12-11",
+    "note": "Insights 10 Dec 16:36: the 2.5D cinematic reels sit at 74-82% skip and 5.8-8.2 s average watch vs 57-62% and 10.7-13.8 s for the old interview template (sales-order-save: old 1,937 views/61% skip vs 2.5D 1,434/82%); best 2.5D = idoc-outbound 4,010 views/84 saves and cds day01 8.2 s watch; IDoc inbound now 51,966 views. Decision: keep the cinematic engine (user rule) but make the first frame do the work: big readable hook text plus the concrete proof object visible at t = 0 (the error screen, the old SELECT, the monitor), nothing hidden under the caption band. First day of the four pillars: CDS Day 2 new Open SQL, scenario OR vs TA, debug external breakpoint for the RFC user, interview user exit vs BAdI vs enhancement point."
    }
   ],
   "story": {
@@ -1119,7 +1128,7 @@
    "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
   },
   "scenario": {
-   "next": 1
+   "next": "1b"
   },
   "debug": {
    "next": 1

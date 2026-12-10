@@ -86,7 +86,7 @@ function draw(g, t) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
   const keys = [[0, { x: GATE, y: 60, dolly: 0.3 }], [C.s2 - 0.1, { x: GATE, y: 50, dolly: 0.36 }, 'lin'], [C.s2 + 1.4, { x: 0, y: -120, dolly: -0.95 }, 'o'], [C.s3 - 0.3, { x: -40, y: -120, dolly: -0.9 }],
     [C.s3 + 1.0, { x: GATE - 260, y: -40, dolly: 0.1 }, 'io'], [C.s4 - 0.3, { x: GATE - 120, y: -40, dolly: 0.2 }, 'lin'],
-    [C.s4 + 1.0, { x: BOOTH, y: 40, dolly: 0.3, rot: -0.01 }, 'io'], [C.s5 - 0.3, { x: BOOTH, y: 30, dolly: 0.36, rot: 0.01 }],
+    [C.s4 + 1.0, { x: BOOTH, y: 190, dolly: 0.28, rot: -0.01 }, 'io'], [C.s5 - 0.3, { x: BOOTH, y: 180, dolly: 0.32, rot: 0.01 }],
     [C.s5 + 0.8, { x: -560, y: -20, dolly: -0.35 }, 'io'], [C.s6 - 0.3, { x: 560, y: -20, dolly: -0.35 }, 'io'],
     [C.s6 + 1.0, { x: 0, y: -360, dolly: -0.2 }, 'io'], [C.s7 - 0.3, { x: 60, y: -380, dolly: -0.15 }, 'lin'],
     [C.s7 + 0.8, { x: -200, y: -300, dolly: 0.1, rot: 0.02 }, 'io'], [C.s8 - 0.3, { x: 200, y: -300, dolly: 0.14, rot: -0.02 }, 'lin'],
@@ -96,7 +96,7 @@ function draw(g, t) {
   const gateState = t < C.passW ? -1 : 1, msg = t < C.passW ? ['Sales document type', 'OR not defined'] : ['TA accepted', 'Order created'];
   layer(g, cam, 1, g2 => { floor(g2, t); counter(g2, t); booth(g2, t, seg(t, C.exitW, C.exitW + 0.8)); egate(g2, t, gateState, msg);
     // the document card travels: hook at the gate (bounced), cause through the booth, bapi: from desk via booth = passes; code path skips booth
-    if (t < C.s2) card(g2, GATE, FL - 120 - Math.abs(Math.sin(t * 5)) * 18 * (1 - seg(t, 1.2, 2)), 0, 1);
+    if (t < C.s2) card(g2, GATE, FL - 330 - Math.abs(Math.sin(t * 5)) * 18 * (1 - seg(t, 1.2, 2)), 0, 1);
     if (t >= C.s4 && t < C.s5) { const k = eio(seg(t, C.exitW - 0.6, C.exitW + 0.6)); card(g2, lerp(BOOTH - 420, BOOTH + 420, k), FL - 520 * 0 - 100, clamp((k - 0.4) * 5) * 1.0, 0.9); }
     if (t >= C.s5 && t < C.s6 + 0.3) { const k = eio(seg(t, C.s5 + 0.5, C.passW)); card(g2, lerp(BOOTH + 200, GATE, k), FL - 100, 1, 0.9); }
     spot(g2, GATE, FL + 20, seg(t, C.passW, C.passW + 0.6) * (1 - seg(t, C.s6, C.s6 + 0.5)), 260);
@@ -105,7 +105,7 @@ function draw(g, t) {
   layer(g, cam, 0.6, g2 => { g2.fillStyle = 'rgba(14,15,18,0.9)'; g2.fillRect(-4000, FL + 420, 8000, 900); g2.fillStyle = 'rgba(255,95,162,0.25)'; g2.fillRect(-4000, FL + 414, 8000, 6); }, { dof: 0.7 });   // near floor edge
   // ───────── overlays ─────────
   if (t < C.s2) { scanHead(g, ['Client says: "The BAPI', 'rejects order type OR"'], 190, 58, 1, ['or"', 'bapi']);
-      const v = seg(t, C.va01W - 0.1, C.va01W + 0.5); if (v > 0) { g.save(); g.globalAlpha = v; g.fillStyle = SKY; rr(g, CX - 300, 400, 600, 78, 39); g.fill(); txt(g, 'But OR works in VA01', CX, 440, 40, { color: INK, align: 'center', wt: 900 }); g.restore(); } }
+      const v = seg(t, C.va01W - 0.1, C.va01W + 0.5); if (v > 0) { g.save(); g.globalAlpha = v; g.fillStyle = SKY; rr(g, CX - 300, 1310, 600, 78, 39); g.fill(); txt(g, 'But OR works in VA01', CX, 1350, 40, { color: INK, align: 'center', wt: 900 }); g.restore(); } }
   else if (t < C.s3) { scanHead(g, ['Every code has', 'two forms'], 190, 66, seg(t, C.s2 + 0.1, C.s2 + 0.9), ['two']);
       const f = seg(t, C.dbW - 0.3, C.dbW + 0.4), e = seg(t, C.s2 + 0.3, C.s2 + 0.9); if (e > 0) { g.save(); g.globalAlpha = e; card(g, CX, 640, f, 1.5); g.restore(); }
       stub(g, CX, 850, 'The nickname on screen', 'EXTERNAL VALUE', seg(t, C.seeW, C.seeW + 0.7), SKY); stub(g, CX, 1000, 'The passport in the DB', 'INTERNAL VALUE', seg(t, C.dbW + 0.2, C.dbW + 0.9));
@@ -114,7 +114,7 @@ function draw(g, t) {
       checklist(g, 260, 760, seg(t, C.s3 + 0.4, C.s3 + 2.2), seg(t, C.stillW, C.stillW + 1.4)); }
   else if (t < C.s5) { scanHead(g, ['DB stores TA.', 'Screen shows OR.'], 190, 66, seg(t, C.s4 + 0.1, C.s4 + 1.0), ['ta.', 'or.']);
       const d = seg(t, C.gerW - 0.1, C.gerW + 0.5); if (d > 0) { g.save(); g.globalAlpha = d; g.fillStyle = 'rgba(10,11,14,0.85)'; rr(g, CX - 320, 420, 640, 70, 35); g.fill(); txt(g, 'TA = Terminauftrag (German)', CX, 456, 34, { color: PAPER, align: 'center', wt: 800 }); g.restore(); }
-      stub(g, CX, 1180, 'Translator in between', 'CONVERSION EXIT AUART', seg(t, C.exitW, C.exitW + 0.7)); }
+      stub(g, CX, 560, 'Translator in between', 'CONVERSION EXIT AUART', seg(t, C.exitW, C.exitW + 0.7)); }
   else if (t < C.s6) { scanHead(g, ['VA01 translates.', 'Your BAPI call doesn\'t.'], 190, 60, seg(t, C.s5 + 0.1, C.s5 + 1.0), ['translates.', "doesn't."]);
       stub(g, CX, 1180, 'BAPI wants the passport', "DOC_TYPE = 'TA'", seg(t, C.wantW, C.wantW + 0.7)); }
   else if (t < C.s7) { scanHead(g, ['Same trap,', 'more codes'], 190, 66, seg(t, C.s6 + 0.1, C.s6 + 0.9), ['trap,']);

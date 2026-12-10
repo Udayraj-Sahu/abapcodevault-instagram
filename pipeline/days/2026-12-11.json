@@ -361,7 +361,7 @@
       "shot": "cause",
       "move": "crane into the translator booth with a counter-roll",
       "from": "x 700, dolly 0.20",
-      "to": "booth, dolly 0.36, roll +0.6 deg",
+      "to": "booth, y 180, dolly 0.32, roll +0.6 deg",
       "easing": "ease-in-out",
       "speed": "medium"
      },
@@ -618,7 +618,7 @@
      "object_entrance": "the courier walks in with a walking bob; menu path chips step in diagonally one by one",
      "emphasis": "red CCTV focus brackets snap in around the key object",
      "labels": "cream ID badge hanging from a coloured lanyard clip: plain meaning big, SAP term small in mono",
-     "numbers": "a red digital countdown clock from 2:00:00"
+     "numbers": "a red digital countdown clock from 2:00:00 ticking down second by second"
     },
     "scenes": [
      "hook: your monitor, neon 'You can't start this program. But you must debug it.', NO F8 · CALLED BY RFC stamp",

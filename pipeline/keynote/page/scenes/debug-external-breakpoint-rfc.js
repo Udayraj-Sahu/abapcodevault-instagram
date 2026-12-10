@@ -112,13 +112,13 @@ function draw(g, t) {
   else if (t < C.s7) { neon(g, ['Break for', 'THAT user'], 230, 76, seg(t, C.s6 + 0.1, C.s6 + 0.9), ['that']);
       menuPath(g, 520, seg(t, C.s6 + 0.5, C.fixW + 0.3)); const c = seg(t, C.catchW, C.catchW + 0.5); if (c > 0) { g.save(); g.globalAlpha = c; g.fillStyle = GRN; rr(g, CX - 330, 1060, 660, 84, 42); g.fill(); txt(g, 'Debugger opens on YOUR screen', CX, 1103, 38, { color: INK, align: 'center', wt: 900 }); g.restore(); } }
   else if (t < C.s8) { neon(g, ['3 traps', 'seniors know'], 230, 74, seg(t, C.s7 + 0.1, C.s7 + 0.9), ['3']);
-      clock(g, CX, 560, 7200 - Math.max(0, t - C.twoW) * 600, seg(t, C.twoW - 0.1, C.twoW + 0.4));
+      clock(g, CX, 560, 7200 - Math.max(0, t - C.twoW) * 1, seg(t, C.twoW - 0.1, C.twoW + 0.4));
       badge(g, CX, 760, 'Stay logged on', 'OPENS IN THE SESSION THAT SET IT', seg(t, C.logW - 0.1, C.logW + 0.6), ICE);
       badge(g, CX, 960, 'RFC user needs debug rights', 'DEBUG AUTHORIZATION', seg(t, C.authW - 0.1, C.authW + 0.6), AMB); }
   else { neon(g, ['External breakpoint', 'for the RFC user'], 230, 64, seg(t, C.s8 + 0.05, C.s8 + 0.9), ['rfc']);
       const R = [['1', 'Find the user', 'SM59'], ['2', 'Set it for that user', 'UTILITIES › SETTINGS'], ['3', 'Stay logged on', '2 HOURS']];
-      R.forEach(([n, a, b], i) => badge(g, CX, 520 + i * 190, n + '  ' + a, b, seg(t, C.rc[i] - 0.1, C.rc[i] + 0.5), [RED, ICE, AMB][i]));
-      const q = seg(t, C.ask - 0.1, C.ask + 0.4); if (q > 0) { g.save(); g.globalAlpha = q; g.fillStyle = RED; g.font = '800 34px InterTight'; const s = 'Which T-code shows the RFC user?'; const w = g.measureText(s).width + 64; rr(g, CX - w / 2, 1150, w, 72, 36); g.fill(); txt(g, s, CX, 1187, 34, { color: CREAM, align: 'center', wt: 800 }); g.restore(); } }
+      R.forEach(([n, a, b], i) => badge(g, CX, 500 + i * 215, n + '  ' + a, b, seg(t, C.rc[i] - 0.1, C.rc[i] + 0.5), [RED, ICE, AMB][i]));
+      const q = seg(t, C.ask - 0.1, C.ask + 0.4); if (q > 0) { g.save(); g.globalAlpha = q; g.fillStyle = RED; g.font = '800 34px InterTight'; const s = 'Which T-code shows the RFC user?'; const w = g.measureText(s).width + 64; rr(g, CX - w / 2, 1190, w, 72, 36); g.fill(); txt(g, s, CX, 1227, 34, { color: CREAM, align: 'center', wt: 800 }); g.restore(); } }
   vignette(g, 0.55); grain(g, t, 0.05); g.restore();
 }
 globalThis.FILM = { draw };

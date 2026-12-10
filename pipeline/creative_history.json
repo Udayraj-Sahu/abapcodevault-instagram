@@ -1221,5 +1221,135 @@
    "learns_something": true,
    "notes": "fresher: program vs database, Open SQL = one language for any DB, each change shown on the same statement / experienced: strict mode - one new element (comma, @) makes the whole statement follow the new rules or it does not compile; host expressions @( ) (7.40 SP08+); tilde for join columns shown as notation, not claimed as new; INTO TABLE @DATA( ) inline declaration; analogy: @ = name sticker on your own box in a shared fridge"
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "scenario-order-type-or-ta",
+  "topic": "Client says: BAPI rejects order type OR, but OR works in VA01. SAP BAPI error \"Sales document type OR not defined\", the ",
+  "creative": {
+   "concept": "Nickname vs passport",
+   "metaphor": "every SAP code has a nickname (what the screen shows) and a passport name (what the database stores); VA01 is a check-in desk with a translator, the BAPI is a strict automatic e-gate that only reads the passport",
+   "art": "airport terminal at night: graphite floor, window bays with parked plane silhouettes, signage yellow, sky blue for screen values, hot pink for stored values, cut-paper check-in agent",
+   "palette": [
+    "#16171A",
+    "#E9ECF2",
+    "#FF5FA2",
+    "#5AC8FA",
+    "#FFCC4D"
+   ],
+   "hook_type": "client quote with proof: the BAPI e-gate already glowing red with the real error text, the OR card bouncing off it",
+   "first_frame": "close on the red BAPI e-gate screen 'Sales document type OR not defined' with the OR card bouncing, scanned headline with the client quote",
+   "camera": [
+    "slow linear push on the red e-gate",
+    "pull-back reveal of the whole terminal",
+    "truck right to the e-gate while the checklist shreds",
+    "crane into the translator booth",
+    "wide truck left to right from the VA01 desk to the gate",
+    "tilt up to the departure board",
+    "dark overlay with a gentle roll for the code",
+    "high wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow linear push on the red e-gate",
+     "from": "gate, y 60, dolly 0.30",
+     "to": "gate, y 50, dolly 0.36",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "idea",
+     "move": "fast pull-back reveal of the whole terminal hall",
+     "from": "gate, dolly 0.36",
+     "to": "centre, dolly -0.95",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "junior",
+     "move": "truck right toward the e-gate",
+     "from": "x 560, dolly 0.10",
+     "to": "x 700, dolly 0.20",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "cause",
+     "move": "crane into the translator booth with a counter-roll",
+     "from": "x 700, dolly 0.20",
+     "to": "booth, y 180, dolly 0.32, roll +0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "bapi",
+     "move": "wide truck left to right from the VA01 desk to the gate",
+     "from": "x -560, dolly -0.35",
+     "to": "x 560, dolly -0.35",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "senior",
+     "move": "tilt up to the departure board area",
+     "from": "y -20",
+     "to": "y -380, dolly -0.15",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "fix",
+     "move": "slow sideways drift with a roll from +1.1 to -1.1 deg behind the code",
+     "from": "x -200, dolly 0.10",
+     "to": "x 200, dolly 0.14",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "high wide pull-back",
+     "from": "dolly 0.14",
+     "to": "dolly -1.06",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous terminal: the camera travels gate, hall, booth, desk-to-gate, board",
+    "the OR card flips into the TA passport as it passes through the translator booth",
+    "the junior's checklist is fed into a shredder slot",
+    "dark overlay into the code panel"
+   ],
+   "typography": "heavy InterTight on a dark scan panel revealed by a red scanner line; pink marks the stored value, sky blue the screen value; JetBrains Mono for codes",
+   "animations": {
+    "headline_reveal": "a red scanner laser sweeps down a dark panel and reveals the headline behind it",
+    "wrong_answer": "the junior's checklist is fed down into a shredder slot and comes out as strips, stamped NOT THE CAUSE",
+    "object_entrance": "boarding-pass stubs slide in from the right on a tray; the code card bounces at the gate",
+    "emphasis": "a pink floor spotlight ring opens under the key object",
+    "labels": "boarding-pass stub with a perforated coloured edge: plain meaning big, SAP term small in mono",
+    "numbers": "departure-board rows type in the stored code letter by letter"
+   },
+   "scenes": [
+    "hook: red BAPI e-gate 'Sales document type OR not defined', OR card bounces, client quote",
+    "idea: card flips OR (on screen) to TA (in the database), airport passport analogy",
+    "junior: checklist OR exists / spelled right / same client, shredded",
+    "cause: TA = Terminauftrag, translator booth OR -> TA, CONVERSION EXIT AUART",
+    "bapi: VA01 translates, your BAPI call doesn't; TA passes the gate green",
+    "senior: departure board OR->TA, SP->AG, SH->WE, PC->ST",
+    "fix: CONVERSION_EXIT_AUART_INPUT code, partn_role AG",
+    "recap: screen / translator / database stubs, comment question"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: two forms of a code (screen vs database), nickname/passport analogy, conversion exit named after the idea / experienced: AUART conversion exit is language-dependent (TA = Terminauftrag shows as OR in English), BAPIs need internal values, partner roles AG/WE (PARVW) and unit ST (PC) follow the same rule; fix via CONVERSION_EXIT_AUART_INPUT; error text as reported in SAP Community threads"
+  }
  }
 ]

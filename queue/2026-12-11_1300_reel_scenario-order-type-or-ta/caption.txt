@@ -1,0 +1,16 @@
+Client says: BAPI rejects order type OR, but OR works in VA01. SAP BAPI error "Sales document type OR not defined", the real cause
+
+On an English logon you see order type OR, but the database stores TA (German Terminauftrag). Between the two sits the conversion exit AUART. VA01 runs it for you; a BAPI called from your code does not, so BAPI_SALESORDER_CREATEFROMDAT2 wants DOC_TYPE = 'TA'.
+
+Fix: convert screen values first, e.g. CONVERSION_EXIT_AUART_INPUT turns OR into TA.
+
+Same trap, more codes:
+Sold-to SP = AG
+Ship-to SH = WE
+Unit piece PC = ST
+
+What's ship-to inside the database? Comment it.
+
+Send this to the developer stuck on this BAPI.
+
+#sapabap #sapsd #sapdeveloper #s4hana #bapi
