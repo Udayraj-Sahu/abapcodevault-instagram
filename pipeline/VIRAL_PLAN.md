@@ -227,7 +227,7 @@ format stays (section 9); everything about how it looks and sounds changes from 
    entry as "devices": [...] and never reuse the previous reel's list.
 4. LOG + LEARN: style_log in state.json keeps every reel's pack. Each night, next to the insights, write one line in
    viral.log: which style packs / devices got the best watch time, skip rate and views so far.
-5. 20,000-VIEW LOCK: when insights show any reel with >= 20,000 views, set state.json viral.locked_style to that
+5. [OFF - user, 10 Dec 2026: "Dont lock the style". Never lock; every reel keeps a new style pack, even after 20K views.] 20,000-VIEW LOCK (disabled): when insights show any reel with >= 20,000 views, set state.json viral.locked_style to that
    reel's style pack (from style_log) and viral.locked_format to {"slug", "devices", "duration", "hook"}; from then on
    pick_style.py returns the locked pack and every reel copies that format (only the story content changes; small
    improvements allowed, no big style changes). Tell the user in the nightly message: "<slug> crossed 20K views; all

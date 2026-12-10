@@ -663,6 +663,10 @@
    {
     "date": "2026-12-10",
     "note": "Insights 9 Dec 06:58 (no evening refresh): interview-idoc-inbound 44,853 views / 1,467 saves / 688 sends (first reel over 20K) -> 20K lock: viral.locked_style = its pack (plum, #FF8A3D, kinetic captions, bm_daniel, fast, punchy), cuts left empty for 2.5D films. PTP 6,354, 3WM 3,181, R2R 2,133, IDoc outbound 2,235. Old-template interview reels 58-62% skip vs 75-79% for the first 2.5D reels (H2R, IDoc outbound): watch the 2.5D skip rate. Queued asset life cycle, BAPI vs BAdI, ALV report build (enhancement-types question moved to tomorrow so two BAdI reels don't post the same day)."
+   },
+   {
+    "date": "2026-12-10",
+    "note": "12:17 IST: user said don't lock the style. Lock removed (locked_style/locked_format null, lock rule off in VIRAL_PLAN 10.5 and NIGHTLY_RUN). User: don't re-render; today's queued reels keep the pack they were made with."
    }
   ],
   "story": {
@@ -1015,42 +1019,19 @@
     }
    }
   ],
-  "locked_style": {
-   "accent": "#FF8A3D",
-   "bg": "plum",
-   "captions": "kinetic",
-   "motion": "horizontal",
-   "sfx": "punchy",
-   "voice": "bm_daniel",
-   "pace": "fast",
-   "grid": true,
-   "cuts": [
-    "slice",
-    "stamp",
-    "iris",
-    "wipe"
-   ],
-   "cast_seed": "89bdc41c"
-  },
-  "locked_format": {
-   "slug": "interview-idoc-inbound",
-   "devices": [
-    "interview desk + speech bubble",
-    "strike-through wrong answer + empty slots",
-    "metro-line timeline",
-    "real SAP screen proof",
-    "developer pins on the chain"
-   ],
-   "duration": "about 60-75 s",
-   "hook": "Interviewer asks: how does an IDoc get into SAP? <named fresher> freezes.",
-   "note": "locked 10 Dec 2026 (44,853 views). The style pack is locked; reels are still built with the cinematic 2.5D engine (8 Dec user decision), keeping this format's beats: interview question, wrong answer removed, numbered steps, hire line, comment question, send prompt. Scene cuts stay [] because the 2.5D film draws its own transitions."
-  },
+  "locked_style": null,
+  "locked_format": null,
   "lock_views": 20000,
   "char_upgrade_step": 3,
   "cds_rap": {
    "next_day": 2,
    "started": "2026-12-10",
    "slot": "10:00"
+  },
+  "lock_disabled": {
+   "since": "2026-12-10",
+   "by": "user",
+   "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
   }
  }
 }
