@@ -22,10 +22,19 @@ with a cause most freshers would never guess, and a fix they can use. Check befo
 topic are 10 generic tutorials, find the unusual angle (the hidden cause, the insider tool, the trap) or pick the next topic.
 Facts, T-codes, statements and dump names must be correct; check anything unsure with WebSearch.
 
+## Two layers in every reel: fresher AND experienced (user, 10 Dec 2026)
+Every scenario / debugging reel must work for both audiences:
+- Fresher layer: the situation and the idea in simple words (what it is, why it happens), so a beginner follows.
+- Experienced layer: one insider detail a 3-5 year developer may not know, the kind you only learn on a project.
+  Model example from the user: on screen you type order type OR, but the database stores TA (conversion exit AUART,
+  language-dependent), so a BAPI needs the internal value TA, and partner functions SP / SH are stored as AG / WE.
+Write it into the quality block note as "fresher: ... / experienced: ...". If a topic has no experienced layer, add one or swap it.
+
 ## A. Real project scenario (13:00)
 Hook: the situation in a client's or lead's words, e.g. "Client says: it works for everyone except one user."
 Then: what a junior checks first (and why it misses), the real cause, how a senior finds it, the fix.
-1. Fast in DEV, 20x slower in production. Same code. Cause: data volume and a missing index; find it with ST05 / SQLM in production
+1. BAPI says "sales document type OR is not defined", but OR exists. Cause: the screen shows OR, the database stores TA (conversion exit AUART); BAPIs want the internal value. Same family: partner SP/SH = AG/WE (PARVW), unit PC = ST (CUNIT), ISO unit PCE in BAPIs
+1b. Fast in DEV, 20x slower in production. Same code. Cause: data volume and a missing index; find it with ST05 / SQLM in production
 2. Custom field on the sales order fills for VA01 orders, stays empty for EDI orders. Cause: the user exit checks SY-TCODE = 'VA01'
 3. Works for every user except one. Cause: that user's own settings (SU3 decimal notation / date format) break a text-to-number conversion
 4. Job works when run manually, fails in background. Cause: GUI_DOWNLOAD / popups need a SAP GUI; use OPEN DATASET on the app server
@@ -44,7 +53,8 @@ Then: what a junior checks first (and why it misses), the real cause, how a seni
 ## B. Debugging & performance (18:30)
 Hook: a real situation, e.g. "You can't start this program, but you must debug it."
 Then: the lesser-known tool or trick, exactly where to click / what to type, what to look for, one trap.
-1. Debug code you can't start: it is called by RFC from another system. External breakpoint for the RFC user
+1. The debugger shows TA, the screen shows OR: internal vs external values. Find the conversion routine on the domain (SE11) and test it with CONVERSION_EXIT_AUART_INPUT / OUTPUT
+1b. Debug code you can't start: it is called by RFC from another system. External breakpoint for the RFC user
 2. Catch a background job: the endless-loop trick (DO ... a flag ... ENDDO), attach from SM50, flip the flag in the debugger
 3. Find who changes a field: watchpoint on the structure component, not 500 breakpoints
 4. Read a standard dump the smart way: "Active Calls/Events" from the bottom to find YOUR Z code
