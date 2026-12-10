@@ -53,8 +53,7 @@ Then: what a junior checks first (and why it misses), the real cause, how a seni
 ## B. Debugging & performance (18:30)
 Hook: a real situation, e.g. "You can't start this program, but you must debug it."
 Then: the lesser-known tool or trick, exactly where to click / what to type, what to look for, one trap.
-1. The debugger shows TA, the screen shows OR: internal vs external values. Find the conversion routine on the domain (SE11) and test it with CONVERSION_EXIT_AUART_INPUT / OUTPUT
-1b. Debug code you can't start: it is called by RFC from another system. External breakpoint for the RFC user
+1. Debug code you can't start: it is called by RFC from another system. External breakpoint for the RFC user
 2. Catch a background job: the endless-loop trick (DO ... a flag ... ENDDO), attach from SM50, flip the flag in the debugger
 3. Find who changes a field: watchpoint on the structure component, not 500 breakpoints
 4. Read a standard dump the smart way: "Active Calls/Events" from the bottom to find YOUR Z code
