@@ -12,7 +12,7 @@ import { H_ } from '../reel.js';
 import { clamp, seg, lerp, eio, eo, back, W, H, CX, CY, camAt, layer, lift, flat, rr, txt, grain, keyLight, vignette } from './_depth.js';
 const { cue, seqCues } = H_;
 const WINE = '#2A0E1A', WINE2 = '#3D1527', CREAM = '#F4E9DA', ROSE = '#D99A9A', ROSE2 = '#B9767A', YEL = '#FFD23F', BRASS = '#C9A24A', INK = '#1E1016', GREY = '#9A8F94', RED = '#E5484D', TEAL = '#4FB8A8';
-const C = {}, TAU = Math.PI * 2;
+const C = {}, TAU = Math.PI * 2; let SIGNA = 1;
 const R1 = -820, R2 = 0, R3 = 820, FLR = 420, CEIL = -420, RW = 760;
 
 // ───────── world ─────────
@@ -21,7 +21,7 @@ function night(g, cam) { g.fillStyle = WINE; g.fillRect(0, 0, W, H);
     g2.fillStyle = 'rgba(255,210,63,0.35)'; for (let i = -9; i < 10; i++) for (let j = 0; j < 8; j++) if ((i * 3 + j * 5) % 4 === 1) g2.fillRect(i * 340 + 40 + (j % 2) * 120, FLR - 500 - j * 90, 44, 54); }, { dof: 0.35 }); }
 function building(g, t) {
   lift(g, 30, 0.5); g.fillStyle = '#4A2233'; g.fillRect(-RW * 1.5 - 60, CEIL - 260, RW * 3 + 120, FLR - CEIL + 340); flat(g);
-  g.fillStyle = BRASS; rr(g, -330, CEIL - 220, 660, 110, 16); g.fill(); txt(g, 'SAP STANDARD CODE', 0, CEIL - 163, 46, { color: INK, align: 'center', wt: 900, ls: 3 });
+  if (SIGNA > 0) { g.save(); g.globalAlpha = SIGNA; g.fillStyle = BRASS; rr(g, -330, CEIL - 220, 660, 110, 16); g.fill(); txt(g, 'SAP STANDARD CODE', 0, CEIL - 163, 46, { color: INK, align: 'center', wt: 900, ls: 3 }); g.restore(); }
   [R1, R2, R3].forEach((x, i) => { g.fillStyle = [CREAM, '#F7E3D6', '#EFE2D2'][i]; g.fillRect(x - RW / 2 + 14, CEIL, RW - 28, FLR - CEIL);
     g.fillStyle = 'rgba(30,16,22,0.06)'; for (let y = CEIL + 30; y < FLR; y += 60) g.fillRect(x - RW / 2 + 14, y, RW - 28, 3);
     g.fillStyle = ROSE2; g.fillRect(x - RW / 2 + 14, FLR - 40, RW - 28, 40); });
@@ -78,13 +78,13 @@ function code(g, x, y, w, title, lines, k) { if (k <= 0) return; g.save(); g.glo
 
 function draw(g, t) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
-  const keys = [[0, { x: 0, y: -60, dolly: -0.55 }], [C.s2 - 0.1, { x: 0, y: -70, dolly: -0.48 }, 'lin'], [C.s2 + 1.2, { x: 0, y: -260, dolly: -0.9 }, 'o'], [C.s3 - 0.3, { x: 0, y: -250, dolly: -0.86 }],
-    [C.s3 + 1.0, { x: R1, y: -120, dolly: 0.12, rot: -0.012 }, 'io'], [C.s4 - 0.3, { x: R1 + 60, y: -150, dolly: 0.2, rot: 0 }, 'lin'],
-    [C.s4 + 1.0, { x: R2, y: -60, dolly: 0.06 }, 'io'], [C.s5 - 0.3, { x: R2, y: -200, dolly: 0.1 }, 'io'],
-    [C.s5 + 1.0, { x: R3, y: -100, dolly: 0.12, rot: 0.01 }, 'io'], [C.s6 - 0.3, { x: R3 - 40, y: -60, dolly: 0.16, rot: -0.008 }, 'lin'],
+  const keys = [[0, { x: 0, y: -160, dolly: -0.5 }], [C.s2 - 0.1, { x: 0, y: -170, dolly: -0.43 }, 'lin'], [C.s2 + 1.2, { x: 0, y: -260, dolly: -0.9 }, 'o'], [C.s3 - 0.3, { x: 0, y: -250, dolly: -0.86 }],
+    [C.s3 + 1.0, { x: R1, y: -170, dolly: 0.1, rot: -0.012 }, 'io'], [C.s4 - 0.3, { x: R1 + 60, y: -160, dolly: 0.16, rot: 0 }, 'lin'],
+    [C.s4 + 1.0, { x: R2, y: -150, dolly: 0.04 }, 'io'], [C.s5 - 0.3, { x: R2, y: -120, dolly: 0.08 }, 'io'],
+    [C.s5 + 1.0, { x: R3, y: -170, dolly: 0.1, rot: 0.01 }, 'io'], [C.s6 - 0.3, { x: R3 - 40, y: -150, dolly: 0.14, rot: -0.008 }, 'lin'],
     [C.s6 + 1.2, { x: 0, y: -200, dolly: -0.7 }, 'io'], [C.s7 - 0.3, { x: 0, y: -210, dolly: -0.66 }],
     [C.s7 + 1.4, { x: 0, y: -340, dolly: -1.05 }, 'o'], [C.end, { x: 0, y: -350, dolly: -1.1 }]];
-  const cam = camAt(keys, t);
+  const cam = camAt(keys, t); SIGNA = clamp((-cam.dolly - 0.15) * 4);
   night(g, cam); keyLight(g, { x: 260, y: 200, r: 1500, warm: 'rgba(255,215,160,0.12)' });
   layer(g, cam, 1, g2 => { building(g2, t);
     storeroom(g2, t, seg(t, C.keyW + 0.6, C.keyW + 1.4) * (1 - seg(t, C.s4 + 0.6, C.s4 + 1.2)), seg(t, C.keyW - 0.4, C.keyW + 0.6) * (1 - seg(t, C.s4 + 0.6, C.s4 + 1.0)));
@@ -93,22 +93,22 @@ function draw(g, t) {
     [R1, R2, R3].forEach((x, i) => doorNo(g2, x + RW / 2 - 90, CEIL + 40, i + 1, seg(t, C.doorW + i * 0.25, C.doorW + i * 0.25 + 1.2))); });
   layer(g, cam, 0.6, g2 => { g2.fillStyle = '#170710'; g2.fillRect(-3000, FLR + 300, 6000, 900); }, { dof: 0.7 });
   // ───────── overlays ─────────
-  if (t < C.s2) { split(g, ['Interviewer asks:', 'user exit vs BAdI', 'vs enhancement point?'], 170, 58, 1, ['badi', 'exit', 'point?']);
+  if (t < C.s2) { split(g, ['Interviewer asks:', 'user exit vs BAdI', 'vs enhancement point?'], 150, 66, 1, ['badi', 'exit', 'point?']);
       bubble(g, CX, 1180, '"They\'re all the same."', seg(t, C.sameW - 0.1, C.sameW + 0.3), eio(seg(t, C.notW, C.notW + 0.9))); }
   else if (t < C.s3) { split(g, ["SAP's code is", "SAP's flat"], 190, 70, seg(t, C.s2 + 0.1, C.s2 + 1.0), ["sap's"]);
-      plate(g, CX, 1120, 'Places SAP lets you plug in', 'ENHANCEMENTS', seg(t, C.enhW - 0.1, C.enhW + 0.6)); }
+      plate(g, CX, 420, 'Places SAP lets you plug in', 'ENHANCEMENTS', seg(t, C.enhW - 0.1, C.enhW + 0.6)); }
   else if (t < C.s4) { split(g, ['1  User exit:', 'needs the key'], 190, 70, seg(t, C.s3 + 0.1, C.s3 + 1.0), ['key']);
-      plate(g, CX, 1120, 'Your code inside SAP\'s code', 'ACCESS KEY · SSCR', seg(t, C.keyW, C.keyW + 0.6)); }
+      plate(g, CX, 420, 'Your code inside SAP\'s code', 'ACCESS KEY · SSCR', seg(t, C.keyW, C.keyW + 0.6)); }
   else if (t < C.s5) { split(g, ['2  BAdI:', 'a socket'], 190, 76, seg(t, C.s4 + 0.1, C.s4 + 1.0), ['socket']);
-      plate(g, CX, 1080, 'The socket shape', 'INTERFACE · SE18', seg(t, C.shapeW - 0.1, C.shapeW + 0.6)); plate(g, CX, 1230, 'Your plug', 'CLASS · SE19', seg(t, C.classW - 0.1, C.classW + 0.6), TEAL); }
+      plate(g, CX, 400, 'The socket shape', 'INTERFACE · SE18', seg(t, C.shapeW - 0.1, C.shapeW + 0.6)); plate(g, CX, 545, 'Your plug', 'CLASS · SE19', seg(t, C.classW - 0.1, C.classW + 0.6), TEAL); }
   else if (t < C.s6) { split(g, ['3  Enhancement', 'point: a hook'], 190, 70, seg(t, C.s5 + 0.1, C.s5 + 1.0), ['hook']);
-      plate(g, CX, 1120, 'Hidden at start and end', 'IMPLICIT ENHANCEMENT POINT', seg(t, C.implW - 0.1, C.implW + 0.6)); }
-  else if (t < C.s7) { split(g, ['The line that', 'gets you hired'], 190, 70, seg(t, C.s6 + 0.1, C.s6 + 1.0), ['hired']);
+      plate(g, CX, 420, 'Hidden at start and end', 'IMPLICIT ENHANCEMENT POINT', seg(t, C.implW - 0.1, C.implW + 0.6)); }
+  else if (t < C.s7) { g.save(); g.fillStyle = `rgba(20,6,12,${0.72 * seg(t, C.s6, C.s6 + 0.5)})`; g.fillRect(0, 0, W, H); g.restore(); split(g, ['The line that', 'gets you hired'], 190, 70, seg(t, C.s6 + 0.1, C.s6 + 1.0), ['hired']);
       const O = [['1', 'BAdI', YEL], ['2', 'User exit', BRASS], ['3', 'Implicit point (last)', ROSE]];
       O.forEach(([n, s, c], i) => { const k = seg(t, C.ord[i] - 0.1, C.ord[i] + 0.5); if (k <= 0) return; const u = eo(k); g.save(); g.translate(CX, 470 + i * 150); g.scale(1, Math.max(0.05, u)); lift(g, 12, 0.45); g.fillStyle = c; rr(g, -380, 0, 760, 120, 18); g.fill(); flat(g);
         txt(g, n, -320, 62, 56, { color: INK, align: 'center', wt: 900 }); txt(g, s, -260, 62, 46, { color: INK, wt: 900 }); g.restore(); });
       const s = seg(t, C.stableW - 0.1, C.stableW + 0.5); if (s > 0) { g.save(); g.globalAlpha = s; g.fillStyle = 'rgba(20,6,12,0.9)'; rr(g, 80, 960, 920, 140, 24); g.fill(); txt(g, "SAP keeps a BAdI's shape stable,", CX, 1008, 36, { color: CREAM, align: 'center', wt: 800 }); txt(g, 'not the code around a hook', CX, 1056, 36, { color: YEL, align: 'center', wt: 900 }); g.restore(); } }
-  else { split(g, ['Key. Socket.', 'Hook.'], 190, 76, seg(t, C.s7 + 0.05, C.s7 + 0.9), ['key.', 'socket.', 'hook.']);
+  else { g.save(); g.fillStyle = 'rgba(20,6,12,0.72)'; g.fillRect(0, 0, W, H); g.restore(); split(g, ['Key. Socket.', 'Hook.'], 190, 76, seg(t, C.s7 + 0.05, C.s7 + 0.9), ['key.', 'socket.', 'hook.']);
       const R = [['User exit', 'NEEDS THE ACCESS KEY', BRASS], ['BAdI', 'A SOCKET: INTERFACE + CLASS', YEL], ['Enhancement point', 'A HOOK AT START / END', ROSE]];
       R.forEach(([a, b, c], i) => plate(g, CX, 460 + i * 160, a, b, seg(t, C.rc[i] - 0.1, C.rc[i] + 0.5), c));
       const q = seg(t, C.ask - 0.1, C.ask + 0.4); if (q > 0) { g.save(); g.globalAlpha = q; g.fillStyle = YEL; g.font = '800 34px InterTight'; const s2 = "T-code for a BAdI's definition?"; const w = g.measureText(s2).width + 64; rr(g, CX - w / 2, 980, w, 72, 36); g.fill(); txt(g, s2, CX, 1017, 34, { color: INK, align: 'center', wt: 800 }); g.restore(); } }

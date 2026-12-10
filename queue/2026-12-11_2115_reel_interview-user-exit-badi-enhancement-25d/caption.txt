@@ -1,0 +1,14 @@
+Interviewer asks: user exit, BAdI, enhancement point. What's the difference in SAP ABAP? Most freshers say they're all the same
+
+All three let your code run inside SAP's standard without copying it (enhancements). The difference:
+1. User exit: empty FORM routines inside SAP's own includes, e.g. USEREXIT_SAVE_DOCUMENT_PREPARE in MV45AFZZ (sales order). Changing them needs an access key (SSCR registration).
+2. BAdI: an object-oriented socket. SAP defines the interface (SE18), you implement it in a class (SE19). No access key; many BAdIs allow multiple implementations.
+3. Enhancement point: hooks in SAP's code via the Enhancement Framework. Implicit points sit at the start and end of every function module, form and method; explicit points are placed by SAP.
+
+The line that gets you hired: BAdI first, then a user exit, and an implicit enhancement only as the last choice. SAP keeps a BAdI's interface stable, not the code around a hook.
+
+Which T-code shows a BAdI's definition? Comment it.
+
+Send this to a friend with an interview.
+
+#sapabap #abapdeveloper #sapinterview #s4hana #sapdeveloper

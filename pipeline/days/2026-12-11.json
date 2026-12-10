@@ -676,41 +676,41 @@
     {
      "kind": "scene",
      "scene": "idea",
-     "voiceover": "First, the simple idea. SAP's standard code belongs to SAP. You can't just change it. But SAP leaves places where your own code can plug in. Those are called enhancements. Think of a rented flat: no knocking down walls, but you can use what the landlord allows.",
-     "spoken": "First, the simple idea. SAP's standard code belongs to SAP. You can't just change it. But SAP leaves places where your own code can plug in. Those are called enhancements. Think of a rented flat: no knocking down walls, but you can use what the landlord allows."
+     "voiceover": "First, the simple idea. SAP's standard code belongs to SAP, so you can't just change it. But SAP leaves places where your code can plug in. Those are called enhancements. Think of a rented flat: no knocking down walls, but use what the landlord allows.",
+     "spoken": "First, the simple idea. SAP's standard code belongs to SAP, so you can't just change it. But SAP leaves places where your code can plug in. Those are called enhancements. Think of a rented flat: no knocking down walls, but use what the landlord allows."
     },
     {
      "kind": "scene",
      "scene": "exit",
-     "voiceover": "One: the user exit. Empty routines SAP left inside its own programs, like the save routine of the sales order. But they sit in SAP's code, so changing them needs a registration key. That's the access key. Like a storeroom only the landlord's key opens.",
-     "spoken": "One: the user exit. Empty routines SAP left inside its own programs, like the save routine of the sales order. But they sit in SAP's code, so changing them needs a registration key. That's the access key. Like a storeroom only the landlord's key opens."
+     "voiceover": "One: the user exit. Empty routines SAP left in its own programs, like the sales order's save routine. They sit in SAP's code, so changing them needs a registration key. That's the access key. Like a storeroom only the landlord's key opens.",
+     "spoken": "One: the user exit. Empty routines SAP left in its own programs, like the sales order's save routine. They sit in SAP's code, so changing them needs a registration key. That's the access key. Like a storeroom only the landlord's key opens."
     },
     {
      "kind": "scene",
      "scene": "badi",
-     "voiceover": "Two: the BAdI. A socket SAP built on purpose. SAP defines the shape, called an interface. You write a class that fits it, in S-E-nineteen. No key needed, and many BAdIs take more than one plug.",
-     "spoken": "Two: the BAdI. A socket SAP built on purpose. SAP defines the shape, called an interface. You write a class that fits it, in SE19. No key needed, and many BAdIs take more than one plug."
+     "voiceover": "Two: the BAdI. A socket SAP built on purpose. SAP defines its shape, called an interface. You write a class that fits it, in S-E-nineteen. No key needed, and many BAdIs take more than one plug.",
+     "spoken": "Two: the BAdI. A socket SAP built on purpose. SAP defines its shape, called an interface. You write a class that fits it, in SE19. No key needed, and many BAdIs take more than one plug."
     },
     {
      "kind": "scene",
      "scene": "point",
-     "voiceover": "Three: the enhancement point. Hooks where you hang your own lines inside SAP's code. Every function module, form and method has hidden ones at its start and end. Those are implicit enhancement points.",
-     "spoken": "Three: the enhancement point. Hooks where you hang your own lines inside SAP's code. Every function module, form and method has hidden ones at its start and end. Those are implicit enhancement points."
+     "voiceover": "Three: the enhancement point. Hooks inside SAP's code where you hang your own lines. Every function module, form and method hides some at its start and end. Those are implicit enhancement points.",
+     "spoken": "Three: the enhancement point. Hooks inside SAP's code where you hang your own lines. Every function module, form and method hides some at its start and end. Those are implicit enhancement points."
     },
     {
      "kind": "scene",
      "scene": "tip",
-     "voiceover": "Here's the line that gets you hired. Look for a BAdI first, then a user exit, and use an implicit enhancement only as the last choice. SAP keeps a BAdI's shape stable, but not the code around a hook.",
-     "spoken": "Here's the line that gets you hired. Look for a BAdI first, then a user exit, and use an implicit enhancement only as the last choice. SAP keeps a BAdI's shape stable, but not the code around a hook."
+     "voiceover": "The line that gets you hired: BAdI first, then a user exit, and an implicit enhancement only as the last choice. SAP keeps a BAdI's shape stable, not the code around a hook.",
+     "spoken": "The line that gets you hired: BAdI first, then a user exit, and an implicit enhancement only as the last choice. SAP keeps a BAdI's shape stable, not the code around a hook."
     },
     {
      "kind": "scene",
      "scene": "recap",
-     "voiceover": "So: a user exit needs the key, a BAdI is a socket, an enhancement point is a hook. Which T-code shows a BAdI's definition? Comment it. Send this to a friend with a developer interview.",
-     "spoken": "So: a user exit needs the key, a BAdI is a socket, an enhancement point is a hook. Which T-code shows a BAdI's definition? Comment it. Send this to a friend with a developer interview."
+     "voiceover": "So: a user exit needs the key, a BAdI is a socket, an enhancement point is a hook. Which T-code shows a BAdI's definition? Comment it. Send this to a friend with an interview.",
+     "spoken": "So: a user exit needs the key, a BAdI is a socket, an enhancement point is a hook. Which T-code shows a BAdI's definition? Comment it. Send this to a friend with an interview."
     }
    ],
-   "caption": "Interviewer asks: user exit vs BAdI vs enhancement point in SAP ABAP. Most freshers say they're all the same\n\nAll three let your code run inside SAP's standard without copying it (enhancements). The difference:\n1. User exit: empty FORM routines inside SAP's own includes, e.g. USEREXIT_SAVE_DOCUMENT_PREPARE in MV45AFZZ (sales order). Changing them needs an access key (SSCR registration).\n2. BAdI: an object-oriented socket. SAP defines the interface (SE18), you implement it in a class (SE19). No access key; many BAdIs allow multiple implementations.\n3. Enhancement point: hooks in SAP's code via the Enhancement Framework. Implicit points sit at the start and end of every function module, form and method; explicit points are placed by SAP.\n\nThe line that gets you hired: BAdI first, then a user exit, an implicit enhancement only as the last choice. SAP keeps a BAdI's interface stable, not the code around a hook.\n\nWhich T-code shows a BAdI's definition? Comment it.\n\nSend this to a friend with a developer interview.",
+   "caption": "Interviewer asks: user exit, BAdI, enhancement point. What's the difference in SAP ABAP? Most freshers say they're all the same\n\nAll three let your code run inside SAP's standard without copying it (enhancements). The difference:\n1. User exit: empty FORM routines inside SAP's own includes, e.g. USEREXIT_SAVE_DOCUMENT_PREPARE in MV45AFZZ (sales order). Changing them needs an access key (SSCR registration).\n2. BAdI: an object-oriented socket. SAP defines the interface (SE18), you implement it in a class (SE19). No access key; many BAdIs allow multiple implementations.\n3. Enhancement point: hooks in SAP's code via the Enhancement Framework. Implicit points sit at the start and end of every function module, form and method; explicit points are placed by SAP.\n\nThe line that gets you hired: BAdI first, then a user exit, and an implicit enhancement only as the last choice. SAP keeps a BAdI's interface stable, not the code around a hook.\n\nWhich T-code shows a BAdI's definition? Comment it.\n\nSend this to a friend with an interview.",
    "hashtags": [
     "#sapabap",
     "#abapdeveloper",
@@ -744,8 +744,8 @@
      {
       "shot": "hook",
       "move": "slow linear push on the three-room cross-section",
-      "from": "centre, dolly -0.55",
-      "to": "centre, dolly -0.48",
+      "from": "y -160, dolly -0.50",
+      "to": "y -170, dolly -0.43",
       "easing": "linear",
       "speed": "slow"
      },
@@ -761,15 +761,15 @@
       "shot": "exit",
       "move": "glide down into the storeroom with a roll from -0.7 deg to 0",
       "from": "dolly -0.86",
-      "to": "room 1, dolly 0.20",
+      "to": "room 1, y -160, dolly 0.16",
       "easing": "ease-in-out",
       "speed": "medium"
      },
      {
       "shot": "badi",
-      "move": "lateral slide into the living room, then tilt up the plug cables",
+      "move": "lateral slide into the living room, settling on the sockets",
       "from": "room 1",
-      "to": "room 2, y -200, dolly 0.10",
+      "to": "room 2, y -120, dolly 0.08",
       "easing": "ease-in-out",
       "speed": "medium"
      },
@@ -777,7 +777,7 @@
       "shot": "point",
       "move": "lateral slide into the hallway with a counter-roll",
       "from": "room 2",
-      "to": "room 3, dolly 0.16",
+      "to": "room 3, y -150, dolly 0.14",
       "easing": "ease-in-out",
       "speed": "medium"
      },
@@ -801,7 +801,8 @@
     "transitions": [
      "one continuous building: the camera travels storeroom, living room, hallway",
      "the padlocked door swings open when the key turns",
-     "the sockets flip from grey to yellow in priority order"
+     "the sockets flip from grey to yellow in priority order",
+     "a dark wine overlay dims the building for the hire line and the recap"
     ],
     "typography": "split-line headlines in heavy InterTight (top halves from the left, bottom halves from the right), yellow key words; brass plates with plain meaning big and term small in mono",
     "animations": {

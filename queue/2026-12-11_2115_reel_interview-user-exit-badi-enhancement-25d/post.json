@@ -1,0 +1,112 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-11",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The rented flat",
+    "metaphor": "SAP's standard code is a rented flat: you can't knock down walls but can use what the landlord allows; the user exit is a storeroom that needs the landlord's key, the BAdI is a wall socket your appliance plugs into, enhancement points are hook rails at the start and end of each room",
+    "art": "cut-paper apartment cross-section at night on a wine-red skyline: cream and dusty-rose rooms, brass name plates, teal plugs, warm yellow for everything you add",
+    "palette": [
+      "#2A0E1A",
+      "#F4E9DA",
+      "#D99A9A",
+      "#FFD23F",
+      "#4FB8A8"
+    ],
+    "hook_type": "interview question in split-line type over the three-room flat, with the fresher's 'They're all the same' speech bubble that tears in half",
+    "first_frame": "wide cross-section of the three-room flat under a SAP STANDARD CODE sign, split headline 'Interviewer asks: user exit vs BAdI vs enhancement point?' already in place",
+    "camera": [
+      "slow linear push on the whole flat",
+      "rise and pull back above the building",
+      "glide into the storeroom with a slight roll",
+      "slide right into the living room and tilt up the cables",
+      "slide right into the hallway hooks",
+      "pull back wide for the order",
+      "high wide pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow linear push on the three-room cross-section",
+        "from": "y -160, dolly -0.50",
+        "to": "y -170, dolly -0.43",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "idea",
+        "move": "rise and pull back above the building",
+        "from": "dolly -0.48",
+        "to": "y -260, dolly -0.90",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "exit",
+        "move": "glide down into the storeroom with a roll from -0.7 deg to 0",
+        "from": "dolly -0.86",
+        "to": "room 1, y -160, dolly 0.16",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "badi",
+        "move": "lateral slide into the living room, settling on the sockets",
+        "from": "room 1",
+        "to": "room 2, y -120, dolly 0.08",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "point",
+        "move": "lateral slide into the hallway with a counter-roll",
+        "from": "room 2",
+        "to": "room 3, y -150, dolly 0.14",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tip",
+        "move": "pull back wide and hold",
+        "from": "room 3",
+        "to": "centre, dolly -0.66",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "high wide pull-back",
+        "from": "dolly -0.66",
+        "to": "y -350, dolly -1.10",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous building: the camera travels storeroom, living room, hallway",
+      "the padlocked door swings open when the key turns",
+      "the sockets flip from grey to yellow in priority order",
+      "a dark wine overlay dims the building for the hire line and the recap"
+    ],
+    "typography": "split-line headlines in heavy InterTight (top halves from the left, bottom halves from the right), yellow key words; brass plates with plain meaning big and term small in mono",
+    "animations": {
+      "headline_reveal": "split lines: each line's top half slides in from the left and its bottom half from the right until they meet",
+      "wrong_answer": "the fresher's speech bubble tears in half along a jagged line and both halves fall away",
+      "object_entrance": "plates unfold downward from a fold line; plugs drop into sockets on their cables; 'your lines' cards hang onto hooks with a springy bounce",
+      "emphasis": "colour flip: sockets turn from grey paper to yellow one after another",
+      "labels": "brass name plate with four screws: plain meaning big, SAP term small in mono",
+      "numbers": "round door numbers 1, 2, 3 that swing on a nail and settle"
+    },
+    "scenes": [
+      "hook: flat cross-section, split headline, 'They're all the same' bubble torn in half",
+      "idea: SAP's code = SAP's flat, door numbers swing in, ENHANCEMENTS plate",
+      "exit: padlocked storeroom in MV45AFZZ, FORM userexit_save_document_prepare, the key turns, ACCESS KEY plate",
+      "badi: three wall sockets, interface SE18, plugs ZCL_A/B/C drop in, CLASS SE19 plate",
+      "point: hook rails at START and END of a routine, 'your lines' cards hang, IMPLICIT ENHANCEMENT POINT plate",
+      "tip: order 1 BAdI 2 user exit 3 implicit (last), stable shape line",
+      "recap: key / socket / hook plates, comment the T-code"
+    ]
+  }
+}

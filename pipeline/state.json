@@ -133,6 +133,11 @@
    "date": "2026-12-11",
    "slug": "debug-external-breakpoint-rfc",
    "topic": "You can't start this program, but you must debug it: an RFC function module called from another system (SAP ABAP externa"
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "interview-user-exit-badi-enhancement-25d",
+   "topic": "Interviewer asks: user exit, BAdI, enhancement point. What's the difference in SAP ABAP? Most freshers say they're all t"
   }
  ],
  "recent_formats": {
