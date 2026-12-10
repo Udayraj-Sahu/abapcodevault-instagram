@@ -271,3 +271,6 @@ The makeInterview() template is retired: every interview reel is now built with 
 
 ## 12. CDS & RAP Mastery series at 10:00 IST (user decision 9 Dec 2026)
 From 10 Dec a fourth daily reel at 10:00: the next day of the CDS & RAP Mastery series. Rules, hook formulas (free, not "Interviewer asks") and the 40-day episode plan are in pipeline/CDS_RAP_SERIES.md. The 13:00, 18:30 and 21:15 interview reels are unchanged.
+
+## 13. Four topics a day (user decision 10 Dec 2026, from 11 Dec)
+10:00 CDS & RAP deep dive, 13:00 real project scenario, 18:30 debugging & performance, 21:15 interview question. Rules and topic lists: pipeline/TOPIC_PILLARS.md. Compare the four pillars after 14 days (24 Dec).
