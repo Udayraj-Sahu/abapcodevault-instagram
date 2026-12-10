@@ -1081,5 +1081,145 @@
    "learns_something": true,
    "notes": "selection screen (PARAMETERS/SELECT-OPTIONS), SELECT vbeln, erdat, netwr FROM vbak INTO TABLE @DATA(...) valid 7.40 SP05+, field catalog, cl_salv_table=>factory IMPORTING r_salv_table CHANGING t_table + display( ) (TRY/CATCH cx_salv_msg mentioned in caption), SALV derives columns from DDIC, editable cells need CL_GUI_ALV_GRID, REUSE_ALV_GRID_DISPLAY is the old function"
   }
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "cds-rap-day02-new-open-sql",
+  "topic": "Old SELECT versus new SELECT: 4 changes in the new Open SQL syntax (SAP ABAP)",
+  "creative": {
+   "concept": "The shared office fridge",
+   "metaphor": "the database is a shared office fridge; a SELECT is spelled out in magnetic word tiles on its door; the @ sign is the name sticker you put on your own box so nobody confuses it with what's already in the fridge",
+   "art": "night office pantry: bottle-green wall panels, cream fridge enamel, mustard keyword magnets, cream field magnets, tomato variable magnets, mint for every new piece of syntax, a laptop on a walnut counter",
+   "palette": [
+    "#0F2A22",
+    "#EDE6D6",
+    "#F2C14E",
+    "#FF6B5A",
+    "#2EE6A6"
+   ],
+   "hook_type": "old-vs-new spot-the-difference: the old SELECT already spelled out in magnets on a fridge door, with a 'Spot 4 changes' pill",
+   "first_frame": "close on the fridge door with the old SELECT in coloured magnet tiles, headline magnets 'Old SELECT vs new SELECT' across the top",
+   "camera": [
+    "slow linear push on the magnet statement",
+    "pull-back reveal of the pantry: laptop counter and fridge",
+    "low tracking shot along the first magnet row with a slight roll",
+    "tilt down onto the variable magnets",
+    "crane down to the new AND row",
+    "diagonal follow of the INTO magnet to the bottom row",
+    "pull back for the join card",
+    "roll left to right while the magnets fall",
+    "high wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow linear push on the magnet statement",
+     "from": "door centre, dolly 0.22",
+     "to": "door centre, dolly 0.30",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "idea",
+     "move": "pull-back reveal of the whole pantry",
+     "from": "door, dolly 0.30",
+     "to": "x -560, dolly -0.90",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "fridge",
+     "move": "hold wide, slight drift",
+     "from": "x -560, dolly -0.90",
+     "to": "x -520, dolly -0.85",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "comma",
+     "move": "low tracking along the SELECT row with a roll from -1.1 to +0.7 deg",
+     "from": "x -250, y -330, dolly 0.42",
+     "to": "x 140, y -320, dolly 0.48",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "at",
+     "move": "tilt down onto the variable magnets",
+     "from": "y -320",
+     "to": "x -30, y -170, dolly 0.26",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "expr",
+     "move": "crane down to the new AND row",
+     "from": "y -160, dolly 0.30",
+     "to": "y -60, dolly 0.24",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "into",
+     "move": "diagonal follow of the INTO magnet from row 3 to the bottom row",
+     "from": "x -120, y -140, dolly 0.30",
+     "to": "x -20, y -20, dolly 0.24",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap",
+     "move": "push in with a roll from -1.7 to +1.7 deg while the magnets slide off",
+     "from": "dolly 0.08, roll -1.1 deg",
+     "to": "dolly 0.14, roll +1.1 deg",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "high wide pull-back",
+     "from": "dolly 0.36",
+     "to": "x -300, y -280, dolly -0.78",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous pantry: the camera travels across the fridge door and back to the counter",
+    "the old statement rebuilds itself into the new one magnet by magnet (no cut)",
+    "dark overlay fade into the join card",
+    "magnets lose grip and fall out of frame into the recap"
+   ],
+   "typography": "headline words are cream enamel magnet tiles (heavy InterTight) with mint tiles for the key word; code in JetBrains Mono on coloured magnets; sticky notes for labels",
+   "animations": {
+    "headline_reveal": "word magnets slide in sideways from the right edge with an overshoot and click flat onto the frame",
+    "wrong_answer": "the mixed statement's magnets lose grip, tilt and slide down off the fridge door out of frame",
+    "object_entrance": "comma and AND-row magnets drop onto the door with a springy settle; @ name stickers peel on from a curled corner",
+    "emphasis": "the key magnet lifts toward the camera with a growing shadow",
+    "labels": "yellow sticky note held by a round tomato magnet: plain meaning big, SAP term small in green mono",
+    "numbers": "a dark CHANGE n/4 counter magnet that flips over to the next number"
+   },
+   "scenes": [
+    "hook: old SELECT in magnets on a fridge door, Spot 4 changes",
+    "idea: pull back to the pantry, laptop = your program, fridge = database, Open SQL, since 7.40",
+    "fridge: shared office fridge, name on your own box",
+    "comma: mint comma magnets drop between the field magnets (1/4)",
+    "at: @ stickers peel onto lv_kunnr and lt_orders, HOST VARIABLE note (2/4)",
+    "expr: AND erdat >= @( sy-datum - 30 ) row drops in, HOST EXPRESSION note (3/4)",
+    "into: INTO magnet slides to the last row as @DATA(lt_orders), INLINE DECLARATION note (4/4), then the join card with a~vbeln",
+    "trap: mixed statement, lv_kunnr ringed red, magnets fall off; one comma or one @ = whole statement new",
+    "recap: 4 magnet rows, comment the number, Day 3 chip"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: program vs database, Open SQL = one language for any DB, each change shown on the same statement / experienced: strict mode - one new element (comma, @) makes the whole statement follow the new rules or it does not compile; host expressions @( ) (7.40 SP08+); tilde for join columns shown as notation, not claimed as new; INTO TABLE @DATA( ) inline declaration; analogy: @ = name sticker on your own box in a shared fridge"
+  }
  }
 ]

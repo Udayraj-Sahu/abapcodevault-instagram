@@ -1,0 +1,20 @@
+Old SELECT versus new SELECT: 4 changes in the new Open SQL syntax (SAP ABAP)
+
+Day 2 of CDS & RAP Mastery.
+
+Open SQL (ABAP SQL) is how your program asks the database for data, in one language for any database. Since 7.40 it has a stricter, cleaner spelling:
+1. Commas between the fields: SELECT vbeln, erdat, netwr
+2. @ before every ABAP variable (host variable): WHERE kunnr = @lv_kunnr
+3. Calculations inline (host expression): erdat >= @( sy-datum - 30 )
+4. INTO at the end, with an inline declaration: INTO TABLE @DATA(lt_orders)
+Joins: table~field, e.g. a~vbeln.
+
+Trap: one comma or one @ switches the statement to strict mode, so the whole statement must use the new spelling or it won't compile.
+
+How many changes did you spot before the reveal? Comment the number.
+
+Send this to a teammate still writing old SELECTs.
+
+Day 3 tomorrow at 10 AM: expressions inside SELECT.
+
+#sapabap #abaponhana #s4hana #sapdeveloper #opensql
