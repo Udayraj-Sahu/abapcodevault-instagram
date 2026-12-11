@@ -12,7 +12,8 @@ upload comes back private, stop and get the project audited (or use the YouTube 
 Never prints secrets.
 """
 import datetime as dt
-import json, subprocess
+import json
+import re, subprocess
 import os
 import sys
 import urllib.parse
@@ -49,16 +50,49 @@ def access_token():
     return json.loads(out)["access_token"]
 
 
+def yt_title(first, post):
+    """Short, searchable YouTube title (YouTube only, user 11 Dec 2026): keyword first, about 50 characters."""
+    if post.get("yt_title"):
+        return post["yt_title"].strip()[:70]
+    t = first.strip()
+    m = re.match(r"(?i)interviewer asks:\s*(.+?)(?:[.?]\s+most freshers.*|$)", t)
+    if m:
+        q = m.group(1).strip()
+        t = "SAP Interview: " + q.rstrip(".?") + ("?" if q.endswith("?") or re.match(r"(?i)(how|what|why|when|which|who|can|is|are|do|does)\b", q) or "?" in t[:len(q) + 25] else "")
+    else:
+        m = re.match(r"(?i)client says:\s*(.+?)(?:\.\s.*|$)", t)
+        if m:
+            t = "SAP Project: " + m.group(1).strip().rstrip(".")
+        else:
+            t = re.split(r"\s\(|:\s", t)[0]
+    suffix = "" if re.search(r"(?i)\b(sap|abap)\b", t) else " | SAP ABAP"
+    lim = 55 - len(suffix)
+    if len(t) > lim:
+        t = t[:lim].rsplit(" ", 1)[0].rstrip(",.:;") + ("?" if t.endswith("?") else "")
+    return t.rstrip(".") + suffix
+
+
 def metadata(folder):
     cap = open(os.path.join(folder, "caption.txt"), encoding="utf-8").read().strip()
-    cap = cap.replace("<", "‹").replace(">", "→")   # YouTube rejects < and > in titles and descriptions
+    cap = cap.replace("<", "\u2039").replace(">", "\u2192")   # YouTube rejects < and > in titles and descriptions
+    try:
+        post = json.load(open(os.path.join(folder, "post.json"), encoding="utf-8"))
+    except Exception:
+        post = {}
     lines = [l for l in cap.splitlines() if l.strip()]
-    title = (lines[0] if lines else "SAP ABAP tip").strip()
-    if len(title) > 90:
-        title = title[:87].rsplit(" ", 1)[0] + "..."
-    title += " #shorts"
-    desc = cap + "\n\nMore SAP ABAP tips: Instagram @abapcodevault"
-    tags = [w.strip("#") for w in cap.split() if w.startswith("#")][:10] + ["SAP ABAP", "SAP", "ABAP"]
+    title = yt_title(lines[0] if lines else "SAP ABAP tip", post)
+    # 3-5 topic hashtags only (user 11 Dec 2026): 4 from the caption + #shorts
+    tags_in = [w for w in cap.split() if w.startswith("#")]
+    topic = []
+    for w in tags_in:
+        w = w.strip(".,")
+        if w.lower() not in [x.lower() for x in topic] and w.lower() != "#shorts":
+            topic.append(w)
+    topic = topic[:4]
+    body = "\n".join(l for l in cap.splitlines() if not (l.strip() and all(x.startswith("#") for x in l.split())))
+    body = re.sub(r"(\s#\w+)+\s*$", "", body).strip()
+    desc = body + "\n\nMore SAP ABAP tips: Instagram @abapcodevault\n\n" + " ".join(topic + ["#shorts"])
+    tags = [w.strip("#") for w in topic] + ["SAP ABAP"]
     return {"snippet": {"title": title[:100], "description": desc[:4900], "tags": tags, "categoryId": "27",
                         "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": False}}
