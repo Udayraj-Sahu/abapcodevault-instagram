@@ -818,3 +818,20 @@ The viewer should stop scrolling, enjoy watching, understand the subject, and re
    rendering and saves it after queueing.
 11. Reference build: pipeline/keynote/page/scenes/interview-idoc-outbound-25d.js (one continuous FILM drawn in screen
    space; the slide scenes only provide cue times; each shot has its own camera path and transition).
+
+12. **Teaching rhythm: ask, break, name, fix (user decision 11 Dec 2026, learned from a junior/senior Kafka explainer; applies to EVERY reel):**
+   - **Someone asks the viewer's question out loud.** A character on screen voices the doubt the viewer has ("Wait, why
+     did it save twice?"), and another character (or the voice) answers. The asker fits the pillar and changes per reel:
+     interviewer (interview), client or lead (scenario), teammate on call at 2 AM (debugging), curious fresher (CDS & RAP).
+     Characters are drawn in this reel's own art style; never the same two figures every day. Cut close on whoever talks.
+     Their face carries the emotion (confused, hand on chin, surprised) instead of long narration.
+   - **Break it first, then name it.** Show the problem going wrong with a concrete, relatable, preferably Indian example
+     (charged Rs 1000 instead of Rs 500, order saved twice, report 20 min), THEN reveal the term as a label, THEN the fix.
+     When the term appears, show a quick side-by-side: without it (wrong, red) vs with it (right, green).
+   - **One diagram that grows one piece at a time.** Small clean cards, lots of empty space, nothing appears before it is
+     needed; the diagram sits apart from the characters so the eye knows where to look.
+   - **A finish line when it fits:** "3 things / 2 mistakes / 1 check" on screen the whole reel, each part about 15-25 s with
+     the same ask -> break -> name -> fix beat. The hook stays ours ("Interviewer asks: ...", "Client says: ...").
+   - Record it in the creative block: "asker" (who asks), "breaks" (the problem shown before each term).
+   This is HOW the reel teaches; the look (world, palette, camera, animations) still changes every reel under rules 8-9
+   and the repetition check.
