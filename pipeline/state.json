@@ -173,6 +173,11 @@
    "date": "2026-12-13",
    "slug": "debug-watchpoint-field-change",
    "topic": "This price turns 0. Find the line: a watchpoint in the SAP ABAP debugger finds who changes a field"
+  },
+  {
+   "date": "2026-12-13",
+   "slug": "interview-lock-objects-25d",
+   "topic": "Interviewer asks: what is a lock object? SAP ABAP lock objects, ENQUEUE and DEQUEUE. Most freshers say it locks the table"
   }
  ],
  "recent_formats": {

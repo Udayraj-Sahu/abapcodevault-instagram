@@ -21,15 +21,15 @@ const seatXY = (r, c) => [HALL - 520 + c * 130 + (r % 2) * 20, FL - 40 - (5 - r)
 // ───────── world ─────────
 function room(g, cam) { g.fillStyle = BG; g.fillRect(0, 0, W, H);
   layer(g, cam, 2.6, g2 => { g2.fillStyle = BG2; g2.fillRect(-4000, -1700, 9000, 2100); g2.fillStyle = 'rgba(255,193,69,0.07)'; for (let i = -14; i < 20; i++) { g2.beginPath(); g2.arc(i * 260, -1200, 40, 0, TAU); g2.fill(); } }, { dof: 0.45 });
-  layer(g, cam, 1.6, g2 => { const x = HALL; const gr = g2.createRadialGradient(x, -700, 0, x, -700, 1100); gr.addColorStop(0, 'rgba(234,242,255,0.20)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g2.fillStyle = gr; g2.fillRect(x - 1100, -1500, 2200, 1800);
-    g2.fillStyle = SCREEN; g2.globalAlpha = 0.85; rr(g2, x - 640, -1060, 1280, 420, 10); g2.fill(); g2.globalAlpha = 1; g2.fillStyle = '#7A1020'; g2.fillRect(x - 720, -1100, 80, 520); g2.fillRect(x + 640, -1100, 80, 520); }, { dof: 0.6 }); }
+  layer(g, cam, 1.6, g2 => { const x = HALL; const gr = g2.createRadialGradient(x, -700, 0, x, -700, 1100); gr.addColorStop(0, 'rgba(234,242,255,0.08)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); g2.fillStyle = gr; g2.fillRect(x - 1100, -1500, 2200, 1800);
+    g2.fillStyle = '#2C3350'; rr(g2, x - 640, -1060, 1280, 420, 10); g2.fill(); g2.strokeStyle = 'rgba(234,242,255,0.35)'; g2.lineWidth = 6; rr(g2, x - 640, -1060, 1280, 420, 10); g2.stroke(); g2.fillStyle = '#7A1020'; g2.fillRect(x - 720, -1100, 80, 520); g2.fillRect(x + 640, -1100, 80, 520); }, { dof: 0.6 }); }
 function floor(g) { g.fillStyle = '#0B0612'; g.fillRect(-4000, FL + 20, 9000, 1800); }
 function seats(g, t) { for (let r = 0; r < 6; r++) for (let c = 0; c < 9; c++) { const [x, y] = seatXY(r, c), on = r === F7.r && c === F7.c;
     const drop = clamp(seg(t, 0.0 + (r * 9 + c) * 0.004, 0.3 + (r * 9 + c) * 0.004));   // seats flip down (already down at t = 0 for the hook)
     g.save(); g.translate(x, y); lift(g, 6, 0.35); g.fillStyle = on && t > (C.s2 || 1e9) ? GOLD : SEAT; rr(g, -50, -70, 100, 62, 14); g.fill(); g.fillStyle = on && t > (C.s2 || 1e9) ? '#D99A1A' : '#9A1B2C'; rr(g, -54, -14 * drop, 108, 24, 8); g.fill(); flat(g);
     if (on) { txt(g, 'F7', 0, -40, 26, { color: INK, align: 'center', wt: 900, fam: 'JBMono' }); }
     g.restore(); }
-  if (C.holdA && t > C.holdA) { const [x, y] = seatXY(F7.r, F7.c), k = back(seg(t, C.holdA, C.holdA + 0.5), 1.5), rel = C.relW && t > C.relW ? eo(seg(t, C.relW, C.relW + 0.6)) : 0;
+  if (C.holdA && t > C.holdA && (t < C.s3 || t > C.s6)) { const [x, y] = seatXY(F7.r, F7.c), k = back(seg(t, C.holdA, C.holdA + 0.5), 1.5), rel = C.relW && t > C.relW ? eo(seg(t, C.relW, C.relW + 0.6)) : 0;
     g.save(); g.translate(x, y - 130 - rel * 200); g.scale(k, k); g.globalAlpha *= 1 - rel; lift(g, 10); g.fillStyle = CYAN; rr(g, -90, -34, 180, 68, 12); g.fill(); flat(g); txt(g, 'HELD', 0, 2, 36, { color: INK, align: 'center', wt: 900, ls: 3 }); g.restore(); } }
 function office(g, t) { const x = OFFICE; lift(g, 24); g.fillStyle = '#3A2410'; rr(g, x - 420, FL - 260, 840, 280, 16); g.fill(); g.fillStyle = '#5A3A18'; rr(g, x - 460, FL - 290, 920, 40, 10); g.fill(); flat(g);
   g.fillStyle = '#24160A'; rr(g, x - 380, -900, 760, 620, 20); g.fill();

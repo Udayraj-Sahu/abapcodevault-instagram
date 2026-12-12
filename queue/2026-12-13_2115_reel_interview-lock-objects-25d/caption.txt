@@ -1,0 +1,16 @@
+Interviewer asks: what is a lock object? SAP ABAP lock objects, ENQUEUE and DEQUEUE explained. Most freshers say "it locks the table"
+
+A lock is a hold on one record while you change it, like a cinema seat held while you pay. Without it, the last save wins: Ravi changes the phone, Priya changes the city, Priya saves last, Ravi's change is gone.
+
+1. Lock object in SE11, name starts with E (EZ_CUST on KNA1, key KUNNR)
+2. SAP generates ENQUEUE_EZ_CUST (set the lock) and DEQUEUE_EZ_CUST (release it)
+3. The lock lives in the lock table of the enqueue server, not in the database
+4. FOREIGN_LOCK = someone holds it, SY-MSGV1 tells you who
+
+The line that gets you hired: a lock is a promise, not a wall. A program that never calls ENQUEUE can still write. Stuck locks are in SM12.
+
+Which T-code shows the locks? Comment it.
+
+Send this to someone with an SAP interview this week.
+
+#sapabap #abapdeveloper #sapinterview #s4hana #sapdeveloper

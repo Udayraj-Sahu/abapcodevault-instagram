@@ -2165,5 +2165,554 @@
    "learns_something": true,
    "notes": "fresher: LUW = changes that succeed or fail together (money transfer), shown as a half-saved order when it breaks; waiter's slip analogy throughout / experienced: each dialog step (screen change) ends a database LUW with an implicit commit, so the SAP LUW bundles changes with CALL FUNCTION IN UPDATE TASK (update module flagged in SE37) executed by the update work process at COMMIT WORK, ROLLBACK WORK discards the registered calls; failed update requests are analysed in SM13"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "cds-rap-day04-group-by-having",
+  "topic": "One SELECT replaces your whole LOOP + COLLECT: GROUP BY and HAVING in SAP ABAP",
+  "creative": {
+   "concept": "The bank counting room",
+   "metaphor": "every order row is a banknote; the old way carries the whole sack to your desk to count by hand; the bank's counting table drops notes into one tray per customer, totals each tray on a brass LED counter and a brass bar at 5 lakh keeps only the tall stacks",
+   "art": "teal-black bank counting room with arched vault windows and brass lamps, cream banknotes, brass trays and LED counters with red digits, pink for what the database now does",
+   "palette": [
+    "#0B1A1C",
+    "#F1EAD8",
+    "#C9A227",
+    "#E5484D",
+    "#FF5FA2"
+   ],
+   "hook_type": "number claim: one SELECT replaces the whole LOOP + COLLECT, shown over the loose-note pile on your desk",
+   "first_frame": "close on your desk with a heap of loose banknotes beside a monitor, red-ringed OLD WAY LOOP + COLLECT code card, headline 'One SELECT replaces your LOOP + COLLECT' sliding up behind a brass rule",
+   "camera": [
+    "slow push on the desk heap",
+    "gentle drift with a slight roll while the fresher asks",
+    "tilt up as the heap grows",
+    "long crane travel from the desk to the counting table",
+    "horizontal tracking along the trays",
+    "rise and pull back for the 5 lakh bar",
+    "push-in on Gupta's mixed-currency stack",
+    "wide pull-back over desk and counting room"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-in on the note heap",
+     "from": "desk, dolly 0.30",
+     "to": "desk, dolly 0.34",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "drift right with a 0.6 deg roll",
+     "from": "desk, dolly 0.34",
+     "to": "desk +60 px, dolly 0.30",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "break",
+     "move": "tilt up and ease back as the heap grows",
+     "from": "desk y 410, dolly 0.30",
+     "to": "desk y 330, dolly 0.22, roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "groupby",
+     "move": "crane travel from the desk to the counting table, pulling back",
+     "from": "desk, dolly 0.20",
+     "to": "table centre, dolly -0.42",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "sum",
+     "move": "horizontal tracking left to right along the four trays",
+     "from": "tray 1, dolly -0.32",
+     "to": "tray 3, dolly -0.32",
+     "easing": "linear",
+     "speed": "medium"
+    },
+    {
+     "shot": "having",
+     "move": "rise and pull back to see the 5 lakh bar across all trays",
+     "from": "dolly -0.32",
+     "to": "dolly -0.50",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap",
+     "move": "push-in with a small roll on Gupta's stack",
+     "from": "table centre, dolly -0.48",
+     "to": "Gupta tray, dolly -0.26",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide pull-back over desk and counting room",
+     "from": "dolly -0.26",
+     "to": "dolly -1.05",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous counting room: the camera travels from your desk to the counting table, no cut",
+    "the note heap on the desk drains away as the notes start falling from the DATABASE hopper into trays",
+    "small trays drop through the floor when the 5 lakh bar sweeps across"
+   ],
+   "typography": "heavy InterTight headlines that slide up from behind a brass rule, pink key word; JetBrains Mono code on dark cards; perforated deposit slips with the plain meaning big and the SQL term small in mono; red LED digits",
+   "animations": {
+    "headline_reveal": "mask slide: a brass rule draws under each line, then the line rises up from behind it",
+    "wrong_answer": "the old LOOP + COLLECT card rolls up from the bottom like a window blind around a metal roller and disappears",
+    "object_entrance": "banknotes flutter down from the DATABASE hopper and sway into their customer's tray",
+    "emphasis": "a brass magnifying lens glides over the key code and brightens it",
+    "labels": "cream deposit slips with a coloured perforated stub: plain meaning big, SQL term small in mono",
+    "numbers": "red seven-segment style LED counters count up the lakh totals and the order count"
+   },
+   "asker": "a curious fresher at the desk asks: what does COLLECT even do?",
+   "breaks": [
+    "1 lakh order rows travel to your desk and you LOOP + COLLECT + DELETE by hand",
+    "without grouping every row stays separate",
+    "rupees and dollars land in one tray and the total is nonsense"
+   ],
+   "scenes": [
+    "hook: desk note heap, OLD WAY LOOP + COLLECT card, 'One SELECT replaces your LOOP + COLLECT'",
+    "ask: fresher asks what COLLECT does, COLLECT and AGGREGATION slips",
+    "break: LED 1,00,000 rows, LOOP + COLLECT + DELETE card rolls up",
+    "groupby: notes fall from the DATABASE hopper into 4 customer trays, GROUP BY kunnr (1/3)",
+    "sum: stacks become bundles, LED totals and order counts, lens on SUM (2/3)",
+    "having: pink 5 lakh bar sweeps, Rao and Iyer trays drop, WHERE before vs HAVING after (3/3)",
+    "trap: dollar notes inside Gupta's stack, add WAERK to GROUP BY",
+    "recap: three slips, fresher cheers, WHERE or HAVING comment question"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: COLLECT adds rows with the same key in ABAP; GROUP BY + SUM/COUNT does the same counting in the database (aggregation) and HAVING filters the groups (WHERE filters rows before grouping), shown as trays and stacks vs a note heap on the desk / experienced: NETWR is a currency amount in the document currency WAERK, so summing per KUNNR alone mixes currencies; every non-aggregated field must be in GROUP BY or the statement does not compile; analogy: bank counting room vs counting notes at your desk"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "scenario-tcode-check-bapi-orders",
+  "topic": "Client says: web orders lose our custom field. SAP ABAP user exit skipped for BAPI orders because of SY-TCODE",
+  "creative": {
+   "concept": "The shop with two doors",
+   "metaphor": "the sales order save is a packing table in a shop; orders arrive as boxes through the front counter (VA01) and the back door (the web shop van calling a BAPI); the user exit is a stamp over the table that prints the sales rep, and its rule card says only for VA01, so web boxes slide past unstamped",
+   "art": "warm night shop with saffron hanging lamps, kraft cardboard boxes, a teal front counter, a cream delivery van, yellow shelf-edge labels with barcodes",
+   "palette": [
+    "#1A1410",
+    "#F7EFE0",
+    "#FF9933",
+    "#2BB3A3",
+    "#FFD23F"
+   ],
+   "hook_type": "client complaint over the real proof: a sales order list where every WEB row has an empty sales rep",
+   "first_frame": "close on the packing table and the USER EXIT stamp, sticker headline 'Client says: web orders lose our field', sales order list card with two red (empty) sales rep cells",
+   "camera": [
+    "slow push on the stamp",
+    "fast pull-back reveal of the whole shop",
+    "pan left to the front counter then whip right to the van",
+    "low push-in under the stamp",
+    "truck right following a VA01 box",
+    "track left following a web box with a roll",
+    "crane up over the table",
+    "pan far right to two more doors",
+    "very wide high pull-back"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow linear push on the stamp",
+     "from": "table, dolly 0.25",
+     "to": "table, dolly 0.30",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "fast pull-back reveal of both doors",
+     "from": "table, dolly 0.30",
+     "to": "whole shop, dolly -0.90",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "doors",
+     "move": "pan left to the front counter, then whip-pan right to the van",
+     "from": "whole shop, dolly -0.92",
+     "to": "van, dolly -0.12, roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "exit",
+     "move": "low-angle push-in under the stamp",
+     "from": "van, dolly -0.12",
+     "to": "stamp, dolly 0.22",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "junior",
+     "move": "truck right with a VA01 box from the counter to the table",
+     "from": "counter +300, dolly 0.0",
+     "to": "table -100, dolly 0.02",
+     "easing": "linear",
+     "speed": "medium"
+    },
+    {
+     "shot": "cause",
+     "move": "track left with a web box from the van, rolling 0.8 deg",
+     "from": "van -200, dolly 0.0",
+     "to": "table +100, dolly 0.05",
+     "easing": "linear",
+     "speed": "medium"
+    },
+    {
+     "shot": "fix",
+     "move": "crane up and pull back over the table",
+     "from": "table, dolly 0.05",
+     "to": "table high, dolly -0.45",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap",
+     "move": "long pan right past the van to two new doors",
+     "from": "table, dolly -0.45",
+     "to": "Z door, dolly -0.72",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide high pull-back over the whole shop",
+     "from": "Z door, dolly -0.72",
+     "to": "shop centre, dolly -1.30",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous shop: the camera travels between the two doors and the packing table, no cut",
+    "each box rides its belt and drops into the saved orders chute below the table",
+    "the rule card on the stamp flips from ONLY IF 'VA01' to EVERY ORDER and the stamp turns teal"
+   ],
+   "typography": "heavy InterTight headlines on cream stickers that slap on with a peeled corner, yellow sticker for the key word; JetBrains Mono code on dark cards; yellow shelf-edge labels with a barcode, plain meaning big and the term small in mono",
+   "animations": {
+    "headline_reveal": "sticker slap: each line lands as a cream sticker from 125 percent with a tilt and its peeled corner flattens",
+    "wrong_answer": "the junior's checklist card flips over like a shop OPEN/CLOSED sign and shows a red NOT THE CAUSE back",
+    "object_entrance": "kraft boxes ride the belts in from both doors and drop into the chute after the stamp",
+    "emphasis": "a saffron marker scribble draws itself under the key code line",
+    "labels": "yellow shelf-edge labels with a barcode block: plain meaning big, term small in mono",
+    "numbers": "a receipt prints out of a slot: COMMISSION web orders Rs 0"
+   },
+   "asker": "the client's lead points and asks: same customer, same order type, why only web orders?",
+   "breaks": [
+    "web orders show an empty sales rep and Rs 0 commission",
+    "the junior tests in VA01 where it always works",
+    "the IF sy-tcode = 'VA01' check skips every web box"
+   ],
+   "scenes": [
+    "hook: stamp over the packing table, sales order list with empty reps for WEB rows",
+    "ask: client lead asks why only web orders, receipt Rs 0 commission",
+    "doors: front counter VA01 vs back door van BAPI",
+    "exit: USER EXIT stamp, every order passes it",
+    "junior: checklist customer / order type / tested in VA01 flips to NOT THE CAUSE",
+    "cause: IF sy-tcode = 'VA01' card, SY-TCODE label, web boxes pass unstamped",
+    "fix: rule card becomes EVERY ORDER, T180-TRTYP H create / V change",
+    "trap: Z copy ZVA01 and Fiori app doors rise",
+    "recap: three labels, client cheers, comment question"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the same order can be created by a person in VA01 or by another system through a BAPI; both run the same save and the same user exit, so a check on SY-TCODE (the transaction the user started) silently skips the BAPI orders / experienced: BAPI_SALESORDER_CREATEFROMDAT2 runs the MV45AFZZ exits without VA01; use T180-TRTYP (H create, V change) for create vs change, never SY-TCODE; a Z copy of VA01 and the newer Fiori sales order apps also never show VA01; analogy: a shop with two doors and one stamp"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "debug-watchpoint-field-change",
+  "topic": "This price turns 0. Find the line: a watchpoint in the SAP ABAP debugger finds who changes a field",
+  "creative": {
+   "concept": "The hotel corridor and the bell on the safe",
+   "metaphor": "the program is a long hotel corridor where every door is a line of code; the price is a safe at the end; breakpoints are guards at hundreds of doors, a watchpoint is a bell hung on the safe that rings the moment it changes and a red thread leads back to the guilty door",
+   "art": "bottle-green carpet corridor with a crimson runner, cream doors with brass number plates, a steel safe with a lift-style price indicator, a gold bell, crimson for the guilty line, lime accent",
+   "palette": [
+    "#0E1F17",
+    "#F3EBDD",
+    "#D7263D",
+    "#F5B700",
+    "#B7F34A"
+   ],
+   "hook_type": "situation with proof: the sales order item price 1,250.00 that becomes 0.00 after save, 5,000 lines to search",
+   "first_frame": "close on the safe's price indicator over GS_ITEM-NETPR, focus-pulled headline 'The price turns 0. Which line did it?', red-ringed SALES ORDER ITEM 10 card with 1,250.00 then 0.00",
+   "camera": [
+    "slow push on the safe's price indicator",
+    "long pull-back down the corridor of doors",
+    "dolly forward toward the safe with a roll",
+    "low tilt under the hanging bell",
+    "pull back and track left along the red thread to door 3412",
+    "push-in close on the bell",
+    "pan right into the standard program wing",
+    "very wide pull-back over the corridor"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push on the price indicator",
+     "from": "safe, dolly 0.12",
+     "to": "safe, dolly 0.16",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "long pull-back to see the whole corridor of doors",
+     "from": "safe, dolly 0.16",
+     "to": "corridor centre, dolly -0.85",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "idea",
+     "move": "dolly forward toward the safe with a 0.6 deg roll",
+     "from": "corridor centre, dolly -0.88",
+     "to": "safe, dolly -0.25",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "how",
+     "move": "tilt down under the bell as it drops in",
+     "from": "safe, dolly -0.22",
+     "to": "bell and safe, dolly 0.04",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "stop",
+     "move": "pull back, then track left along the red thread to door 3412",
+     "from": "safe, dolly 0.04",
+     "to": "door 3412, dolly -0.10",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "cond",
+     "move": "push-in close on the bell",
+     "from": "door 3412, dolly -0.08",
+     "to": "bell, dolly 0.24",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap",
+     "move": "pan right with a counter roll into the SAPMV45A wing",
+     "from": "bell, dolly 0.24",
+     "to": "standard wing, dolly -0.28",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide pull-back over the corridor",
+     "from": "wing, dolly -0.28",
+     "to": "corridor, dolly -1.45",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous hotel corridor: the camera travels between the safe, the doors and the standard wing, no cut",
+    "the red breakpoint dots pop away in a chain as the idea changes from lines to changes",
+    "a lantern runs along the carpet as the program executes and the guilty door glows red when the bell rings"
+   ],
+   "typography": "heavy InterTight headlines that pull into focus from a blur, lime key word; JetBrains Mono on dark debugger cards; diamond hotel key fobs with the plain meaning big and the term small in mono",
+   "animations": {
+    "headline_reveal": "focus pull: each line starts blurred and slightly small and sharpens into place",
+    "wrong_answer": "the red breakpoint dots above every door pop one after another in a chain reaction with a burst ring",
+    "object_entrance": "doors swing open as the program pointer lantern passes; the bell drops in on its rope",
+    "emphasis": "gold sound rings pulse out from the ringing bell",
+    "labels": "diamond-shaped hotel key fobs on a steel ring: plain meaning big, term small in mono",
+    "numbers": "a lift-style floor indicator rolls the price from 1,250.00 down to 0.00"
+   },
+   "asker": "the teammate on call panics: do I put a breakpoint on every line?",
+   "breaks": [
+    "the price is 1,250.00 before save and 0.00 after, somewhere in 5,000 lines",
+    "500 breakpoints stop everywhere",
+    "the price changes too often, so the bell rings on every change"
+   ],
+   "scenes": [
+    "hook: price indicator on the safe, SALES ORDER ITEM 10 card 1,250.00 then 0.00",
+    "ask: teammate panics, guard dots appear over every door, 500 breakpoints counter",
+    "idea: dots pop away, BREAKPOINT vs WATCHPOINT key fobs",
+    "how: bell drops onto the safe, 4 steps in the debugger",
+    "stop: lantern runs the corridor, bell rings, red thread to door 3412, WATCHPOINT REACHED old/new value",
+    "cond: condition GS_ITEM-NETPR = 0, bell ignores 1,100",
+    "trap: SAPMV45A standard wing, (SAPMV45A)VBAP-NETWR",
+    "recap: three key fobs, teammate cheers, comment question"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: a breakpoint stops at a line, a watchpoint stops when a variable's value changes, created in the new debugger (Watchpoint > Create) after one early stop, it stops right after the changing statement and shows old and new value / experienced: a watchpoint condition (GS_ITEM-NETPR = 0) stops only on the change you care about; variables of another (standard) program are addressed as (SAPMV45A)VBAP-NETWR; analogy: a bell on one safe instead of guards at every door"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "interview-lock-objects-25d",
+  "topic": "Interviewer asks: what is a lock object? SAP ABAP lock objects, ENQUEUE and DEQUEUE explained. Most freshers say \"it loc",
+  "creative": {
+   "concept": "The cinema seat hold",
+   "metaphor": "the database is a cinema hall and customer 1000 is seat F7; a lock is the hold the box office puts on the seat while you pay; the hold list lives at the box office (enqueue server lock table), not on the seat (database row)",
+   "art": "deep plum-black cinema with a glowing screen and red velvet seats, a brass box office with a bulb-lit board listing holds, cyan HELD tags, cream tickets",
+   "palette": [
+    "#120A1E",
+    "#F6EEDF",
+    "#C8283C",
+    "#FFC145",
+    "#4FD8FF"
+   ],
+   "hook_type": "Interviewer asks + fresher's wrong answer ticket-punched, over a dark cinema hall",
+   "first_frame": "dark cinema hall with a glowing screen and rows of red seats, marquee-lit headline 'Interviewer asks: what is a lock object?', interviewer with crossed arms at the right",
+   "camera": [
+    "slow push down the aisle",
+    "crane down onto seat F7",
+    "lateral drift along the seat row",
+    "truck right across the aisle to the box office",
+    "wide pull-back to see hall and box office together",
+    "push-in on the box office board",
+    "wide pull-back with a roll as ZREPORT sneaks past",
+    "very high wide pull-back"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push down the aisle toward the screen",
+     "from": "hall, dolly -0.35",
+     "to": "hall, dolly -0.25",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "idea",
+     "move": "crane down onto seat F7 with a small roll",
+     "from": "hall, dolly -0.25",
+     "to": "seat F7, dolly 0.20",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "lateral drift along the seat row",
+     "from": "row left, dolly -0.05",
+     "to": "row right, dolly -0.05",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "create",
+     "move": "truck right across the aisle to the box office",
+     "from": "hall, dolly -0.05",
+     "to": "box office, dolly -0.42",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "server",
+     "move": "wide pull-back to frame the hall and the box office together",
+     "from": "box office, dolly -0.42",
+     "to": "both, dolly -1.30",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "code",
+     "move": "push-in on the box office board",
+     "from": "both, dolly -1.30",
+     "to": "board, dolly -0.08",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "hire",
+     "move": "pull back with a counter roll as ZREPORT sneaks around the box office",
+     "from": "board, dolly -0.08",
+     "to": "hall and office, dolly -1.22",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very high wide pull-back",
+     "from": "dolly -1.22",
+     "to": "dolly -1.40",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous cinema: the camera travels from the hall to the box office and back, no cut",
+    "seat F7 turns gold and a cyan HELD tag pops above it, then floats away when DEQUEUE runs",
+    "the KNA1 1000 RAVI row slides into the box office board and slides out on release"
+   ],
+   "typography": "heavy InterTight headlines that light up like a cinema marquee with a row of bulbs under each line, gold key word; JetBrains Mono code on dark cards; cream tickets with a perforated ADMIT stub, plain meaning big and the term small in mono",
+   "animations": {
+    "headline_reveal": "cinema marquee: dim letters, then a light sweep left to right with blinking bulbs under the line",
+    "wrong_answer": "the fresher's 'It locks the table' bubble is ticket-punched with three holes, then drops away tilting",
+    "object_entrance": "seats flip down row by row; hold rows slide into the box office board from the right",
+    "emphasis": "an usher's torch beam sweeps in from the corner onto seat F7",
+    "labels": "cream cinema tickets with a coloured perforated ADMIT stub: plain meaning big, term small in mono",
+    "numbers": "phone number and city values swap on the record card, the lost one flashing red"
+   },
+   "asker": "the interviewer asks with crossed arms; the fresher answers 'it locks the table'",
+   "breaks": [
+    "Ravi and Priya edit customer 1000 at once and Priya's save wipes Ravi's phone change",
+    "ZREPORT never calls ENQUEUE and walks straight to the seat"
+   ],
+   "scenes": [
+    "hook: cinema hall, interviewer, fresher bubble 'It locks the table.' ticket-punched",
+    "idea: torch on seat F7, HELD tag, ONE RECORD and LOCK tickets",
+    "break: CUSTOMER 1000 record card, Ravi and Priya, Ravi's change is gone",
+    "create: SE11 lock object EZ_CUST on KNA1, ENQUEUE / DEQUEUE generated",
+    "server: box office board = lock table on the enqueue server, database row stays open",
+    "code: CALL FUNCTION ENQUEUE_EZ_CUST, FOREIGN_LOCK, locked by RAVI ticket, HELD tag released",
+    "hire: ZREPORT sneaks past the box office, SM12",
+    "recap: ENQUEUE / DEQUEUE / SM12 tickets, fresher cheers, which T-code comment question"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: a lock is a hold on one record while you change it so the last save does not wipe another user's change (lost update shown with Ravi and Priya); the lock object is defined in SE11 (name starts with E, EZ_CUST) and SAP generates ENQUEUE_/DEQUEUE_ function modules / experienced: the lock lives in the enqueue server's lock table, not in the database; FOREIGN_LOCK with SY-MSGV1 = the user holding it; SAP locks are logical (cooperative), a program that never calls ENQUEUE can still update; SM12 shows locks; analogy: cinema seat held by the box office while you pay"
+  }
  }
 ]
