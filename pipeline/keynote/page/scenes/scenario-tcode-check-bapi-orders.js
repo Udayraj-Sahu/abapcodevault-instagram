@@ -29,23 +29,23 @@ function floor(g) { g.fillStyle = '#110D0A'; g.fillRect(-3000, FL + 40, 7000, 18
 function sign(g, x, y, s, col, w = 420) { lift(g, 14); g.fillStyle = col; rr(g, x - w / 2, y - 44, w, 88, 14); g.fill(); flat(g); txt(g, s, x, y + 2, 40, { color: INK, align: 'center', wt: 900, ls: 2 }); }
 function counter(g, t) { const x = FRONT; lift(g, 18); g.fillStyle = '#5C3D27'; rr(g, x - 260, FL - 160, 520, 200, 12); g.fill(); flat(g);
   g.fillStyle = '#1F2A30'; rr(g, x - 120, FL - 330, 240, 160, 10); g.fill(); g.fillStyle = 'rgba(43,179,163,0.7)'; for (let i = 0; i < 4; i++) g.fillRect(x - 96, FL - 308 + i * 32, 60 + (i * 41 % 120), 10);
-  sign(g, x, -420, 'FRONT COUNTER · VA01', TEAL, 520); }
+  sign(g, x, FL - 420, 'FRONT COUNTER · VA01', TEAL, 520); }
 function van(g, t) { const x = BACK; lift(g, 22); g.fillStyle = '#E9E2D2'; rr(g, x - 120, FL - 300, 420, 300, 24); g.fill(); g.fillStyle = '#D8CFBC'; rr(g, x + 230, FL - 220, 170, 220, 20); g.fill(); flat(g);
   g.fillStyle = '#20262C'; [x - 20, x + 300].forEach(wx => { g.beginPath(); g.arc(wx, FL + 4, 44, 0, TAU); g.fill(); });
   g.fillStyle = '#4A8FD8'; g.fillRect(x + 250, FL - 200, 120, 80); txt(g, 'WEB SHOP', x + 90, FL - 180, 44, { color: INK, align: 'center', wt: 900 });
-  txt(g, 'calls a BAPI', x + 90, FL - 120, 30, { color: '#5A5246', align: 'center', wt: 800, fam: 'JBMono' }); sign(g, x + 90, -420, 'BACK DOOR · BAPI', SAFF, 460); }
+  txt(g, 'calls a BAPI', x + 90, FL - 120, 30, { color: '#5A5246', align: 'center', wt: 800, fam: 'JBMono' }); sign(g, x + 90, FL - 400, 'BACK DOOR · BAPI', SAFF, 460); }
 function extraDoors(g, t) { if (!C.s8 || t < C.s8 - 0.3) return; const a = clamp(seg(t, C.s8, C.s8 + 0.8));
   [[ZDOOR, 'Z COPY · ZVA01', C.zW], [FDOOR, 'FIORI APP', C.fW]].forEach(([x, s, w]) => { const k = eo(seg(t, w - 0.2, w + 0.5)); if (k <= 0) return; g.save(); g.globalAlpha *= a * k; g.translate(0, (1 - k) * 200);
     lift(g, 18); g.fillStyle = '#3A2C22'; rr(g, x - 170, FL - 420, 340, 460, 16); g.fill(); flat(g); g.fillStyle = '#0D0A08'; rr(g, x - 120, FL - 360, 240, 400, 10); g.fill();
     sign(g, x, FL - 500, s, RED, 400); g.restore(); }); }
 function stamp(g, t) { const x = TABLE; lift(g, 20); g.fillStyle = '#6A4A30'; rr(g, x - 280, FL - 20, 560, 40, 10); g.fill(); g.fillStyle = '#4A321F'; g.fillRect(x - 250, FL + 20, 26, 200); g.fillRect(x + 224, FL + 20, 26, 200); flat(g);
-  g.fillStyle = '#3B3330'; g.fillRect(x - 14, -760, 28, 420); const p = C.press || 0;
-  lift(g, 16); g.fillStyle = C.fixed && t > C.fixW ? TEAL : SAFF; rr(g, x - 170, -360, 340, 150, 22); g.fill(); flat(g); txt(g, 'USER EXIT', x, -306, 40, { color: INK, align: 'center', wt: 900, ls: 2 });
-  txt(g, 'stamps the sales rep', x, -256, 24, { color: INK, align: 'center', wt: 800 });
-  const pr = pressAt(t); g.fillStyle = '#2A2420'; g.fillRect(x - 10, -210, 20, 120 + pr * 190); g.fillStyle = '#2A2420'; rr(g, x - 80, -100 + pr * 190, 160, 46, 8); g.fill();
+  g.fillStyle = '#3B3330'; g.fillRect(x - 14, -900, 28, 600);
+  lift(g, 16); g.fillStyle = t > (C.fixW || 1e9) ? TEAL : SAFF; rr(g, x - 160, FL - 310, 320, 104, 20); g.fill(); flat(g); txt(g, 'USER EXIT', x, FL - 276, 36, { color: INK, align: 'center', wt: 900, ls: 2 });
+  txt(g, 'stamps the sales rep', x, FL - 236, 22, { color: INK, align: 'center', wt: 800 });
+  const pr = pressAt(t); g.fillStyle = '#2A2420'; g.fillRect(x - 10, FL - 206, 20, 20 + pr * 36); g.fillStyle = '#2A2420'; rr(g, x - 76, FL - 190 + pr * 36, 152, 30, 8); g.fill();
   // the rule card pinned to the machine
-  lift(g, 8); g.fillStyle = CREAM; rr(g, x + 190, -360, 300, 120, 8); g.fill(); flat(g);
-  const fixed = t > (C.fixW || 1e9); txt(g, fixed ? 'EVERY ORDER' : "ONLY IF 'VA01'", x + 340, -300, 30, { color: fixed ? '#16685E' : RED, align: 'center', wt: 900, fam: 'JBMono' }); }
+  lift(g, 8); g.fillStyle = CREAM; rr(g, x + 180, FL - 310, 290, 104, 8); g.fill(); flat(g);
+  const fixed = t > (C.fixW || 1e9); txt(g, fixed ? 'EVERY ORDER' : "ONLY IF 'VA01'", x + 325, FL - 258, 30, { color: fixed ? '#16685E' : RED, align: 'center', wt: 900, fam: 'JBMono' }); }
 const PER = 1.25, TRAVEL = 1.7;
 function pressAt(t) { let m = 0; for (let k = Math.max(0, Math.floor((t - 3) / PER)); k <= Math.floor(t / PER); k++) { const ta = k * PER + TRAVEL, d = t - ta; if (d > 0 && d < 0.45 && willStamp(k, ta)) m = Math.max(m, Math.sin(d / 0.45 * Math.PI)); } return m; }
 const isWeb = k => k % 2 === 1;
@@ -92,7 +92,7 @@ const SEED = () => (globalThis.STYLE || {}).cast_seed || 's2';
 
 function draw(g, t) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0); C.fixed = true;
-  const keys = [[0, { x: TABLE + 40, y: Y(0.25), dolly: 0.25 }], [C.s2 - 0.1, { x: TABLE + 20, y: Y(0.3), dolly: 0.3 }, 'lin'],
+  const keys = [[0, { x: TABLE + 40, y: 300, dolly: 0.25 }], [C.s2 - 0.1, { x: TABLE + 20, y: 300, dolly: 0.3 }, 'lin'],
     [C.s2 + 1.4, { x: TABLE, y: Y(-0.9), dolly: -0.9 }, 'o'], [C.s3 - 0.1, { x: TABLE + 30, y: Y(-0.92), dolly: -0.92 }, 'lin'],
     [C.doorW + 0.8, { x: FRONT + 40, y: Y(-0.15), dolly: -0.15, rot: -0.01 }, 'io'], [C.webW - 0.1, { x: FRONT + 60, y: Y(-0.12), dolly: -0.12 }, 'lin'],
     [C.webW + 0.9, { x: BACK + 60, y: Y(-0.15), dolly: -0.15, rot: 0.012 }, 'io'], [C.s4 - 0.1, { x: BACK + 80, y: Y(-0.12), dolly: -0.12 }, 'lin'],
@@ -119,7 +119,7 @@ function draw(g, t) {
     label(g, CX, 1020, 'Your code inside SAP’s save', 'USER EXIT · MV45AFZZ', seg(t, C.exitW, C.exitW + 0.6), SAFF);
     label(g, CX, 1200, 'Both doors pass it', 'every order', seg(t, C.bothW, C.bothW + 0.6), YEL); }
   else if (t < C.s6) { stickers(g, ['What a junior', 'checks'], 330, 78, C.s5 + 0.05, t, ['junior']);
-    const fa = seg(t, C.s5, C.s5 + 0.4); if (fa > 0) { g.save(); g.globalAlpha = fa; actor(g, 180, 1200, 1.0, t, 'dev', sd + 'j', { pose: t > C.flipW ? 'facepalm' : 'type', mood: t > C.flipW ? 'sweat' : 'neutral' }); g.restore(); }
+    const fa = seg(t, C.s5, C.s5 + 0.4); if (fa > 0) { g.save(); g.globalAlpha = fa; actor(g, 170, 700, 0.95, t, 'dev', sd + 'j', { pose: t > C.flipW ? 'facepalm' : 'type', mood: t > C.flipW ? 'sweat' : 'neutral' }); g.restore(); }
     card(g, 1000, "JUNIOR'S CHECKLIST", ['[x] customer is fine', '[x] order type is fine', '[x] tested in VA01: works'], seg(t, C.s5 + 0.3, C.s5 + 0.7), { reveal: i => seg(t, C.s5 + 0.5 + i * 0.5, C.s5 + 0.8 + i * 0.5), flip: seg(t, C.flipW, C.flipW + 0.5) }); }
   else if (t < C.s7) { stickers(g, ['The real cause'], 330, 84, C.s6 + 0.05, t, ['cause']);
     card(g, 1000, 'MV45AFZZ · USEREXIT_SAVE_DOCUMENT_PREPARE', ["IF sy-tcode = 'VA01'.", '  vbak-zzsalesrep = lv_rep.', 'ENDIF.'], seg(t, C.s6 + 0.2, C.s6 + 0.6), { ring: RED, hl: i => i === 0 && t > C.ifW });

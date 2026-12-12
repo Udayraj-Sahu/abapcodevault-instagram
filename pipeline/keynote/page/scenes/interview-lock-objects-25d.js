@@ -136,7 +136,7 @@ const S = (n, fn) => ({ plan(s) { C['s' + n] = s.t0; C.end = s.t1; return fn ? f
 export default {
   hook: S(1, s => { C.wrongW = K(s, 'most', 0.55); return [['land', s.t0 + 0.05], ['pop', C.wrongW], ['error', s.t1 - 0.6]]; }),
   idea: S(2, s => { C.seatW = K(s, 'cinema', 0.4); C.holdA = Math.max(C.seatW + 1.0, K(s, 'holds', 0.65, C.seatW)); return [['pop', C.seatW], ['land', C.holdA]]; }),
-  break: S(3, s => { C.ravW = K(s, 'ravi', 0.25, s.t0 + 1.5); C.priW = Math.max(C.ravW + 0.8, K(s, 'priya', 0.45, C.ravW + 0.5)); C.lastW = Math.max(C.priW + 1.0, K(s, 'last', 0.75, C.priW)); C.goneW = Math.max(C.lastW + 0.5, K(s, 'gone', 0.92, C.lastW));
+  break: S(3, s => { C.ravW = K(s, 'changes', 0.3); C.priW = Math.max(C.ravW + 0.8, K(s, 'priya', 0.45, C.ravW + 0.5)); C.lastW = Math.max(C.priW + 1.0, K(s, 'last', 0.75, C.priW)); C.goneW = Math.max(C.lastW + 0.5, K(s, 'gone', 0.92, C.lastW));
     return [['tick', C.ravW], ['tick', C.priW], ['error', C.lastW], ['error', C.goneW]]; }),
   create: S(4, s => { C.nameW = K(s, 'name', 0.3); C.enqW = Math.max(C.nameW + 1.0, K(s, 'enqueue', 0.65, C.nameW)); C.deqW = Math.max(C.enqW + 0.8, K(s, 'dequeue', 0.85, C.enqW)); return [['snap', C.nameW], ['tick', C.enqW], ['tick', C.deqW]]; }),
   server: S(5, s => { C.tabW = K(s, 'table', 0.35); C.rowA = C.tabW + 0.2; C.openW = Math.max(C.tabW + 1.2, K(s, 'open', 0.8, C.tabW)); return [['pop', C.tabW], ['snap', C.openW]]; }),

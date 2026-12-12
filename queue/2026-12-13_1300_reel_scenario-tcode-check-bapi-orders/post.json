@@ -1,0 +1,138 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-13",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "The shop with two doors",
+    "metaphor": "the sales order save is a packing table in a shop; orders arrive as boxes through the front counter (VA01) and the back door (the web shop van calling a BAPI); the user exit is a stamp over the table that prints the sales rep, and its rule card says only for VA01, so web boxes slide past unstamped",
+    "art": "warm night shop with saffron hanging lamps, kraft cardboard boxes, a teal front counter, a cream delivery van, yellow shelf-edge labels with barcodes",
+    "palette": [
+      "#1A1410",
+      "#F7EFE0",
+      "#FF9933",
+      "#2BB3A3",
+      "#FFD23F"
+    ],
+    "hook_type": "client complaint over the real proof: a sales order list where every WEB row has an empty sales rep",
+    "first_frame": "close on the packing table and the USER EXIT stamp, sticker headline 'Client says: web orders lose our field', sales order list card with two red (empty) sales rep cells",
+    "camera": [
+      "slow push on the stamp",
+      "fast pull-back reveal of the whole shop",
+      "pan left to the front counter then whip right to the van",
+      "low push-in under the stamp",
+      "truck right following a VA01 box",
+      "track left following a web box with a roll",
+      "crane up over the table",
+      "pan far right to two more doors",
+      "very wide high pull-back"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow linear push on the stamp",
+        "from": "table, dolly 0.25",
+        "to": "table, dolly 0.30",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "fast pull-back reveal of both doors",
+        "from": "table, dolly 0.30",
+        "to": "whole shop, dolly -0.90",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "doors",
+        "move": "pan left to the front counter, then whip-pan right to the van",
+        "from": "whole shop, dolly -0.92",
+        "to": "van, dolly -0.12, roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "exit",
+        "move": "low-angle push-in under the stamp",
+        "from": "van, dolly -0.12",
+        "to": "stamp, dolly 0.22",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "junior",
+        "move": "truck right with a VA01 box from the counter to the table",
+        "from": "counter +300, dolly 0.0",
+        "to": "table -100, dolly 0.02",
+        "easing": "linear",
+        "speed": "medium"
+      },
+      {
+        "shot": "cause",
+        "move": "track left with a web box from the van, rolling 0.8 deg",
+        "from": "van -200, dolly 0.0",
+        "to": "table +100, dolly 0.05",
+        "easing": "linear",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "crane up and pull back over the table",
+        "from": "table, dolly 0.05",
+        "to": "table high, dolly -0.45",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "trap",
+        "move": "long pan right past the van to two new doors",
+        "from": "table, dolly -0.45",
+        "to": "Z door, dolly -0.72",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide high pull-back over the whole shop",
+        "from": "Z door, dolly -0.72",
+        "to": "shop centre, dolly -1.30",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous shop: the camera travels between the two doors and the packing table, no cut",
+      "each box rides its belt and drops into the saved orders chute below the table",
+      "the rule card on the stamp flips from ONLY IF 'VA01' to EVERY ORDER and the stamp turns teal"
+    ],
+    "typography": "heavy InterTight headlines on cream stickers that slap on with a peeled corner, yellow sticker for the key word; JetBrains Mono code on dark cards; yellow shelf-edge labels with a barcode, plain meaning big and the term small in mono",
+    "animations": {
+      "headline_reveal": "sticker slap: each line lands as a cream sticker from 125 percent with a tilt and its peeled corner flattens",
+      "wrong_answer": "the junior's checklist card flips over like a shop OPEN/CLOSED sign and shows a red NOT THE CAUSE back",
+      "object_entrance": "kraft boxes ride the belts in from both doors and drop into the chute after the stamp",
+      "emphasis": "a saffron marker scribble draws itself under the key code line",
+      "labels": "yellow shelf-edge labels with a barcode block: plain meaning big, term small in mono",
+      "numbers": "a receipt prints out of a slot: COMMISSION web orders Rs 0"
+    },
+    "asker": "the client's lead points and asks: same customer, same order type, why only web orders?",
+    "breaks": [
+      "web orders show an empty sales rep and Rs 0 commission",
+      "the junior tests in VA01 where it always works",
+      "the IF sy-tcode = 'VA01' check skips every web box"
+    ],
+    "scenes": [
+      "hook: stamp over the packing table, sales order list with empty reps for WEB rows",
+      "ask: client lead asks why only web orders, receipt Rs 0 commission",
+      "doors: front counter VA01 vs back door van BAPI",
+      "exit: USER EXIT stamp, every order passes it",
+      "junior: checklist customer / order type / tested in VA01 flips to NOT THE CAUSE",
+      "cause: IF sy-tcode = 'VA01' card, SY-TCODE label, web boxes pass unstamped",
+      "fix: rule card becomes EVERY ORDER, T180-TRTYP H create / V change",
+      "trap: Z copy ZVA01 and Fiori app doors rise",
+      "recap: three labels, client cheers, comment question"
+    ]
+  },
+  "yt_title": "SAP ABAP: Why SY-TCODE Breaks Web Shop (BAPI) Orders"
+}

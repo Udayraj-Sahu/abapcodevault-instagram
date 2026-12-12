@@ -1,0 +1,21 @@
+Client says: web orders lose our custom field. SAP ABAP user exit skipped for BAPI orders because of SY-TCODE
+
+Orders typed in VA01 get the sales rep. Orders from the web shop stay empty, so commission comes out as zero.
+
+Why: the web shop creates the order with a BAPI (BAPI_SALESORDER_CREATEFROMDAT2). It runs the same sales order save and the same user exits in MV45AFZZ, but no one started VA01, so this line skips the code:
+
+IF sy-tcode = 'VA01'.
+  vbak-zzsalesrep = lv_rep.
+ENDIF.
+
+A junior tests in VA01, where it always works.
+
+Fix: check the business rule, not the screen. Fill the field for every order. If create and change must differ, use T180-TRTYP (H = create, V = change).
+
+Trap: the same check also skips a Z copy of VA01 (SY-TCODE = ZVA01) and the newer Fiori sales order apps.
+
+Which other SY field fools freshers? Comment it.
+
+Send this to whoever wrote IF sy-tcode = 'VA01'.
+
+#sapabap #sapsd #sapdeveloper #s4hana #userexit

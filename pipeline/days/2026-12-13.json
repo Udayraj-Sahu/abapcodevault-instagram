@@ -660,6 +660,219 @@
     "learns_something": true,
     "notes": "fresher: a breakpoint stops at a line, a watchpoint stops when a variable's value changes, created in the new debugger (Watchpoint > Create) after one early stop, it stops right after the changing statement and shows old and new value / experienced: a watchpoint condition (GS_ITEM-NETPR = 0) stops only on the change you care about; variables of another (standard) program are addressed as (SAPMV45A)VBAP-NETWR; analogy: a bell on one safe instead of guards at every door"
    }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "series": "standalone",
+   "tag": "SAP INTERVIEW",
+   "time": "21:15",
+   "slug": "interview-lock-objects-25d",
+   "voice": "af_heart",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#4FD8FF",
+    "bg": "midnight",
+    "captions": "kinetic",
+    "motion": "zoom",
+    "sfx": "punchy",
+    "voice": "af_heart",
+    "pace": "snappy",
+    "grid": true,
+    "cuts": [],
+    "cast_seed": "5ee7a698"
+   },
+   "yt_title": "SAP ABAP Interview: What Is a Lock Object?",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: what is a lock object? Most freshers say: it locks the table.",
+     "spoken": "Interviewer asks: what is a lock object? Most freshers say: it locks the table."
+    },
+    {
+     "kind": "scene",
+     "scene": "idea",
+     "voiceover": "Here's the simple idea. Two people want to change the same record at the same time. Like two friends booking the same cinema seat. While you pay, the app holds the seat for you. That hold is a lock. In SAP, you define it with a lock object.",
+     "spoken": "Here's the simple idea. Two people want to change the same record at the same time. Like two friends booking the same cinema seat. While you pay, the app holds the seat for you. That hold is a lock. In SAP, you define it with a lock object."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Now break it, with no lock. Ravi and Priya open customer one thousand. Ravi changes the phone number. Priya changes the city. Priya saves last. Ravi's phone change is gone.",
+     "spoken": "Now break it, with no lock. Ravi and Priya open customer 1000. Ravi changes the phone number. Priya changes the city. Priya saves last. Ravi's phone change is gone."
+    },
+    {
+     "kind": "scene",
+     "scene": "create",
+     "voiceover": "You build the lock object in S E eleven. The name starts with E, like E Z cust, on the customer table. SAP then generates two function modules: enqueue sets the lock, and dequeue releases it.",
+     "spoken": "You build the lock object in SE11. The name starts with E, like EZ_CUST, on the customer table. SAP then generates 2 function modules: ENQUEUE sets the lock, and DEQUEUE releases it."
+    },
+    {
+     "kind": "scene",
+     "scene": "server",
+     "voiceover": "Here's what freshers miss. The hold is not on the seat. It's an entry in the lock table, on the enqueue server, like the box office list. The database row itself stays open.",
+     "spoken": "Here's what freshers miss. The hold is not on the seat. It's an entry in the lock table, on the enqueue server, like the box office list. The database row itself stays open."
+    },
+    {
+     "kind": "scene",
+     "scene": "code",
+     "voiceover": "So, before you change: call enqueue. If someone holds it, you get foreign lock, and the message tells you who. Customer locked by Ravi. After you save, call dequeue.",
+     "spoken": "So, before you change: call ENQUEUE. If someone holds it, you get FOREIGN_LOCK, and the message tells you who. Customer locked by Ravi. After you save, call DEQUEUE."
+    },
+    {
+     "kind": "scene",
+     "scene": "hire",
+     "voiceover": "The line that gets you hired: a lock is a promise, not a wall. A program that never calls enqueue can still write. And stuck locks are in S M twelve.",
+     "spoken": "The line that gets you hired: a lock is a promise, not a wall. A program that never calls ENQUEUE can still write. And stuck locks are in SM12."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So: a lock object is a reservation, not a database lock. Enqueue before you change, dequeue after you save. Which T-code shows the locks? Comment it. Send this to someone with an SAP interview this week.",
+     "spoken": "So: a lock object is a reservation, not a database lock. ENQUEUE before you change, DEQUEUE after you save. Which T-code shows the locks? Comment it. Send this to someone with an SAP interview this week."
+    }
+   ],
+   "caption": "Interviewer asks: what is a lock object? SAP ABAP lock objects, ENQUEUE and DEQUEUE explained. Most freshers say \"it locks the table\"\n\nA lock is a hold on one record while you change it, like a cinema seat held while you pay. Without it, the last save wins: Ravi changes the phone, Priya changes the city, Priya saves last, Ravi's change is gone.\n\n1. Lock object in SE11, name starts with E (EZ_CUST on KNA1, key KUNNR)\n2. SAP generates ENQUEUE_EZ_CUST (set the lock) and DEQUEUE_EZ_CUST (release it)\n3. The lock lives in the lock table of the enqueue server, not in the database\n4. FOREIGN_LOCK = someone holds it, SY-MSGV1 tells you who\n\nThe line that gets you hired: a lock is a promise, not a wall. A program that never calls ENQUEUE can still write. Stuck locks are in SM12.\n\nWhich T-code shows the locks? Comment it.\n\nSend this to someone with an SAP interview this week.",
+   "hashtags": [
+    "#sapabap",
+    "#abapdeveloper",
+    "#sapinterview",
+    "#s4hana",
+    "#sapdeveloper"
+   ],
+   "creative": {
+    "concept": "The cinema seat hold",
+    "metaphor": "the database is a cinema hall and customer 1000 is seat F7; a lock is the hold the box office puts on the seat while you pay; the hold list lives at the box office (enqueue server lock table), not on the seat (database row)",
+    "art": "deep plum-black cinema with a glowing screen and red velvet seats, a brass box office with a bulb-lit board listing holds, cyan HELD tags, cream tickets",
+    "palette": [
+     "#120A1E",
+     "#F6EEDF",
+     "#C8283C",
+     "#FFC145",
+     "#4FD8FF"
+    ],
+    "hook_type": "Interviewer asks + fresher's wrong answer ticket-punched, over a dark cinema hall",
+    "first_frame": "dark cinema hall with a glowing screen and rows of red seats, marquee-lit headline 'Interviewer asks: what is a lock object?', interviewer with crossed arms at the right",
+    "camera": [
+     "slow push down the aisle",
+     "crane down onto seat F7",
+     "lateral drift along the seat row",
+     "truck right across the aisle to the box office",
+     "wide pull-back to see hall and box office together",
+     "push-in on the box office board",
+     "wide pull-back with a roll as ZREPORT sneaks past",
+     "very high wide pull-back"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push down the aisle toward the screen",
+      "from": "hall, dolly -0.35",
+      "to": "hall, dolly -0.25",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "idea",
+      "move": "crane down onto seat F7 with a small roll",
+      "from": "hall, dolly -0.25",
+      "to": "seat F7, dolly 0.20",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "lateral drift along the seat row",
+      "from": "row left, dolly -0.05",
+      "to": "row right, dolly -0.05",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "create",
+      "move": "truck right across the aisle to the box office",
+      "from": "hall, dolly -0.05",
+      "to": "box office, dolly -0.42",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "server",
+      "move": "wide pull-back to frame the hall and the box office together",
+      "from": "box office, dolly -0.42",
+      "to": "both, dolly -1.30",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "code",
+      "move": "push-in on the box office board",
+      "from": "both, dolly -1.30",
+      "to": "board, dolly -0.08",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "hire",
+      "move": "pull back with a counter roll as ZREPORT sneaks around the box office",
+      "from": "board, dolly -0.08",
+      "to": "hall and office, dolly -1.22",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "very high wide pull-back",
+      "from": "dolly -1.22",
+      "to": "dolly -1.40",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous cinema: the camera travels from the hall to the box office and back, no cut",
+     "seat F7 turns gold and a cyan HELD tag pops above it, then floats away when DEQUEUE runs",
+     "the KNA1 1000 RAVI row slides into the box office board and slides out on release"
+    ],
+    "typography": "heavy InterTight headlines that light up like a cinema marquee with a row of bulbs under each line, gold key word; JetBrains Mono code on dark cards; cream tickets with a perforated ADMIT stub, plain meaning big and the term small in mono",
+    "animations": {
+     "headline_reveal": "cinema marquee: dim letters, then a light sweep left to right with blinking bulbs under the line",
+     "wrong_answer": "the fresher's 'It locks the table' bubble is ticket-punched with three holes, then drops away tilting",
+     "object_entrance": "seats flip down row by row; hold rows slide into the box office board from the right",
+     "emphasis": "an usher's torch beam sweeps in from the corner onto seat F7",
+     "labels": "cream cinema tickets with a coloured perforated ADMIT stub: plain meaning big, term small in mono",
+     "numbers": "phone number and city values swap on the record card, the lost one flashing red"
+    },
+    "asker": "the interviewer asks with crossed arms; the fresher answers 'it locks the table'",
+    "breaks": [
+     "Ravi and Priya edit customer 1000 at once and Priya's save wipes Ravi's phone change",
+     "ZREPORT never calls ENQUEUE and walks straight to the seat"
+    ],
+    "scenes": [
+     "hook: cinema hall, interviewer, fresher bubble 'It locks the table.' ticket-punched",
+     "idea: torch on seat F7, HELD tag, ONE RECORD and LOCK tickets",
+     "break: CUSTOMER 1000 record card, Ravi and Priya, Ravi's change is gone",
+     "create: SE11 lock object EZ_CUST on KNA1, ENQUEUE / DEQUEUE generated",
+     "server: box office board = lock table on the enqueue server, database row stays open",
+     "code: CALL FUNCTION ENQUEUE_EZ_CUST, FOREIGN_LOCK, locked by RAVI ticket, HELD tag released",
+     "hire: ZREPORT sneaks past the box office, SM12",
+     "recap: ENQUEUE / DEQUEUE / SM12 tickets, fresher cheers, which T-code comment question"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: a lock is a hold on one record while you change it so the last save does not wipe another user's change (lost update shown with Ravi and Priya); the lock object is defined in SE11 (name starts with E, EZ_CUST) and SAP generates ENQUEUE_/DEQUEUE_ function modules / experienced: the lock lives in the enqueue server's lock table, not in the database; FOREIGN_LOCK with SY-MSGV1 = the user holding it; SAP locks are logical (cooperative), a program that never calls ENQUEUE can still update; SM12 shows locks; analogy: cinema seat held by the box office while you pay"
+   }
   }
  ]
 }
