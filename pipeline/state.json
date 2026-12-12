@@ -148,6 +148,11 @@
    "date": "2026-12-12",
    "slug": "debug-background-job-catch",
    "topic": "It fails only in background, and there's no F8 for a job: 2 ways to debug a background job in SAP ABAP (JDBG and SM50)"
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "scenario-fast-dev-slow-prod-index",
+   "topic": "Client says: 2 seconds in test, 20 minutes live. SAP ABAP report slow in production? Find it with the ST05 SQL trace"
   }
  ],
  "recent_formats": {
@@ -1232,7 +1237,7 @@
    "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
   },
   "scenario": {
-   "next": "1b"
+   "next": 2
   },
   "debug": {
    "next": 3

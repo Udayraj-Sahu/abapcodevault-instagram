@@ -1,0 +1,19 @@
+Client says: 2 seconds in test, 20 minutes live. SAP ABAP report slow in production? Find it with the ST05 SQL trace
+
+Same code, same transport.
+
+What changed is the data: 2,000 rows in test, 40 million in production. The SELECT filters on a field that is not the key, so without an index the database reads every row (full table scan). On a small table you never notice.
+
+How a senior proves it:
+1. ST05 in production: activate the SQL trace, run the report, deactivate, display
+2. The slowest statement is on top. Select it and press Explain: full table scan
+3. Fix: a secondary index in SE11 on the field in your WHERE clause (MANDT, KUNNR)
+
+Trap: field order. An index on ERDAT, KUNNR barely helps when you filter only by KUNNR. Put the field you always filter on first.
+On HANA the column store needs far fewer indexes: read the plan before you create one, and plan the index creation on a big table with your Basis team.
+
+What's the biggest table in your system? Comment it.
+
+Send this to the developer who says it worked in DEV.
+
+#sapabap #sapdeveloper #s4hana #abapperformance #saphana

@@ -1,0 +1,130 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-12",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "The library with no catalogue",
+    "metaphor": "a table is a library and a row is a book; test is a tiny branch library, production a hall of 40 million books; a full table scan is the librarian walking every aisle with a lantern, the ST05 trace is her footprints, a secondary index is a catalogue cabinet whose drawer order decides whether it helps",
+    "art": "ember-brown night library hall with arched windows, honey wood shelves with coloured spines, brass lamps, cream catalogue cards with a red top rule, mint for the fix",
+    "palette": [
+      "#1C0F0A",
+      "#8A5A33",
+      "#F5EBDA",
+      "#FF5A4E",
+      "#2EE6A6"
+    ],
+    "hook_type": "client-says quote typed on over two stopwatches: TEST 2 s in mint and LIVE 20 min in red",
+    "first_frame": "wide on the production library hall, CLIENT SAYS pill, typed headline '2 seconds in test. 20 minutes live.' with two big stopwatches",
+    "camera": [
+      "slow linear push on the production hall",
+      "pan left to the tiny test branch library",
+      "glide right into the first aisles",
+      "long tracking shot along every aisle with the librarian",
+      "big pull-back to see her footprints across the hall",
+      "swoop down to the catalogue cabinet",
+      "push in on the cabinet drawers with a roll",
+      "high wide pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow linear push on the production hall",
+        "from": "x 300, dolly -0.62",
+        "to": "x 320, dolly -0.56",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "pan left to the test branch library with a small roll",
+        "from": "x 320, dolly -0.56",
+        "to": "x -780, dolly -0.95",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "junior",
+        "move": "glide right into the first aisles",
+        "from": "x -700, dolly -0.90",
+        "to": "aisle 2, dolly -0.16",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "scan",
+        "move": "long linear tracking shot along all eight aisles with a slow roll",
+        "from": "aisle 2, dolly -0.16",
+        "to": "aisle 8, dolly -0.40",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "trace",
+        "move": "big pull-back to show the footprint trail across the hall",
+        "from": "aisle 8, dolly -0.40",
+        "to": "x 520, dolly -1.10",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "swoop down to the catalogue cabinet, then follow the librarian to one shelf",
+        "from": "x 520, dolly -1.10",
+        "to": "aisle 4, dolly -0.12",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "trap",
+        "move": "push in on the cabinet drawers with a roll from -0.8 to +0.6 deg",
+        "from": "cabinet, dolly 0.12",
+        "to": "cabinet, dolly 0.16",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "high wide pull-back over the hall",
+        "from": "cabinet, dolly 0.16",
+        "to": "x -20, y -190, dolly -1.26",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous library: test branch on the left, production hall on the right, the camera travels between them",
+      "the junior's checklist is erased by an eraser sweep",
+      "the librarian's footprints become the ST05 trace list",
+      "the catalogue drawers relabel themselves from date-first to customer-first"
+    ],
+    "typography": "typewriter headlines in heavy InterTight with a mint blinking cursor; cream catalogue cards with a coloured top rule, plain meaning big and the SAP term in mono; ST05 rows in JetBrains Mono",
+    "animations": {
+      "headline_reveal": "typewriter: letters type on one by one with a blinking mint cursor",
+      "wrong_answer": "a pink eraser sweeps across the junior's checklist card and leaves eraser crumbs",
+      "object_entrance": "catalogue cards rise from below; the cabinet slides up from the floor; the found book slides out of the shelf spine first",
+      "emphasis": "a mint highlighter sweep across the key line",
+      "labels": "cream library catalogue card with a red top rule, ruled lines and a punched hole",
+      "numbers": "two stopwatches whose arcs and hands sweep to 2 s and 20 min"
+    },
+    "asker": "the client points and asks: same code, what changed?",
+    "breaks": [
+      "the same report runs 2 s in test and 20 min in production",
+      "the junior's code check finds nothing",
+      "the librarian walks every aisle: full table scan",
+      "a date-first index barely helps a customer search"
+    ],
+    "scenes": [
+      "hook: CLIENT SAYS, '2 seconds in test. 20 minutes live.', two stopwatches",
+      "ask: client asks what changed, TEST 2,000 rows vs LIVE 40 million",
+      "junior: checklist card all ticks, erased: the code is fine on a small table",
+      "scan: librarian walks every aisle, FULL TABLE SCAN card",
+      "trace: footprints, ST05 trace list with ZSALES_LOG on top, Explain full table scan",
+      "fix: catalogue cabinet, SE11 secondary index MANDT KUNNR, 20 min -> 3 s",
+      "trap: drawers ERDAT-first (wrong) flip to KUNNR-first (right)",
+      "recap: trace, explain, index the WHERE fields; comment the biggest table"
+    ]
+  },
+  "yt_title": "SAP ABAP Report Slow in Production: Find It in ST05"
+}
