@@ -1,0 +1,128 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-13",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The hotel corridor and the bell on the safe",
+    "metaphor": "the program is a long hotel corridor where every door is a line of code; the price is a safe at the end; breakpoints are guards at hundreds of doors, a watchpoint is a bell hung on the safe that rings the moment it changes and a red thread leads back to the guilty door",
+    "art": "bottle-green carpet corridor with a crimson runner, cream doors with brass number plates, a steel safe with a lift-style price indicator, a gold bell, crimson for the guilty line, lime accent",
+    "palette": [
+      "#0E1F17",
+      "#F3EBDD",
+      "#D7263D",
+      "#F5B700",
+      "#B7F34A"
+    ],
+    "hook_type": "situation with proof: the sales order item price 1,250.00 that becomes 0.00 after save, 5,000 lines to search",
+    "first_frame": "close on the safe's price indicator over GS_ITEM-NETPR, focus-pulled headline 'The price turns 0. Which line did it?', red-ringed SALES ORDER ITEM 10 card with 1,250.00 then 0.00",
+    "camera": [
+      "slow push on the safe's price indicator",
+      "long pull-back down the corridor of doors",
+      "dolly forward toward the safe with a roll",
+      "low tilt under the hanging bell",
+      "pull back and track left along the red thread to door 3412",
+      "push-in close on the bell",
+      "pan right into the standard program wing",
+      "very wide pull-back over the corridor"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push on the price indicator",
+        "from": "safe, dolly 0.12",
+        "to": "safe, dolly 0.16",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "long pull-back to see the whole corridor of doors",
+        "from": "safe, dolly 0.16",
+        "to": "corridor centre, dolly -0.85",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "idea",
+        "move": "dolly forward toward the safe with a 0.6 deg roll",
+        "from": "corridor centre, dolly -0.88",
+        "to": "safe, dolly -0.25",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "how",
+        "move": "tilt down under the bell as it drops in",
+        "from": "safe, dolly -0.22",
+        "to": "bell and safe, dolly 0.04",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "stop",
+        "move": "pull back, then track left along the red thread to door 3412",
+        "from": "safe, dolly 0.04",
+        "to": "door 3412, dolly -0.10",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "cond",
+        "move": "push-in close on the bell",
+        "from": "door 3412, dolly -0.08",
+        "to": "bell, dolly 0.24",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "trap",
+        "move": "pan right with a counter roll into the SAPMV45A wing",
+        "from": "bell, dolly 0.24",
+        "to": "standard wing, dolly -0.28",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back over the corridor",
+        "from": "wing, dolly -0.28",
+        "to": "corridor, dolly -1.45",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous hotel corridor: the camera travels between the safe, the doors and the standard wing, no cut",
+      "the red breakpoint dots pop away in a chain as the idea changes from lines to changes",
+      "a lantern runs along the carpet as the program executes and the guilty door glows red when the bell rings"
+    ],
+    "typography": "heavy InterTight headlines that pull into focus from a blur, lime key word; JetBrains Mono on dark debugger cards; diamond hotel key fobs with the plain meaning big and the term small in mono",
+    "animations": {
+      "headline_reveal": "focus pull: each line starts blurred and slightly small and sharpens into place",
+      "wrong_answer": "the red breakpoint dots above every door pop one after another in a chain reaction with a burst ring",
+      "object_entrance": "doors swing open as the program pointer lantern passes; the bell drops in on its rope",
+      "emphasis": "gold sound rings pulse out from the ringing bell",
+      "labels": "diamond-shaped hotel key fobs on a steel ring: plain meaning big, term small in mono",
+      "numbers": "a lift-style floor indicator rolls the price from 1,250.00 down to 0.00"
+    },
+    "asker": "the teammate on call panics: do I put a breakpoint on every line?",
+    "breaks": [
+      "the price is 1,250.00 before save and 0.00 after, somewhere in 5,000 lines",
+      "500 breakpoints stop everywhere",
+      "the price changes too often, so the bell rings on every change"
+    ],
+    "scenes": [
+      "hook: price indicator on the safe, SALES ORDER ITEM 10 card 1,250.00 then 0.00",
+      "ask: teammate panics, guard dots appear over every door, 500 breakpoints counter",
+      "idea: dots pop away, BREAKPOINT vs WATCHPOINT key fobs",
+      "how: bell drops onto the safe, 4 steps in the debugger",
+      "stop: lantern runs the corridor, bell rings, red thread to door 3412, WATCHPOINT REACHED old/new value",
+      "cond: condition GS_ITEM-NETPR = 0, bell ignores 1,100",
+      "trap: SAPMV45A standard wing, (SAPMV45A)VBAP-NETWR",
+      "recap: three key fobs, teammate cheers, comment question"
+    ]
+  },
+  "yt_title": "SAP ABAP Debugger: Find Who Changes a Field (Watchpoint)"
+}

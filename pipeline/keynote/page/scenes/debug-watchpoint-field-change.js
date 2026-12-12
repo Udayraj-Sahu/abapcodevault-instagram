@@ -101,7 +101,7 @@ function draw(g, t) {
     [C.s4 + 1.0, { x: SAFE + 120, y: -20, dolly: 0.0 }, 'io'], [C.s5 - 0.1, { x: SAFE + 140, y: -10, dolly: 0.04 }, 'lin'],
     [C.s5 + 0.8, { x: SAFE - 500, y: Y(-0.55) - 80, dolly: -0.55 }, 'io'], [C.hitW + 0.6, { x: (SAFE + GX) / 2, y: Y(-0.6) - 80, dolly: -0.6 }, 'lin'],
     [C.hitW + 1.6, { x: GX + 80, y: Y(-0.1) - 100, dolly: -0.1, rot: 0.012 }, 'io'], [C.s6 - 0.1, { x: GX + 100, y: Y(-0.08) - 100, dolly: -0.08 }, 'lin'],
-    [C.s6 + 1.0, { x: SAFE + 200, y: -60, dolly: 0.2 }, 'io'], [C.s7 - 0.1, { x: SAFE + 220, y: -50, dolly: 0.24 }, 'lin'],
+    [C.s6 + 1.0, { x: SAFE + 200, y: -150, dolly: 0.2 }, 'io'], [C.s7 - 0.1, { x: SAFE + 220, y: -140, dolly: 0.24 }, 'lin'],
     [C.s7 + 1.4, { x: WING + 900, y: 30, dolly: -0.3, rot: -0.012 }, 'io'], [C.s8 - 0.1, { x: WING + 880, y: 35, dolly: -0.28 }, 'lin'],
     [C.s8 + 1.6, { x: 700, y: Y(-1.4) - 100, dolly: -1.4 }, 'o'], [C.end, { x: 680, y: Y(-1.45) - 100, dolly: -1.45 }]];
   const cam = camAt(keys, t);

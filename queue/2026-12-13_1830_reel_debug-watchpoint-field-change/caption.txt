@@ -1,0 +1,18 @@
+This price turns 0. Find the line: a watchpoint in the SAP ABAP debugger finds who changes a field
+
+A breakpoint stops at a line you pick. A watchpoint stops when a VALUE changes, on whatever line changed it. No need for 500 breakpoints in 5,000 lines.
+
+1. Stop once, early, with a normal breakpoint
+2. In the debugger: Watchpoint > Create
+3. Variable: GS_ITEM-NETPR
+4. F8. The debugger stops right after the statement that changed it and shows the old and the new value
+
+Changes too often? Add a condition: GS_ITEM-NETPR = 0, so it stops only when the price becomes 0.
+
+Trap: a field of a standard program (e.g. the sales order) is entered with the program name in brackets: (SAPMV45A)VBAP-NETWR
+
+Which key runs on to the next stop? Comment it.
+
+Send this to whoever still sets a breakpoint on every line.
+
+#sapabap #abapdebugging #sapdeveloper #s4hana #sapsd

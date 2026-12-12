@@ -168,6 +168,11 @@
    "date": "2026-12-13",
    "slug": "scenario-tcode-check-bapi-orders",
    "topic": "Client says: web orders lose our custom field. SAP ABAP user exit skipped for BAPI orders because of SY-TCODE"
+  },
+  {
+   "date": "2026-12-13",
+   "slug": "debug-watchpoint-field-change",
+   "topic": "This price turns 0. Find the line: a watchpoint in the SAP ABAP debugger finds who changes a field"
   }
  ],
  "recent_formats": {
@@ -1339,7 +1344,7 @@
    "next": 3
   },
   "debug": {
-   "next": 3
+   "next": 4
   }
  }
 }
