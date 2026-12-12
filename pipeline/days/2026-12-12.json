@@ -699,8 +699,8 @@
     {
      "kind": "scene",
      "scene": "idea",
-     "voiceover": "Here's the simple idea. Some changes must all succeed, or all fail. Like a money transfer on your phone: five hundred rupees leave your account and reach your friend's. Never just half. That's called a logical unit of work, an L U W.",
-     "spoken": "Here's the simple idea. Some changes must all succeed, or all fail. Like a money transfer on your phone: ₹500 leave your account and reach your friend's. Never just half. That's called a logical unit of work, an LUW."
+     "voiceover": "Here's the simple idea. Some changes must all succeed, or all fail. Like a money transfer: five hundred rupees leave your account and reach your friend's. Never just half. That's called a logical unit of work, an L U W.",
+     "spoken": "Here's the simple idea. Some changes must all succeed, or all fail. Like a money transfer: ₹500 leave your account and reach your friend's. Never just half. That's called a logical unit of work, an LUW."
     },
     {
      "kind": "scene",
@@ -711,8 +711,8 @@
     {
      "kind": "scene",
      "scene": "dbluw",
-     "voiceover": "The database has its own L U W. But in SAP, every screen change ends one, with a commit. Five screens, five commits. That's the database L U W.",
-     "spoken": "The database has its own LUW. But in SAP, every screen change ends one, with a commit. 5 screens, 5 commits. That's the database LUW."
+     "voiceover": "In SAP, every screen change ends a database L U W, with a commit. Five screens, five commits.",
+     "spoken": "In SAP, every screen change ends a database LUW, with a commit. 5 screens, 5 commits."
     },
     {
      "kind": "scene",
@@ -735,14 +735,14 @@
     {
      "kind": "scene",
      "scene": "hire",
-     "voiceover": "The line that gets you hired: when an update fails, I check S M thirteen, and the error is there.",
-     "spoken": "The line that gets you hired: when an update fails, I check SM13, and the error is there."
+     "voiceover": "The line that gets you hired: when an update fails, I check S M thirteen.",
+     "spoken": "The line that gets you hired: when an update fails, I check SM13."
     },
     {
      "kind": "scene",
      "scene": "recap",
-     "voiceover": "So: an L U W is all or nothing. The database L U W ends at every screen. The SAP L U W collects with update task, and commit work saves it once. Which T-code shows failed updates? Comment it. Send this to someone with an SAP interview this week.",
-     "spoken": "So: an LUW is all or nothing. The database LUW ends at every screen. The SAP LUW collects with IN UPDATE TASK, and COMMIT WORK saves it once. Which T-code shows failed updates? Comment it. Send this to someone with an SAP interview this week."
+     "voiceover": "So: an L U W is all or nothing. Database L U W: every screen. SAP L U W: update task, then commit work. Which T-code shows failed updates? Comment it. Send this to someone with an SAP interview this week.",
+     "spoken": "So: an LUW is all or nothing. Database LUW: every screen. SAP LUW: IN UPDATE TASK, then COMMIT WORK. Which T-code shows failed updates? Comment it. Send this to someone with an SAP interview this week."
     }
    ],
    "caption": "Interviewer asks: what is an LUW in SAP ABAP? Most freshers say \"it's just a commit\"\n\nLUW = logical unit of work: changes that succeed or fail together (₹500 leaves your account AND reaches your friend's, never half).\n\n1. Database LUW: in SAP every screen change (dialog step) ends one with an implicit database commit. 5 screens = 5 commits.\n2. SAP LUW: collect all changes first, write them together at the end, like a waiter writing the whole order on one slip.\n3. CALL FUNCTION 'Z_SAVE_ORDER' IN UPDATE TASK only registers the call (the function module must be marked as an update module in SE37).\n4. COMMIT WORK: an update work process runs all registered calls together. ROLLBACK WORK: nothing is saved.\n\nThe line that gets you hired: when an update fails, check SM13. The update request and its error are there.\n\nWhich T-code shows failed updates? Comment it.\n\nSend this to someone with an SAP interview this week.",

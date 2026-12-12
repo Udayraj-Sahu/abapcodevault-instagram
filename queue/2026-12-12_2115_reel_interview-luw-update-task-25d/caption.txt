@@ -1,0 +1,16 @@
+Interviewer asks: what is an LUW in SAP ABAP? Most freshers say "it's just a commit"
+
+LUW = logical unit of work: changes that succeed or fail together (₹500 leaves your account AND reaches your friend's, never half).
+
+1. Database LUW: in SAP every screen change (dialog step) ends one with an implicit database commit. 5 screens = 5 commits.
+2. SAP LUW: collect all changes first, write them together at the end, like a waiter writing the whole order on one slip.
+3. CALL FUNCTION 'Z_SAVE_ORDER' IN UPDATE TASK only registers the call (the function module must be marked as an update module in SE37).
+4. COMMIT WORK: an update work process runs all registered calls together. ROLLBACK WORK: nothing is saved.
+
+The line that gets you hired: when an update fails, check SM13. The update request and its error are there.
+
+Which T-code shows failed updates? Comment it.
+
+Send this to someone with an SAP interview this week.
+
+#sapabap #abapdeveloper #sapinterview #s4hana #sapdeveloper

@@ -1600,5 +1600,570 @@
    "learns_something": true,
    "notes": "fresher: why you can't edit SAP code, enhancement = a place SAP lets you plug in, rented-flat analogy carried through all three / experienced: user exits (MV45AFZZ USEREXIT_SAVE_DOCUMENT_PREPARE) need an SSCR access key; BAdI = interface (SE18) + implementing class (SE19), multiple-use BAdIs take several implementations; implicit enhancement points at start/end of FM, form, method; priority BAdI > exit > implicit, interface stability vs surrounding code"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "cds-rap-day03-expressions-in-select",
+  "topic": "Stop labelling rows in a LOOP: CASE, COALESCE and CONCAT inside SELECT in SAP ABAP",
+  "creative": {
+   "concept": "The night sorting office",
+   "metaphor": "the database is a post-office sorting hall; every row is an envelope riding a conveyor belt to your desk; SQL expressions are machines on the belt that stamp a band, fill an empty line and print one label before the envelope leaves the hall",
+   "art": "plum night sorting hall, conveyor belt, postal-red stamping machines with mustard lamps, cream envelopes, a walnut desk with a laptop, lime for everything the database now does",
+   "palette": [
+    "#1E0F24",
+    "#F4ECDD",
+    "#E8452C",
+    "#F2B134",
+    "#B7F34A"
+   ],
+   "hook_type": "stop-doing command rubber-stamped over the old LOOP code at your desk, raw envelopes piled beside it",
+   "first_frame": "close on your desk with a pile of raw envelopes and a red-ringed OLD WAY 40 LINES LOOP card, stamped headline 'Stop labelling rows in a LOOP.'",
+   "camera": [
+    "slow linear push on your desk",
+    "crane up and pull back over the whole sorting hall",
+    "drop back to the desk with a slight roll",
+    "truck right along the belt to the CASE machine",
+    "track on to the COALESCE machine",
+    "track on to the CONCAT machine",
+    "rise up and pull back over all three machines",
+    "very wide high pull-back for the recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow linear push on the desk pile",
+     "from": "desk, dolly 0.30",
+     "to": "desk, dolly 0.36",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "crane up and pull back over the whole sorting hall",
+     "from": "desk, dolly 0.36",
+     "to": "x 300, y -40, dolly -1.05",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "drop back to the desk with a roll from -0.7 to +0.5 deg",
+     "from": "x 320, dolly -1.0",
+     "to": "desk, dolly 0.18",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "case",
+     "move": "truck right along the belt to the CASE machine",
+     "from": "desk, dolly 0.18",
+     "to": "machine 1, dolly 0.12",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "coalesce",
+     "move": "lateral track to the COALESCE machine with a small roll",
+     "from": "machine 1, dolly 0.12",
+     "to": "machine 2, dolly 0.14",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "concat",
+     "move": "lateral track to the CONCAT machine, gentle push",
+     "from": "machine 2, dolly 0.14",
+     "to": "machine 3, dolly 0.10",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap",
+     "move": "rise and pull back over the three machines",
+     "from": "machine 3, dolly 0.10",
+     "to": "x 600, y -130, dolly -0.50",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide high pull-back over the hall",
+     "from": "dolly -0.50",
+     "to": "x 180, y -80, dolly -1.16",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous sorting hall: the camera rides the belt from your desk past three machines",
+    "the old LOOP sheet is sucked up a pneumatic tube and the belt machines switch on",
+    "each machine lights up and changes the envelopes that pass it, no cut"
+   ],
+   "typography": "rubber-stamped heavy InterTight headlines with ink speckle, lime for the key word; JetBrains Mono code on dark cards; parcel tags with plain meaning big and the SQL term small in mono",
+   "animations": {
+    "headline_reveal": "rubber stamp: each line slams down from oversize with a small ink squash and a slight tilt, speckled ink gaps",
+    "wrong_answer": "the old LOOP code card spins and is sucked up into a glass pneumatic tube at the top right",
+    "object_entrance": "envelopes ride in on the conveyor belt from the database vault; code lines print in one by one",
+    "emphasis": "a round red dashed postmark is stamped around the key value",
+    "labels": "cream parcel tag on a mustard string with a punched hole: plain meaning big, SQL term small in mono",
+    "numbers": "a mechanical odometer rolling up to 1,00,000 rows"
+   },
+   "asker": "a curious fresher at the desk asks: why can't the database do it?",
+   "breaks": [
+    "1 lakh raw rows travel to the program and pile up, then a 40-line LOOP labels them",
+    "materials without text in the logon language come back empty after the LEFT OUTER JOIN",
+    "name and city arrive as two separate fields"
+   ],
+   "scenes": [
+    "hook: desk with raw envelope pile, OLD WAY LOOP card, stamped 'Stop labelling rows in a LOOP.'",
+    "ask: fresher asks why can't the database do it, pull back over the hall, SQL EXPRESSION tag",
+    "break: odometer to 1,00,000 rows, LOOP card sucked up the tube",
+    "case: CASE machine stamps BIG / SMALL on each envelope, CASE WHEN code, postmark on 500000 (1/3)",
+    "coalesce: COALESCE machine prints No text on empty lines, MARA left join MAKT code (2/3)",
+    "concat: CONCAT machine prints Sharma Traders Pune labels (3/3)",
+    "trap: strict mode statement with commas and @, release 7.50+ tag",
+    "recap: three tags, fresher cheers, comment which one first"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: a SELECT can compute a value per row in the database (SQL expression), shown as machines on a belt vs a 40-line LOOP after fetching every row / experienced: SQL expressions force strict mode (comma lists, @ host variables); COALESCE replaces the null that a LEFT OUTER JOIN returns for a missing MAKT row in the logon language (null would arrive as initial value); CONCAT_WITH_SPACE( a, b, 1 ) needs 7.50; CASE searched form with WHEN netwr >= 500000; analogy: sorting office stamps letters before they reach your desk"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "scenario-fast-dev-slow-prod-index",
+  "topic": "Client says: 2 seconds in test, 20 minutes live. SAP ABAP report slow in production? Find it with the ST05 SQL trace",
+  "creative": {
+   "concept": "The library with no catalogue",
+   "metaphor": "a table is a library and a row is a book; test is a tiny branch library, production a hall of 40 million books; a full table scan is the librarian walking every aisle with a lantern, the ST05 trace is her footprints, a secondary index is a catalogue cabinet whose drawer order decides whether it helps",
+   "art": "ember-brown night library hall with arched windows, honey wood shelves with coloured spines, brass lamps, cream catalogue cards with a red top rule, mint for the fix",
+   "palette": [
+    "#1C0F0A",
+    "#8A5A33",
+    "#F5EBDA",
+    "#FF5A4E",
+    "#2EE6A6"
+   ],
+   "hook_type": "client-says quote typed on over two stopwatches: TEST 2 s in mint and LIVE 20 min in red",
+   "first_frame": "wide on the production library hall, CLIENT SAYS pill, typed headline '2 seconds in test. 20 minutes live.' with two big stopwatches",
+   "camera": [
+    "slow linear push on the production hall",
+    "pan left to the tiny test branch library",
+    "glide right into the first aisles",
+    "long tracking shot along every aisle with the librarian",
+    "big pull-back to see her footprints across the hall",
+    "swoop down to the catalogue cabinet",
+    "push in on the cabinet drawers with a roll",
+    "high wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow linear push on the production hall",
+     "from": "x 300, dolly -0.62",
+     "to": "x 320, dolly -0.56",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "pan left to the test branch library with a small roll",
+     "from": "x 320, dolly -0.56",
+     "to": "x -780, dolly -0.95",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "junior",
+     "move": "glide right into the first aisles",
+     "from": "x -700, dolly -0.90",
+     "to": "aisle 2, dolly -0.16",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "scan",
+     "move": "long linear tracking shot along all eight aisles with a slow roll",
+     "from": "aisle 2, dolly -0.16",
+     "to": "aisle 8, dolly -0.40",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "trace",
+     "move": "big pull-back to show the footprint trail across the hall",
+     "from": "aisle 8, dolly -0.40",
+     "to": "x 520, dolly -1.10",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "swoop down to the catalogue cabinet, then follow the librarian to one shelf",
+     "from": "x 520, dolly -1.10",
+     "to": "aisle 4, dolly -0.12",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap",
+     "move": "push in on the cabinet drawers with a roll from -0.8 to +0.6 deg",
+     "from": "cabinet, dolly 0.12",
+     "to": "cabinet, dolly 0.16",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "high wide pull-back over the hall",
+     "from": "cabinet, dolly 0.16",
+     "to": "x -20, y -190, dolly -1.26",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous library: test branch on the left, production hall on the right, the camera travels between them",
+    "the junior's checklist is erased by an eraser sweep",
+    "the librarian's footprints become the ST05 trace list",
+    "the catalogue drawers relabel themselves from date-first to customer-first"
+   ],
+   "typography": "typewriter headlines in heavy InterTight with a mint blinking cursor; cream catalogue cards with a coloured top rule, plain meaning big and the SAP term in mono; ST05 rows in JetBrains Mono",
+   "animations": {
+    "headline_reveal": "typewriter: letters type on one by one with a blinking mint cursor",
+    "wrong_answer": "a pink eraser sweeps across the junior's checklist card and leaves eraser crumbs",
+    "object_entrance": "catalogue cards rise from below; the cabinet slides up from the floor; the found book slides out of the shelf spine first",
+    "emphasis": "a mint highlighter sweep across the key line",
+    "labels": "cream library catalogue card with a red top rule, ruled lines and a punched hole",
+    "numbers": "two stopwatches whose arcs and hands sweep to 2 s and 20 min"
+   },
+   "asker": "the client points and asks: same code, what changed?",
+   "breaks": [
+    "the same report runs 2 s in test and 20 min in production",
+    "the junior's code check finds nothing",
+    "the librarian walks every aisle: full table scan",
+    "a date-first index barely helps a customer search"
+   ],
+   "scenes": [
+    "hook: CLIENT SAYS, '2 seconds in test. 20 minutes live.', two stopwatches",
+    "ask: client asks what changed, TEST 2,000 rows vs LIVE 40 million",
+    "junior: checklist card all ticks, erased: the code is fine on a small table",
+    "scan: librarian walks every aisle, FULL TABLE SCAN card",
+    "trace: footprints, ST05 trace list with ZSALES_LOG on top, Explain full table scan",
+    "fix: catalogue cabinet, SE11 secondary index MANDT KUNNR, 20 min -> 3 s",
+    "trap: drawers ERDAT-first (wrong) flip to KUNNR-first (right)",
+    "recap: trace, explain, index the WHERE fields; comment the biggest table"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: same code but 2,000 vs 40 million rows; a WHERE on a non-key field means the database reads every row (full table scan), library without a catalogue / experienced: prove it in production with ST05 (activate, run, deactivate, display, Explain on the slowest statement), secondary index in SE11 for client-dependent tables starts with MANDT; field order matters (leading fields must be in the WHERE); caption notes that HANA column store needs fewer indexes and index creation on big tables is planned with Basis; 3 s after the index is an illustrative example"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "debug-background-job-catch",
+  "topic": "It fails only in background, and there's no F8 for a job: 2 ways to debug a background job in SAP ABAP (JDBG and SM50)",
+  "creative": {
+   "concept": "The 2 AM railway yard",
+   "metaphor": "a background job is a night train with no passengers; SM37 is the departures board; JDBG replays the trip with you on board; the endless loop is a red signal that holds the train at the platform until you board from the SM50 signal box and flip it to green",
+   "art": "deep navy night railway yard, sodium-orange lamps, a split-flap departures board, a red/green signal post, a signal box with a lever, an orange locomotive with blue carriages, white enamel station boards",
+   "palette": [
+    "#07101F",
+    "#5C7AA6",
+    "#F2F4F0",
+    "#FF8A3D",
+    "#3DDC84"
+   ],
+   "hook_type": "impossible situation on a split-flap departures board over a cancelled job, with an F8 keycap that shatters",
+   "first_frame": "close on the SM37 departures board showing Z_INVOICE_RUN 02:00 CANCELLED, split-flap headline 'FAILS ONLY IN BACKGROUND', an F8 keycap and a 2 AM station clock",
+   "camera": [
+    "slow push on the departures board",
+    "pull back over the whole yard with a roll",
+    "follow the empty train into the tunnel",
+    "swing back to the board as the train reverses onto the platform",
+    "drift along the platform",
+    "rise to the red signal",
+    "glide to the signal box, then pull back as the train leaves",
+    "push in on the signal for the trap",
+    "very wide high pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow linear push on the departures board",
+     "from": "board, dolly 0.12",
+     "to": "board, dolly 0.18",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "pull back over the yard with a roll from -0.6 deg",
+     "from": "board, dolly 0.18",
+     "to": "x -300, dolly -0.85",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "idea",
+     "move": "follow the empty train right toward the tunnel",
+     "from": "x -260, dolly -0.80",
+     "to": "x 1100, dolly -0.36",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "way1",
+     "move": "swing back to the board while the train reverses onto the platform",
+     "from": "x 1100, dolly -0.36",
+     "to": "x -500, dolly -0.30",
+     "easing": "linear",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap1",
+     "move": "hold on the platform with a slow roll from +0.9 to -0.6 deg",
+     "from": "x -380, dolly -0.20",
+     "to": "x -340, dolly -0.14",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "way2",
+     "move": "rise up to the red signal",
+     "from": "x -340, dolly -0.14",
+     "to": "signal, dolly -0.04",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "attach",
+     "move": "glide to the signal box, then pull back as the train departs",
+     "from": "signal, dolly -0.04",
+     "to": "x 700, dolly -0.60",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap2",
+     "move": "push in on the signal with a roll",
+     "from": "x 700, dolly -0.60",
+     "to": "signal, dolly -0.04",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide high pull-back over the yard",
+     "from": "signal, dolly -0.04",
+     "to": "x 280, y -270, dolly -1.20",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous railway yard: board, platform, signal, signal box and tunnel on one line",
+    "the F8 keycap shatters into shards as the camera pulls back",
+    "the departures board flips the job from CANCELLED to ACTIVE when way 2 starts",
+    "the signal turning green sends the train out of frame into the trap shot"
+   ],
+   "typography": "split-flap departures board headlines in JetBrains Mono, orange for the key word; white enamel station boards with a navy inner border, plain meaning big and the T-code small; code on dark cards",
+   "animations": {
+    "headline_reveal": "split-flap board: each letter flips through random glyphs, then settles letter by letter",
+    "wrong_answer": "the F8 keycap shatters into spinning shards that fall out of frame",
+    "object_entrance": "the train rolls in on the rails from the tunnel and reverses onto the platform; enamel boards pop on with a small spring",
+    "emphasis": "a swinging yellow lantern beam ring around the key line",
+    "labels": "white enamel station board with a navy inner border and two screw dots: plain meaning big, T-code small in mono",
+    "numbers": "a 2 AM station clock whose red minute hand ticks on"
+   },
+   "asker": "the on-call teammate at 2 AM, panicking: can we even debug a job?",
+   "breaks": [
+    "the job fails only in background and F8 is impossible",
+    "JDBG really runs the job again with the same updates",
+    "the loop left in the code would stop every run"
+   ],
+   "scenes": [
+    "hook: SM37 board with Z_INVOICE_RUN CANCELLED, 'FAILS ONLY IN BACKGROUND', F8 keycap shatters",
+    "ask: on-call teammate asks can we even debug a job, YES. TWO WAYS.",
+    "idea: empty night train leaves, BACKGROUND JOB SM37 board",
+    "way1: JDBG in the command field, train reverses onto the platform with you on board",
+    "trap1: it really runs again, same variant same updates",
+    "way2: the sy-batch WHILE loop code = red signal holding the train",
+    "attach: SM50 > select BGD process > Debugging, lv_go = X, signal green, train leaves",
+    "trap2: guard with SY-BATCH and delete before the transport",
+    "recap: JDBG, signal loop + SM50, delete the loop; comment the T-code"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: a background job runs on its own work process with nobody at a screen, so no F8; night train analogy throughout / experienced: JDBG in SM37 replays a finished or cancelled job in the debugger with the same variant and really executes its updates again; for a running job a guarded endless loop (IF sy-batch) keeps the BGD work process busy so you can attach from SM50 (Debugging) and set lv_go = X; the loop must be removed before transport"
+  }
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "interview-luw-update-task-25d",
+  "topic": "Interviewer asks: what is an LUW in SAP ABAP? Most freshers say \"it's just a commit\"",
+  "creative": {
+   "concept": "The waiter's order slip",
+   "metaphor": "a restaurant at night: your screens are the dining table, the SAP LUW is the waiter writing the whole order on one slip, CALL FUNCTION IN UPDATE TASK writes a line on the slip, COMMIT WORK hands the slip to the kitchen (update work process) which writes the ledger (database tables) in one go, ROLLBACK WORK throws the slip away",
+   "art": "graphite night restaurant in side view: walnut dining table with five screen cards, waiter's station with a brass order spike, kitchen pass with brass heat lamps, a red-bound ledger with VBAK and VBAP pages, chalkboard signs",
+   "palette": [
+    "#121417",
+    "#2B3A33",
+    "#F6F0E4",
+    "#D9A441",
+    "#FF4D4D"
+   ],
+   "hook_type": "Interviewer asks question with the interviewer pointing and the fresher's wrong-answer bubble 'It's just a commit.'",
+   "first_frame": "the interviewer and the fresher in front of the dining table, falling-letter headline 'Interviewer asks: what is an LUW?' already in place",
+   "camera": [
+    "slow push on the interviewer and fresher",
+    "big pull-back over the whole restaurant",
+    "swoop right to the ledger",
+    "sweep back to the dining table screens",
+    "glide to the waiter's order spike",
+    "push in on the slip",
+    "travel with the slip to the kitchen pass and pull back",
+    "push in on the ledger",
+    "very wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow linear push on the interviewer and fresher",
+     "from": "table, dolly -0.30",
+     "to": "table, dolly -0.24",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "idea",
+     "move": "big pull-back over the whole restaurant",
+     "from": "table, dolly -0.24",
+     "to": "x 0, dolly -1.10",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "swoop right to the ledger with a roll from -0.7 to +0.6 deg",
+     "from": "x 40, dolly -1.05",
+     "to": "ledger, dolly -0.14",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "dbluw",
+     "move": "sweep back left to the dining table screens",
+     "from": "ledger, dolly -0.14",
+     "to": "table, dolly 0.06",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "sapluw",
+     "move": "glide to the waiter's order spike with a small roll",
+     "from": "table, dolly 0.06",
+     "to": "spike, dolly 0.02",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "update",
+     "move": "push in on the order slip",
+     "from": "spike, dolly 0.02",
+     "to": "spike, dolly 0.16",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "commit",
+     "move": "travel with the slip to the kitchen pass and pull back to see the ledger fill",
+     "from": "spike, dolly 0.16",
+     "to": "between pass and ledger, dolly -0.60",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "hire",
+     "move": "push in on the ledger with a roll",
+     "from": "dolly -0.60",
+     "to": "ledger, dolly -0.04",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide pull-back over the restaurant",
+     "from": "ledger, dolly -0.04",
+     "to": "x -20, dolly -1.26",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous restaurant in side view: table, waiter's spike, kitchen pass and ledger on one line",
+    "the wrong-answer bubble is crumpled into a ball and thrown into a bin",
+    "the order slip travels from the spike to the kitchen pass and the ledger rows fill",
+    "on rollback the slip falls away and the rows empty"
+   ],
+   "typography": "falling-letter headlines in heavy InterTight, red capitals for the term; chalkboard signs in a wooden frame with the plain meaning in chalk white and the SAP term small in brass mono; code on dark cards",
+   "animations": {
+    "headline_reveal": "letters fall one by one from above and bounce into place",
+    "wrong_answer": "the fresher's speech bubble is crumpled into a paper ball and thrown in an arc into a bin",
+    "object_entrance": "the order slip unrolls line by line; kitchen tickets drop onto a brass rail with a bounce; ledger rows fill with green",
+    "emphasis": "a hand-drawn chalk circle loops around the key thing",
+    "labels": "small chalkboard in a wooden frame: plain meaning in chalk, SAP term small in brass mono",
+    "numbers": "kitchen tickets #1 to #5 clip onto the rail, each stamped COMMIT"
+   },
+   "asker": "the interviewer points and asks: what is an LUW?",
+   "breaks": [
+    "a money transfer must never go only halfway",
+    "the order header is saved, the items fail: a half-saved order",
+    "five screens give five database commits",
+    "ROLLBACK WORK throws away the slip"
+   ],
+   "scenes": [
+    "hook: interviewer and fresher, 'Interviewer asks: what is an LUW?', bubble 'It's just a commit.'",
+    "idea: bubble crumpled into the bin, -₹500 / +₹500 phones, LUW all or nothing",
+    "break: ledger writes VBAK header, VBAP items MISSING, chalk circle",
+    "dbluw: five screens, tickets #1-#5 COMMIT, DATABASE LUW",
+    "sapluw: waiter's order slip, SAP LUW",
+    "update: CALL FUNCTION ... IN UPDATE TASK writes a line on the slip",
+    "commit: slip to the kitchen, all rows saved; ROLLBACK WORK, slip falls, nothing saved",
+    "hire: SM13 update request with status ERR",
+    "recap: three chalkboards, comment the T-code"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: LUW = changes that succeed or fail together (money transfer), shown as a half-saved order when it breaks; waiter's slip analogy throughout / experienced: each dialog step (screen change) ends a database LUW with an implicit commit, so the SAP LUW bundles changes with CALL FUNCTION IN UPDATE TASK (update module flagged in SE37) executed by the update work process at COMMIT WORK, ROLLBACK WORK discards the registered calls; failed update requests are analysed in SM13"
+  }
  }
 ]

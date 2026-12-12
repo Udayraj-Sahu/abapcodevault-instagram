@@ -1,0 +1,140 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-12",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The waiter's order slip",
+    "metaphor": "a restaurant at night: your screens are the dining table, the SAP LUW is the waiter writing the whole order on one slip, CALL FUNCTION IN UPDATE TASK writes a line on the slip, COMMIT WORK hands the slip to the kitchen (update work process) which writes the ledger (database tables) in one go, ROLLBACK WORK throws the slip away",
+    "art": "graphite night restaurant in side view: walnut dining table with five screen cards, waiter's station with a brass order spike, kitchen pass with brass heat lamps, a red-bound ledger with VBAK and VBAP pages, chalkboard signs",
+    "palette": [
+      "#121417",
+      "#2B3A33",
+      "#F6F0E4",
+      "#D9A441",
+      "#FF4D4D"
+    ],
+    "hook_type": "Interviewer asks question with the interviewer pointing and the fresher's wrong-answer bubble 'It's just a commit.'",
+    "first_frame": "the interviewer and the fresher in front of the dining table, falling-letter headline 'Interviewer asks: what is an LUW?' already in place",
+    "camera": [
+      "slow push on the interviewer and fresher",
+      "big pull-back over the whole restaurant",
+      "swoop right to the ledger",
+      "sweep back to the dining table screens",
+      "glide to the waiter's order spike",
+      "push in on the slip",
+      "travel with the slip to the kitchen pass and pull back",
+      "push in on the ledger",
+      "very wide pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow linear push on the interviewer and fresher",
+        "from": "table, dolly -0.30",
+        "to": "table, dolly -0.24",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "idea",
+        "move": "big pull-back over the whole restaurant",
+        "from": "table, dolly -0.24",
+        "to": "x 0, dolly -1.10",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "swoop right to the ledger with a roll from -0.7 to +0.6 deg",
+        "from": "x 40, dolly -1.05",
+        "to": "ledger, dolly -0.14",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "dbluw",
+        "move": "sweep back left to the dining table screens",
+        "from": "ledger, dolly -0.14",
+        "to": "table, dolly 0.06",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "sapluw",
+        "move": "glide to the waiter's order spike with a small roll",
+        "from": "table, dolly 0.06",
+        "to": "spike, dolly 0.02",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "update",
+        "move": "push in on the order slip",
+        "from": "spike, dolly 0.02",
+        "to": "spike, dolly 0.16",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "commit",
+        "move": "travel with the slip to the kitchen pass and pull back to see the ledger fill",
+        "from": "spike, dolly 0.16",
+        "to": "between pass and ledger, dolly -0.60",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "hire",
+        "move": "push in on the ledger with a roll",
+        "from": "dolly -0.60",
+        "to": "ledger, dolly -0.04",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back over the restaurant",
+        "from": "ledger, dolly -0.04",
+        "to": "x -20, dolly -1.26",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous restaurant in side view: table, waiter's spike, kitchen pass and ledger on one line",
+      "the wrong-answer bubble is crumpled into a ball and thrown into a bin",
+      "the order slip travels from the spike to the kitchen pass and the ledger rows fill",
+      "on rollback the slip falls away and the rows empty"
+    ],
+    "typography": "falling-letter headlines in heavy InterTight, red capitals for the term; chalkboard signs in a wooden frame with the plain meaning in chalk white and the SAP term small in brass mono; code on dark cards",
+    "animations": {
+      "headline_reveal": "letters fall one by one from above and bounce into place",
+      "wrong_answer": "the fresher's speech bubble is crumpled into a paper ball and thrown in an arc into a bin",
+      "object_entrance": "the order slip unrolls line by line; kitchen tickets drop onto a brass rail with a bounce; ledger rows fill with green",
+      "emphasis": "a hand-drawn chalk circle loops around the key thing",
+      "labels": "small chalkboard in a wooden frame: plain meaning in chalk, SAP term small in brass mono",
+      "numbers": "kitchen tickets #1 to #5 clip onto the rail, each stamped COMMIT"
+    },
+    "asker": "the interviewer points and asks: what is an LUW?",
+    "breaks": [
+      "a money transfer must never go only halfway",
+      "the order header is saved, the items fail: a half-saved order",
+      "five screens give five database commits",
+      "ROLLBACK WORK throws away the slip"
+    ],
+    "scenes": [
+      "hook: interviewer and fresher, 'Interviewer asks: what is an LUW?', bubble 'It's just a commit.'",
+      "idea: bubble crumpled into the bin, -\u20b9500 / +\u20b9500 phones, LUW all or nothing",
+      "break: ledger writes VBAK header, VBAP items MISSING, chalk circle",
+      "dbluw: five screens, tickets #1-#5 COMMIT, DATABASE LUW",
+      "sapluw: waiter's order slip, SAP LUW",
+      "update: CALL FUNCTION ... IN UPDATE TASK writes a line on the slip",
+      "commit: slip to the kitchen, all rows saved; ROLLBACK WORK, slip falls, nothing saved",
+      "hire: SM13 update request with status ERR",
+      "recap: three chalkboards, comment the T-code"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: What Is an LUW and Update Task?"
+}

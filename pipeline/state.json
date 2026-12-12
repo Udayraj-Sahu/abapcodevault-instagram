@@ -153,6 +153,11 @@
    "date": "2026-12-12",
    "slug": "scenario-fast-dev-slow-prod-index",
    "topic": "Client says: 2 seconds in test, 20 minutes live. SAP ABAP report slow in production? Find it with the ST05 SQL trace"
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "interview-luw-update-task-25d",
+   "topic": "Interviewer asks: what is an LUW in SAP ABAP? Most freshers say \"it's just a commit\""
   }
  ],
  "recent_formats": {

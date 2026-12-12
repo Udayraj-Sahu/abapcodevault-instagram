@@ -72,8 +72,8 @@ function draw(g, t) {
     [C.s2 + 1.2, { x: 0, y: -260, dolly: -1.1, rot: 0.01 }, 'o'], [C.s3 - 0.3, { x: 40, y: -270, dolly: -1.05 }],
     [C.s3 + 1.2, { x: LEDGER, y: -330, dolly: -0.2, rot: -0.012 }, 'io'], [C.s4 - 0.3, { x: LEDGER - 40, y: -330, dolly: -0.14, rot: 0.01 }, 'lin'],
     [C.s4 + 1.2, { x: TABLE, y: -200, dolly: 0.0 }, 'io'], [C.s5 - 0.3, { x: TABLE + 60, y: -200, dolly: 0.06 }, 'lin'],
-    [C.s5 + 1.0, { x: SPIKE, y: -260, dolly: -0.05, rot: 0.012 }, 'io'], [C.s6 - 0.3, { x: SPIKE + 30, y: -250, dolly: 0.02, rot: -0.008 }, 'lin'],
-    [C.s6 + 0.8, { x: SPIKE + 60, y: -240, dolly: 0.12 }, 'io'], [C.s7 - 0.3, { x: SPIKE + 90, y: -240, dolly: 0.16 }, 'lin'],
+    [C.s5 + 1.0, { x: SPIKE, y: -80, dolly: -0.05, rot: 0.012 }, 'io'], [C.s6 - 0.3, { x: SPIKE + 30, y: -80, dolly: 0.02, rot: -0.008 }, 'lin'],
+    [C.s6 + 0.8, { x: SPIKE + 60, y: -60, dolly: 0.12 }, 'io'], [C.s7 - 0.3, { x: SPIKE + 90, y: -60, dolly: 0.16 }, 'lin'],
     [C.s7 + 1.4, { x: (PASS + LEDGER) / 2, y: -300, dolly: -0.65 }, 'io'], [C.s8 - 0.3, { x: (PASS + LEDGER) / 2 + 40, y: -300, dolly: -0.6 }, 'lin'],
     [C.s8 + 1.0, { x: LEDGER, y: -260, dolly: -0.1, rot: 0.014 }, 'io'], [C.s9 - 0.3, { x: LEDGER - 30, y: -250, dolly: -0.04 }, 'lin'],
     [C.s9 + 1.6, { x: 0, y: -280, dolly: -1.2 }, 'o'], [C.end, { x: -20, y: -290, dolly: -1.26 }]];
@@ -97,13 +97,13 @@ function draw(g, t) {
       phone(g, 300, 800, '− ₹500', RED, 'your account', seg(t, C.upiW, C.upiW + 0.3)); phone(g, 780, 800, '+ ₹500', GRN, "friend's account", seg(t, C.upiW + 0.5, C.upiW + 0.8));
       chalk(g, CX, 1100, 'Changes that succeed or fail together', 'LUW · LOGICAL UNIT OF WORK', seg(t, C.luwW - 0.1, C.luwW + 0.5), BRASS); }
   else if (t < C.s4) { fall(g, ['Break it: a', 'half-saved order'], 260, 70, C.s3 + 0.1, t, ['half']);
-      chalk(g, CX, 1120, 'Header saved, items failed', 'NO LUW = BROKEN DATA', seg(t, C.failW, C.failW + 0.5), RED); chalkCircle(g, 640, 820, 200, 230, seg(t, C.failW + 0.2, C.failW + 0.9)); }
+      chalk(g, CX, 1120, 'Header saved, items failed', 'NO LUW = BROKEN DATA', seg(t, C.failW, C.failW + 0.5), RED); }
   else if (t < C.s5) { fall(g, ['Every screen', 'ends one'], 260, 76, C.s4 + 0.1, t, []);
       tickets(g, seg(t, C.s4 + 0.4, C.screenW + 1.6) * 5, 1010, seg(t, C.s4 + 0.3, C.s4 + 0.6), () => 'COMMIT'); chalk(g, CX, 1180, 'Ends at every screen change', 'DATABASE LUW', seg(t, C.dbW - 0.1, C.dbW + 0.5)); }
   else if (t < C.s6) { fall(g, ['Write it all', 'on one slip'], 260, 76, C.s5 + 0.1, t, []);
-      chalk(g, CX, 1120, 'Collect first, write at the end', 'SAP LUW', seg(t, C.sapW - 0.1, C.sapW + 0.5)); }
+      chalk(g, CX, 1180, 'Collect first, write at the end', 'SAP LUW', seg(t, C.sapW - 0.1, C.sapW + 0.5)); }
   else if (t < C.s7) { fall(g, ['IN UPDATE TASK'], 270, 80, C.s6 + 0.1, t, ['update']);
-      codeCard(g, 1000, 'WRITES IT ON THE SLIP', ["CALL FUNCTION 'Z_SAVE_ORDER'", '  IN UPDATE TASK', '  EXPORTING is_head = ls_head.'], seg(t, C.s6 + 0.3, C.s6 + 0.7), { hl: i => i === 1 && t > C.taskW });
+      codeCard(g, 1040, 'WRITES IT ON THE SLIP', ["CALL FUNCTION 'Z_SAVE_ORDER'", '  IN UPDATE TASK', '  EXPORTING is_head = ls_head.'], seg(t, C.s6 + 0.3, C.s6 + 0.7), { hl: i => i === 1 && t > C.taskW });
       chalk(g, CX, 1290, "Doesn't run yet", 'UPDATE TASK', seg(t, C.yetW - 0.1, C.yetW + 0.5)); }
   else if (t < C.s8) { fall(g, ['COMMIT or', 'ROLLBACK'], 260, 80, C.s7 + 0.1, t, ['commit', 'rollback']);
       codeCard(g, 1040, t < C.rbW ? 'HAND THE SLIP OVER' : 'TEAR UP THE SLIP', [t < C.rbW ? 'COMMIT WORK.' : 'ROLLBACK WORK.'], seg(t, C.commitW - 0.3, C.commitW), { ring: t < C.rbW ? GRN : RED, hl: () => true });
@@ -125,7 +125,7 @@ export default {
   idea: S(2, s => { C.upiW = K(s, 'transfer', 0.35); C.luwW = Math.max(C.upiW + 1.5, K(s, 'logical', 0.8, C.upiW)); return [['land', s.t0 + 1.2], ['tick', C.upiW], ['tick', C.upiW + 0.5], ['snap', C.luwW]]; }),
   break: S(3, s => { C.headW = K(s, 'header', 0.3); C.failW = Math.max(C.headW + 0.8, K(s, 'fail', 0.5, C.headW)); return [['pop', C.headW], ['error', C.failW]]; }),
   dbluw: S(4, s => { C.screenW = K(s, 'screen', 0.3); C.dbW = Math.max(C.screenW + 1.5, K(s, 'database', 0.8, C.screenW + 1)); return [['tick', C.screenW], ['tick', C.screenW + 0.4], ['tick', C.screenW + 0.8], ['snap', C.dbW]]; }),
-  sapluw: S(5, s => { C.sapW = K(s, 'sap', 0.3); C.slipW = Math.max(C.sapW + 0.6, K(s, 'slip', 0.6, C.sapW)); return [['snap', C.sapW], ['pop', C.slipW]]; }),
+  sapluw: S(5, s => { C.sapW = K(s, 'sap', 0.3); C.slipW = C.sapW + 0.8; return [['snap', C.sapW], ['pop', C.slipW]]; }),
   update: S(6, s => { C.taskW = K(s, 'task', 0.3); C.yetW = Math.max(C.taskW + 0.8, K(s, 'yet', 0.6, C.taskW)); return [['tick', C.taskW], ['pop', C.yetW]]; }),
   commit: S(7, s => { C.commitW = K(s, 'commit', 0.15); C.rbW = Math.max(C.commitW + 3.0, K(s, 'rollback', 0.7, C.commitW + 1)); return [['land', C.commitW + 0.8], ['notify', C.commitW + 1.6], ['error', C.rbW]]; }),
   hire: S(8, s => { C.sm13W = K(s, 'thirteen', 0.5); C.errW = C.sm13W + 0.5; return [['snap', C.sm13W]]; }),
