@@ -1,0 +1,29 @@
+One SELECT replaces your whole LOOP + COLLECT: GROUP BY and HAVING in SAP ABAP
+
+Day 4 of CDS & RAP Mastery.
+
+Old way: SELECT 1 lakh order rows into your program, LOOP, COLLECT a total per customer, then DELETE the small ones. Every row travels.
+
+New way: one SELECT, the database does the counting (aggregation) and only the result travels:
+
+SELECT FROM vbak
+  FIELDS kunnr, waerk,
+    SUM( netwr ) AS total,
+    COUNT(*) AS orders
+  GROUP BY kunnr, waerk
+  HAVING SUM( netwr ) > 500000
+  INTO TABLE @DATA(lt_top).
+
+1. GROUP BY: one group per customer
+2. SUM / COUNT: one total row per group
+3. HAVING: filters groups after grouping (WHERE filters rows before)
+
+Trap: NETWR is in the document currency (WAERK). Without WAERK in GROUP BY you add rupees to dollars. Every field in the list that is not aggregated must be in GROUP BY.
+
+WHERE or HAVING: which one filters groups? Comment it.
+
+Send this to a teammate still writing COLLECT.
+
+Day 5 tomorrow at 10 AM: common table expressions.
+
+#sapabap #abaponhana #s4hana #sapdeveloper #opensql

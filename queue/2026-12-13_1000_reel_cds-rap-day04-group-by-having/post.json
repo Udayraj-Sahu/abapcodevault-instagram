@@ -1,0 +1,129 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-13",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "number",
+  "creative": {
+    "concept": "The bank counting room",
+    "metaphor": "every order row is a banknote; the old way carries the whole sack to your desk to count by hand; the bank's counting table drops notes into one tray per customer, totals each tray on a brass LED counter and a brass bar at 5 lakh keeps only the tall stacks",
+    "art": "teal-black bank counting room with arched vault windows and brass lamps, cream banknotes, brass trays and LED counters with red digits, pink for what the database now does",
+    "palette": [
+      "#0B1A1C",
+      "#F1EAD8",
+      "#C9A227",
+      "#E5484D",
+      "#FF5FA2"
+    ],
+    "hook_type": "number claim: one SELECT replaces the whole LOOP + COLLECT, shown over the loose-note pile on your desk",
+    "first_frame": "close on your desk with a heap of loose banknotes beside a monitor, red-ringed OLD WAY LOOP + COLLECT code card, headline 'One SELECT replaces your LOOP + COLLECT' sliding up behind a brass rule",
+    "camera": [
+      "slow push on the desk heap",
+      "gentle drift with a slight roll while the fresher asks",
+      "tilt up as the heap grows",
+      "long crane travel from the desk to the counting table",
+      "horizontal tracking along the trays",
+      "rise and pull back for the 5 lakh bar",
+      "push-in on Gupta's mixed-currency stack",
+      "wide pull-back over desk and counting room"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the note heap",
+        "from": "desk, dolly 0.30",
+        "to": "desk, dolly 0.34",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "drift right with a 0.6 deg roll",
+        "from": "desk, dolly 0.34",
+        "to": "desk +60 px, dolly 0.30",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "break",
+        "move": "tilt up and ease back as the heap grows",
+        "from": "desk y 410, dolly 0.30",
+        "to": "desk y 330, dolly 0.22, roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "groupby",
+        "move": "crane travel from the desk to the counting table, pulling back",
+        "from": "desk, dolly 0.20",
+        "to": "table centre, dolly -0.42",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "sum",
+        "move": "horizontal tracking left to right along the four trays",
+        "from": "tray 1, dolly -0.32",
+        "to": "tray 3, dolly -0.32",
+        "easing": "linear",
+        "speed": "medium"
+      },
+      {
+        "shot": "having",
+        "move": "rise and pull back to see the 5 lakh bar across all trays",
+        "from": "dolly -0.32",
+        "to": "dolly -0.50",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "trap",
+        "move": "push-in with a small roll on Gupta's stack",
+        "from": "table centre, dolly -0.48",
+        "to": "Gupta tray, dolly -0.26",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back over desk and counting room",
+        "from": "dolly -0.26",
+        "to": "dolly -1.05",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous counting room: the camera travels from your desk to the counting table, no cut",
+      "the note heap on the desk drains away as the notes start falling from the DATABASE hopper into trays",
+      "small trays drop through the floor when the 5 lakh bar sweeps across"
+    ],
+    "typography": "heavy InterTight headlines that slide up from behind a brass rule, pink key word; JetBrains Mono code on dark cards; perforated deposit slips with the plain meaning big and the SQL term small in mono; red LED digits",
+    "animations": {
+      "headline_reveal": "mask slide: a brass rule draws under each line, then the line rises up from behind it",
+      "wrong_answer": "the old LOOP + COLLECT card rolls up from the bottom like a window blind around a metal roller and disappears",
+      "object_entrance": "banknotes flutter down from the DATABASE hopper and sway into their customer's tray",
+      "emphasis": "a brass magnifying lens glides over the key code and brightens it",
+      "labels": "cream deposit slips with a coloured perforated stub: plain meaning big, SQL term small in mono",
+      "numbers": "red seven-segment style LED counters count up the lakh totals and the order count"
+    },
+    "asker": "a curious fresher at the desk asks: what does COLLECT even do?",
+    "breaks": [
+      "1 lakh order rows travel to your desk and you LOOP + COLLECT + DELETE by hand",
+      "without grouping every row stays separate",
+      "rupees and dollars land in one tray and the total is nonsense"
+    ],
+    "scenes": [
+      "hook: desk note heap, OLD WAY LOOP + COLLECT card, 'One SELECT replaces your LOOP + COLLECT'",
+      "ask: fresher asks what COLLECT does, COLLECT and AGGREGATION slips",
+      "break: LED 1,00,000 rows, LOOP + COLLECT + DELETE card rolls up",
+      "groupby: notes fall from the DATABASE hopper into 4 customer trays, GROUP BY kunnr (1/3)",
+      "sum: stacks become bundles, LED totals and order counts, lens on SUM (2/3)",
+      "having: pink 5 lakh bar sweeps, Rao and Iyer trays drop, WHERE before vs HAVING after (3/3)",
+      "trap: dollar notes inside Gupta's stack, add WAERK to GROUP BY",
+      "recap: three slips, fresher cheers, WHERE or HAVING comment question"
+    ]
+  },
+  "series_day": 4,
+  "yt_title": "SAP ABAP: GROUP BY and HAVING instead of COLLECT"
+}

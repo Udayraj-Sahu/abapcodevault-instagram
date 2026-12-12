@@ -1,0 +1,665 @@
+{
+ "date": "2026-12-13",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "cds_rap",
+   "hook_formula": "number",
+   "series": "cds_rap",
+   "series_day": 4,
+   "tag": "CDS & RAP MASTERY · DAY 4",
+   "time": "10:00",
+   "slug": "cds-rap-day04-group-by-having",
+   "voice": "bf_emma",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#FF5FA2",
+    "bg": "teal",
+    "captions": "word",
+    "motion": "cut",
+    "sfx": "soft",
+    "voice": "bf_emma",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "ee5122e1"
+   },
+   "yt_title": "SAP ABAP: GROUP BY and HAVING instead of COLLECT",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "One select replaces your whole loop collect.",
+     "spoken": "One SELECT replaces your whole LOOP + COLLECT."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "What does collect even do? A fresher asks. It adds up rows that share the same key, like a total per customer. But the database can do that counting for you. That's called aggregation. Think of a bank's counting room, instead of counting notes at your desk.",
+     "spoken": "What does COLLECT even do? A fresher asks. It adds up rows that share the same key, like a total per customer. But the database can do that counting for you. That's called aggregation. Think of a bank's counting room, instead of counting notes at your desk."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Without it, one lakh order rows travel to your program. You loop over every row. Collect adds each value to the customer's total. Then you delete the small ones.",
+     "spoken": "Without it, 1 lakh order rows travel to your program. You LOOP over every row. COLLECT adds each value to the customer's total. Then you DELETE the small ones."
+    },
+    {
+     "kind": "scene",
+     "scene": "groupby",
+     "voiceover": "Thing one: group by. The database drops every row into one tray per customer. Sharma's orders here, Rao's orders there.",
+     "spoken": "Thing 1: GROUP BY. The database drops every row into one tray per customer. Sharma's orders here, Rao's orders there."
+    },
+    {
+     "kind": "scene",
+     "scene": "sum",
+     "voiceover": "Thing two: sum and count. Sum adds up the order value in each tray. Count star tells you how many orders it holds. Each customer comes back as one row.",
+     "spoken": "Thing 2: SUM and COUNT. SUM adds up the order value in each tray. COUNT(*) tells you how many orders it holds. Each customer comes back as 1 row."
+    },
+    {
+     "kind": "scene",
+     "scene": "having",
+     "voiceover": "Thing three: having. Only customers above five lakh come back. Where filters rows before grouping. Having filters the groups after.",
+     "spoken": "Thing 3: HAVING. Only customers above 5 lakh come back. WHERE filters rows before grouping. HAVING filters the groups after."
+    },
+    {
+     "kind": "scene",
+     "scene": "trap",
+     "voiceover": "The trap seniors know: net value is in the order's currency. Sum it per customer, and rupees get added to dollars. Fix: add the currency, W A E R K, to the group by.",
+     "spoken": "The trap seniors know: net value is in the order's currency. SUM it per customer, and rupees get added to dollars. Fix: add the currency, WAERK, to the GROUP BY."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So: group by makes the trays, sum and count total them, having keeps the big ones. Only the result travels. Where or having: which one filters groups? Comment it. Day five, tomorrow at ten: common table expressions. Follow so you don't miss it.",
+     "spoken": "So: GROUP BY makes the trays, SUM and COUNT total them, HAVING keeps the big ones. Only the result travels. WHERE or HAVING: which one filters groups? Comment it. Day 5, tomorrow at 10: common table expressions. Follow so you don't miss it."
+    }
+   ],
+   "caption": "One SELECT replaces your whole LOOP + COLLECT: GROUP BY and HAVING in SAP ABAP\n\nDay 4 of CDS & RAP Mastery.\n\nOld way: SELECT 1 lakh order rows into your program, LOOP, COLLECT a total per customer, then DELETE the small ones. Every row travels.\n\nNew way: one SELECT, the database does the counting (aggregation) and only the result travels:\n\nSELECT FROM vbak\n  FIELDS kunnr, waerk,\n    SUM( netwr ) AS total,\n    COUNT(*) AS orders\n  GROUP BY kunnr, waerk\n  HAVING SUM( netwr ) > 500000\n  INTO TABLE @DATA(lt_top).\n\n1. GROUP BY: one group per customer\n2. SUM / COUNT: one total row per group\n3. HAVING: filters groups after grouping (WHERE filters rows before)\n\nTrap: NETWR is in the document currency (WAERK). Without WAERK in GROUP BY you add rupees to dollars. Every field in the list that is not aggregated must be in GROUP BY.\n\nWHERE or HAVING: which one filters groups? Comment it.\n\nSend this to a teammate still writing COLLECT.\n\nDay 5 tomorrow at 10 AM: common table expressions.",
+   "hashtags": [
+    "#sapabap",
+    "#abaponhana",
+    "#s4hana",
+    "#sapdeveloper",
+    "#opensql"
+   ],
+   "creative": {
+    "concept": "The bank counting room",
+    "metaphor": "every order row is a banknote; the old way carries the whole sack to your desk to count by hand; the bank's counting table drops notes into one tray per customer, totals each tray on a brass LED counter and a brass bar at 5 lakh keeps only the tall stacks",
+    "art": "teal-black bank counting room with arched vault windows and brass lamps, cream banknotes, brass trays and LED counters with red digits, pink for what the database now does",
+    "palette": [
+     "#0B1A1C",
+     "#F1EAD8",
+     "#C9A227",
+     "#E5484D",
+     "#FF5FA2"
+    ],
+    "hook_type": "number claim: one SELECT replaces the whole LOOP + COLLECT, shown over the loose-note pile on your desk",
+    "first_frame": "close on your desk with a heap of loose banknotes beside a monitor, red-ringed OLD WAY LOOP + COLLECT code card, headline 'One SELECT replaces your LOOP + COLLECT' sliding up behind a brass rule",
+    "camera": [
+     "slow push on the desk heap",
+     "gentle drift with a slight roll while the fresher asks",
+     "tilt up as the heap grows",
+     "long crane travel from the desk to the counting table",
+     "horizontal tracking along the trays",
+     "rise and pull back for the 5 lakh bar",
+     "push-in on Gupta's mixed-currency stack",
+     "wide pull-back over desk and counting room"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push-in on the note heap",
+      "from": "desk, dolly 0.30",
+      "to": "desk, dolly 0.34",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "drift right with a 0.6 deg roll",
+      "from": "desk, dolly 0.34",
+      "to": "desk +60 px, dolly 0.30",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "break",
+      "move": "tilt up and ease back as the heap grows",
+      "from": "desk y 410, dolly 0.30",
+      "to": "desk y 330, dolly 0.22, roll -0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "groupby",
+      "move": "crane travel from the desk to the counting table, pulling back",
+      "from": "desk, dolly 0.20",
+      "to": "table centre, dolly -0.42",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "sum",
+      "move": "horizontal tracking left to right along the four trays",
+      "from": "tray 1, dolly -0.32",
+      "to": "tray 3, dolly -0.32",
+      "easing": "linear",
+      "speed": "medium"
+     },
+     {
+      "shot": "having",
+      "move": "rise and pull back to see the 5 lakh bar across all trays",
+      "from": "dolly -0.32",
+      "to": "dolly -0.50",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "trap",
+      "move": "push-in with a small roll on Gupta's stack",
+      "from": "table centre, dolly -0.48",
+      "to": "Gupta tray, dolly -0.26",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "very wide pull-back over desk and counting room",
+      "from": "dolly -0.26",
+      "to": "dolly -1.05",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous counting room: the camera travels from your desk to the counting table, no cut",
+     "the note heap on the desk drains away as the notes start falling from the DATABASE hopper into trays",
+     "small trays drop through the floor when the 5 lakh bar sweeps across"
+    ],
+    "typography": "heavy InterTight headlines that slide up from behind a brass rule, pink key word; JetBrains Mono code on dark cards; perforated deposit slips with the plain meaning big and the SQL term small in mono; red LED digits",
+    "animations": {
+     "headline_reveal": "mask slide: a brass rule draws under each line, then the line rises up from behind it",
+     "wrong_answer": "the old LOOP + COLLECT card rolls up from the bottom like a window blind around a metal roller and disappears",
+     "object_entrance": "banknotes flutter down from the DATABASE hopper and sway into their customer's tray",
+     "emphasis": "a brass magnifying lens glides over the key code and brightens it",
+     "labels": "cream deposit slips with a coloured perforated stub: plain meaning big, SQL term small in mono",
+     "numbers": "red seven-segment style LED counters count up the lakh totals and the order count"
+    },
+    "asker": "a curious fresher at the desk asks: what does COLLECT even do?",
+    "breaks": [
+     "1 lakh order rows travel to your desk and you LOOP + COLLECT + DELETE by hand",
+     "without grouping every row stays separate",
+     "rupees and dollars land in one tray and the total is nonsense"
+    ],
+    "scenes": [
+     "hook: desk note heap, OLD WAY LOOP + COLLECT card, 'One SELECT replaces your LOOP + COLLECT'",
+     "ask: fresher asks what COLLECT does, COLLECT and AGGREGATION slips",
+     "break: LED 1,00,000 rows, LOOP + COLLECT + DELETE card rolls up",
+     "groupby: notes fall from the DATABASE hopper into 4 customer trays, GROUP BY kunnr (1/3)",
+     "sum: stacks become bundles, LED totals and order counts, lens on SUM (2/3)",
+     "having: pink 5 lakh bar sweeps, Rao and Iyer trays drop, WHERE before vs HAVING after (3/3)",
+     "trap: dollar notes inside Gupta's stack, add WAERK to GROUP BY",
+     "recap: three slips, fresher cheers, WHERE or HAVING comment question"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: COLLECT adds rows with the same key in ABAP; GROUP BY + SUM/COUNT does the same counting in the database (aggregation) and HAVING filters the groups (WHERE filters rows before grouping), shown as trays and stacks vs a note heap on the desk / experienced: NETWR is a currency amount in the document currency WAERK, so summing per KUNNR alone mixes currencies; every non-aggregated field must be in GROUP BY or the statement does not compile; analogy: bank counting room vs counting notes at your desk"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "scenario",
+   "hook_formula": "client_says",
+   "series": "standalone",
+   "tag": "REAL PROJECT",
+   "time": "13:00",
+   "slug": "scenario-tcode-check-bapi-orders",
+   "voice": "am_onyx",
+   "voice_lang": "en",
+   "pace": "fast",
+   "style": {
+    "accent": "#FFD23F",
+    "bg": "wine",
+    "captions": "boxed",
+    "motion": "drift",
+    "sfx": "minimal",
+    "voice": "am_onyx",
+    "pace": "fast",
+    "grid": true,
+    "cuts": [],
+    "cast_seed": "e67925cf"
+   },
+   "yt_title": "SAP ABAP: Why SY-TCODE Breaks Web Shop (BAPI) Orders",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Client says: web orders lose our custom field.",
+     "spoken": "Client says: web orders lose our custom field."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Their lead asks: same customer, same order type. So why is the sales rep empty only for web orders? Commission for those orders comes out as zero.",
+     "spoken": "Their lead asks: same customer, same order type. So why is the sales rep empty only for web orders? Commission for those orders comes out as zero."
+    },
+    {
+     "kind": "scene",
+     "scene": "doors",
+     "voiceover": "First, the idea. An order can come in two ways, like a shop with two doors. Typed by a person at the screen, V A zero one. Or sent by the web shop, which calls a function from outside, with no screen at all. That function is called a BAPI.",
+     "spoken": "First, the idea. An order can come in 2 ways, like a shop with 2 doors. Typed by a person at the screen, VA01. Or sent by the web shop, which calls a function from outside, with no screen at all. That function is called a BAPI."
+    },
+    {
+     "kind": "scene",
+     "scene": "exit",
+     "voiceover": "Our code fills the field in a user exit: a spot in SAP's standard save where you may add your own code. Every order passes it, through both doors.",
+     "spoken": "Our code fills the field in a user exit: a spot in SAP's standard save where you may add your own code. Every order passes it, through both doors."
+    },
+    {
+     "kind": "scene",
+     "scene": "junior",
+     "voiceover": "A junior checks the customer and the order type. Both fine. He tests in V A zero one, and it works. Every single time.",
+     "spoken": "A junior checks the customer and the order type. Both fine. He tests in VA01, and it works. Every single time."
+    },
+    {
+     "kind": "scene",
+     "scene": "cause",
+     "voiceover": "The senior reads the user exit. If S Y T code equals V A zero one. S Y T code is the transaction the user started. The web shop never starts V A zero one, so the code is skipped.",
+     "spoken": "The senior reads the user exit. IF SY-TCODE equals VA01. SY-TCODE is the transaction the user started. The web shop never starts VA01, so the code is skipped."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "The fix: check the business rule, not the screen. Fill the field for every order. If create and change must differ, check T one eighty, T R T Y P. H is create, V is change.",
+     "spoken": "The fix: check the business rule, not the screen. Fill the field for every order. If create and change must differ, check T180-TRTYP. H is create, V is change."
+    },
+    {
+     "kind": "scene",
+     "scene": "trap",
+     "voiceover": "The trap seniors know: that same check also skips a Z copy of V A zero one, and the newer Fiori sales order app.",
+     "spoken": "The trap seniors know: that same check also skips a Z copy of VA01, and the newer Fiori sales order app."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So: user exits run for every door. Never trust S Y T code for business rules. Use T R T Y P for create or change. Which other S Y field fools freshers? Comment it. Send this to whoever wrote, if S Y T code equals V A zero one.",
+     "spoken": "So: user exits run for every door. Never trust SY-TCODE for business rules. Use TRTYP for create or change. Which other SY field fools freshers? Comment it. Send this to whoever wrote IF SY-TCODE = 'VA01'."
+    }
+   ],
+   "caption": "Client says: web orders lose our custom field. SAP ABAP user exit skipped for BAPI orders because of SY-TCODE\n\nOrders typed in VA01 get the sales rep. Orders from the web shop stay empty, so commission comes out as zero.\n\nWhy: the web shop creates the order with a BAPI (BAPI_SALESORDER_CREATEFROMDAT2). It runs the same sales order save and the same user exits in MV45AFZZ, but no one started VA01, so this line skips the code:\n\nIF sy-tcode = 'VA01'.\n  vbak-zzsalesrep = lv_rep.\nENDIF.\n\nA junior tests in VA01, where it always works.\n\nFix: check the business rule, not the screen. Fill the field for every order. If create and change must differ, use T180-TRTYP (H = create, V = change).\n\nTrap: the same check also skips a Z copy of VA01 (SY-TCODE = ZVA01) and the newer Fiori sales order apps.\n\nWhich other SY field fools freshers? Comment it.\n\nSend this to whoever wrote IF sy-tcode = 'VA01'.",
+   "hashtags": [
+    "#sapabap",
+    "#sapsd",
+    "#sapdeveloper",
+    "#s4hana",
+    "#userexit"
+   ],
+   "creative": {
+    "concept": "The shop with two doors",
+    "metaphor": "the sales order save is a packing table in a shop; orders arrive as boxes through the front counter (VA01) and the back door (the web shop van calling a BAPI); the user exit is a stamp over the table that prints the sales rep, and its rule card says only for VA01, so web boxes slide past unstamped",
+    "art": "warm night shop with saffron hanging lamps, kraft cardboard boxes, a teal front counter, a cream delivery van, yellow shelf-edge labels with barcodes",
+    "palette": [
+     "#1A1410",
+     "#F7EFE0",
+     "#FF9933",
+     "#2BB3A3",
+     "#FFD23F"
+    ],
+    "hook_type": "client complaint over the real proof: a sales order list where every WEB row has an empty sales rep",
+    "first_frame": "close on the packing table and the USER EXIT stamp, sticker headline 'Client says: web orders lose our field', sales order list card with two red (empty) sales rep cells",
+    "camera": [
+     "slow push on the stamp",
+     "fast pull-back reveal of the whole shop",
+     "pan left to the front counter then whip right to the van",
+     "low push-in under the stamp",
+     "truck right following a VA01 box",
+     "track left following a web box with a roll",
+     "crane up over the table",
+     "pan far right to two more doors",
+     "very wide high pull-back"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow linear push on the stamp",
+      "from": "table, dolly 0.25",
+      "to": "table, dolly 0.30",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "fast pull-back reveal of both doors",
+      "from": "table, dolly 0.30",
+      "to": "whole shop, dolly -0.90",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "doors",
+      "move": "pan left to the front counter, then whip-pan right to the van",
+      "from": "whole shop, dolly -0.92",
+      "to": "van, dolly -0.12, roll 0.7 deg",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "exit",
+      "move": "low-angle push-in under the stamp",
+      "from": "van, dolly -0.12",
+      "to": "stamp, dolly 0.22",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "junior",
+      "move": "truck right with a VA01 box from the counter to the table",
+      "from": "counter +300, dolly 0.0",
+      "to": "table -100, dolly 0.02",
+      "easing": "linear",
+      "speed": "medium"
+     },
+     {
+      "shot": "cause",
+      "move": "track left with a web box from the van, rolling 0.8 deg",
+      "from": "van -200, dolly 0.0",
+      "to": "table +100, dolly 0.05",
+      "easing": "linear",
+      "speed": "medium"
+     },
+     {
+      "shot": "fix",
+      "move": "crane up and pull back over the table",
+      "from": "table, dolly 0.05",
+      "to": "table high, dolly -0.45",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "trap",
+      "move": "long pan right past the van to two new doors",
+      "from": "table, dolly -0.45",
+      "to": "Z door, dolly -0.72",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "recap",
+      "move": "very wide high pull-back over the whole shop",
+      "from": "Z door, dolly -0.72",
+      "to": "shop centre, dolly -1.30",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous shop: the camera travels between the two doors and the packing table, no cut",
+     "each box rides its belt and drops into the saved orders chute below the table",
+     "the rule card on the stamp flips from ONLY IF 'VA01' to EVERY ORDER and the stamp turns teal"
+    ],
+    "typography": "heavy InterTight headlines on cream stickers that slap on with a peeled corner, yellow sticker for the key word; JetBrains Mono code on dark cards; yellow shelf-edge labels with a barcode, plain meaning big and the term small in mono",
+    "animations": {
+     "headline_reveal": "sticker slap: each line lands as a cream sticker from 125 percent with a tilt and its peeled corner flattens",
+     "wrong_answer": "the junior's checklist card flips over like a shop OPEN/CLOSED sign and shows a red NOT THE CAUSE back",
+     "object_entrance": "kraft boxes ride the belts in from both doors and drop into the chute after the stamp",
+     "emphasis": "a saffron marker scribble draws itself under the key code line",
+     "labels": "yellow shelf-edge labels with a barcode block: plain meaning big, term small in mono",
+     "numbers": "a receipt prints out of a slot: COMMISSION web orders Rs 0"
+    },
+    "asker": "the client's lead points and asks: same customer, same order type, why only web orders?",
+    "breaks": [
+     "web orders show an empty sales rep and Rs 0 commission",
+     "the junior tests in VA01 where it always works",
+     "the IF sy-tcode = 'VA01' check skips every web box"
+    ],
+    "scenes": [
+     "hook: stamp over the packing table, sales order list with empty reps for WEB rows",
+     "ask: client lead asks why only web orders, receipt Rs 0 commission",
+     "doors: front counter VA01 vs back door van BAPI",
+     "exit: USER EXIT stamp, every order passes it",
+     "junior: checklist customer / order type / tested in VA01 flips to NOT THE CAUSE",
+     "cause: IF sy-tcode = 'VA01' card, SY-TCODE label, web boxes pass unstamped",
+     "fix: rule card becomes EVERY ORDER, T180-TRTYP H create / V change",
+     "trap: Z copy ZVA01 and Fiori app doors rise",
+     "recap: three labels, client cheers, comment question"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the same order can be created by a person in VA01 or by another system through a BAPI; both run the same save and the same user exit, so a check on SY-TCODE (the transaction the user started) silently skips the BAPI orders / experienced: BAPI_SALESORDER_CREATEFROMDAT2 runs the MV45AFZZ exits without VA01; use T180-TRTYP (H create, V change) for create vs change, never SY-TCODE; a Z copy of VA01 and the newer Fiori sales order apps also never show VA01; analogy: a shop with two doors and one stamp"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "debug_perf",
+   "hook_formula": "situation",
+   "series": "standalone",
+   "tag": "DEBUG LIKE A SENIOR",
+   "time": "18:30",
+   "slug": "debug-watchpoint-field-change",
+   "voice": "am_adam",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#B7F34A",
+    "bg": "ember",
+    "captions": "word",
+    "motion": "cut",
+    "sfx": "standard",
+    "voice": "am_adam",
+    "pace": "calm",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "8dc66b50"
+   },
+   "yt_title": "SAP ABAP Debugger: Find Who Changes a Field (Watchpoint)",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "This price turns zero. Find the line.",
+     "spoken": "This price turns 0. Find the line."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Your teammate on call asks: so I put a breakpoint on every line? All five thousand? No. Let the debugger watch the field for you.",
+     "spoken": "Your teammate on call asks: so I put a breakpoint on every line? All 5,000? No. Let the debugger watch the field for you."
+    },
+    {
+     "kind": "scene",
+     "scene": "idea",
+     "voiceover": "First, the idea. A breakpoint stops at a line you pick. A watchpoint stops when a value changes, on whatever line changed it. Like a bell on one safe, instead of guards at every door.",
+     "spoken": "First, the idea. A breakpoint stops at a line you pick. A watchpoint stops when a value changes, on whatever line changed it. Like a bell on one safe, instead of guards at every door."
+    },
+    {
+     "kind": "scene",
+     "scene": "how",
+     "voiceover": "How: stop once, early, with a normal breakpoint. In the debugger, click watchpoint, then create. Enter the field: G S item, N E T P R. Press F eight, and let it run.",
+     "spoken": "How: stop once, early, with a normal breakpoint. In the debugger, click Watchpoint, then Create. Enter the field: GS_ITEM-NETPR. Press F8, and let it run."
+    },
+    {
+     "kind": "scene",
+     "scene": "stop",
+     "voiceover": "Now the program runs. The moment a line changed the price, the debugger stops, right after that line. It shows the old value, twelve fifty, and the new value, zero. There's your guilty line: three four one two.",
+     "spoken": "Now the program runs. The moment a line changed the price, the debugger stops, right after that line. It shows the old value, 1,250, and the new value, 0. There's your guilty line: 3412."
+    },
+    {
+     "kind": "scene",
+     "scene": "cond",
+     "voiceover": "Price changes too often? Add a condition: G S item N E T P R equals zero. Now the bell ignores twelve fifty to eleven hundred, and rings only when the price becomes zero.",
+     "spoken": "Price changes too often? Add a condition: GS_ITEM-NETPR = 0. Now the bell ignores 1,250 to 1,100, and rings only when the price becomes 0."
+    },
+    {
+     "kind": "scene",
+     "scene": "trap",
+     "voiceover": "The trap seniors know: if the field lives in a standard program, like the sales order, write the program name in brackets first. S A P M V forty five A, then V B A P, N E T W R.",
+     "spoken": "The trap seniors know: if the field lives in a standard program, like the sales order, write the program name in brackets first. (SAPMV45A), then VBAP-NETWR."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So: breakpoints stop at lines, watchpoints stop at changes. Add a condition, and watch the right variable. Which key runs on to the next stop? Comment it. Send this to whoever still sets a breakpoint on every line.",
+     "spoken": "So: breakpoints stop at lines, watchpoints stop at changes. Add a condition, and watch the right variable. Which key runs on to the next stop? Comment it. Send this to whoever still sets a breakpoint on every line."
+    }
+   ],
+   "caption": "This price turns 0. Find the line: a watchpoint in the SAP ABAP debugger finds who changes a field\n\nA breakpoint stops at a line you pick. A watchpoint stops when a VALUE changes, on whatever line changed it. No need for 500 breakpoints in 5,000 lines.\n\n1. Stop once, early, with a normal breakpoint\n2. In the debugger: Watchpoint > Create\n3. Variable: GS_ITEM-NETPR\n4. F8. The debugger stops right after the statement that changed it and shows the old and the new value\n\nChanges too often? Add a condition: GS_ITEM-NETPR = 0, so it stops only when the price becomes 0.\n\nTrap: a field of a standard program (e.g. the sales order) is entered with the program name in brackets: (SAPMV45A)VBAP-NETWR\n\nWhich key runs on to the next stop? Comment it.\n\nSend this to whoever still sets a breakpoint on every line.",
+   "hashtags": [
+    "#sapabap",
+    "#abapdebugging",
+    "#sapdeveloper",
+    "#s4hana",
+    "#sapsd"
+   ],
+   "creative": {
+    "concept": "The hotel corridor and the bell on the safe",
+    "metaphor": "the program is a long hotel corridor where every door is a line of code; the price is a safe at the end; breakpoints are guards at hundreds of doors, a watchpoint is a bell hung on the safe that rings the moment it changes and a red thread leads back to the guilty door",
+    "art": "bottle-green carpet corridor with a crimson runner, cream doors with brass number plates, a steel safe with a lift-style price indicator, a gold bell, crimson for the guilty line, lime accent",
+    "palette": [
+     "#0E1F17",
+     "#F3EBDD",
+     "#D7263D",
+     "#F5B700",
+     "#B7F34A"
+    ],
+    "hook_type": "situation with proof: the sales order item price 1,250.00 that becomes 0.00 after save, 5,000 lines to search",
+    "first_frame": "close on the safe's price indicator over GS_ITEM-NETPR, focus-pulled headline 'The price turns 0. Which line did it?', red-ringed SALES ORDER ITEM 10 card with 1,250.00 then 0.00",
+    "camera": [
+     "slow push on the safe's price indicator",
+     "long pull-back down the corridor of doors",
+     "dolly forward toward the safe with a roll",
+     "low tilt under the hanging bell",
+     "pull back and track left along the red thread to door 3412",
+     "push-in close on the bell",
+     "pan right into the standard program wing",
+     "very wide pull-back over the corridor"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push on the price indicator",
+      "from": "safe, dolly 0.12",
+      "to": "safe, dolly 0.16",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "long pull-back to see the whole corridor of doors",
+      "from": "safe, dolly 0.16",
+      "to": "corridor centre, dolly -0.85",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "idea",
+      "move": "dolly forward toward the safe with a 0.6 deg roll",
+      "from": "corridor centre, dolly -0.88",
+      "to": "safe, dolly -0.25",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "how",
+      "move": "tilt down under the bell as it drops in",
+      "from": "safe, dolly -0.22",
+      "to": "bell and safe, dolly 0.04",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "stop",
+      "move": "pull back, then track left along the red thread to door 3412",
+      "from": "safe, dolly 0.04",
+      "to": "door 3412, dolly -0.10",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "cond",
+      "move": "push-in close on the bell",
+      "from": "door 3412, dolly -0.08",
+      "to": "bell, dolly 0.24",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "trap",
+      "move": "pan right with a counter roll into the SAPMV45A wing",
+      "from": "bell, dolly 0.24",
+      "to": "standard wing, dolly -0.28",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "recap",
+      "move": "very wide pull-back over the corridor",
+      "from": "wing, dolly -0.28",
+      "to": "corridor, dolly -1.45",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous hotel corridor: the camera travels between the safe, the doors and the standard wing, no cut",
+     "the red breakpoint dots pop away in a chain as the idea changes from lines to changes",
+     "a lantern runs along the carpet as the program executes and the guilty door glows red when the bell rings"
+    ],
+    "typography": "heavy InterTight headlines that pull into focus from a blur, lime key word; JetBrains Mono on dark debugger cards; diamond hotel key fobs with the plain meaning big and the term small in mono",
+    "animations": {
+     "headline_reveal": "focus pull: each line starts blurred and slightly small and sharpens into place",
+     "wrong_answer": "the red breakpoint dots above every door pop one after another in a chain reaction with a burst ring",
+     "object_entrance": "doors swing open as the program pointer lantern passes; the bell drops in on its rope",
+     "emphasis": "gold sound rings pulse out from the ringing bell",
+     "labels": "diamond-shaped hotel key fobs on a steel ring: plain meaning big, term small in mono",
+     "numbers": "a lift-style floor indicator rolls the price from 1,250.00 down to 0.00"
+    },
+    "asker": "the teammate on call panics: do I put a breakpoint on every line?",
+    "breaks": [
+     "the price is 1,250.00 before save and 0.00 after, somewhere in 5,000 lines",
+     "500 breakpoints stop everywhere",
+     "the price changes too often, so the bell rings on every change"
+    ],
+    "scenes": [
+     "hook: price indicator on the safe, SALES ORDER ITEM 10 card 1,250.00 then 0.00",
+     "ask: teammate panics, guard dots appear over every door, 500 breakpoints counter",
+     "idea: dots pop away, BREAKPOINT vs WATCHPOINT key fobs",
+     "how: bell drops onto the safe, 4 steps in the debugger",
+     "stop: lantern runs the corridor, bell rings, red thread to door 3412, WATCHPOINT REACHED old/new value",
+     "cond: condition GS_ITEM-NETPR = 0, bell ignores 1,100",
+     "trap: SAPMV45A standard wing, (SAPMV45A)VBAP-NETWR",
+     "recap: three key fobs, teammate cheers, comment question"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: a breakpoint stops at a line, a watchpoint stops when a variable's value changes, created in the new debugger (Watchpoint > Create) after one early stop, it stops right after the changing statement and shows old and new value / experienced: a watchpoint condition (GS_ITEM-NETPR = 0) stops only on the change you care about; variables of another (standard) program are addressed as (SAPMV45A)VBAP-NETWR; analogy: a bell on one safe instead of guards at every door"
+   }
+  }
+ ]
+}
