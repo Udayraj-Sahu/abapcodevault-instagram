@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-12-11",
+ "last_queued_date": "2026-12-12",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -138,6 +138,16 @@
    "date": "2026-12-11",
    "slug": "interview-user-exit-badi-enhancement-25d",
    "topic": "Interviewer asks: user exit, BAdI, enhancement point. What's the difference in SAP ABAP? Most freshers say they're all t"
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "cds-rap-day03-expressions-in-select",
+   "topic": "Stop labelling rows in a LOOP: CASE, COALESCE and CONCAT inside SELECT in SAP ABAP"
+  },
+  {
+   "date": "2026-12-12",
+   "slug": "debug-background-job-catch",
+   "topic": "It fails only in background, and there's no F8 for a job: 2 ways to debug a background job in SAP ABAP (JDBG and SM50)"
   }
  ],
  "recent_formats": {
@@ -691,6 +701,10 @@
    {
     "date": "2026-12-11",
     "note": "Insights 10 Dec 16:36: the 2.5D cinematic reels sit at 74-82% skip and 5.8-8.2 s average watch vs 57-62% and 10.7-13.8 s for the old interview template (sales-order-save: old 1,937 views/61% skip vs 2.5D 1,434/82%); best 2.5D = idoc-outbound 4,010 views/84 saves and cds day01 8.2 s watch; IDoc inbound now 51,966 views. Decision: keep the cinematic engine (user rule) but make the first frame do the work: big readable hook text plus the concrete proof object visible at t = 0 (the error screen, the old SELECT, the monitor), nothing hidden under the caption band. First day of the four pillars: CDS Day 2 new Open SQL, scenario OR vs TA, debug external breakpoint for the RFC user, interview user exit vs BAdI vs enhancement point."
+   },
+   {
+    "date": "2026-12-12",
+    "note": "Retry run 07:13 (main 02:07 run made nothing). Insights 11 Dec 13:16: bapi-vs-badi 2.5D best of the new engine (3,657 views, 13.8 s watch, 69% skip, 135 saves, 67 sends); CDS day02 9.9 s watch / 72% skip early; IDoc inbound 54,130. Decision: keep big readable hook + proof object at t = 0, teaching rhythm from today (asker, break first, then the term, finish line). Queued CDS Day 3 expressions in SELECT, scenario 1b fast in test / slow in production (ST05 + index field order), debug 2 background job (JDBG + SM50 loop), interview LUW / update task."
    }
   ],
   "story": {
@@ -1208,7 +1222,7 @@
   "lock_views": 20000,
   "char_upgrade_step": 3,
   "cds_rap": {
-   "next_day": 3,
+   "next_day": 4,
    "started": "2026-12-10",
    "slot": "10:00"
   },
@@ -1221,7 +1235,7 @@
    "next": "1b"
   },
   "debug": {
-   "next": 2
+   "next": 3
   }
  }
 }
