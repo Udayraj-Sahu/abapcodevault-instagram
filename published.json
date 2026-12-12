@@ -426,5 +426,9 @@
   "2026-12-12_1300_reel_scenario-fast-dev-slow-prod-index": {
     "media_id": "18127005904737174",
     "published_at": "2026-12-12T13:04:50+05:30"
+  },
+  "2026-12-12_1830_reel_debug-background-job-catch": {
+    "media_id": "18113342786260337",
+    "published_at": "2026-12-12T18:35:02+05:30"
   }
 }
