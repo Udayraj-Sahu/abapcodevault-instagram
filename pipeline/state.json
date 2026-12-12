@@ -1121,6 +1121,86 @@
      ],
      "cast_seed": "54c5441b"
     }
+   },
+   {
+    "slug": "cds-rap-day03-expressions-in-select",
+    "style": {
+     "accent": "#B7F34A",
+     "bg": "plum",
+     "captions": "toast",
+     "motion": "drift",
+     "sfx": "punchy",
+     "voice": "af_sarah",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "stamp",
+      "whip",
+      "zoomthrough",
+      "glitch"
+     ],
+     "cast_seed": "090eaa71"
+    }
+   },
+   {
+    "slug": "scenario-fast-dev-slow-prod-index",
+    "style": {
+     "accent": "#2EE6A6",
+     "bg": "ember",
+     "captions": "kinetic",
+     "motion": "vertical",
+     "sfx": "soft",
+     "voice": "bm_daniel",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [
+      "spin",
+      "wipe",
+      "flash",
+      "slice"
+     ],
+     "cast_seed": "bfa6813f"
+    }
+   },
+   {
+    "slug": "debug-background-job-catch",
+    "style": {
+     "accent": "#FF8A3D",
+     "bg": "navy",
+     "captions": "boxed",
+     "motion": "zoom",
+     "sfx": "minimal",
+     "voice": "bf_emma",
+     "pace": "snappy",
+     "grid": false,
+     "cuts": [
+      "whip",
+      "glitch",
+      "zoomthrough",
+      "iris"
+     ],
+     "cast_seed": "4e54eeb7"
+    }
+   },
+   {
+    "slug": "interview-luw-update-task-25d",
+    "style": {
+     "accent": "#FF4D4D",
+     "bg": "graphite",
+     "captions": "lower",
+     "motion": "vertical",
+     "sfx": "standard",
+     "voice": "am_puck",
+     "pace": "calm",
+     "grid": true,
+     "cuts": [
+      "wipe",
+      "slice",
+      "stamp",
+      "flash"
+     ],
+     "cast_seed": "e641879b"
+    }
    }
   ],
   "locked_style": null,

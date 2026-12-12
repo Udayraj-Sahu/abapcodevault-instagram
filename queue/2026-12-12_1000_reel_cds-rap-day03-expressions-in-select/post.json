@@ -1,0 +1,129 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-12",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "stop_doing",
+  "creative": {
+    "concept": "The night sorting office",
+    "metaphor": "the database is a post-office sorting hall; every row is an envelope riding a conveyor belt to your desk; SQL expressions are machines on the belt that stamp a band, fill an empty line and print one label before the envelope leaves the hall",
+    "art": "plum night sorting hall, conveyor belt, postal-red stamping machines with mustard lamps, cream envelopes, a walnut desk with a laptop, lime for everything the database now does",
+    "palette": [
+      "#1E0F24",
+      "#F4ECDD",
+      "#E8452C",
+      "#F2B134",
+      "#B7F34A"
+    ],
+    "hook_type": "stop-doing command rubber-stamped over the old LOOP code at your desk, raw envelopes piled beside it",
+    "first_frame": "close on your desk with a pile of raw envelopes and a red-ringed OLD WAY 40 LINES LOOP card, stamped headline 'Stop labelling rows in a LOOP.'",
+    "camera": [
+      "slow linear push on your desk",
+      "crane up and pull back over the whole sorting hall",
+      "drop back to the desk with a slight roll",
+      "truck right along the belt to the CASE machine",
+      "track on to the COALESCE machine",
+      "track on to the CONCAT machine",
+      "rise up and pull back over all three machines",
+      "very wide high pull-back for the recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow linear push on the desk pile",
+        "from": "desk, dolly 0.30",
+        "to": "desk, dolly 0.36",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "crane up and pull back over the whole sorting hall",
+        "from": "desk, dolly 0.36",
+        "to": "x 300, y -40, dolly -1.05",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "drop back to the desk with a roll from -0.7 to +0.5 deg",
+        "from": "x 320, dolly -1.0",
+        "to": "desk, dolly 0.18",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "case",
+        "move": "truck right along the belt to the CASE machine",
+        "from": "desk, dolly 0.18",
+        "to": "machine 1, dolly 0.12",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "coalesce",
+        "move": "lateral track to the COALESCE machine with a small roll",
+        "from": "machine 1, dolly 0.12",
+        "to": "machine 2, dolly 0.14",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "concat",
+        "move": "lateral track to the CONCAT machine, gentle push",
+        "from": "machine 2, dolly 0.14",
+        "to": "machine 3, dolly 0.10",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "trap",
+        "move": "rise and pull back over the three machines",
+        "from": "machine 3, dolly 0.10",
+        "to": "x 600, y -130, dolly -0.50",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide high pull-back over the hall",
+        "from": "dolly -0.50",
+        "to": "x 180, y -80, dolly -1.16",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous sorting hall: the camera rides the belt from your desk past three machines",
+      "the old LOOP sheet is sucked up a pneumatic tube and the belt machines switch on",
+      "each machine lights up and changes the envelopes that pass it, no cut"
+    ],
+    "typography": "rubber-stamped heavy InterTight headlines with ink speckle, lime for the key word; JetBrains Mono code on dark cards; parcel tags with plain meaning big and the SQL term small in mono",
+    "animations": {
+      "headline_reveal": "rubber stamp: each line slams down from oversize with a small ink squash and a slight tilt, speckled ink gaps",
+      "wrong_answer": "the old LOOP code card spins and is sucked up into a glass pneumatic tube at the top right",
+      "object_entrance": "envelopes ride in on the conveyor belt from the database vault; code lines print in one by one",
+      "emphasis": "a round red dashed postmark is stamped around the key value",
+      "labels": "cream parcel tag on a mustard string with a punched hole: plain meaning big, SQL term small in mono",
+      "numbers": "a mechanical odometer rolling up to 1,00,000 rows"
+    },
+    "asker": "a curious fresher at the desk asks: why can't the database do it?",
+    "breaks": [
+      "1 lakh raw rows travel to the program and pile up, then a 40-line LOOP labels them",
+      "materials without text in the logon language come back empty after the LEFT OUTER JOIN",
+      "name and city arrive as two separate fields"
+    ],
+    "scenes": [
+      "hook: desk with raw envelope pile, OLD WAY LOOP card, stamped 'Stop labelling rows in a LOOP.'",
+      "ask: fresher asks why can't the database do it, pull back over the hall, SQL EXPRESSION tag",
+      "break: odometer to 1,00,000 rows, LOOP card sucked up the tube",
+      "case: CASE machine stamps BIG / SMALL on each envelope, CASE WHEN code, postmark on 500000 (1/3)",
+      "coalesce: COALESCE machine prints No text on empty lines, MARA left join MAKT code (2/3)",
+      "concat: CONCAT machine prints Sharma Traders Pune labels (3/3)",
+      "trap: strict mode statement with commas and @, release 7.50+ tag",
+      "recap: three tags, fresher cheers, comment which one first"
+    ]
+  },
+  "series_day": 3,
+  "yt_title": "SAP ABAP: CASE, COALESCE, CONCAT inside SELECT"
+}

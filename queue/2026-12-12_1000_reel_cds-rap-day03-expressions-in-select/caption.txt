@@ -1,0 +1,22 @@
+Stop labelling rows in a LOOP: CASE, COALESCE and CONCAT inside SELECT in SAP ABAP
+
+Day 3 of CDS & RAP Mastery.
+
+An SQL expression calculates a value for every row inside the database, so you don't fetch 1 lakh rows and LOOP over them in ABAP.
+
+1. CASE for value bands:
+CASE WHEN netwr >= 500000 THEN 'BIG' ELSE 'SMALL' END AS band
+2. COALESCE for empty values after a LEFT OUTER JOIN:
+coalesce( t~maktx, 'No text' ) AS text
+3. CONCAT_WITH_SPACE for one label from two fields:
+concat_with_space( k~name1, k~ort01, 1 ) AS label
+
+Trap: an SQL expression switches the SELECT to strict mode, so the whole statement needs commas and @ host variables. CONCAT_WITH_SPACE needs ABAP 7.50 or higher.
+
+Which one will you use first? Comment it.
+
+Send this to a teammate still labelling rows in a LOOP.
+
+Day 4 tomorrow at 10 AM: stop LOOP + COLLECT.
+
+#sapabap #abaponhana #s4hana #sapdeveloper #opensql

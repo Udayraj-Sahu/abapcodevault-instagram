@@ -1,0 +1,20 @@
+It fails only in background, and there's no F8 for a job: 2 ways to debug a background job in SAP ABAP (JDBG and SM50)
+
+Way 1, the job already finished or was cancelled:
+SM37 > select the job > type JDBG in the command field > Enter. The job is replayed in the debugger with the same variant.
+Trap: it really runs again, with the same updates. Never on a posting job in production.
+
+Way 2, catch the job while it runs:
+IF sy-batch = abap_true.
+  DATA(lv_go) = abap_false.
+  WHILE lv_go = abap_false.
+  ENDWHILE.
+ENDIF.
+Start the job, open SM50, select the background (BGD) work process > Debugging. In the debugger set lv_go = X and step on.
+Trap: guard the loop with SY-BATCH so dialog runs never stop, and delete it before the transport.
+
+Which T-code shows the work processes? Comment it.
+
+Send this to whoever is on call tonight.
+
+#sapabap #abapdebugging #sapdeveloper #s4hana #sapbasis

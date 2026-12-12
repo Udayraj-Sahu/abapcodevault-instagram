@@ -1,0 +1,139 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-12",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The 2 AM railway yard",
+    "metaphor": "a background job is a night train with no passengers; SM37 is the departures board; JDBG replays the trip with you on board; the endless loop is a red signal that holds the train at the platform until you board from the SM50 signal box and flip it to green",
+    "art": "deep navy night railway yard, sodium-orange lamps, a split-flap departures board, a red/green signal post, a signal box with a lever, an orange locomotive with blue carriages, white enamel station boards",
+    "palette": [
+      "#07101F",
+      "#5C7AA6",
+      "#F2F4F0",
+      "#FF8A3D",
+      "#3DDC84"
+    ],
+    "hook_type": "impossible situation on a split-flap departures board over a cancelled job, with an F8 keycap that shatters",
+    "first_frame": "close on the SM37 departures board showing Z_INVOICE_RUN 02:00 CANCELLED, split-flap headline 'FAILS ONLY IN BACKGROUND', an F8 keycap and a 2 AM station clock",
+    "camera": [
+      "slow push on the departures board",
+      "pull back over the whole yard with a roll",
+      "follow the empty train into the tunnel",
+      "swing back to the board as the train reverses onto the platform",
+      "drift along the platform",
+      "rise to the red signal",
+      "glide to the signal box, then pull back as the train leaves",
+      "push in on the signal for the trap",
+      "very wide high pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow linear push on the departures board",
+        "from": "board, dolly 0.12",
+        "to": "board, dolly 0.18",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "pull back over the yard with a roll from -0.6 deg",
+        "from": "board, dolly 0.18",
+        "to": "x -300, dolly -0.85",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "idea",
+        "move": "follow the empty train right toward the tunnel",
+        "from": "x -260, dolly -0.80",
+        "to": "x 1100, dolly -0.36",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "way1",
+        "move": "swing back to the board while the train reverses onto the platform",
+        "from": "x 1100, dolly -0.36",
+        "to": "x -500, dolly -0.30",
+        "easing": "linear",
+        "speed": "medium"
+      },
+      {
+        "shot": "trap1",
+        "move": "hold on the platform with a slow roll from +0.9 to -0.6 deg",
+        "from": "x -380, dolly -0.20",
+        "to": "x -340, dolly -0.14",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "way2",
+        "move": "rise up to the red signal",
+        "from": "x -340, dolly -0.14",
+        "to": "signal, dolly -0.04",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "attach",
+        "move": "glide to the signal box, then pull back as the train departs",
+        "from": "signal, dolly -0.04",
+        "to": "x 700, dolly -0.60",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "trap2",
+        "move": "push in on the signal with a roll",
+        "from": "x 700, dolly -0.60",
+        "to": "signal, dolly -0.04",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide high pull-back over the yard",
+        "from": "signal, dolly -0.04",
+        "to": "x 280, y -270, dolly -1.20",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous railway yard: board, platform, signal, signal box and tunnel on one line",
+      "the F8 keycap shatters into shards as the camera pulls back",
+      "the departures board flips the job from CANCELLED to ACTIVE when way 2 starts",
+      "the signal turning green sends the train out of frame into the trap shot"
+    ],
+    "typography": "split-flap departures board headlines in JetBrains Mono, orange for the key word; white enamel station boards with a navy inner border, plain meaning big and the T-code small; code on dark cards",
+    "animations": {
+      "headline_reveal": "split-flap board: each letter flips through random glyphs, then settles letter by letter",
+      "wrong_answer": "the F8 keycap shatters into spinning shards that fall out of frame",
+      "object_entrance": "the train rolls in on the rails from the tunnel and reverses onto the platform; enamel boards pop on with a small spring",
+      "emphasis": "a swinging yellow lantern beam ring around the key line",
+      "labels": "white enamel station board with a navy inner border and two screw dots: plain meaning big, T-code small in mono",
+      "numbers": "a 2 AM station clock whose red minute hand ticks on"
+    },
+    "asker": "the on-call teammate at 2 AM, panicking: can we even debug a job?",
+    "breaks": [
+      "the job fails only in background and F8 is impossible",
+      "JDBG really runs the job again with the same updates",
+      "the loop left in the code would stop every run"
+    ],
+    "scenes": [
+      "hook: SM37 board with Z_INVOICE_RUN CANCELLED, 'FAILS ONLY IN BACKGROUND', F8 keycap shatters",
+      "ask: on-call teammate asks can we even debug a job, YES. TWO WAYS.",
+      "idea: empty night train leaves, BACKGROUND JOB SM37 board",
+      "way1: JDBG in the command field, train reverses onto the platform with you on board",
+      "trap1: it really runs again, same variant same updates",
+      "way2: the sy-batch WHILE loop code = red signal holding the train",
+      "attach: SM50 > select BGD process > Debugging, lv_go = X, signal green, train leaves",
+      "trap2: guard with SY-BATCH and delete before the transport",
+      "recap: JDBG, signal loop + SM50, delete the loop; comment the T-code"
+    ]
+  },
+  "yt_title": "Debug a Background Job in SAP ABAP: JDBG and SM50"
+}
