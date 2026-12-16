@@ -2980,5 +2980,137 @@
    "learns_something": true,
    "notes": "fresher: same code can behave differently per user because of user defaults (SU01 Defaults: decimal notation, date format); WRITE TO uses them / experienced: NUMBER = RAW and DATE = ISO in string templates for files; background jobs use the job step user's settings"
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "debug-st22-active-calls",
+  "topic": "Your program dumps inside SAP standard code. It's not SAP's bug: how to read an ST22 dump in SAP ABAP",
+  "creative": {
+   "concept": "The crash investigation",
+   "metaphor": "a dump is a crash on a night highway; the skid marks lead back past numbered evidence markers (the call stack) to the Z car where the bad value went in",
+   "art": "night highway: asphalt, white lane paint, hazard amber, green road signs, police blue and red light",
+   "palette": [
+    "#1C2024",
+    "#FFB020",
+    "#1E7B4F",
+    "#2D6BFF",
+    "#FF4D4D"
+   ],
+   "hook_type": "myth-buster on a green road sign over a smoking wreck labelled SAP standard",
+   "first_frame": "smoking wreck labelled SAP standard on a night highway with a police light, road sign 'Dump in SAP standard? It's not SAP's bug.'",
+   "asker": "an on-call teammate at 2 AM: 'Why does the dump point to SAP?'",
+   "breaks": [
+    "the junior blames SAP and raises a ticket: two days lost"
+   ],
+   "camera": [
+    "close on the wreck",
+    "pull back to the teammate",
+    "push to the junior's verdict",
+    "wide for the crash report",
+    "tracking shot back along the skid marks to the Z car",
+    "push into the Z car",
+    "rise for the trap",
+    "wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push on the wreck",
+     "from": "wreck, dolly 0.10",
+     "to": "wreck, dolly 0.14",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "pull back left to the teammate",
+     "from": "wreck",
+     "to": "x 320, dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "push back toward the wreck with a slight roll",
+     "from": "x 320",
+     "to": "wreck, dolly 0.02",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "name",
+     "move": "wide pull-back over the whole road",
+     "from": "wreck",
+     "to": "dolly -0.5",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "read",
+     "move": "tracking shot right to left along the skid marks",
+     "from": "marker 3",
+     "to": "Z car, dolly 0.10",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "jump",
+     "move": "push into the Z car",
+     "from": "dolly 0.10",
+     "to": "dolly 0.26",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap",
+     "move": "crane up over the Z car",
+     "from": "Z car",
+     "to": "y -20, dolly 0.02",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back",
+     "from": "Z car",
+     "to": "dolly -0.64",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous highway: the camera follows the skid marks from the wreck back to the Z car",
+    "evidence markers pop up one by one along the road"
+   ],
+   "typography": "white bold sans on green road signs with amber key words, numbered evidence tent cards, mono for programs and code",
+   "animations": {
+    "headline_reveal": "green road sign swings down on two chains and settles",
+    "wrong_answer": "the 'SAP BUG' verdict sign is hooked by a tow cable and dragged out of frame",
+    "object_entrance": "numbered evidence markers pop up out of the asphalt",
+    "emphasis": "amber hazard-light pulses ring around the key item",
+    "labels": "numbered yellow evidence tent cards: plain meaning big, term small in mono",
+    "numbers": "evidence markers numbered 4, 3, 2, 1 back toward your Z code"
+   },
+   "scenes": [
+    "hook: wreck in SAP's lane",
+    "ask: teammate asks why the dump points to SAP",
+    "break: SAP BUG sign towed away",
+    "name: ST22 crash report, Active Calls = call stack, newest on top",
+    "read: ST22 panel, first Z program highlighted",
+    "jump: source code extract >>>>>",
+    "trap: chosen variables, sales org empty",
+    "recap: 3 tent cards, comment question, send prompt"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: ST22 = dump = crash report, Active Calls = call stack, read top down to the first Z program / experienced: Source Code Extract marks the line with >>>>>, Chosen variables shows values at the crash, an empty mandatory value makes standard code stop on purpose"
+  }
  }
 ]

@@ -1,0 +1,15 @@
+Your program dumps inside SAP standard code. It's not SAP's bug: how to read an ST22 dump in SAP ABAP
+
+The junior sees a standard program name in the dump and raises a ticket with SAP. Two days lost.
+
+How seniors read it:
+1. ST22, open the dump, go to Active Calls/Events (the call stack: every program that was running, newest on top).
+2. Read top down: standard, standard, standard... the first Z/Y program is your code, where the bad value went in.
+3. Double-click it: Source Code Extract marks the exact statement with >>>>>.
+4. Open Chosen variables: the values at the moment of the crash. Here the sales org was empty, so SAP stopped on purpose.
+
+Which T-code opens a dump? Comment it.
+
+Send this to whoever blames SAP first.
+
+#sapabap #abapdebugging #sapdeveloper #s4hana #st22
