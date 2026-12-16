@@ -1,0 +1,14 @@
+Stuck pressing F5 through SAP standard code? SAP ABAP layer-aware debugging
+
+Your user exit (e.g. USEREXIT_SAVE_DOCUMENT in MV45AFZZ) runs deep inside VA02. F5 walks you through screen logic, pricing, partners... hundreds of standard steps.
+
+Layer-aware debugging is an express lift:
+1. In the debugger click Configure Debugger Layer.
+2. Make your package (or Z*) the visible layer.
+3. Press Next Object Set (Ctrl+Shift+F5): the debugger jumps straight to the next visible code, your Z code.
+
+Senior tips: save the layer as an object set / debugger profile in transaction SLAD and reuse it. Don't hide the layer you suspect, or you skip the broken line.
+
+Which T-code saves object sets? Comment it, and send this to whoever presses F5 all night.
+
+#sapabap #abapdebugging #sapdeveloper #s4hana #saptips

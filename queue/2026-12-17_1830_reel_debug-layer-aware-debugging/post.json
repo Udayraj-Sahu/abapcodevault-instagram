@@ -1,0 +1,116 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-17",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The express lift through the call stack",
+    "metaphor": "the VA02 call is a tall building, every floor a layer of code (SAP standard above, your Z code in the basement); F5 is taking the stairs floor by floor; layer-aware debugging is an express lift that stops only on the floors you choose",
+    "art": "blueprint-navy building cross-section on a fine grid, brass floor plaques, a warm lit lift car in a dark shaft, steel-blue accent, green Z floor",
+    "palette": [
+      "#0E1A33",
+      "#16264A",
+      "#7CB8FF",
+      "#D9B56A",
+      "#43C59E"
+    ],
+    "hook_type": "situation question behind lift doors over a very wide building section, F5 PRESSES counter display at 412",
+    "first_frame": "very wide blueprint building with 8 floors from 'SAP GUI screen' down to 'YOUR Z CODE', lift-door headline 'Stuck pressing F5 through SAP code?', red F5 counter",
+    "asker": "teammate on call at 2 AM on the Z floor: 'How do I get there?'",
+    "breaks": [
+      "the junior walks down the stairs floor by floor while the F5 counter climbs to hundreds; OUT OF ORDER tape is slapped over the stairs"
+    ],
+    "camera": [
+      "very wide hold on the whole building",
+      "push down to the Z floor and the teammate",
+      "tilt down the stairs following the junior",
+      "pull back to the whole building",
+      "rise to the lift at the top, then ride down the shaft with the car",
+      "pull back from the Z floor",
+      "very wide recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "very wide slow rise",
+        "from": "mid building, dolly -1.05",
+        "to": "dolly -1.0",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "push down to the Z floor with a small roll",
+        "from": "whole building",
+        "to": "Z floor, dolly -0.16, roll +0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "tilt down the stairs following the junior",
+        "from": "floor 1",
+        "to": "floor 4, dolly -0.38",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "name",
+        "move": "pull back to the whole building",
+        "from": "floor 4",
+        "to": "dolly -1.0, roll -0.3 deg",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "how",
+        "move": "rise to the lift car at the top, then fall with it down the shaft",
+        "from": "top floor at the shaft",
+        "to": "Z floor, dolly -0.26",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "trap",
+        "move": "pull up and back from the Z floor with a roll",
+        "from": "Z floor",
+        "to": "dolly -0.62, roll +0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back",
+        "from": "lower floors",
+        "to": "dolly -1.12",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous building from the top floor to the Z basement",
+      "the stairs route is taped OUT OF ORDER and the lift car lights up",
+      "the lift car rides down the shaft and its doors become the next headline"
+    ],
+    "typography": "headlines behind brushed-steel lift doors with a brass frame, white heavy sans with steel-blue key words, brass plaques for labels, a glowing red/green floor indicator for numbers",
+    "animations": {
+      "headline_reveal": "two steel lift door panels slide apart to reveal the headline inside a brass frame",
+      "wrong_answer": "a red and white OUT OF ORDER barrier tape is slapped diagonally across the stairs plan",
+      "object_entrance": "cards rise into place like an arriving lift car with a small settle bounce",
+      "emphasis": "a glowing lift call-button ring pulses around the key item",
+      "labels": "brass floor plaques with engraved border: plain meaning big, term small in mono",
+      "numbers": "a black lift floor indicator: F5 PRESSES counting up, then FLOOR 1..7 then Z in green"
+    },
+    "scenes": [
+      "hook: lift-door headline, F5 counter 412",
+      "ask: teammate on the Z floor, USEREXIT_SAVE_DOCUMENT plaque",
+      "break: junior on the stairs, counter climbs, OUT OF ORDER tape",
+      "name: floors = layers, express lift = layer-aware debugging",
+      "how: 3 steps card, Next Object Set, lift rides to Z",
+      "trap: object set in SLAD, hide too much",
+      "recap: 3 plaques, comment question"
+    ]
+  },
+  "yt_title": "SAP ABAP Layer-Aware Debugging: Skip Standard Code"
+}
