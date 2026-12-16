@@ -1,0 +1,27 @@
+WITH +totals: common table expressions in SAP ABAP, one SELECT instead of two trips
+
+Day 5 of CDS & RAP Mastery.
+
+Without it: SELECT 1 adds up totals per customer and ships them all to your program, SELECT 2 sends them back with FOR ALL ENTRIES to fetch the names. Two trips, a lakh rows in between.
+
+With a common table expression the middle result stays in the database:
+
+WITH
+  +totals AS (
+    SELECT FROM vbak
+      FIELDS kunnr, waerk, SUM( netwr ) AS total
+      GROUP BY kunnr, waerk )
+  SELECT FROM +totals AS t
+    INNER JOIN kna1 AS k ON k~kunnr = t~kunnr
+    FIELDS t~kunnr, k~name1, t~waerk, t~total
+    ORDER BY t~total DESCENDING
+    INTO TABLE @DATA(lt_top)
+    UP TO 10 ROWS.
+
+Senior traps: the name must start with +, every CTE you define must be used (otherwise syntax error), and WITH needs ABAP 7.51 or higher.
+
+Have you used WITH in ABAP yet? Comment it, and send this to the teammate who still writes two SELECTs.
+
+Day 6 tomorrow at 10 AM: HANA performance rules.
+
+#sapabap #abaponhana #s4hana #sapdeveloper #opensql

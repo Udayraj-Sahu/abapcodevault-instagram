@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-16",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "cds_rap",
+   "hook_formula": "stop_doing_x",
+   "series": "cds_rap",
+   "series_day": 5,
+   "tag": "CDS & RAP MASTERY · DAY 5",
+   "time": "10:00",
+   "slug": "cds-rap-day05-cte-with",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#F2A541",
+    "bg": "cream",
+    "captions": "lower",
+    "motion": "cut",
+    "sfx": "soft",
+    "voice": "am_michael",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "k5c7e01"
+   },
+   "yt_title": "SAP ABAP WITH +totals: Common Table Expressions",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Stop sending your data on two trips. Day five: common table expressions.",
+     "spoken": "Stop sending your data on two trips. Day five: common table expressions."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Why can't I just write two selects? a fresher asks. You can. But watch where the middle result goes.",
+     "spoken": "Why can't I just write two selects? a fresher asks. You can. But watch where the middle result goes."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Select one adds up the totals per customer, and ships them all to your program. Select two sends them back with for all entries, to fetch the names. Two trips, with a lakh rows in between.",
+     "spoken": "SELECT 1 adds up the totals per customer, and ships them all to your program. SELECT 2 sends them back with FOR ALL ENTRIES, to fetch the names. Two trips, with a lakh rows in between."
+    },
+    {
+     "kind": "scene",
+     "scene": "name",
+     "voiceover": "A common table expression keeps that middle result inside the database. Think of a chef's prep bowl. You prepare it once, give it a name, and use it in the final dish.",
+     "spoken": "A common table expression keeps that middle result inside the database. Think of a chef's prep bowl. You prepare it once, give it a name, and use it in the final dish."
+    },
+    {
+     "kind": "scene",
+     "scene": "with",
+     "voiceover": "Thing one: write WITH, then a name that starts with a plus. Plus totals. Inside it, the select that adds up net value per customer.",
+     "spoken": "Thing one: write WITH, then a name that starts with a plus: +totals. Inside it, the SELECT that adds up net value per customer."
+    },
+    {
+     "kind": "scene",
+     "scene": "use",
+     "voiceover": "Thing two: select from plus totals, just like a normal table. Join K N A one for the name, sort by total, and keep the top ten rows.",
+     "spoken": "Thing two: SELECT from +totals, just like a normal table. Join KNA1 for the name, sort by total, and keep the top ten rows."
+    },
+    {
+     "kind": "scene",
+     "scene": "trap",
+     "voiceover": "The trap seniors know: every expression you define must be used, or it's a syntax error. The plus in the name is not optional. And it needs release seven fifty one or higher.",
+     "spoken": "The trap seniors know: every expression you define must be used, or it's a syntax error. The plus in the name is not optional. And it needs release 7.51 or higher."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So: WITH and a name, select from it like a table. Only the top ten travel, in one trip. Have you used WITH in your code yet? Comment it. Day six, tomorrow at ten: HANA performance rules. Follow so you don't miss it.",
+     "spoken": "So: WITH and a name, SELECT from it like a table. Only the top ten travel, in one trip. Have you used WITH in your code yet? Comment it. Day 6, tomorrow at 10: HANA performance rules. Follow so you don't miss it."
+    }
+   ],
+   "caption": "WITH +totals: common table expressions in SAP ABAP, one SELECT instead of two trips\n\nDay 5 of CDS & RAP Mastery.\n\nWithout it: SELECT 1 adds up totals per customer and ships them all to your program, SELECT 2 sends them back with FOR ALL ENTRIES to fetch the names. Two trips, a lakh rows in between.\n\nWith a common table expression the middle result stays in the database:\n\nWITH\n  +totals AS (\n    SELECT FROM vbak\n      FIELDS kunnr, waerk, SUM( netwr ) AS total\n      GROUP BY kunnr, waerk )\n  SELECT FROM +totals AS t\n    INNER JOIN kna1 AS k ON k~kunnr = t~kunnr\n    FIELDS t~kunnr, k~name1, t~waerk, t~total\n    ORDER BY t~total DESCENDING\n    INTO TABLE @DATA(lt_top)\n    UP TO 10 ROWS.\n\nSenior traps: the name must start with +, every CTE you define must be used (otherwise syntax error), and WITH needs ABAP 7.51 or higher.\n\nHave you used WITH in ABAP yet? Comment it, and send this to the teammate who still writes two SELECTs.\n\nDay 6 tomorrow at 10 AM: HANA performance rules.",
+   "hashtags": [
+    "#sapabap",
+    "#abaponhana",
+    "#s4hana",
+    "#sapdeveloper",
+    "#opensql"
+   ],
+   "creative": {
+    "concept": "The restaurant kitchen and the prep bowl",
+    "metaphor": "the database is the kitchen, your program is the dining table; without a CTE the waiter carries the middle result out and back (two trips); a CTE is the chef's named prep bowl used inside the kitchen, only the final plate goes out",
+    "art": "warm daylight restaurant kitchen: cream checker tiles, brushed steel counter, wooden hatch and table, terracotta, saffron and herb-green accents",
+    "palette": [
+     "#F2E9DA",
+     "#A9B4BA",
+     "#C8553D",
+     "#F2A541",
+     "#3E8E5B"
+    ],
+    "hook_type": "command hook on a chalkboard over a wide kitchen with a TRIPS bell counter showing 2",
+    "first_frame": "wide daylight kitchen and dining table, chalkboard 'Two trips? One is enough.', TRIPS 2 bell counter",
+    "asker": "curious fresher at the dining table with a laptop: 'Why not two SELECTs?'",
+    "breaks": [
+     "a waiter carries a bowl of 1 lakh total rows out to the table and back for the names: two trips"
+    ],
+    "camera": [
+     "wide hold on kitchen and table",
+     "push to the fresher at the table",
+     "wide pan following the waiter's two trips",
+     "push into the kitchen counter",
+     "rise to the code over the counter",
+     "wide as the plate goes out through the hatch",
+     "push on the trap tickets",
+     "wide pull-back recap"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow wide drift",
+      "from": "x -40, dolly -0.50",
+      "to": "x -20, dolly -0.46",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "push to the fresher at the table",
+      "from": "wide",
+      "to": "table, dolly 0.22",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "wide pan following the waiter between kitchen and table with a slight roll",
+      "from": "x -40, roll +0.6 deg",
+      "to": "x 40, roll -0.5 deg",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "name",
+      "move": "push into the kitchen counter",
+      "from": "wide",
+      "to": "kitchen, dolly 0.16",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "with",
+      "move": "crane up over the counter",
+      "from": "kitchen, y 80",
+      "to": "kitchen, y -60, dolly -0.2",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "use",
+      "move": "wide truck as the plate rides to the table",
+      "from": "kitchen",
+      "to": "x -60, dolly -0.42",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "trap",
+      "move": "push back into the kitchen with a slight roll",
+      "from": "wide",
+      "to": "kitchen, dolly -0.08",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back",
+      "from": "kitchen",
+      "to": "dolly -0.66",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous kitchen-to-table world",
+     "the two-trip route is snipped and falls away",
+     "the names jar tips into the prep bowl and it becomes the top-10 plate"
+    ],
+    "typography": "chalkboard headlines in white chalk with saffron key words, kitchen order tickets with coloured top bands, mono for code",
+    "animations": {
+     "headline_reveal": "chalkboard wipe: a wet-cloth band wipes left to right and the chalk line appears behind it",
+     "wrong_answer": "kitchen scissors snip the dashed two-trip route and both halves drop out of frame",
+     "object_entrance": "the prep bowl slides along the steel counter and wobbles to a stop",
+     "emphasis": "steam puffs rise from the key item",
+     "labels": "kitchen order tickets clipped on a steel rail with a zigzag tear and a coloured top band: plain meaning big, term small in mono",
+     "numbers": "a counter-bell TRIPS display that dings from 2 down to 1"
+    },
+    "scenes": [
+     "hook: chalkboard 'Two trips? One is enough.', TRIPS 2",
+     "ask: fresher asks 'Why not two SELECTs?'",
+     "break: waiter carries 1 lakh rows out and back, two SELECTs code, scissors snip the route",
+     "name: CTE = prep bowl in the database, tickets",
+     "with: WITH +totals code",
+     "use: SELECT FROM +totals, JOIN KNA1, ORDER BY, UP TO 10 ROWS; plate goes out, TRIPS 1",
+     "trap: must be used, + prefix, 7.51+",
+     "recap: 3 tickets, comment question, Day 6 chip"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: why two SELECTs are slower, CTE = named middle result kept in the DB / experienced: + prefix mandatory, every CTE must be used (syntax error otherwise), WITH needs 7.51+; grouped by waerk so currencies are not mixed; INTO TABLE so no ENDWITH needed"
+   }
+  }
+ ]
+}
