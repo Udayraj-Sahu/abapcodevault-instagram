@@ -24,7 +24,7 @@ LOG = os.path.join(ROOT, "youtube.json")
 MAX_AGE_DAYS = 3
 # Backfill (user, 6 Dec): upload ALL reels published on Instagram that are not on YouTube yet, oldest first,
 # at most BACKFILL_PER_RUN per run so the channel isn't flooded (runs after every Instagram post).
-BACKFILL = True
+BACKFILL = False   # user 17 Dec 2026: no old reels on YouTube, they used up the channel's daily upload limit
 BACKFILL_PER_RUN = 4
 # YouTube API quota: 10,000 units a day and one upload costs 1,600, so at most 6 uploads a day.
 # The workflow runs after each of the 3 daily Instagram posts: 2 uploads per run (newest first) = 6 a day.
@@ -151,7 +151,8 @@ def main():
         except ValueError:
             continue
         folder = os.path.join(ROOT, "queue", key)
-        if BACKFILL or (now - when).days <= MAX_AGE_DAYS:
+        # only reels Instagram posted TODAY (IST), so YouTube goes out at the same time (user 17 Dec 2026)
+        if BACKFILL or when.astimezone(now.tzinfo).date() == now.date():
             todo.append((when, key, folder))
     if not todo:
         print("nothing new for YouTube")
@@ -159,8 +160,8 @@ def main():
     token = access_token()
     failed = 0
     todo = sorted(todo)
-    recent = [x for x in todo if (now - x[0]).days <= MAX_AGE_DAYS]
-    old = [x for x in todo if x not in recent][:BACKFILL_PER_RUN]
+    recent = [x for x in todo if x[0].astimezone(now.tzinfo).date() == now.date()]
+    old = [x for x in todo if x not in recent][:BACKFILL_PER_RUN] if BACKFILL else []
     done = 0
     for _, key, folder in sorted(recent, reverse=True) + old:   # newest reels first, then the oldest ones
         if done >= MAX_PER_RUN:
