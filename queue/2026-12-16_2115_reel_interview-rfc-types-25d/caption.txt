@@ -1,0 +1,15 @@
+Interviewer asks: explain the RFC types. Most freshers say sync and async (SAP ABAP interview)
+
+RFC = remote function call: your program calls a function module in another system through an SM59 destination. There are five types:
+
+1. sRFC (synchronous): CALL FUNCTION ... DESTINATION, you wait for the answer.
+2. aRFC (asynchronous): STARTING NEW TASK, you move on, the result can come back later.
+3. tRFC (transactional): IN BACKGROUND TASK, sent at COMMIT WORK, executed exactly once even after a connection failure, but not guaranteed in order. Monitor: SM58.
+4. qRFC (queued): exactly once AND in order (SMQ1 outbound / SMQ2 inbound).
+5. bgRFC (background RFC): SAP's recommended successor to tRFC and qRFC.
+
+Which T-code shows stuck tRFC calls? Comment it.
+
+Send this to a friend with an interview this week.
+
+#sapabap #sapinterview #abapdeveloper #s4hana #rfc

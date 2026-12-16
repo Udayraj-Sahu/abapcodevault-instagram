@@ -3112,5 +3112,139 @@
    "learns_something": true,
    "notes": "fresher: ST22 = dump = crash report, Active Calls = call stack, read top down to the first Z program / experienced: Source Code Extract marks the line with >>>>>, Chosen variables shows values at the crash, an empty mandatory value makes standard code stop on purpose"
   }
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "interview-rfc-types-25d",
+  "topic": "Interviewer asks: explain the RFC types. Most freshers say sync and async (SAP ABAP interview)",
+  "creative": {
+   "concept": "The railway between two systems",
+   "metaphor": "RFC calls are trains between two stations: wait on the platform (sRFC), send and leave (aRFC), a registered parcel delivered once (tRFC), numbered coaches in order (qRFC)",
+   "art": "Indian railway platform at dusk: maroon and cream coaches, signal green and red, warm sodium lamps, slate track, purple-orange sky",
+   "palette": [
+    "#2A1F3D",
+    "#7A1F2B",
+    "#F3E6C8",
+    "#2FD07A",
+    "#FFC56B"
+   ],
+   "hook_type": "interviewer question rolled in as train coaches over the interview on a platform",
+   "first_frame": "railway platform at dusk with the interviewer and the fresher, maroon coach headlines 'Interviewer asks: explain the RFC types'",
+   "asker": "the interviewer on the platform: 'Explain the RFC types.' then 'That's two of five.'",
+   "breaks": [
+    "the fresher's 'sync + async' coach uncouples and rolls away",
+    "tRFC parcels 2 then 1 arrive out of order and the order price ends at Rs 100"
+   ],
+   "camera": [
+    "close on the interview at station A",
+    "push to the fresher",
+    "wide reveal of both stations",
+    "pan following the trains for sRFC and aRFC",
+    "wide for the parcel and the red signal",
+    "truck to station B for the order",
+    "rise for bgRFC",
+    "wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push on the interview",
+     "from": "station A, dolly 0.05",
+     "to": "dolly 0.09",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "push to the fresher",
+     "from": "dolly 0.09",
+     "to": "dolly 0.18",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "name",
+     "move": "big pull-back to reveal both stations",
+     "from": "station A",
+     "to": "centre, dolly -0.62",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "sa",
+     "move": "pan left to right following the train with a slight roll",
+     "from": "x -200",
+     "to": "x 200, dolly -0.42",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "t",
+     "move": "settle to a centred wide on the signal",
+     "from": "x 200",
+     "to": "centre, dolly -0.5",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "q",
+     "move": "truck right to station B",
+     "from": "centre",
+     "to": "station B, dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "bg",
+     "move": "crane up to a high centre view",
+     "from": "station B",
+     "to": "y -60, dolly -0.4",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back",
+     "from": "centre",
+     "to": "dolly -0.74",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous railway line between system A and system B",
+    "the fresher's coach uncouples and rolls out",
+    "the out-of-order parcel train is replaced by the numbered queue train"
+   ],
+   "typography": "cream bold sans on maroon coach bodies, white destination boards with coloured end stripes, mono for statements and T-codes",
+   "animations": {
+    "headline_reveal": "each line rolls in from the right as a train coach and couples to the previous with a small bump",
+    "wrong_answer": "the fresher's 'sync + async' coach uncouples and rolls away down the track",
+    "object_entrance": "trains slide in along the track between the stations",
+    "emphasis": "a railway signal lamp switches from red to green over the key item",
+    "labels": "white coach destination boards with coloured end stripes: plain meaning big, term small in mono",
+    "numbers": "numbered parcels 1 and 2 with prices arrive out of order, then in order"
+   },
+   "scenes": [
+    "hook: interview on the platform, fresher says sync and async",
+    "ask: that's two of five, coach rolls away",
+    "name: RFC, SM59 destination, two stations",
+    "sa: sRFC waits, aRFC moves on",
+    "t: tRFC parcel, red signal, exactly once",
+    "q: out of order price, qRFC in order",
+    "bg: bgRFC successor, SM58",
+    "recap: five boards, comment question, send prompt"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: RFC = remote function call through an SM59 destination; sync waits, async does not / experienced: tRFC exactly once at COMMIT WORK but unordered (SM58), qRFC ordered (SMQ1/SMQ2), bgRFC is the recommended successor"
+  }
  }
 ]

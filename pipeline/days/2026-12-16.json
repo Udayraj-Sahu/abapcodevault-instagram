@@ -635,6 +635,218 @@
     "learns_something": true,
     "notes": "fresher: ST22 = dump = crash report, Active Calls = call stack, read top down to the first Z program / experienced: Source Code Extract marks the line with >>>>>, Chosen variables shows values at the crash, an empty mandatory value makes standard code stop on purpose"
    }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "time": "21:15",
+   "slug": "interview-rfc-types-25d",
+   "tag": "INTERVIEW QUESTION",
+   "voice": "bm_daniel",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#FFC56B",
+    "bg": "dusk",
+    "captions": "lower",
+    "motion": "cut",
+    "sfx": "soft",
+    "voice": "bm_daniel",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "r4f9e2"
+   },
+   "yt_title": "SAP ABAP Interview: RFC Types (sRFC, tRFC, qRFC)",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: explain the RFC types. Most freshers say: sync, and async.",
+     "spoken": "Interviewer asks: explain the RFC types. Most freshers say: sync, and async."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "That's two of five, the interviewer says. Here are all five.",
+     "spoken": "That's two of five, the interviewer says. Here are all five."
+    },
+    {
+     "kind": "scene",
+     "scene": "name",
+     "voiceover": "RFC means remote function call. Your program calls a function module in another system, through a destination in S M fifty nine. Think of trains between two stations.",
+     "spoken": "RFC means remote function call. Your program calls a function module in another system, through a destination in SM59. Think of trains between two stations."
+    },
+    {
+     "kind": "scene",
+     "scene": "sa",
+     "voiceover": "One. Synchronous RFC: you send the train, and wait on the platform until it comes back with the answer. Two. Asynchronous RFC: you send it, and walk away. The answer can come later.",
+     "spoken": "One. Synchronous RFC: you send the train, and wait on the platform until it comes back with the answer. Two. Asynchronous RFC: you send it, and walk away. The answer can come later."
+    },
+    {
+     "kind": "scene",
+     "scene": "t",
+     "voiceover": "Three. Transactional RFC, T R F C: a registered parcel. It leaves at commit work, and even if the line goes down, it arrives exactly once. But not always in order.",
+     "spoken": "Three. Transactional RFC, tRFC: a registered parcel. It leaves at COMMIT WORK, and even if the line goes down, it arrives exactly once. But not always in order."
+    },
+    {
+     "kind": "scene",
+     "scene": "q",
+     "voiceover": "So the price update to one twenty arrives before the one to a hundred, and the order ends up wrong. Four. Queued RFC, Q R F C: exactly once, and in order.",
+     "spoken": "So the price update to ₹120 arrives before the one to ₹100, and the order ends up wrong. Four. Queued RFC, qRFC: exactly once, and in order."
+    },
+    {
+     "kind": "scene",
+     "scene": "bg",
+     "voiceover": "Five. The line that gets you hired: background RFC, B G R F C, is SAP's recommended successor to both. And stuck T R F C calls? Check S M fifty eight.",
+     "spoken": "Five. The line that gets you hired: background RFC, bgRFC, is SAP's recommended successor to both. And stuck tRFC calls? Check SM58."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So: sync waits, async doesn't, T R F C arrives once, Q R F C keeps the order, and B G R F C is the new way. Which T code shows stuck T R F C calls? Comment it. Send this to a friend with an interview this week.",
+     "spoken": "So: sync waits, async doesn't, tRFC arrives once, qRFC keeps the order, and bgRFC is the new way. Which T-code shows stuck tRFC calls? Comment it. Send this to a friend with an interview this week."
+    }
+   ],
+   "caption": "Interviewer asks: explain the RFC types. Most freshers say sync and async (SAP ABAP interview)\n\nRFC = remote function call: your program calls a function module in another system through an SM59 destination. There are five types:\n\n1. sRFC (synchronous): CALL FUNCTION ... DESTINATION, you wait for the answer.\n2. aRFC (asynchronous): STARTING NEW TASK, you move on, the result can come back later.\n3. tRFC (transactional): IN BACKGROUND TASK, sent at COMMIT WORK, executed exactly once even after a connection failure, but not guaranteed in order. Monitor: SM58.\n4. qRFC (queued): exactly once AND in order (SMQ1 outbound / SMQ2 inbound).\n5. bgRFC (background RFC): SAP's recommended successor to tRFC and qRFC.\n\nWhich T-code shows stuck tRFC calls? Comment it.\n\nSend this to a friend with an interview this week.",
+   "hashtags": [
+    "#sapabap",
+    "#sapinterview",
+    "#abapdeveloper",
+    "#s4hana",
+    "#rfc"
+   ],
+   "creative": {
+    "concept": "The railway between two systems",
+    "metaphor": "RFC calls are trains between two stations: wait on the platform (sRFC), send and leave (aRFC), a registered parcel delivered once (tRFC), numbered coaches in order (qRFC)",
+    "art": "Indian railway platform at dusk: maroon and cream coaches, signal green and red, warm sodium lamps, slate track, purple-orange sky",
+    "palette": [
+     "#2A1F3D",
+     "#7A1F2B",
+     "#F3E6C8",
+     "#2FD07A",
+     "#FFC56B"
+    ],
+    "hook_type": "interviewer question rolled in as train coaches over the interview on a platform",
+    "first_frame": "railway platform at dusk with the interviewer and the fresher, maroon coach headlines 'Interviewer asks: explain the RFC types'",
+    "asker": "the interviewer on the platform: 'Explain the RFC types.' then 'That's two of five.'",
+    "breaks": [
+     "the fresher's 'sync + async' coach uncouples and rolls away",
+     "tRFC parcels 2 then 1 arrive out of order and the order price ends at Rs 100"
+    ],
+    "camera": [
+     "close on the interview at station A",
+     "push to the fresher",
+     "wide reveal of both stations",
+     "pan following the trains for sRFC and aRFC",
+     "wide for the parcel and the red signal",
+     "truck to station B for the order",
+     "rise for bgRFC",
+     "wide pull-back recap"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push on the interview",
+      "from": "station A, dolly 0.05",
+      "to": "dolly 0.09",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "push to the fresher",
+      "from": "dolly 0.09",
+      "to": "dolly 0.18",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "name",
+      "move": "big pull-back to reveal both stations",
+      "from": "station A",
+      "to": "centre, dolly -0.62",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "sa",
+      "move": "pan left to right following the train with a slight roll",
+      "from": "x -200",
+      "to": "x 200, dolly -0.42",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "t",
+      "move": "settle to a centred wide on the signal",
+      "from": "x 200",
+      "to": "centre, dolly -0.5",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "q",
+      "move": "truck right to station B",
+      "from": "centre",
+      "to": "station B, dolly -0.2",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "bg",
+      "move": "crane up to a high centre view",
+      "from": "station B",
+      "to": "y -60, dolly -0.4",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back",
+      "from": "centre",
+      "to": "dolly -0.74",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous railway line between system A and system B",
+     "the fresher's coach uncouples and rolls out",
+     "the out-of-order parcel train is replaced by the numbered queue train"
+    ],
+    "typography": "cream bold sans on maroon coach bodies, white destination boards with coloured end stripes, mono for statements and T-codes",
+    "animations": {
+     "headline_reveal": "each line rolls in from the right as a train coach and couples to the previous with a small bump",
+     "wrong_answer": "the fresher's 'sync + async' coach uncouples and rolls away down the track",
+     "object_entrance": "trains slide in along the track between the stations",
+     "emphasis": "a railway signal lamp switches from red to green over the key item",
+     "labels": "white coach destination boards with coloured end stripes: plain meaning big, term small in mono",
+     "numbers": "numbered parcels 1 and 2 with prices arrive out of order, then in order"
+    },
+    "scenes": [
+     "hook: interview on the platform, fresher says sync and async",
+     "ask: that's two of five, coach rolls away",
+     "name: RFC, SM59 destination, two stations",
+     "sa: sRFC waits, aRFC moves on",
+     "t: tRFC parcel, red signal, exactly once",
+     "q: out of order price, qRFC in order",
+     "bg: bgRFC successor, SM58",
+     "recap: five boards, comment question, send prompt"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: RFC = remote function call through an SM59 destination; sync waits, async does not / experienced: tRFC exactly once at COMMIT WORK but unordered (SM58), qRFC ordered (SMQ1/SMQ2), bgRFC is the recommended successor"
+   }
   }
  ]
 }
