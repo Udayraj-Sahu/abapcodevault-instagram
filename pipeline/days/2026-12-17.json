@@ -412,6 +412,413 @@
     "learns_something": true,
     "notes": "fresher: front end (your PC with SAP GUI) vs application server explained with the courier and the letterbox; why a background job cannot reach a PC / experienced: GUI_DOWNLOAD raises NO_BATCH in background; SY-BATCH = 'X' to branch; logical file names via FILE and FILE_GET_NAME instead of hard-coded paths; AL11 to view server files"
    }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "debug_perf",
+   "hook_formula": "situation",
+   "tag": "DEBUGGING & PERFORMANCE",
+   "time": "18:30",
+   "slug": "debug-layer-aware-debugging",
+   "voice": "am_onyx",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#7CB8FF",
+    "bg": "navy",
+    "captions": "lower",
+    "motion": "cut",
+    "sfx": "soft",
+    "voice": "am_onyx",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "75b272c8"
+   },
+   "yt_title": "SAP ABAP Layer-Aware Debugging: Skip Standard Code",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Stuck pressing F five through SAP standard code?",
+     "spoken": "Stuck pressing F5 through SAP standard code?"
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "My user exit is deep inside V A zero two. How do I get there? a teammate asks, at two A M.",
+     "spoken": "My user exit is deep inside VA02. How do I get there? a teammate asks, at 2 AM."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "The junior starts the debugger and presses F five. Screen logic. Pricing. Partners. Hundreds of steps through SAP standard. An hour later, he's still not there.",
+     "spoken": "The junior starts the debugger and presses F5. Screen logic. Pricing. Partners. Hundreds of steps through SAP standard. An hour later, he's still not there."
+    },
+    {
+     "kind": "scene",
+     "scene": "name",
+     "voiceover": "Think of the call as a tall building. Every floor is a layer of code. SAP standard on top, your Z code at the bottom. Layer-aware debugging is an express lift. It stops only on the floors you choose.",
+     "spoken": "Think of the call as a tall building. Every floor is a layer of code. SAP standard on top, your Z code at the bottom. Layer-aware debugging is an express lift. It stops only on the floors you choose."
+    },
+    {
+     "kind": "scene",
+     "scene": "how",
+     "voiceover": "In the debugger, click Configure Debugger Layer. Enter your package, or Z star, as the visible layer. Then press Next Object Set. The lift skips every SAP floor. You land in your Z code.",
+     "spoken": "In the debugger, click Configure Debugger Layer. Enter your package, or Z*, as the visible layer. Then press Next Object Set. The lift skips every SAP floor. You land in your Z code."
+    },
+    {
+     "kind": "scene",
+     "scene": "trap",
+     "voiceover": "The trap seniors know: save it as an object set in S L A D, and reuse it. But hide too much, and you skip the line that's actually broken.",
+     "spoken": "The trap seniors know: save it as an object set in SLAD, and reuse it. But hide too much, and you skip the line that's actually broken."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So: define your layer, hide the rest, and jump with Next Object Set. Which tee code saves object sets? Comment it. Send this to whoever presses F five all night.",
+     "spoken": "So: define your layer, hide the rest, and jump with Next Object Set. Which T-code saves object sets? Comment it. Send this to whoever presses F5 all night."
+    }
+   ],
+   "caption": "Stuck pressing F5 through SAP standard code? SAP ABAP layer-aware debugging\n\nYour user exit (e.g. USEREXIT_SAVE_DOCUMENT in MV45AFZZ) runs deep inside VA02. F5 walks you through screen logic, pricing, partners... hundreds of standard steps.\n\nLayer-aware debugging is an express lift:\n1. In the debugger click Configure Debugger Layer.\n2. Make your package (or Z*) the visible layer.\n3. Press Next Object Set (Ctrl+Shift+F5): the debugger jumps straight to the next visible code, your Z code.\n\nSenior tips: save the layer as an object set / debugger profile in transaction SLAD and reuse it. Don't hide the layer you suspect, or you skip the broken line.\n\nWhich T-code saves object sets? Comment it, and send this to whoever presses F5 all night.",
+   "hashtags": [
+    "#sapabap",
+    "#abapdebugging",
+    "#sapdeveloper",
+    "#s4hana",
+    "#saptips"
+   ],
+   "creative": {
+    "concept": "The express lift through the call stack",
+    "metaphor": "the VA02 call is a tall building, every floor a layer of code (SAP standard above, your Z code in the basement); F5 is taking the stairs floor by floor; layer-aware debugging is an express lift that stops only on the floors you choose",
+    "art": "blueprint-navy building cross-section on a fine grid, brass floor plaques, a warm lit lift car in a dark shaft, steel-blue accent, green Z floor",
+    "palette": [
+     "#0E1A33",
+     "#16264A",
+     "#7CB8FF",
+     "#D9B56A",
+     "#43C59E"
+    ],
+    "hook_type": "situation question behind lift doors over a very wide building section, F5 PRESSES counter display at 412",
+    "first_frame": "very wide blueprint building with 8 floors from 'SAP GUI screen' down to 'YOUR Z CODE', lift-door headline 'Stuck pressing F5 through SAP code?', red F5 counter",
+    "asker": "teammate on call at 2 AM on the Z floor: 'How do I get there?'",
+    "breaks": [
+     "the junior walks down the stairs floor by floor while the F5 counter climbs to hundreds; OUT OF ORDER tape is slapped over the stairs"
+    ],
+    "camera": [
+     "very wide hold on the whole building",
+     "push down to the Z floor and the teammate",
+     "tilt down the stairs following the junior",
+     "pull back to the whole building",
+     "rise to the lift at the top, then ride down the shaft with the car",
+     "pull back from the Z floor",
+     "very wide recap"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "very wide slow rise",
+      "from": "mid building, dolly -1.05",
+      "to": "dolly -1.0",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "push down to the Z floor with a small roll",
+      "from": "whole building",
+      "to": "Z floor, dolly -0.16, roll +0.7 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "tilt down the stairs following the junior",
+      "from": "floor 1",
+      "to": "floor 4, dolly -0.38",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "name",
+      "move": "pull back to the whole building",
+      "from": "floor 4",
+      "to": "dolly -1.0, roll -0.3 deg",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "how",
+      "move": "rise to the lift car at the top, then fall with it down the shaft",
+      "from": "top floor at the shaft",
+      "to": "Z floor, dolly -0.26",
+      "easing": "ease-in",
+      "speed": "fast"
+     },
+     {
+      "shot": "trap",
+      "move": "pull up and back from the Z floor with a roll",
+      "from": "Z floor",
+      "to": "dolly -0.62, roll +0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "very wide pull-back",
+      "from": "lower floors",
+      "to": "dolly -1.12",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous building from the top floor to the Z basement",
+     "the stairs route is taped OUT OF ORDER and the lift car lights up",
+     "the lift car rides down the shaft and its doors become the next headline"
+    ],
+    "typography": "headlines behind brushed-steel lift doors with a brass frame, white heavy sans with steel-blue key words, brass plaques for labels, a glowing red/green floor indicator for numbers",
+    "animations": {
+     "headline_reveal": "two steel lift door panels slide apart to reveal the headline inside a brass frame",
+     "wrong_answer": "a red and white OUT OF ORDER barrier tape is slapped diagonally across the stairs plan",
+     "object_entrance": "cards rise into place like an arriving lift car with a small settle bounce",
+     "emphasis": "a glowing lift call-button ring pulses around the key item",
+     "labels": "brass floor plaques with engraved border: plain meaning big, term small in mono",
+     "numbers": "a black lift floor indicator: F5 PRESSES counting up, then FLOOR 1..7 then Z in green"
+    },
+    "scenes": [
+     "hook: lift-door headline, F5 counter 412",
+     "ask: teammate on the Z floor, USEREXIT_SAVE_DOCUMENT plaque",
+     "break: junior on the stairs, counter climbs, OUT OF ORDER tape",
+     "name: floors = layers, express lift = layer-aware debugging",
+     "how: 3 steps card, Next Object Set, lift rides to Z",
+     "trap: object set in SLAD, hide too much",
+     "recap: 3 plaques, comment question"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the call stack as floors of a building, layer = group of code (SAP standard vs your Z code), why F5 is slow / experienced: Configure Debugger Layer with package or Z* as the visible layer, Next Object Set (Ctrl+Shift+F5) jumps to the next visible code; save object sets / profiles in SLAD; keep the suspect layer visible"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "tag": "INTERVIEW QUESTION",
+   "time": "21:15",
+   "slug": "interview-smartform-vs-adobe-form-25d",
+   "voice": "am_fenrir",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#2EE6A6",
+    "bg": "wine",
+    "captions": "lower",
+    "motion": "cut",
+    "sfx": "soft",
+    "voice": "am_fenrir",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "b4711bab"
+   },
+   "yt_title": "SAP ABAP Interview: SmartForm vs Adobe Form",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: SmartForm versus Adobe Form. Most freshers say: Adobe is just newer.",
+     "spoken": "Interviewer asks: SmartForm vs Adobe Form. Most freshers say: Adobe is just newer."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "That's not a difference, the interviewer says. What actually changes?",
+     "spoken": "That's not a difference, the interviewer says. What actually changes?"
+    },
+    {
+     "kind": "scene",
+     "scene": "name",
+     "voiceover": "First, a form is the template that turns your data into a printed invoice or a PDF. Think of two print shops.",
+     "spoken": "First, a form is the template that turns your data into a printed invoice or a PDF. Think of two print shops."
+    },
+    {
+     "kind": "scene",
+     "scene": "smart",
+     "voiceover": "One. A SmartForm is built inside SAP, in transaction SMARTFORMS. It's the in-house press. You place windows on a page, and SAP generates a function module that prints it.",
+     "spoken": "One. A SmartForm is built inside SAP, in transaction SMARTFORMS. It's the in-house press. You place windows on a page, and SAP generates a function module that prints it."
+    },
+    {
+     "kind": "scene",
+     "scene": "adobe",
+     "voiceover": "Two. An Adobe Form lives in transaction S F P. The data comes in through an interface. The layout is drawn in Adobe's designer. Then a separate server renders it: Adobe Document Services. That's the outside studio.",
+     "spoken": "Two. An Adobe Form lives in transaction SFP. The data comes in through an interface. The layout is drawn in Adobe's designer. Then a separate server renders it: Adobe Document Services. That's the outside studio."
+    },
+    {
+     "kind": "scene",
+     "scene": "diff",
+     "voiceover": "So Adobe gives a real PDF, even a fillable one users can type into. SmartForm output must be converted to PDF. For new S four HANA forms, SAP recommends Adobe.",
+     "spoken": "So Adobe gives a real PDF, even a fillable one users can type into. SmartForm output must be converted to PDF. For new S/4HANA forms, SAP recommends Adobe."
+    },
+    {
+     "kind": "scene",
+     "scene": "hire",
+     "voiceover": "The line that gets you hired: never hard-code the generated function module. Ask for it with S S F function module name, or F P function module name. The name differs per system.",
+     "spoken": "The line that gets you hired: never hard-code the generated function module. Ask for it with SSF function module name, or FP function module name. The name differs per system."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So: SmartForm prints inside SAP. Adobe needs A D S, and gives real PDFs. And never hard-code the function name. Which tee code opens Adobe Forms? Comment it. Send this to a friend with an interview this week.",
+     "spoken": "So: SmartForm prints inside SAP. Adobe needs ADS, and gives real PDFs. And never hard-code the function name. Which T-code opens Adobe Forms? Comment it. Send this to a friend with an interview this week."
+    }
+   ],
+   "caption": "Interviewer asks: SmartForm vs Adobe Form. Most freshers say Adobe is just newer (SAP ABAP interview)\n\nA form = the template that turns your data into a printed invoice or PDF.\n\n1. SmartForm (T-code SMARTFORMS): built inside SAP, windows on a page, SAP generates a function module that prints. Output is OTF, converted to PDF if you need one.\n2. Adobe Form (T-code SFP): interface brings the data, context picks it, layout drawn in Adobe LiveCycle Designer, rendered by a separate server: ADS (Adobe Document Services). Real PDF, even fillable/interactive forms.\n3. For new S/4HANA output, SAP recommends Adobe Forms; SmartForms are still supported.\n\nThe line that gets you hired: never hard-code the generated FM name. Use SSF_FUNCTION_MODULE_NAME (SmartForm) or FP_FUNCTION_MODULE_NAME (Adobe, between FP_JOB_OPEN and FP_JOB_CLOSE). The generated name differs per system.\n\nWhich T-code opens Adobe Forms? Comment it. Send this to a friend with an SAP interview this week.",
+   "hashtags": [
+    "#sapabap",
+    "#sapinterview",
+    "#abapdeveloper",
+    "#adobeforms",
+    "#smartforms"
+   ],
+   "creative": {
+    "concept": "Two print shops on one street",
+    "metaphor": "a form is a print job; a SmartForm is the in-house press inside the SAP building; an Adobe Form is an outside design studio whose layouts are rendered by a separate machine, ADS, that outputs real (even fillable) PDFs",
+    "art": "wine-dark night street with warm windows, cream paper, letterpress steel rollers, an amber studio sign, a mint-glowing render server and cable",
+    "palette": [
+     "#2B1220",
+     "#40192D",
+     "#F6EEDC",
+     "#2EE6A6",
+     "#F2B84B"
+    ],
+    "hook_type": "interviewer question pressed onto cream paper by a letterpress over a very wide street, with the fresher's 'Adobe is just newer.' card waiting at a shredder",
+    "first_frame": "very wide street: interview desk, SAP building with press, outside studio, ADS server; letterpress headline 'SmartForm vs Adobe Form?'; the wrong answer card on the shredder",
+    "asker": "the interviewer at the desk: 'That's not a difference. What actually changes?'",
+    "breaks": [
+     "the 'Adobe is just newer' card is shredded",
+     "SmartForm output comes out as OTF pages that must be converted"
+    ],
+    "camera": [
+     "very wide street hold",
+     "push to the interview desk",
+     "pull back over both shops",
+     "push into the in-house press",
+     "track right from the studio along the cable to ADS",
+     "push close on the PDF tray",
+     "travel back to the desk for the hire line",
+     "very wide recap"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "very wide slow drift",
+      "from": "x -200, dolly -0.95",
+      "to": "x -160, dolly -0.90",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "push to the interview desk with a small roll",
+      "from": "street",
+      "to": "desk, dolly -0.06, roll -0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "name",
+      "move": "pull back over both print shops",
+      "from": "desk",
+      "to": "between shops, dolly -0.72",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "smart",
+      "move": "push into the in-house press",
+      "from": "wide",
+      "to": "press, dolly -0.28, roll +0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "adobe",
+      "move": "track right from the studio easel along the cable to the ADS server",
+      "from": "studio",
+      "to": "ADS, dolly -0.36",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "diff",
+      "move": "push close on the PDF tray with a counter-roll",
+      "from": "ADS",
+      "to": "dolly -0.16, roll -0.7 deg",
+      "easing": "ease-in",
+      "speed": "medium"
+     },
+     {
+      "shot": "hire",
+      "move": "long travel back left to the interview desk",
+      "from": "ADS",
+      "to": "desk, dolly -0.28",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "recap",
+      "move": "very wide pull-back over the whole street",
+      "from": "desk",
+      "to": "dolly -1.1",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous street from the interview desk to the render server",
+     "the shredded answer strips fall as the camera pulls back",
+     "the studio layout travels down the glowing cable and comes out of ADS as a PDF"
+    ],
+    "typography": "headlines letterpressed in heavy black on cream paper with crop marks and mint key words, proof-sheet labels, a round press page counter, mono for code",
+    "animations": {
+     "headline_reveal": "letterpress: a steel type block presses down onto cream paper and lifts, leaving the inked line",
+     "wrong_answer": "the fresher's answer card is fed into a paper shredder and falls out as strips",
+     "object_entrance": "printed pages feed out of the press rollers one by one",
+     "emphasis": "a mint ink-stamp ellipse thumps around the key item",
+     "labels": "cream proof sheets with crop marks and a coloured top band, unrolling left to right: plain meaning big, term small in mono",
+     "numbers": "a round black press page counter showing 1, 2, 3, 4"
+    },
+    "scenes": [
+     "hook: letterpress question, wrong answer at the shredder",
+     "ask: answer shredded, interviewer asks what changes",
+     "name: form = template, two print shops",
+     "smart: in-house press, SMARTFORMS, generated FM, OTF pages",
+     "adobe: SFP interface, Adobe designer, ADS render server",
+     "diff: real/fillable PDF, OTF conversion, SAP recommends Adobe for new S/4HANA forms",
+     "hire: SSF_FUNCTION_MODULE_NAME / FP_FUNCTION_MODULE_NAME code",
+     "recap: 3 proofs, comment question"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: a form explained first (data in, invoice out) with the two print shops; SmartForm vs Adobe in plain words / experienced: SmartForm FM name differs per system, get it with SSF_FUNCTION_MODULE_NAME; Adobe needs ADS and uses FP_FUNCTION_MODULE_NAME; SmartForm output is OTF; SAP recommends Adobe Forms for new S/4HANA output"
+   }
   }
  ]
 }

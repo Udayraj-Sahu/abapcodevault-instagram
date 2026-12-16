@@ -1,0 +1,17 @@
+Client says: the report works. The night job fails. SAP ABAP background job and GUI_DOWNLOAD
+
+Same program, same variant: SE38 saves the file, SM37 shows the job cancelled at night.
+
+The cause: GUI_DOWNLOAD (and CL_GUI_FRONTEND_SERVICES) hand the file to YOUR PC through SAP GUI, the front end. A background job has no SAP GUI and no PC, so it raises NO_BATCH.
+
+The fix: write on the application server:
+OPEN DATASET lv_file FOR OUTPUT IN TEXT MODE ENCODING DEFAULT.
+TRANSFER lv_line TO lv_file.
+CLOSE DATASET lv_file.
+Check the files in AL11.
+
+Senior tips: SY-BATCH = 'X' in background, so one program can do both. Never hard-code the path: logical file names from transaction FILE (FILE_GET_NAME).
+
+Which T-code shows server files? Comment it, and send this to whoever's night job keeps failing.
+
+#sapabap #sapdeveloper #backgroundjob #s4hana #sapproject

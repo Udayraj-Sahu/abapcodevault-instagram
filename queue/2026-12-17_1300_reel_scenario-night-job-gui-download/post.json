@@ -1,0 +1,116 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-17",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "The courier at the empty house",
+    "metaphor": "GUI_DOWNLOAD is a courier who must ring your doorbell and hand the file to your PC; a night job sends him to a dark house with nobody home; OPEN DATASET drops the file in the SAP server's letterbox, which is always there",
+    "art": "Indian residential street at dusk turning to deep plum night: warm window light, sodium street lamps, a lit server building, orange letterbox and scooter, neon headline sign",
+    "palette": [
+      "#120E1E",
+      "#3A2346",
+      "#F3C9A0",
+      "#FF8A3D",
+      "#2E5AAC"
+    ],
+    "hook_type": "contrast hook in a neon sign over a night street with a flip clock at 02:00 and a red Cancelled job row",
+    "first_frame": "wide night street: your dark house left, lit SAP server right, neon 'Works by day. Fails at night.', flip clock 02:00, SM37 row 'Cancelled'",
+    "asker": "the client (delivery manager) asks 'Why only at night?'",
+    "breaks": [
+      "by day the courier delivers to the lit house and the file lands on the PC; at night the house is dark, the bell rings, nobody opens, the job row turns Cancelled"
+    ],
+    "camera": [
+      "very wide street drift",
+      "push to your house window",
+      "pull back as the courier rides from day into night",
+      "push to the dark doorstep and the bell",
+      "truck right to the server letterbox",
+      "crane up over the street",
+      "very wide pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "very wide slow drift",
+        "from": "x 0, dolly -0.70",
+        "to": "x 40, dolly -0.66",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "push into the house window with a small roll",
+        "from": "street",
+        "to": "house, dolly -0.08, roll +0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "pull back and pan right with the courier as day turns to night",
+        "from": "house",
+        "to": "x -100, dolly -0.5",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "cause",
+        "move": "push to the dark doorstep with a counter-roll",
+        "from": "street",
+        "to": "house door, dolly -0.18, roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "long truck right to the server letterbox",
+        "from": "house",
+        "to": "server, dolly -0.26",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "trap",
+        "move": "crane up over the street",
+        "from": "server",
+        "to": "y -80, dolly -0.62",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back",
+        "from": "above the street",
+        "to": "dolly -0.95",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous street from your house to the SAP server",
+      "day sky darkens into night inside the break shot",
+      "the courier turns around at the dark door and rides to the server letterbox"
+    ],
+    "typography": "neon-tube headlines with orange glow and underlined key words, enamel house-number plates for labels, mono for code",
+    "animations": {
+      "headline_reveal": "neon sign letters buzz on one by one with a flicker",
+      "wrong_answer": "the junior's guess sticky notes are blown off by a night gust and tumble out of frame",
+      "object_entrance": "the file envelope slides into the orange letterbox slot",
+      "emphasis": "a porch light clicks on and glows over the key line",
+      "labels": "blue and purple enamel house number plates with screws: plain meaning big, term small in mono",
+      "numbers": "a split flip clock turning 14:00 into 02:00"
+    },
+    "scenes": [
+      "hook: neon 'Works by day. Fails at night.', clock 02:00, SM37 Cancelled",
+      "ask: client asks why only at night",
+      "break: day delivery works, sticky-note guesses, night job cancelled, notes blown away",
+      "cause: front end vs app server plates, courier rings at the dark house, GUI_DOWNLOAD code with NO_BATCH",
+      "fix: courier drops the file in the server letterbox, OPEN DATASET / TRANSFER / CLOSE DATASET, AL11",
+      "trap: SY-BATCH branch code, logical file name FILE",
+      "recap: 3 plates, comment question"
+    ]
+  },
+  "yt_title": "SAP ABAP Background Job Fails: GUI_DOWNLOAD Fix"
+}
