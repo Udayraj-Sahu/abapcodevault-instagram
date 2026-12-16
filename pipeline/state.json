@@ -1,7 +1,7 @@
 {
   "handle": "@abapcodevault",
   "mode": "reels_only",
-  "last_queued_date": "2026-12-13",
+  "last_queued_date": "2026-12-17",
   "history": [
     "4 ABAP 7.40 syntax tricks (old vs new)",
     "sy-subrc cheat sheet",
@@ -178,6 +178,26 @@
       "date": "2026-12-13",
       "slug": "interview-lock-objects-25d",
       "topic": "Interviewer asks: what is a lock object? SAP ABAP lock objects, ENQUEUE and DEQUEUE. Most freshers say it locks the table"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "cds-rap-day06-hana-performance-rules",
+      "topic": "5 habits quietly slow down every HANA report: SAP ABAP on HANA performance rules"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "scenario-night-job-gui-download",
+      "topic": "Client says: the report works. The night job fails. SAP ABAP background job and GUI_DOWNLOAD"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "debug-layer-aware-debugging",
+      "topic": "Stuck pressing F5 through SAP standard code? SAP ABAP layer-aware debugging"
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "interview-smartform-vs-adobe-form-25d",
+      "topic": "Interviewer asks: SmartForm vs Adobe Form. Most freshers say Adobe is just newer (SAP ABAP interview)"
     }
   ],
   "recent_formats": {
@@ -739,6 +759,10 @@
       {
         "date": "2026-12-13",
         "note": "Main run 02:07. Insights 12 Dec 13:19 (no newer report): 11 Dec pillars after ~1 day: interview user-exit/BAdI 1,770 views (9.7 s, 80% skip, 37 saves), scenario OR vs TA 1,562 (8.1 s, 74%, 18 saves), CDS day02 653 (11.5 s best watch), debug RFC breakpoint 340 (7.0 s, 77%) = weakest pillar so far; IDoc inbound 55,962. Decision: keep the four pillars until the 24 Dec comparison; give the debug reel a concrete proof object at t = 0 (the order item price 1,250.00 -> 0.00) instead of an abstract situation. Today: CDS Day 4 GROUP BY / HAVING, scenario SY-TCODE check skips BAPI web orders, debug watchpoint, interview lock objects."
+      },
+      {
+        "date": "2026-12-17",
+        "note": "Main run 02:07. Insights 16 Dec 12:58: interview pillar still leads (LUW 2,283 views, lock objects 1,954 / 9.9 s / 67% skip); best non-interview = debug background job 2,384 views, 10.2 s, 58 saves, 17 sends; scenarios 1,357-1,693; CDS series weakest reach (day04 953, day05 343 after 3 h, 4.3 s watch). No formula has 5+ reels over 85% skip, no breakout. Decision: keep the four pillars until the 24 Dec comparison; CDS Day 6 tests the 'number' hook with a concrete proof object at t = 0 (receipt TRIPS 1,000). Today: CDS Day 6 HANA performance rules, scenario night job GUI_DOWNLOAD (NO_BATCH, OPEN DATASET), debug layer-aware debugging, interview SmartForm vs Adobe Form."
       }
     ],
     "story": {

@@ -1,0 +1,127 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-17",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "Two print shops on one street",
+    "metaphor": "a form is a print job; a SmartForm is the in-house press inside the SAP building; an Adobe Form is an outside design studio whose layouts are rendered by a separate machine, ADS, that outputs real (even fillable) PDFs",
+    "art": "wine-dark night street with warm windows, cream paper, letterpress steel rollers, an amber studio sign, a mint-glowing render server and cable",
+    "palette": [
+      "#2B1220",
+      "#40192D",
+      "#F6EEDC",
+      "#2EE6A6",
+      "#F2B84B"
+    ],
+    "hook_type": "interviewer question pressed onto cream paper by a letterpress over a very wide street, with the fresher's 'Adobe is just newer.' card waiting at a shredder",
+    "first_frame": "very wide street: interview desk, SAP building with press, outside studio, ADS server; letterpress headline 'SmartForm vs Adobe Form?'; the wrong answer card on the shredder",
+    "asker": "the interviewer at the desk: 'That's not a difference. What actually changes?'",
+    "breaks": [
+      "the 'Adobe is just newer' card is shredded",
+      "SmartForm output comes out as OTF pages that must be converted"
+    ],
+    "camera": [
+      "very wide street hold",
+      "push to the interview desk",
+      "pull back over both shops",
+      "push into the in-house press",
+      "track right from the studio along the cable to ADS",
+      "push close on the PDF tray",
+      "travel back to the desk for the hire line",
+      "very wide recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "very wide slow drift",
+        "from": "x -200, dolly -0.95",
+        "to": "x -160, dolly -0.90",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "push to the interview desk with a small roll",
+        "from": "street",
+        "to": "desk, dolly -0.06, roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "name",
+        "move": "pull back over both print shops",
+        "from": "desk",
+        "to": "between shops, dolly -0.72",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "smart",
+        "move": "push into the in-house press",
+        "from": "wide",
+        "to": "press, dolly -0.28, roll +0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "adobe",
+        "move": "track right from the studio easel along the cable to the ADS server",
+        "from": "studio",
+        "to": "ADS, dolly -0.36",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "diff",
+        "move": "push close on the PDF tray with a counter-roll",
+        "from": "ADS",
+        "to": "dolly -0.16, roll -0.7 deg",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "hire",
+        "move": "long travel back left to the interview desk",
+        "from": "ADS",
+        "to": "desk, dolly -0.28",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back over the whole street",
+        "from": "desk",
+        "to": "dolly -1.1",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous street from the interview desk to the render server",
+      "the shredded answer strips fall as the camera pulls back",
+      "the studio layout travels down the glowing cable and comes out of ADS as a PDF"
+    ],
+    "typography": "headlines letterpressed in heavy black on cream paper with crop marks and mint key words, proof-sheet labels, a round press page counter, mono for code",
+    "animations": {
+      "headline_reveal": "letterpress: a steel type block presses down onto cream paper and lifts, leaving the inked line",
+      "wrong_answer": "the fresher's answer card is fed into a paper shredder and falls out as strips",
+      "object_entrance": "printed pages feed out of the press rollers one by one",
+      "emphasis": "a mint ink-stamp ellipse thumps around the key item",
+      "labels": "cream proof sheets with crop marks and a coloured top band, unrolling left to right: plain meaning big, term small in mono",
+      "numbers": "a round black press page counter showing 1, 2, 3, 4"
+    },
+    "scenes": [
+      "hook: letterpress question, wrong answer at the shredder",
+      "ask: answer shredded, interviewer asks what changes",
+      "name: form = template, two print shops",
+      "smart: in-house press, SMARTFORMS, generated FM, OTF pages",
+      "adobe: SFP interface, Adobe designer, ADS render server",
+      "diff: real/fillable PDF, OTF conversion, SAP recommends Adobe for new S/4HANA forms",
+      "hire: SSF_FUNCTION_MODULE_NAME / FP_FUNCTION_MODULE_NAME code",
+      "recap: 3 proofs, comment question"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: SmartForm vs Adobe Form"
+}

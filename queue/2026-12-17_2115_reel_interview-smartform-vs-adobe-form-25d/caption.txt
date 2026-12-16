@@ -1,0 +1,13 @@
+Interviewer asks: SmartForm vs Adobe Form. Most freshers say Adobe is just newer (SAP ABAP interview)
+
+A form = the template that turns your data into a printed invoice or PDF.
+
+1. SmartForm (T-code SMARTFORMS): built inside SAP, windows on a page, SAP generates a function module that prints. Output is OTF, converted to PDF if you need one.
+2. Adobe Form (T-code SFP): interface brings the data, context picks it, layout drawn in Adobe LiveCycle Designer, rendered by a separate server: ADS (Adobe Document Services). Real PDF, even fillable/interactive forms.
+3. For new S/4HANA output, SAP recommends Adobe Forms; SmartForms are still supported.
+
+The line that gets you hired: never hard-code the generated FM name. Use SSF_FUNCTION_MODULE_NAME (SmartForm) or FP_FUNCTION_MODULE_NAME (Adobe, between FP_JOB_OPEN and FP_JOB_CLOSE). The generated name differs per system.
+
+Which T-code opens Adobe Forms? Comment it. Send this to a friend with an SAP interview this week.
+
+#sapabap #sapinterview #abapdeveloper #adobeforms #smartforms
