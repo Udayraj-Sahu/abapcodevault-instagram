@@ -214,6 +214,217 @@
     "learns_something": true,
     "notes": "fresher: why two SELECTs are slower, CTE = named middle result kept in the DB / experienced: + prefix mandatory, every CTE must be used (syntax error otherwise), WITH needs 7.51+; grouped by waerk so currencies are not mixed; INTO TABLE so no ENDWITH needed"
    }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "scenario",
+   "hook_formula": "client_says",
+   "time": "13:00",
+   "slug": "scenario-user-settings-decimal",
+   "tag": "REAL PROJECT SCENARIO",
+   "voice": "bm_george",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#FF6B5B",
+    "bg": "light",
+    "captions": "lower",
+    "motion": "cut",
+    "sfx": "soft",
+    "voice": "bm_george",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "u9a31f"
+   },
+   "yt_title": "SAP ABAP Bug: Works for Everyone Except One User",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Client says: the payment file works for everyone, except Priya.",
+     "spoken": "Client says: the payment file works for everyone, except Priya."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Same program. Same data. So why only her? the lead asks.",
+     "spoken": "Same program. Same data. So why only her? the lead asks."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "The junior checks authorization in S U fifty three. Fine. Checks if the code changed. No. Debugs with his own user, and it works. Dead end.",
+     "spoken": "The junior checks authorization in SU53. Fine. Checks if the code changed. No. Debugs with his own user, and it works. Dead end."
+    },
+    {
+     "kind": "scene",
+     "scene": "cause",
+     "voiceover": "The difference isn't in the code. It's in Priya's own user settings. Her decimal notation puts a comma where Rahul puts a point. That's called user defaults, in S U zero one.",
+     "spoken": "The difference isn't in the code. It's in Priya's own user settings. Her decimal notation puts a comma where Rahul puts a point. That's called user defaults, in SU01."
+    },
+    {
+     "kind": "scene",
+     "scene": "code",
+     "voiceover": "The program builds the file with WRITE TO. WRITE formats the amount the way each user likes it. For Priya, it becomes one point two three four, comma fifty. The bank rejects the file.",
+     "spoken": "The program builds the file with WRITE TO. WRITE formats the amount the way each user likes it. For Priya, it becomes 1.234,50. The bank rejects the file."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "The fix: for files and interfaces, use a string template with NUMBER equals RAW. It always writes one two three four point fifty, whoever runs it. For dates, use DATE equals ISO.",
+     "spoken": "The fix: for files and interfaces, use a string template with NUMBER = RAW. It always writes 1234.50, whoever runs it. For dates, use DATE = ISO."
+    },
+    {
+     "kind": "scene",
+     "scene": "trap",
+     "voiceover": "The trap seniors know: a background job uses the settings of the job's step user, not yours. So check that user in S U zero one, on the Defaults tab.",
+     "spoken": "The trap seniors know: a background job uses the settings of the job's step user, not yours. So check that user in SU01, on the Defaults tab."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So: same code, different user settings. Never build a file in the user's format. Which S U zero one tab holds decimal notation? Comment it. And send this to whoever still debugs with their own user.",
+     "spoken": "So: same code, different user settings. Never build a file in the user's format. Which SU01 tab holds decimal notation? Comment it. And send this to whoever still debugs with their own user."
+    }
+   ],
+   "caption": "Client says: the payment file works for everyone, except Priya. SAP ABAP user settings bug (SU01 decimal notation)\n\nSame program, same data. The junior checks SU53, checks for code changes, debugs with his own user: everything works.\n\nThe real cause: each user has their own defaults in SU01 (Defaults tab): decimal notation and date format. WRITE ... TO formats amounts in the user's format, so for Priya 1,234.50 becomes 1.234,50 and the bank rejects the file.\n\nFix for files and interfaces, independent of the user:\nlv_text = |{ lv_amount NUMBER = RAW }|.   \" 1234.50\nlv_date = |{ sy-datum DATE = ISO }|.      \" 2026-12-16\n\nSenior trap: a background job runs with the settings of the job step user (SM36), not yours. Check that user in SU01.\n\nWhich SU01 tab holds decimal notation? Comment it.\n\nSend this to whoever still debugs with their own user.",
+   "hashtags": [
+    "#sapabap",
+    "#sapdeveloper",
+    "#abapdebugging",
+    "#s4hana",
+    "#sapproject"
+   ],
+   "creative": {
+    "concept": "Two identical desks",
+    "metaphor": "same program at two desks; the only difference is hidden on each user's ID badge: their own number format",
+    "art": "bright accounts office, cool grey-mint walls, navy ink, coral for wrong, sunflower yellow highlights, a BANK window on the back wall",
+    "palette": [
+     "#E3ECEC",
+     "#1B2A41",
+     "#FF6B5B",
+     "#FFD23F",
+     "#2BB673"
+    ],
+    "hook_type": "client_says on a split-flap board over two desks, one REJECTED",
+    "first_frame": "two identical desks, left monitor SENT, right monitor REJECTED, split-flap board WORKS FOR EVERYONE EXCEPT PRIYA",
+    "asker": "the team lead: 'Same program, same data. So why only her?'",
+    "breaks": [
+     "the junior's three guesses (SU53, code changed, debug with my user) each fail",
+     "the bank rejects Priya's file 1.234,50"
+    ],
+    "camera": [
+     "wide on both desks",
+     "push to the lead",
+     "push to Priya's desk and the junior",
+     "wide for the two badges",
+     "push to Priya's desk for the code",
+     "pan to Rahul's desk for the fix",
+     "rise for the trap",
+     "wide pull-back recap"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow wide drift",
+      "from": "x 0, dolly -0.42",
+      "to": "x 20, dolly -0.38",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "push in to the lead between the desks",
+      "from": "wide",
+      "to": "dolly -0.06",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "truck right to Priya's desk with a slight roll",
+      "from": "centre",
+      "to": "Priya desk, dolly 0.16",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "cause",
+      "move": "pull back to frame both desks",
+      "from": "Priya desk",
+      "to": "dolly -0.34",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "code",
+      "move": "push into Priya's desk",
+      "from": "wide",
+      "to": "Priya desk, dolly 0.24",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "fix",
+      "move": "whip-truck left to Rahul's desk",
+      "from": "Priya desk",
+      "to": "Rahul desk, dolly 0.22",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "trap",
+      "move": "crane up to a high centre view",
+      "from": "Rahul desk",
+      "to": "y -40, dolly -0.3",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back",
+      "from": "centre",
+      "to": "dolly -0.64",
+      "easing": "ease-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous office between two desks",
+     "Priya's monitor flips from REJECTED to SENT when the fix lands"
+    ],
+    "typography": "split-flap board headlines in mono, lanyard ID badges, navy ink on white cards",
+    "animations": {
+     "headline_reveal": "split-flap board: every character flips through letters and settles",
+     "wrong_answer": "each wrong guess card is struck through and falls through a trapdoor in the desk",
+     "object_entrance": "payment files slide out of the printers",
+     "emphasis": "a desk lamp clicks on and lights only the key item",
+     "labels": "lanyard ID badges swinging on their strap: name, plain meaning big, term small in mono",
+     "numbers": "calculator LCD showing 1,234.50 vs 1.234,50"
+    },
+    "scenes": [
+     "hook: two desks, REJECTED on Priya's",
+     "ask: lead asks why only her",
+     "break: three guesses fall through the trapdoor",
+     "cause: badges RAHUL 1,234.50 vs PRIYA 1.234,50, user defaults SU01",
+     "code: WRITE TO in user format, calculator, lamp",
+     "fix: NUMBER = RAW, DATE = ISO",
+     "trap: background job step user",
+     "recap: 3 cards, comment question, send prompt"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: same code can behave differently per user because of user defaults (SU01 Defaults: decimal notation, date format); WRITE TO uses them / experienced: NUMBER = RAW and DATE = ISO in string templates for files; background jobs use the job step user's settings"
+   }
   }
  ]
 }

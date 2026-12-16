@@ -1,0 +1,17 @@
+Client says: the payment file works for everyone, except Priya. SAP ABAP user settings bug (SU01 decimal notation)
+
+Same program, same data. The junior checks SU53, checks for code changes, debugs with his own user: everything works.
+
+The real cause: each user has their own defaults in SU01 (Defaults tab): decimal notation and date format. WRITE ... TO formats amounts in the user's format, so for Priya 1,234.50 becomes 1.234,50 and the bank rejects the file.
+
+Fix for files and interfaces, independent of the user:
+lv_text = |{ lv_amount NUMBER = RAW }|.   " 1234.50
+lv_date = |{ sy-datum DATE = ISO }|.      " 2026-12-16
+
+Senior trap: a background job runs with the settings of the job step user (SM36), not yours. Check that user in SU01.
+
+Which SU01 tab holds decimal notation? Comment it.
+
+Send this to whoever still debugs with their own user.
+
+#sapabap #sapdeveloper #abapdebugging #s4hana #sapproject
