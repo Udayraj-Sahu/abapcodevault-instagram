@@ -3246,5 +3246,264 @@
    "learns_something": true,
    "notes": "fresher: RFC = remote function call through an SM59 destination; sync waits, async does not / experienced: tRFC exactly once at COMMIT WORK but unordered (SM58), qRFC ordered (SMQ1/SMQ2), bgRFC is the recommended successor"
   }
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "cds-rap-day06-hana-performance-rules",
+  "topic": "5 habits quietly slow down every HANA report: SAP ABAP on HANA performance rules",
+  "creative": {
+   "concept": "The supermarket where every column is its own aisle",
+   "metaphor": "HANA's column store is a supermarket where every table column has its own aisle; your program is the billing counter and sends a picker with a trolley; SELECT * walks every aisle, a SELECT in a LOOP is a trip per order, an empty FOR ALL ENTRIES list brings the whole store",
+   "art": "night-lit supermarket: graphite floor, grey shelf units with yellow shelf edges, flat-colour product boxes, lavender accent, ceiling light bars",
+   "palette": [
+    "#24262E",
+    "#5A5F6E",
+    "#F5D547",
+    "#A78BFA",
+    "#F0544F"
+   ],
+   "hook_type": "number hook on a yellow shelf-edge strip over a wide supermarket with a till receipt reading TRIPS 1,000 / ROWS ALL",
+   "first_frame": "wide supermarket with six column aisles (VBELN, KUNNR, NETWR...), yellow strip '5 habits that slow down HANA', receipt TRIPS 1,000",
+   "asker": "curious fresher at the billing counter: 'Why is my report slow?'",
+   "breaks": [
+    "a 4x4 row table slides apart into column aisles",
+    "the picker walks all six aisles for SELECT *",
+    "the picker shuttles back and forth, TRIPS counts to 1,000",
+    "an empty shopping list: the trolley comes back overflowing with the whole store"
+   ],
+   "camera": [
+    "very wide drift over the store",
+    "push to the fresher at the till",
+    "wide crane as the row table becomes aisles",
+    "truck along the aisles with the picker",
+    "very wide between till and aisles for the shuttle trips",
+    "drift into the far aisles with a roll",
+    "push back toward the till",
+    "very wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "very wide slow drift right",
+     "from": "x -300, dolly -0.62",
+     "to": "x -260, dolly -0.58",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "push in to the fresher at the till",
+     "from": "wide store",
+     "to": "till, dolly 0.08",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "name",
+     "move": "pull back and crane over the aisles with a slight roll",
+     "from": "till, roll 0",
+     "to": "x 200, dolly -0.5, roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "r12",
+     "move": "truck right along the aisles following the picker",
+     "from": "aisle KUNNR",
+     "to": "aisle WAERK",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "r3",
+     "move": "very wide pull-back between till and aisles",
+     "from": "aisles",
+     "to": "midpoint, dolly -0.72",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "r4",
+     "move": "drift into the far aisles with a roll",
+     "from": "midpoint",
+     "to": "aisle AUART, roll +0.8 deg",
+     "easing": "ease-in",
+     "speed": "medium"
+    },
+    {
+     "shot": "r5",
+     "move": "push back toward the till",
+     "from": "far aisles",
+     "to": "till side, dolly -0.22",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide pull-back over the whole store",
+     "from": "till",
+     "to": "dolly -0.9",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous store from till to the last aisle",
+    "the 4x4 row table on the counter slides apart and becomes the column aisles",
+    "the bad SELECT is scanned red and drops away as the good one lands"
+   ],
+   "typography": "headlines on a yellow shelf-edge strip in heavy black sans with purple key words, labels as shelf price tags, mono for code and the receipt",
+   "animations": {
+    "headline_reveal": "shelf-edge label strip flips up on a hinge from under the shelf edge with an overshoot",
+    "wrong_answer": "the bad SELECT card is scanned by a red barcode beam and tips off the screen into the returns",
+    "object_entrance": "product boxes drop onto the shelves one by one with a bounce",
+    "emphasis": "a spinning red price-drop starburst sticker",
+    "labels": "yellow shelf price labels with a purple side band: plain meaning big, term small in mono",
+    "numbers": "a till receipt printing TRIPS 1,000 counting, then TRIPS 1"
+   },
+   "scenes": [
+    "hook: strip '5 habits that slow down HANA', receipt TRIPS 1,000 / ROWS ALL",
+    "ask: fresher at the till asks why the report is slow",
+    "name: row table morphs into column aisles = column store",
+    "r12: picker walks all aisles for SELECT *, scanned red, good SELECT with fields + WHERE",
+    "r3: shuttle trips 1,000 vs one trip, LOOP + SELECT SINGLE scanned red",
+    "r4: empty FAE list brings the whole store, IF IS NOT INITIAL code",
+    "r5: ORDER BY code, ST05 label",
+    "recap: 3 labels, 5-rule bar, comment question, Day 7 chip"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: column store explained first (each column on its own shelf = aisle), five rules each with a picture / experienced: an empty FOR ALL ENTRIES table drops the whole WHERE clause and reads every row; HANA has no implicit primary-key order without ORDER BY; prove with ST05"
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "scenario-night-job-gui-download",
+  "topic": "Client says: the report works. The night job fails. SAP ABAP background job and GUI_DOWNLOAD",
+  "creative": {
+   "concept": "The courier at the empty house",
+   "metaphor": "GUI_DOWNLOAD is a courier who must ring your doorbell and hand the file to your PC; a night job sends him to a dark house with nobody home; OPEN DATASET drops the file in the SAP server's letterbox, which is always there",
+   "art": "Indian residential street at dusk turning to deep plum night: warm window light, sodium street lamps, a lit server building, orange letterbox and scooter, neon headline sign",
+   "palette": [
+    "#120E1E",
+    "#3A2346",
+    "#F3C9A0",
+    "#FF8A3D",
+    "#2E5AAC"
+   ],
+   "hook_type": "contrast hook in a neon sign over a night street with a flip clock at 02:00 and a red Cancelled job row",
+   "first_frame": "wide night street: your dark house left, lit SAP server right, neon 'Works by day. Fails at night.', flip clock 02:00, SM37 row 'Cancelled'",
+   "asker": "the client (delivery manager) asks 'Why only at night?'",
+   "breaks": [
+    "by day the courier delivers to the lit house and the file lands on the PC; at night the house is dark, the bell rings, nobody opens, the job row turns Cancelled"
+   ],
+   "camera": [
+    "very wide street drift",
+    "push to your house window",
+    "pull back as the courier rides from day into night",
+    "push to the dark doorstep and the bell",
+    "truck right to the server letterbox",
+    "crane up over the street",
+    "very wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "very wide slow drift",
+     "from": "x 0, dolly -0.70",
+     "to": "x 40, dolly -0.66",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "push into the house window with a small roll",
+     "from": "street",
+     "to": "house, dolly -0.08, roll +0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "pull back and pan right with the courier as day turns to night",
+     "from": "house",
+     "to": "x -100, dolly -0.5",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "cause",
+     "move": "push to the dark doorstep with a counter-roll",
+     "from": "street",
+     "to": "house door, dolly -0.18, roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "fix",
+     "move": "long truck right to the server letterbox",
+     "from": "house",
+     "to": "server, dolly -0.26",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "trap",
+     "move": "crane up over the street",
+     "from": "server",
+     "to": "y -80, dolly -0.62",
+     "easing": "ease-in",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide pull-back",
+     "from": "above the street",
+     "to": "dolly -0.95",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous street from your house to the SAP server",
+    "day sky darkens into night inside the break shot",
+    "the courier turns around at the dark door and rides to the server letterbox"
+   ],
+   "typography": "neon-tube headlines with orange glow and underlined key words, enamel house-number plates for labels, mono for code",
+   "animations": {
+    "headline_reveal": "neon sign letters buzz on one by one with a flicker",
+    "wrong_answer": "the junior's guess sticky notes are blown off by a night gust and tumble out of frame",
+    "object_entrance": "the file envelope slides into the orange letterbox slot",
+    "emphasis": "a porch light clicks on and glows over the key line",
+    "labels": "blue and purple enamel house number plates with screws: plain meaning big, term small in mono",
+    "numbers": "a split flip clock turning 14:00 into 02:00"
+   },
+   "scenes": [
+    "hook: neon 'Works by day. Fails at night.', clock 02:00, SM37 Cancelled",
+    "ask: client asks why only at night",
+    "break: day delivery works, sticky-note guesses, night job cancelled, notes blown away",
+    "cause: front end vs app server plates, courier rings at the dark house, GUI_DOWNLOAD code with NO_BATCH",
+    "fix: courier drops the file in the server letterbox, OPEN DATASET / TRANSFER / CLOSE DATASET, AL11",
+    "trap: SY-BATCH branch code, logical file name FILE",
+    "recap: 3 plates, comment question"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: front end (your PC with SAP GUI) vs application server explained with the courier and the letterbox; why a background job cannot reach a PC / experienced: GUI_DOWNLOAD raises NO_BATCH in background; SY-BATCH = 'X' to branch; logical file names via FILE and FILE_GET_NAME instead of hard-coded paths; AL11 to view server files"
+  }
  }
 ]

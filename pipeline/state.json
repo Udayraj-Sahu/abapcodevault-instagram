@@ -1329,6 +1329,86 @@
           ],
           "cast_seed": "5ee7a698"
         }
+      },
+      {
+        "slug": "cds-rap-day06-hana-performance-rules",
+        "style": {
+          "accent": "#A78BFA",
+          "bg": "graphite",
+          "captions": "toast",
+          "motion": "cut",
+          "sfx": "minimal",
+          "voice": "am_michael",
+          "pace": "calm",
+          "grid": false,
+          "cuts": [
+            "zoomthrough",
+            "iris",
+            "flash",
+            "spin"
+          ],
+          "cast_seed": "d4d88b89"
+        }
+      },
+      {
+        "slug": "scenario-night-job-gui-download",
+        "style": {
+          "accent": "#FF8A3D",
+          "bg": "plum",
+          "captions": "kinetic",
+          "motion": "zoom",
+          "sfx": "standard",
+          "voice": "bm_daniel",
+          "pace": "fast",
+          "grid": true,
+          "cuts": [
+            "slice",
+            "whip",
+            "wipe",
+            "stamp"
+          ],
+          "cast_seed": "2fd13903"
+        }
+      },
+      {
+        "slug": "debug-layer-aware-debugging",
+        "style": {
+          "accent": "#7CB8FF",
+          "bg": "navy",
+          "captions": "boxed",
+          "motion": "tilt",
+          "sfx": "soft",
+          "voice": "am_onyx",
+          "pace": "snappy",
+          "grid": false,
+          "cuts": [
+            "flash",
+            "glitch",
+            "spin",
+            "iris"
+          ],
+          "cast_seed": "75b272c8"
+        }
+      },
+      {
+        "slug": "interview-smartform-vs-adobe-form-25d",
+        "style": {
+          "accent": "#2EE6A6",
+          "bg": "wine",
+          "captions": "kinetic",
+          "motion": "vertical",
+          "sfx": "minimal",
+          "voice": "am_fenrir",
+          "pace": "fast",
+          "grid": true,
+          "cuts": [
+            "slice",
+            "whip",
+            "zoomthrough",
+            "stamp"
+          ],
+          "cast_seed": "b4711bab"
+        }
       }
     ],
     "locked_style": null,
@@ -1336,7 +1416,7 @@
     "lock_views": 20000,
     "char_upgrade_step": 3,
     "cds_rap": {
-      "next_day": 6,
+      "next_day": 7,
       "started": "2026-12-10",
       "slot": "10:00"
     },

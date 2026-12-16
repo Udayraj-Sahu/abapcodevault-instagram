@@ -1,0 +1,19 @@
+5 habits quietly slow down every HANA report: SAP ABAP on HANA performance rules
+
+Day 6 of CDS & RAP Mastery.
+
+HANA is a column store: every column of a table is stored on its own (think: every column is its own supermarket aisle). So:
+
+1. No SELECT *. Name only the fields you need.
+2. Always a WHERE, so only the rows you need travel.
+3. No SELECT inside a LOOP. One SELECT with a JOIN or FOR ALL ENTRIES.
+4. FOR ALL ENTRIES with an EMPTY table ignores the whole WHERE and reads the entire table. Always: IF lt_vbak IS NOT INITIAL.
+5. HANA returns rows in no fixed order. Need them sorted? ORDER BY (or SORT).
+
+Prove it with an SQL trace in ST05 (SAT and SQLM help too).
+
+Which rule do you break most? Comment the number, and send this to the teammate whose report takes 20 minutes.
+
+Day 7 tomorrow at 10 AM: what is a CDS view.
+
+#sapabap #abaponhana #s4hana #sapperformance #sapdeveloper

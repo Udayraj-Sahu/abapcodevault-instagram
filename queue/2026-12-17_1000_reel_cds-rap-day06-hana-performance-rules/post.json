@@ -1,0 +1,130 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-17",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "number",
+  "creative": {
+    "concept": "The supermarket where every column is its own aisle",
+    "metaphor": "HANA's column store is a supermarket where every table column has its own aisle; your program is the billing counter and sends a picker with a trolley; SELECT * walks every aisle, a SELECT in a LOOP is a trip per order, an empty FOR ALL ENTRIES list brings the whole store",
+    "art": "night-lit supermarket: graphite floor, grey shelf units with yellow shelf edges, flat-colour product boxes, lavender accent, ceiling light bars",
+    "palette": [
+      "#24262E",
+      "#5A5F6E",
+      "#F5D547",
+      "#A78BFA",
+      "#F0544F"
+    ],
+    "hook_type": "number hook on a yellow shelf-edge strip over a wide supermarket with a till receipt reading TRIPS 1,000 / ROWS ALL",
+    "first_frame": "wide supermarket with six column aisles (VBELN, KUNNR, NETWR...), yellow strip '5 habits that slow down HANA', receipt TRIPS 1,000",
+    "asker": "curious fresher at the billing counter: 'Why is my report slow?'",
+    "breaks": [
+      "a 4x4 row table slides apart into column aisles",
+      "the picker walks all six aisles for SELECT *",
+      "the picker shuttles back and forth, TRIPS counts to 1,000",
+      "an empty shopping list: the trolley comes back overflowing with the whole store"
+    ],
+    "camera": [
+      "very wide drift over the store",
+      "push to the fresher at the till",
+      "wide crane as the row table becomes aisles",
+      "truck along the aisles with the picker",
+      "very wide between till and aisles for the shuttle trips",
+      "drift into the far aisles with a roll",
+      "push back toward the till",
+      "very wide pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "very wide slow drift right",
+        "from": "x -300, dolly -0.62",
+        "to": "x -260, dolly -0.58",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "push in to the fresher at the till",
+        "from": "wide store",
+        "to": "till, dolly 0.08",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "name",
+        "move": "pull back and crane over the aisles with a slight roll",
+        "from": "till, roll 0",
+        "to": "x 200, dolly -0.5, roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "r12",
+        "move": "truck right along the aisles following the picker",
+        "from": "aisle KUNNR",
+        "to": "aisle WAERK",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "r3",
+        "move": "very wide pull-back between till and aisles",
+        "from": "aisles",
+        "to": "midpoint, dolly -0.72",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "r4",
+        "move": "drift into the far aisles with a roll",
+        "from": "midpoint",
+        "to": "aisle AUART, roll +0.8 deg",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "r5",
+        "move": "push back toward the till",
+        "from": "far aisles",
+        "to": "till side, dolly -0.22",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back over the whole store",
+        "from": "till",
+        "to": "dolly -0.9",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous store from till to the last aisle",
+      "the 4x4 row table on the counter slides apart and becomes the column aisles",
+      "the bad SELECT is scanned red and drops away as the good one lands"
+    ],
+    "typography": "headlines on a yellow shelf-edge strip in heavy black sans with purple key words, labels as shelf price tags, mono for code and the receipt",
+    "animations": {
+      "headline_reveal": "shelf-edge label strip flips up on a hinge from under the shelf edge with an overshoot",
+      "wrong_answer": "the bad SELECT card is scanned by a red barcode beam and tips off the screen into the returns",
+      "object_entrance": "product boxes drop onto the shelves one by one with a bounce",
+      "emphasis": "a spinning red price-drop starburst sticker",
+      "labels": "yellow shelf price labels with a purple side band: plain meaning big, term small in mono",
+      "numbers": "a till receipt printing TRIPS 1,000 counting, then TRIPS 1"
+    },
+    "scenes": [
+      "hook: strip '5 habits that slow down HANA', receipt TRIPS 1,000 / ROWS ALL",
+      "ask: fresher at the till asks why the report is slow",
+      "name: row table morphs into column aisles = column store",
+      "r12: picker walks all aisles for SELECT *, scanned red, good SELECT with fields + WHERE",
+      "r3: shuttle trips 1,000 vs one trip, LOOP + SELECT SINGLE scanned red",
+      "r4: empty FAE list brings the whole store, IF IS NOT INITIAL code",
+      "r5: ORDER BY code, ST05 label",
+      "recap: 3 labels, 5-rule bar, comment question, Day 7 chip"
+    ]
+  },
+  "series_day": 6,
+  "yt_title": "SAP ABAP on HANA: 5 Performance Rules for SELECT"
+}
