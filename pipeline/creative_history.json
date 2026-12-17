@@ -3762,5 +3762,519 @@
    "learns_something": true,
    "notes": "fresher: a form explained first (data in, invoice out) with the two print shops; SmartForm vs Adobe in plain words / experienced: SmartForm FM name differs per system, get it with SSF_FUNCTION_MODULE_NAME; Adobe needs ADS and uses FP_FUNCTION_MODULE_NAME; SmartForm output is OTF; SAP recommends Adobe Forms for new S/4HANA output"
   }
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "cds-rap-day07-what-is-a-cds-view",
+  "topic": "Same JOIN, copied into 3 programs: what is a CDS view in SAP ABAP",
+  "creative": {
+   "concept": "One recipe card for the whole kitchen",
+   "metaphor": "a CDS view is the one recipe card on the ticket rail of a restaurant kitchen; the pantry jars are the database tables, the cook stations are the report, the Fiori app and the API; copied recipes drift apart, one card keeps every plate the same",
+   "art": "night restaurant kitchen: dark slate subway tiles, brushed steel worktop and ticket rail, copper pans, masking-tape labels, tomato red and basil green on white plates, mint accent",
+   "palette": [
+    "#1E2A2E",
+    "#9AA6AE",
+    "#2EE6A6",
+    "#F0543C",
+    "#F2E3B3"
+   ],
+   "hook_type": "hidden cost: a printed kitchen ticket 'Same JOIN, copied in 3 programs' over three cook stations each with its own scribbled copy card",
+   "first_frame": "wide night kitchen, three stations REPORT / FIORI APP / API each with a hanging copy card 'FROM vbak JOIN kna1', pantry jars VBAK and KNA1 on the left, ticket printer slip at the top",
+   "asker": "curious fresher at the kitchen pass: 'What is a CDS view?'",
+   "breaks": [
+    "each station writes its own JOIN copy",
+    "a new rule (only TA orders) is fixed in two copies, missed in the third: plate flags Rs 4.80 L, 4.80 L, 5.10 L",
+    "old define view needs a second SE11 SQL view"
+   ],
+   "camera": [
+    "slow drift right over the three cook stations",
+    "push to the fresher at the pass with a slight roll",
+    "crane up to the middle station as the flags rise",
+    "pull back high and wide as the one card slides along the rail",
+    "tilt up to the ticket rail for the code",
+    "truck left to the pantry jars with a roll",
+    "very wide pull-back recap with equal flags"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow drift right over the three stations",
+     "from": "x 820, dolly -0.02",
+     "to": "x 870, dolly 0.02",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "push in to the fresher with a slight roll",
+     "from": "wide kitchen",
+     "to": "fresher, dolly 0, roll 0.6 deg",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "rule",
+     "move": "crane up and right to the middle station",
+     "from": "fresher",
+     "to": "FIORI APP station, dolly -0.36",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "name",
+     "move": "pull back high and wide over the ticket rail",
+     "from": "station",
+     "to": "rail, dolly -0.72, roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "code",
+     "move": "tilt up to the ticket rail",
+     "from": "y -260",
+     "to": "y -620, dolly -0.26",
+     "easing": "ease-in",
+     "speed": "medium"
+    },
+    {
+     "shot": "old",
+     "move": "truck left to the pantry jars with a roll",
+     "from": "rail",
+     "to": "pantry, dolly -0.42, roll 0.8 deg",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide pull-back over the whole kitchen",
+     "from": "pantry",
+     "to": "dolly -0.95",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous kitchen from pantry to the last station",
+    "the scribbled copy cards are scraped off and the one recipe card slides in along the ticket rail",
+    "strings run from the pantry jars to the card and from the card to every station",
+    "the old two-object code card is scraped off by a bench scraper"
+   ],
+   "typography": "headlines on a printed kitchen ticket slip in heavy black sans with green key words, labels on masking tape with marker-weight text, mono for code and plate flags",
+   "animations": {
+    "headline_reveal": "a kitchen ticket printer feeds the paper slip down line by line, torn zigzag edge",
+    "wrong_answer": "the copied cards turn grey and a steel bench scraper slides across and scrapes them off",
+    "object_entrance": "the recipe card slides along the steel ticket rail and clips in with a swing",
+    "emphasis": "a steam ring puffs up around the key word and fades",
+    "labels": "masking-tape strips unroll left to right with marker text, plain meaning big, term small in mono",
+    "numbers": "toothpick flags rise out of the plates with the totals Rs 4.80 L / 5.10 L"
+   },
+   "scenes": [
+    "hook: ticket 'Same JOIN, copied in 3 programs', three copy cards",
+    "ask: fresher asks what a CDS view is, each station writes its own JOIN",
+    "rule: new rule TA, two copies ticked, API missed, plate flags show two totals",
+    "name: copies scraped, one card slides along the rail, strings from jars and to stations = CDS view",
+    "code: define view entity code, then a normal SELECT from the view",
+    "old: old define view + sqlViewName scraped, define view entity lands",
+    "recap: 3 tape labels, equal plate flags, comment question, Day 8 chip"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the problem (same JOIN copied, rule missed in one copy) comes before the term; CDS view = data described once in the database, read by everyone; recipe card analogy / experienced: view entities are created only in ADT; the old define view with @AbapCatalog.sqlViewName generated an extra DDIC SQL view in SE11 and is obsolete since view entities (7.55 / S/4HANA 2020); a view entity is read with a normal ABAP SQL SELECT"
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "scenario-fbl3n-total-mismatch",
+  "topic": "Client says: your report total doesn't match FBL3N. SAP ABAP G/L reconciliation",
+  "creative": {
+   "concept": "Zip the two lists shut",
+   "metaphor": "reconciling two reports is closing a zipper: both lists sorted by document number are the two rows of teeth, every line must lock with its partner, and the tooth that will not close is the difference",
+   "art": "audit room at night: dark green felt desk, brass curtain rod and lamp, two long cream ledger paper rolls with blue rules, red ink for minus amounts, pink highlighter accent",
+   "palette": [
+    "#163226",
+    "#C9A24A",
+    "#F6F0E0",
+    "#D63A3A",
+    "#FF5FA2"
+   ],
+   "hook_type": "client says, with two adding-machine totals 11,90,000 vs 12,40,000 under a pink highlighted headline",
+   "first_frame": "two tall paper rolls FBL3N (blue band) and Z REPORT (pink band) hanging from a brass rod, open zipper teeth between them, highlighted headline 'Client: your total doesn't match FBL3N', two odometer totals",
+   "asker": "finance controller (client) with arms crossed: 'Your report says 12,40,000, FBL3N says 11,90,000'",
+   "breaks": [
+    "50,000 difference between two totals",
+    "the junior's guess card (dates, account) gets an ink blot",
+    "the zipper stops at a tooth with no partner: reversal 162 missing in the report",
+    "without ledger 0L the total doubles to 23,80,000"
+   ],
+   "camera": [
+    "wide slow drift up over both hanging rolls",
+    "drop down and push to the controller and the junior with a roll",
+    "tilt down along the rolls following the zipper slider",
+    "push close on the open tooth",
+    "truck right to the code with a slight pull-back",
+    "pull back high with a roll as the ghost ledger roll appears",
+    "very wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "wide slow drift up over both rolls",
+     "from": "y -560, dolly -0.42",
+     "to": "y -580, dolly -0.38",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "drop and push in to the people at the desk with a roll",
+     "from": "rolls",
+     "to": "controller, dolly -0.2, roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "zip",
+     "move": "tilt down along the rolls following the zipper",
+     "from": "y -1000",
+     "to": "y -520",
+     "easing": "ease-out then linear",
+     "speed": "medium"
+    },
+    {
+     "shot": "cause",
+     "move": "push in close on the open tooth",
+     "from": "dolly -0.36",
+     "to": "dolly 0.08, roll 0.6 deg",
+     "easing": "ease-in",
+     "speed": "medium"
+    },
+    {
+     "shot": "fix",
+     "move": "truck right and pull back",
+     "from": "tooth",
+     "to": "x 440, dolly -0.55",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "ledger",
+     "move": "pull back high with a counter roll",
+     "from": "x 440",
+     "to": "y -700, dolly -0.88, roll -0.8 deg",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide pull-back",
+     "from": "dolly -0.88",
+     "to": "dolly -1.02",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous audit room, the camera travels along the two hanging rolls",
+    "the zipper slider runs down and becomes the pointer at the missing line",
+    "a ghost ledger roll slides out behind the report roll for the S/4 trap"
+   ],
+   "typography": "headlines in heavy black sans revealed under a slanted pink highlighter stroke on dark plates, labels on cream index tabs with brass edges, mono for document numbers, amounts and code",
+   "animations": {
+    "headline_reveal": "a slanted pink highlighter stroke sweeps across each line and the words appear under the ink",
+    "wrong_answer": "a red ink blot spreads over the junior's guess card and it drops below the desk edge",
+    "object_entrance": "the paper rolls unroll downward from the brass rod with a torn edge",
+    "emphasis": "zipper teeth close with a white glint, the unmatched tooth pulses in a pink ring",
+    "labels": "cream index tabs with a brass edge slide out sideways from the roll edge",
+    "numbers": "adding-machine odometer digits roll up to 11,90,000 / 12,40,000 / 23,80,000"
+   },
+   "scenes": [
+    "hook: highlighted headline, two odometer totals, two rolls",
+    "ask: controller asks, FBL3N explained, junior's guesses blotted",
+    "zip: zipper runs down the rolls, stops at the lonely tooth = line-by-line reconciliation",
+    "cause: reversal 162 explained, reverse document type in OBA7",
+    "fix: code card, blart = 'SA' struck through, original and reversal together",
+    "ledger: ghost 2L roll, rldnr = '0L' line, total doubles to 23,80,000",
+    "recap: 3 index tabs, 2-cause finish bar, comment question, send line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: FBL3N explained as the standard G/L line item list; reconciliation shown as a zipper before the term; reversal explained as a minus copy that cancels a document / experienced: reversals can be posted with a different document type (reverse document type per type in OBA7), so a BLART filter silently drops them; in S/4HANA ACDOCA stores one line per ledger, so sums need rldnr = '0L' or a parallel ledger doubles every amount"
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "debug-debugger-scripting",
+  "topic": "One bad row, hiding in 10,000 loop passes: SAP ABAP debugger scripting",
+  "creative": {
+   "concept": "The sniffer dog on the baggage belt",
+   "metaphor": "every loop pass is a suitcase on an airport baggage belt; the debugger script is a sniffer dog that lets every bag pass and barks only at the one with price 0, instead of a person opening 10,000 bags by pressing F8",
+   "art": "airport baggage hall at 2 AM: charcoal plum walls, night windows with plane silhouettes, steel conveyor with black rubber slats and flap curtains, colourful suitcases with paper tags, amber dot-matrix signs, yellow floor lines, lime accent",
+   "palette": [
+    "#221A2B",
+    "#8E96A3",
+    "#FFB23E",
+    "#B7F34A",
+    "#FF4747"
+   ],
+   "hook_type": "situation with a counter: amber dot-matrix sign 'One bad row in 10,000 loop passes' over a baggage belt and a PASS counter",
+   "first_frame": "baggage hall, suitcases with price tags rolling on the belt between two flap curtains, a giant F8 keycap being hammered at a desk, dot-matrix headline and PASS 212 / 10,000 counter",
+   "asker": "teammate on call at 2 AM at a desk by the belt: 'I've pressed F8 300 times'",
+   "breaks": [
+    "F8 pressed 300 times, still not found among 10,000 passes",
+    "price 0.00 on one item",
+    "a simple check vs logic and a log"
+   ],
+   "camera": [
+    "wide low drift along the belt with a slight roll",
+    "push to the teammate at the desk",
+    "pull back wide as the F8 key rides out and the dog arrives",
+    "tilt up and right toward the sign for the Script tab",
+    "push in on the dog and the red-tagged bag with a roll",
+    "pull back high and left",
+    "very wide pull-back recap"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "wide low drift left along the belt",
+     "from": "x -360, dolly -0.04",
+     "to": "x -400, dolly 0",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "push in to the teammate at the desk",
+     "from": "belt",
+     "to": "desk, dolly 0.16",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "name",
+     "move": "pull back wide across the belt with a roll",
+     "from": "desk",
+     "to": "x 120, dolly -0.55, roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "setup",
+     "move": "tilt up and truck right",
+     "from": "belt",
+     "to": "x 540, y -260, dolly -0.3",
+     "easing": "ease-in",
+     "speed": "medium"
+    },
+    {
+     "shot": "code",
+     "move": "push in on the dog and the bad bag with a roll",
+     "from": "x 540",
+     "to": "dog, dolly 0.1, roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "pro",
+     "move": "pull back high and left",
+     "from": "dog",
+     "to": "x -160, dolly -0.48",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide pull-back",
+     "from": "dolly -0.48",
+     "to": "dolly -0.72",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous baggage hall along the belt",
+    "the F8 keycap rides the belt out through the flap curtain and the sniffer dog takes over",
+    "the red-tagged bag stops at the dog and the beacon turns on as the code's me->break line lights"
+   ],
+   "typography": "headlines on an amber dot-matrix sign with glowing letters and lime key words, labels on swinging luggage tags, mono for tags, counter and code",
+   "animations": {
+    "headline_reveal": "amber dot-matrix ticker: each line scrolls in from the right edge and locks in place with a glow",
+    "wrong_answer": "the giant F8 keycap is placed on the belt and rides out through the rubber flap curtain",
+    "object_entrance": "suitcases come in through the rubber flap curtain onto the moving belt",
+    "emphasis": "the dog barks: a rotating red beacon sweeps light and a lime WOOF burst pops",
+    "labels": "luggage tags swinging on a string with a punched hole, plain meaning big, term small",
+    "numbers": "a dot-matrix PASS counter running up to 7,342 / 10,000 and turning red"
+   },
+   "scenes": [
+    "hook: dot-matrix headline, belt of bags, PASS counter",
+    "ask: teammate hammers F8, price 0 tag",
+    "name: F8 rides out, sniffer dog = debugger scripting",
+    "setup: debugger window, Script tab, Breakpoint Reached trigger, breakpoint in the LOOP",
+    "code: script method with get_simple_value and me->break, bad bag stops at the dog, beacon + woof",
+    "pro: conditional breakpoint vs script, save and load",
+    "recap: 3 luggage tags, comment question, send line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the pain (F8 through 10,000 passes) comes before the term; debugger scripting = a small program that checks every pass; sniffer dog analogy; exact clicks (Script tab, trigger Breakpoint Reached) / experienced: script method with cl_tpda_script_data_descr=>get_simple_value and me->break( ); conditional breakpoints cover one simple condition, scripts cover logic and logging and can be saved and loaded"
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "interview-internal-table-types-25d",
+  "topic": "Interviewer asks: explain the internal table types. Most freshers say just standard (SAP ABAP interview)",
+  "creative": {
+   "concept": "The library with three ways to find a book",
+   "metaphor": "internal table types are three ways a library keeps books: a pile in arrival order (standard), a shelf always A to Z where you open the middle and halve (sorted, binary search), and numbered lockers you open straight with your key (hashed)",
+   "art": "night library: navy panelled walls, walnut shelves, green banker's lamps, burgundy, ochre and blue book spines, slate-blue lockers with brass number plates, coral accent",
+   "palette": [
+    "#16203A",
+    "#5B3A24",
+    "#E0A43A",
+    "#FF4D4D",
+    "#4A5878"
+   ],
+   "hook_type": "interviewer question on an index card rising from a catalogue drawer, the fresher's answer card 'Just standard?' below",
+   "first_frame": "interview table under a green banker's lamp at the library entrance, interviewer pointing, fresher shrugging, index card 'Interviewer: explain the internal table types' rising from a drawer, answer card 'Just standard?'",
+   "asker": "interviewer at a library table: 'explain the internal table types'",
+   "breaks": [
+    "the fresher says just standard",
+    "the wrong table type makes a report slow",
+    "the tally counts up to 10,000 steps on the pile",
+    "READ TABLE on a standard table inside a big LOOP"
+   ],
+   "camera": [
+    "wide drift at the interview table",
+    "push in on the fresher with a roll",
+    "sweep back very wide over the whole library",
+    "truck to the pile and tilt down it",
+    "truck to the shelf and tilt up",
+    "ease into the lockers",
+    "pull back to the pile for the hire line",
+    "very wide pull-back over the library"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "wide slow drift right at the table",
+     "from": "x -1900, dolly -0.25",
+     "to": "x -1860, dolly -0.2",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "push in on the fresher with a roll",
+     "from": "table",
+     "to": "fresher, dolly 0.14, roll 0.7 deg",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "name",
+     "move": "sweep back very wide over the whole library",
+     "from": "fresher",
+     "to": "x -420, dolly -0.92",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "std",
+     "move": "truck to the pile and tilt down it",
+     "from": "wide",
+     "to": "pile, y -40, dolly -0.22, roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "srt",
+     "move": "truck right to the shelf and tilt up",
+     "from": "pile",
+     "to": "shelf, y -140, dolly -0.22",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "hsh",
+     "move": "ease into the lockers and push",
+     "from": "shelf",
+     "to": "lockers, dolly -0.16, roll 0.2 deg",
+     "easing": "ease-in",
+     "speed": "medium"
+    },
+    {
+     "shot": "hire",
+     "move": "pull back left toward the pile",
+     "from": "lockers",
+     "to": "x -650, dolly -0.62",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "very wide pull-back over the library",
+     "from": "dolly -0.62",
+     "to": "dolly -1.08",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous library walked left to right: table, pile, shelf, lockers",
+    "the fresher's answer card is sucked into the book return slot",
+    "a reading-lamp spotlight hops along the rows being checked",
+    "the key flies to locker 1010 and the door swings open"
+   ],
+   "typography": "headlines on a lined library index card in heavy black sans with crimson key words, labels as cloth spine labels with a bookmark ribbon, mono for code, locker numbers and the tally",
+   "animations": {
+    "headline_reveal": "an index card rises out of a wooden card-catalogue drawer with a small overshoot",
+    "wrong_answer": "the fresher's answer card is sucked down into a BOOK RETURN slot",
+    "object_entrance": "books drop onto the pile with a bounce and slide sideways onto the shelf",
+    "emphasis": "a reading-lamp spotlight hops onto the book or shelf section being checked",
+    "labels": "cloth spine labels with coloured bands and a bookmark ribbon tail that drops",
+    "numbers": "a hand tally clicker counts the search steps: up to 10,000, then 14, then 1"
+   },
+   "scenes": [
+    "hook: index card question, 'Just standard?' answer card",
+    "ask: answer card into the book return, 'wrong type = slow report'",
+    "name: internal table explained, three types label, library wide",
+    "std: pile, spotlight checks book by book, tally to 10,000, STANDARD code",
+    "srt: A-Z shelf, halving highlight, tally 14, binary search label, SORTED code",
+    "hsh: key flies to locker 1010, tally 1, unique key no index, HASHED code",
+    "hire: LOOP + READ TABLE code, row by row label, sorted or hashed fix",
+    "recap: 3 spine labels, comment question, send line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: internal table explained first (a list in memory), each type as a library picture with a step counter; idea first then the term (halve the search = binary search) / experienced: READ TABLE WITH KEY on a standard table inside a big LOOP is a linear search every pass; sorted tables use binary search automatically, hashed tables need a unique full key and have no index access"
+  }
  }
 ]

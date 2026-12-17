@@ -1,0 +1,130 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-18",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The library with three ways to find a book",
+    "metaphor": "internal table types are three ways a library keeps books: a pile in arrival order (standard), a shelf always A to Z where you open the middle and halve (sorted, binary search), and numbered lockers you open straight with your key (hashed)",
+    "art": "night library: navy panelled walls, walnut shelves, green banker's lamps, burgundy, ochre and blue book spines, slate-blue lockers with brass number plates, coral accent",
+    "palette": [
+      "#16203A",
+      "#5B3A24",
+      "#E0A43A",
+      "#FF4D4D",
+      "#4A5878"
+    ],
+    "hook_type": "interviewer question on an index card rising from a catalogue drawer, the fresher's answer card 'Just standard?' below",
+    "first_frame": "interview table under a green banker's lamp at the library entrance, interviewer pointing, fresher shrugging, index card 'Interviewer: explain the internal table types' rising from a drawer, answer card 'Just standard?'",
+    "asker": "interviewer at a library table: 'explain the internal table types'",
+    "breaks": [
+      "the fresher says just standard",
+      "the wrong table type makes a report slow",
+      "the tally counts up to 10,000 steps on the pile",
+      "READ TABLE on a standard table inside a big LOOP"
+    ],
+    "camera": [
+      "wide drift at the interview table",
+      "push in on the fresher with a roll",
+      "sweep back very wide over the whole library",
+      "truck to the pile and tilt down it",
+      "truck to the shelf and tilt up",
+      "ease into the lockers",
+      "pull back to the pile for the hire line",
+      "very wide pull-back over the library"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "wide slow drift right at the table",
+        "from": "x -1900, dolly -0.25",
+        "to": "x -1860, dolly -0.2",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "push in on the fresher with a roll",
+        "from": "table",
+        "to": "fresher, dolly 0.14, roll 0.7 deg",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "name",
+        "move": "sweep back very wide over the whole library",
+        "from": "fresher",
+        "to": "x -420, dolly -0.92",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "std",
+        "move": "truck to the pile and tilt down it",
+        "from": "wide",
+        "to": "pile, y -40, dolly -0.22, roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "srt",
+        "move": "truck right to the shelf and tilt up",
+        "from": "pile",
+        "to": "shelf, y -140, dolly -0.22",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "hsh",
+        "move": "ease into the lockers and push",
+        "from": "shelf",
+        "to": "lockers, dolly -0.16, roll 0.2 deg",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "hire",
+        "move": "pull back left toward the pile",
+        "from": "lockers",
+        "to": "x -650, dolly -0.62",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back over the library",
+        "from": "dolly -0.62",
+        "to": "dolly -1.08",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous library walked left to right: table, pile, shelf, lockers",
+      "the fresher's answer card is sucked into the book return slot",
+      "a reading-lamp spotlight hops along the rows being checked",
+      "the key flies to locker 1010 and the door swings open"
+    ],
+    "typography": "headlines on a lined library index card in heavy black sans with crimson key words, labels as cloth spine labels with a bookmark ribbon, mono for code, locker numbers and the tally",
+    "animations": {
+      "headline_reveal": "an index card rises out of a wooden card-catalogue drawer with a small overshoot",
+      "wrong_answer": "the fresher's answer card is sucked down into a BOOK RETURN slot",
+      "object_entrance": "books drop onto the pile with a bounce and slide sideways onto the shelf",
+      "emphasis": "a reading-lamp spotlight hops onto the book or shelf section being checked",
+      "labels": "cloth spine labels with coloured bands and a bookmark ribbon tail that drops",
+      "numbers": "a hand tally clicker counts the search steps: up to 10,000, then 14, then 1"
+    },
+    "scenes": [
+      "hook: index card question, 'Just standard?' answer card",
+      "ask: answer card into the book return, 'wrong type = slow report'",
+      "name: internal table explained, three types label, library wide",
+      "std: pile, spotlight checks book by book, tally to 10,000, STANDARD code",
+      "srt: A-Z shelf, halving highlight, tally 14, binary search label, SORTED code",
+      "hsh: key flies to locker 1010, tally 1, unique key no index, HASHED code",
+      "hire: LOOP + READ TABLE code, row by row label, sorted or hashed fix",
+      "recap: 3 spine labels, comment question, send line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: Internal Table Types Explained"
+}

@@ -1,7 +1,7 @@
 {
   "handle": "@abapcodevault",
   "mode": "reels_only",
-  "last_queued_date": "2026-12-17",
+  "last_queued_date": "2026-12-18",
   "history": [
     "4 ABAP 7.40 syntax tricks (old vs new)",
     "sy-subrc cheat sheet",
@@ -201,7 +201,8 @@
     },
     "CDS & RAP Day 7: what is a CDS view (one data model, define view entity in ADT, sqlViewName obsolete)",
     "Client says: your report total doesn't match FBL3N. Line-by-line reconciliation, reversal with another doc type (OBA7), ACDOCA rldnr = '0L'",
-    "One bad row in 10,000 loop passes: SAP ABAP debugger scripting (Script tab, Breakpoint Reached, get_simple_value, me->break)"
+    "One bad row in 10,000 loop passes: SAP ABAP debugger scripting (Script tab, Breakpoint Reached, get_simple_value, me->break)",
+    "Interviewer asks: explain the internal table types (standard pile, sorted shelf + binary search, hashed locker; READ TABLE on a standard table in a big LOOP)"
   ],
   "recent_formats": {
     "reel": [
@@ -717,6 +718,18 @@
           "interview-bapi-vs-badi-25d",
           "interview-alv-report-25d"
         ]
+      },
+      {
+        "folder": "2026-12-16_2115_reel_interview-rfc-types-25d",
+        "views": 32645,
+        "saves": 883,
+        "shares": 435,
+        "seen": "2026-12-18",
+        "follow_ups": [
+          "interview-internal-table-types-25d",
+          "interview-report-events-25d",
+          "interview-select-for-all-entries-vs-join-25d"
+        ]
       }
     ],
     "log": [
@@ -766,6 +779,10 @@
       {
         "date": "2026-12-17",
         "note": "Main run 02:07. Insights 16 Dec 12:58: interview pillar still leads (LUW 2,283 views, lock objects 1,954 / 9.9 s / 67% skip); best non-interview = debug background job 2,384 views, 10.2 s, 58 saves, 17 sends; scenarios 1,357-1,693; CDS series weakest reach (day04 953, day05 343 after 3 h, 4.3 s watch). No formula has 5+ reels over 85% skip, no breakout. Decision: keep the four pillars until the 24 Dec comparison; CDS Day 6 tests the 'number' hook with a concrete proof object at t = 0 (receipt TRIPS 1,000). Today: CDS Day 6 HANA performance rules, scenario night job GUI_DOWNLOAD (NO_BATCH, OPEN DATASET), debug layer-aware debugging, interview SmartForm vs Adobe Form."
+      },
+      {
+        "date": "2026-12-18",
+        "note": "Main run 02:07. Insights 18 Dec 01:21: BREAKOUT interview-rfc-types-25d 32,645 views (15.6 s watch, 57% skip, 883 saves, 435 sends), >10x the median; debug ST22 3,356 views / 49% skip = best non-interview; 17 Dec reels 1,830-2,520 after ~1 day, CDS day06 recovered (2,473, 12.0 s). Decision: 3 interview follow-ups in the same 'explain the N types' format (internal table types today, then report events, FAE vs JOIN); keep the four pillars until the 24 Dec comparison. The 11.1 list ends with 'how a CDS view works', which collides with CDS Day 7 today, so it is skipped. Today: CDS Day 7 what is a CDS view, scenario FBL3N total mismatch (reversal doc type + ACDOCA ledger), debug debugger scripting, interview internal table types."
       }
     ],
     "story": {

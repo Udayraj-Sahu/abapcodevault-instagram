@@ -1,0 +1,15 @@
+Interviewer asks: explain the internal table types. Most freshers say just standard (SAP ABAP interview)
+
+An internal table is a list your program holds in memory while it runs. Its type decides how a row is found. There are three (think of a library):
+
+1. STANDARD: a pile of books in arrival order. READ ... WITH KEY checks row by row. Fine for small lists or when you only LOOP.
+2. SORTED: a shelf, always in key order. Key access uses a binary search automatically. UNIQUE or NON-UNIQUE key.
+3. HASHED: a locker number. Full unique key goes straight to the row, however big the table. No index, so no READ ... INDEX.
+
+The line that gets you hired: READ TABLE ... WITH KEY on a STANDARD table inside a big LOOP searches row by row on every pass. Make the lookup table SORTED or HASHED and the same LOOP flies.
+
+Which type has no index access? Comment it.
+
+Send this to a friend with an interview this week.
+
+#sapabap #sapinterview #abapdeveloper #s4hana #internaltable
