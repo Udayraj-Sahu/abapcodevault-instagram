@@ -198,7 +198,8 @@
       "date": "2026-12-17",
       "slug": "interview-smartform-vs-adobe-form-25d",
       "topic": "Interviewer asks: SmartForm vs Adobe Form. Most freshers say Adobe is just newer (SAP ABAP interview)"
-    }
+    },
+    "CDS & RAP Day 7: what is a CDS view (one data model, define view entity in ADT, sqlViewName obsolete)"
   ],
   "recent_formats": {
     "reel": [
@@ -1433,6 +1434,86 @@
           ],
           "cast_seed": "b4711bab"
         }
+      },
+      {
+        "slug": "cds-rap-day07-what-is-a-cds-view",
+        "style": {
+          "accent": "#FFD23F",
+          "bg": "forest",
+          "captions": "lower",
+          "motion": "cut",
+          "sfx": "punchy",
+          "voice": "bf_emma",
+          "pace": "calm",
+          "grid": false,
+          "cuts": [
+            "flash",
+            "glitch",
+            "spin",
+            "wipe"
+          ],
+          "cast_seed": "ee8ab775"
+        }
+      },
+      {
+        "slug": "scenario-fbl3n-total-mismatch",
+        "style": {
+          "accent": "#FF5FA2",
+          "bg": "midnight",
+          "captions": "boxed",
+          "motion": "drift",
+          "sfx": "minimal",
+          "voice": "am_adam",
+          "pace": "fast",
+          "grid": true,
+          "cuts": [
+            "slice",
+            "zoomthrough",
+            "stamp",
+            "whip"
+          ],
+          "cast_seed": "acf0bba3"
+        }
+      },
+      {
+        "slug": "debug-debugger-scripting",
+        "style": {
+          "accent": "#B7F34A",
+          "bg": "plum",
+          "captions": "toast",
+          "motion": "vertical",
+          "sfx": "standard",
+          "voice": "am_puck",
+          "pace": "calm",
+          "grid": false,
+          "cuts": [
+            "spin",
+            "flash",
+            "wipe",
+            "glitch"
+          ],
+          "cast_seed": "b1d61de7"
+        }
+      },
+      {
+        "slug": "interview-internal-table-types-25d",
+        "style": {
+          "accent": "#FF4D4D",
+          "bg": "navy",
+          "captions": "kinetic",
+          "motion": "tilt",
+          "sfx": "punchy",
+          "voice": "am_onyx",
+          "pace": "snappy",
+          "grid": true,
+          "cuts": [
+            "zoomthrough",
+            "slice",
+            "iris",
+            "whip"
+          ],
+          "cast_seed": "68babbd9"
+        }
       }
     ],
     "locked_style": null,
@@ -1440,7 +1521,7 @@
     "lock_views": 20000,
     "char_upgrade_step": 3,
     "cds_rap": {
-      "next_day": 7,
+      "next_day": 8,
       "started": "2026-12-10",
       "slot": "10:00"
     },

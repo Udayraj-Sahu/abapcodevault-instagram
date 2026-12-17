@@ -1,0 +1,120 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-18",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "hidden_cost",
+  "creative": {
+    "concept": "One recipe card for the whole kitchen",
+    "metaphor": "a CDS view is the one recipe card on the ticket rail of a restaurant kitchen; the pantry jars are the database tables, the cook stations are the report, the Fiori app and the API; copied recipes drift apart, one card keeps every plate the same",
+    "art": "night restaurant kitchen: dark slate subway tiles, brushed steel worktop and ticket rail, copper pans, masking-tape labels, tomato red and basil green on white plates, mint accent",
+    "palette": [
+      "#1E2A2E",
+      "#9AA6AE",
+      "#2EE6A6",
+      "#F0543C",
+      "#F2E3B3"
+    ],
+    "hook_type": "hidden cost: a printed kitchen ticket 'Same JOIN, copied in 3 programs' over three cook stations each with its own scribbled copy card",
+    "first_frame": "wide night kitchen, three stations REPORT / FIORI APP / API each with a hanging copy card 'FROM vbak JOIN kna1', pantry jars VBAK and KNA1 on the left, ticket printer slip at the top",
+    "asker": "curious fresher at the kitchen pass: 'What is a CDS view?'",
+    "breaks": [
+      "each station writes its own JOIN copy",
+      "a new rule (only TA orders) is fixed in two copies, missed in the third: plate flags Rs 4.80 L, 4.80 L, 5.10 L",
+      "old define view needs a second SE11 SQL view"
+    ],
+    "camera": [
+      "very wide slow drift over the kitchen",
+      "push to the fresher at the pass with a slight roll",
+      "crane up to the middle station as the flags rise",
+      "pull back high and wide as the one card slides along the rail",
+      "tilt up to the ticket rail for the code",
+      "truck left to the pantry jars with a roll",
+      "very wide pull-back recap with equal flags"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "very wide slow drift right",
+        "from": "x 300, dolly -0.78",
+        "to": "x 340, dolly -0.74",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "push in to the fresher with a slight roll",
+        "from": "wide kitchen",
+        "to": "fresher, dolly 0, roll 0.6 deg",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "rule",
+        "move": "crane up and right to the middle station",
+        "from": "fresher",
+        "to": "FIORI APP station, dolly -0.36",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "name",
+        "move": "pull back high and wide over the ticket rail",
+        "from": "station",
+        "to": "rail, dolly -0.72, roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "code",
+        "move": "tilt up to the ticket rail",
+        "from": "y -260",
+        "to": "y -620, dolly -0.26",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "old",
+        "move": "truck left to the pantry jars with a roll",
+        "from": "rail",
+        "to": "pantry, dolly -0.42, roll 0.8 deg",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back over the whole kitchen",
+        "from": "pantry",
+        "to": "dolly -0.95",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous kitchen from pantry to the last station",
+      "the scribbled copy cards are scraped off and the one recipe card slides in along the ticket rail",
+      "strings run from the pantry jars to the card and from the card to every station",
+      "the old two-object code card is scraped off by a bench scraper"
+    ],
+    "typography": "headlines on a printed kitchen ticket slip in heavy black sans with green key words, labels on masking tape with marker-weight text, mono for code and plate flags",
+    "animations": {
+      "headline_reveal": "a kitchen ticket printer feeds the paper slip down line by line, torn zigzag edge",
+      "wrong_answer": "the copied cards turn grey and a steel bench scraper slides across and scrapes them off",
+      "object_entrance": "the recipe card slides along the steel ticket rail and clips in with a swing",
+      "emphasis": "a steam ring puffs up around the key word and fades",
+      "labels": "masking-tape strips unroll left to right with marker text, plain meaning big, term small in mono",
+      "numbers": "toothpick flags rise out of the plates with the totals Rs 4.80 L / 5.10 L"
+    },
+    "scenes": [
+      "hook: ticket 'Same JOIN, copied in 3 programs', three copy cards",
+      "ask: fresher asks what a CDS view is, each station writes its own JOIN",
+      "rule: new rule TA, two copies ticked, API missed, plate flags show two totals",
+      "name: copies scraped, one card slides along the rail, strings from jars and to stations = CDS view",
+      "code: define view entity code, then a normal SELECT from the view",
+      "old: old define view + sqlViewName scraped, define view entity lands",
+      "recap: 3 tape labels, equal plate flags, comment question, Day 8 chip"
+    ]
+  },
+  "series_day": 7,
+  "yt_title": "What is a CDS View in SAP ABAP? (View Entity)"
+}

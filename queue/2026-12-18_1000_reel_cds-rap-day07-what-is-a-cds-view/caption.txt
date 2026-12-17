@@ -1,0 +1,17 @@
+Same JOIN, copied into 3 programs: what is a CDS view in SAP ABAP
+
+Day 7 of CDS & RAP Mastery.
+
+The problem: a report, a Fiori app and an API all need orders with customer names, so each writes its own JOIN. The business adds one rule (only standard orders, type TA), you fix two copies, miss the third, and two screens show two totals.
+
+A CDS view (Core Data Services) describes the data ONCE, in the database. Everyone reads the same view (think: one recipe card for every cook in the kitchen).
+
+1. Written in Eclipse (ADT): define view entity ZI_StdOrder as select from vbak, join kna1, fields, WHERE auart = 'TA'.
+2. Any report reads it with a normal SELECT FROM zi_stdorder. Fiori apps and APIs read the same view.
+3. Trap: old CDS views (define view + @AbapCatalog.sqlViewName) also generated a second SQL view in SE11. That's obsolete. New code: always define view entity.
+
+Which tool do you write CDS in? Comment it, and send this to the friend who still copies the same JOIN everywhere.
+
+Day 8 tomorrow at 10 AM: anatomy of a CDS view.
+
+#sapabap #cdsviews #s4hana #abapcds #sapdeveloper
