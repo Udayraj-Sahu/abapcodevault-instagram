@@ -24,7 +24,7 @@
       "old define view needs a second SE11 SQL view"
     ],
     "camera": [
-      "very wide slow drift over the kitchen",
+      "slow drift right over the three cook stations",
       "push to the fresher at the pass with a slight roll",
       "crane up to the middle station as the flags rise",
       "pull back high and wide as the one card slides along the rail",
@@ -35,9 +35,9 @@
     "camera_paths": [
       {
         "shot": "hook",
-        "move": "very wide slow drift right",
-        "from": "x 300, dolly -0.78",
-        "to": "x 340, dolly -0.74",
+        "move": "slow drift right over the three stations",
+        "from": "x 820, dolly -0.02",
+        "to": "x 870, dolly 0.02",
         "easing": "linear",
         "speed": "slow"
       },

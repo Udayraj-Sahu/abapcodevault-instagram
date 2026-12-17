@@ -100,7 +100,7 @@
      "old define view needs a second SE11 SQL view"
     ],
     "camera": [
-     "very wide slow drift over the kitchen",
+     "slow drift right over the three cook stations",
      "push to the fresher at the pass with a slight roll",
      "crane up to the middle station as the flags rise",
      "pull back high and wide as the one card slides along the rail",
@@ -111,9 +111,9 @@
     "camera_paths": [
      {
       "shot": "hook",
-      "move": "very wide slow drift right",
-      "from": "x 300, dolly -0.78",
-      "to": "x 340, dolly -0.74",
+      "move": "slow drift right over the three stations",
+      "from": "x 820, dolly -0.02",
+      "to": "x 870, dolly 0.02",
       "easing": "linear",
       "speed": "slow"
      },
@@ -299,7 +299,7 @@
      "without ledger 0L the total doubles to 23,80,000"
     ],
     "camera": [
-     "very wide high view of both hanging rolls",
+     "wide slow drift up over both hanging rolls",
      "drop down and push to the controller and the junior with a roll",
      "tilt down along the rolls following the zipper slider",
      "push close on the open tooth",
@@ -310,9 +310,9 @@
     "camera_paths": [
      {
       "shot": "hook",
-      "move": "very wide static drift up",
-      "from": "y -620, dolly -0.95",
-      "to": "y -640, dolly -0.9",
+      "move": "wide slow drift up over both rolls",
+      "from": "y -560, dolly -0.42",
+      "to": "y -580, dolly -0.38",
       "easing": "linear",
       "speed": "slow"
      },
@@ -508,8 +508,8 @@
      {
       "shot": "hook",
       "move": "wide low drift left along the belt",
-      "from": "x -300, dolly -0.28",
-      "to": "x -340, dolly -0.24",
+      "from": "x -360, dolly -0.04",
+      "to": "x -400, dolly 0",
       "easing": "linear",
       "speed": "slow"
      },

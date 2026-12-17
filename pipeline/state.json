@@ -199,7 +199,8 @@
       "slug": "interview-smartform-vs-adobe-form-25d",
       "topic": "Interviewer asks: SmartForm vs Adobe Form. Most freshers say Adobe is just newer (SAP ABAP interview)"
     },
-    "CDS & RAP Day 7: what is a CDS view (one data model, define view entity in ADT, sqlViewName obsolete)"
+    "CDS & RAP Day 7: what is a CDS view (one data model, define view entity in ADT, sqlViewName obsolete)",
+    "Client says: your report total doesn't match FBL3N. Line-by-line reconciliation, reversal with another doc type (OBA7), ACDOCA rldnr = '0L'"
   ],
   "recent_formats": {
     "reel": [
@@ -1531,7 +1532,7 @@
       "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
     },
     "scenario": {
-      "next": 5
+      "next": 6
     },
     "debug": {
       "next": 6

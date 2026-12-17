@@ -59,9 +59,7 @@ function tab(g, x, y, plain, term, a, side = 1, band = BRASS) { if (a <= 0) retu
   txt(g, plain, -w / 2 + 36, 42, 38, { color: INK, wt: 900 }); txt(g, term, -w / 2 + 36, 86, 26, { color: '#B0306E', wt: 800, fam: 'JBMono' }); g.restore(); }
 function odo(g, x, y, label, value, k, color) { if (k <= 0) return; g.save(); g.globalAlpha = clamp(k * 3); g.font = '800 46px JBMono'; const w = 380;
   lift(g, 10, 0.4); g.fillStyle = '#1A2420'; rr(g, x - w / 2, y, w, 118, 14); g.fill(); flat(g); txt(g, label, x, y + 26, 22, { color: '#9FB3AA', align: 'center', wt: 900, ls: 3 });
-  const s = value, n = s.length; g.beginPath(); g.rect(x - w / 2 + 10, y + 46, w - 20, 62); g.clip();
-  for (let i = 0; i < n; i++) { const ch = s[i], d = /\d/.test(ch) ? +ch : -1, roll = d < 0 ? 0 : (1 - eo(clamp(k * 1.6 - i * 0.05))) * (6 + i); const cx = x - (n - 1) * 14 + i * 28;
-    if (d < 0) { txt(g, ch, cx, y + 78, 46, { color, align: 'center', wt: 800, fam: 'JBMono' }); continue; } for (let j = -1; j <= 1; j++) { const v = ((Math.floor(d + roll) + j) % 10 + 10) % 10, off = (roll % 1); txt(g, String(v), cx, y + 78 + (j - off) * 56 * -1, 46, { color, align: 'center', wt: 800, fam: 'JBMono' }); } }
+  const dy = (1 - eo(clamp(k * 1.5))) * 40; txt(g, value, x, y + 78 + dy, 46, { color, align: 'center', wt: 800, fam: 'JBMono' });
   g.restore(); }
 function guess(g, x, y, lines, a, blot) { if (a <= 0) return; g.save(); g.globalAlpha = clamp(a * 3); g.translate(x, y + blot * blot * 700); g.rotate(blot * 0.3); lift(g, 10, 0.35); g.fillStyle = '#FFF6C9'; rr(g, -220, 0, 440, 70 + lines.length * 52, 10); g.fill(); flat(g);
   txt(g, 'JUNIOR CHECKS', -190, 32, 22, { color: '#8A7A3A', wt: 900, ls: 3 }); lines.forEach((l, i) => txt(g, l, -190, 82 + i * 52, 36, { color: INK, wt: 800 }));
@@ -84,7 +82,7 @@ const BAD = ['SELECT FROM acdoca', '  FIELDS belnr, hsl', '  WHERE racct = @lv_a
 
 function draw(g, t) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
-  const keys = [[0, { x: 0, y: -620, dolly: -0.95 }], [C.s2 - 0.2, { x: 0, y: -640, dolly: -0.9 }, 'lin'],
+  const keys = [[0, { x: 0, y: -560, dolly: -0.42 }], [C.s2 - 0.2, { x: 0, y: -580, dolly: -0.38 }, 'lin'],
     [C.s2 + 1.0, { x: -380, y: 120, dolly: -0.2, rot: -0.012 }, 'io'], [C.s3 - 0.2, { x: -340, y: 120, dolly: -0.16, rot: -0.008 }, 'lin'],
     [C.s3 + 1.2, { x: 0, y: -1000, dolly: -0.35 }, 'o'], [C.zipE, { x: 0, y: -520, dolly: -0.38 }, 'lin'], [C.s4 - 0.2, { x: 0, y: -500, dolly: -0.36 }, 'lin'],
     [C.s4 + 0.9, { x: -140, y: -420, dolly: 0.05, rot: 0.01 }, 'i'], [C.s5 - 0.2, { x: -120, y: -430, dolly: 0.08, rot: 0.01 }, 'lin'],
@@ -94,19 +92,18 @@ function draw(g, t) {
   const cam = camAt(keys, t);
   g.fillStyle = '#0F1A16'; g.fillRect(0, 0, W, H); keyLight(g, { x: 540, y: 160, r: 1400, warm: 'rgba(255,220,150,0.13)' });
   layer(g, cam, 1.7, g2 => { room(g2); lamp(g2); }, { dof: 0.4 });
-  const unroll = seg(t, 0, 0.9), up = t < C.s3 ? 0 : t < C.zipE ? seg(t, C.zipW, C.zipE) * 5.5 : 5.5;
+  const unroll = 1, up = t < C.s3 ? 0 : t < C.zipE ? seg(t, C.zipW, C.zipE) * 5.5 : 5.5;
   layer(g, cam, 1, g2 => { ghost(g2, t > C.s6 && t < C.s7 ? seg(t, C.ledW - 0.2, C.ledW + 0.6) : 0); rod(g2);
     roll(g2, LX, 'FBL3N', BLUE, 6, unroll, false, t); roll(g2, RX, 'Z REPORT', PINK, 6, unroll, true, t);
     zipper(g2, up, t, t > C.s3 && t < C.s6 ? seg(t, C.revW - 0.4, C.revW) : 0);
     desk(g2);
     actor(g2, -820, FL, 1.2, t, 'accountant', SEED(), { pose: t < C.s3 ? 'point' : t > C.s7 ? 'cheer' : 'cross', mood: t < C.s4 ? 'angry' : t > C.s6 ? 'happy' : 'think', look: 1 });
     actor(g2, 820, FL, 1.1, t, 'dev', SEED() + 'j', { pose: t < C.s3 ? (t > C.chkW ? 'shrug' : 'type') : 'stand', mood: t < C.s3 ? 'sweat' : t > C.revW ? 'shock' : 'think', look: -1 });
-    actor(g2, 0, FL + 60, 1.25, t, 'boss', SEED() + 's', { pose: t > C.s3 && t < C.s4 ? 'point' : t > C.s7 ? 'cheer' : 'stand', mood: 'smug', alpha: seg(t, C.s3 - 0.2, C.s3 + 0.4) });
   });
   layer(g, cam, 0.5, g2 => { g2.fillStyle = 'rgba(40,30,20,0.92)'; g2.fillRect(-2200, -1500, 160, 2600); g2.fillRect(2000, -1500, 160, 2600); }, { dof: 0.6 });
   // ───── screen layer ─────
-  if (t < C.s2) { marker(g, ["Client: your total", "doesn't match FBL3N"], 360, 70, seg(t, 0, 0.5), ['fbl3n']);
-    odo(g, 290, 1060, 'FBL3N', '11,90,000', seg(t, 0.1, 0.7), '#9CC3FF'); odo(g, 790, 1060, 'Z REPORT', '12,40,000', seg(t, 0.25, 0.85), '#FFB3D1'); }
+  if (t < C.s2) { marker(g, ["Client: your total", "doesn't match FBL3N"], 360, 70, 1, ['fbl3n']);
+    odo(g, 290, 1180, 'FBL3N', '11,90,000', 1, '#9CC3FF'); odo(g, 790, 1180, 'Z REPORT', '12,40,000', 1, '#FFB3D1'); }
   else if (t < C.s3) { marker(g, ['50,000 gone.', 'Where?'], 360, 80, seg(t, C.s2, C.s2 + 0.6), ['50000']);
     bubble(g, 560, 1000, '12,40,000 vs 11,90,000?', seg(t, C.s2 + 0.2, C.s2 + 0.7));
     tab(g, CX, 640, 'All G/L line items of an account', 'FBL3N', seg(t, C.fblW - 0.1, C.fblW + 0.5), -1, BLUE);

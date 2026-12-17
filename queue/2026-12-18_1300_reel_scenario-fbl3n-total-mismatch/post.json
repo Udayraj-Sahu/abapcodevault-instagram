@@ -1,0 +1,119 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-18",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "Zip the two lists shut",
+    "metaphor": "reconciling two reports is closing a zipper: both lists sorted by document number are the two rows of teeth, every line must lock with its partner, and the tooth that will not close is the difference",
+    "art": "audit room at night: dark green felt desk, brass curtain rod and lamp, two long cream ledger paper rolls with blue rules, red ink for minus amounts, pink highlighter accent",
+    "palette": [
+      "#163226",
+      "#C9A24A",
+      "#F6F0E0",
+      "#D63A3A",
+      "#FF5FA2"
+    ],
+    "hook_type": "client says, with two adding-machine totals 11,90,000 vs 12,40,000 under a pink highlighted headline",
+    "first_frame": "two tall paper rolls FBL3N (blue band) and Z REPORT (pink band) hanging from a brass rod, open zipper teeth between them, highlighted headline 'Client: your total doesn't match FBL3N', two odometer totals",
+    "asker": "finance controller (client) with arms crossed: 'Your report says 12,40,000, FBL3N says 11,90,000'",
+    "breaks": [
+      "50,000 difference between two totals",
+      "the junior's guess card (dates, account) gets an ink blot",
+      "the zipper stops at a tooth with no partner: reversal 162 missing in the report",
+      "without ledger 0L the total doubles to 23,80,000"
+    ],
+    "camera": [
+      "wide slow drift up over both hanging rolls",
+      "drop down and push to the controller and the junior with a roll",
+      "tilt down along the rolls following the zipper slider",
+      "push close on the open tooth",
+      "truck right to the code with a slight pull-back",
+      "pull back high with a roll as the ghost ledger roll appears",
+      "very wide pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "wide slow drift up over both rolls",
+        "from": "y -560, dolly -0.42",
+        "to": "y -580, dolly -0.38",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "drop and push in to the people at the desk with a roll",
+        "from": "rolls",
+        "to": "controller, dolly -0.2, roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "zip",
+        "move": "tilt down along the rolls following the zipper",
+        "from": "y -1000",
+        "to": "y -520",
+        "easing": "ease-out then linear",
+        "speed": "medium"
+      },
+      {
+        "shot": "cause",
+        "move": "push in close on the open tooth",
+        "from": "dolly -0.36",
+        "to": "dolly 0.08, roll 0.6 deg",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "truck right and pull back",
+        "from": "tooth",
+        "to": "x 440, dolly -0.55",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "ledger",
+        "move": "pull back high with a counter roll",
+        "from": "x 440",
+        "to": "y -700, dolly -0.88, roll -0.8 deg",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back",
+        "from": "dolly -0.88",
+        "to": "dolly -1.02",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous audit room, the camera travels along the two hanging rolls",
+      "the zipper slider runs down and becomes the pointer at the missing line",
+      "a ghost ledger roll slides out behind the report roll for the S/4 trap"
+    ],
+    "typography": "headlines in heavy black sans revealed under a slanted pink highlighter stroke on dark plates, labels on cream index tabs with brass edges, mono for document numbers, amounts and code",
+    "animations": {
+      "headline_reveal": "a slanted pink highlighter stroke sweeps across each line and the words appear under the ink",
+      "wrong_answer": "a red ink blot spreads over the junior's guess card and it drops below the desk edge",
+      "object_entrance": "the paper rolls unroll downward from the brass rod with a torn edge",
+      "emphasis": "zipper teeth close with a white glint, the unmatched tooth pulses in a pink ring",
+      "labels": "cream index tabs with a brass edge slide out sideways from the roll edge",
+      "numbers": "adding-machine odometer digits roll up to 11,90,000 / 12,40,000 / 23,80,000"
+    },
+    "scenes": [
+      "hook: highlighted headline, two odometer totals, two rolls",
+      "ask: controller asks, FBL3N explained, junior's guesses blotted",
+      "zip: zipper runs down the rolls, stops at the lonely tooth = line-by-line reconciliation",
+      "cause: reversal 162 explained, reverse document type in OBA7",
+      "fix: code card, blart = 'SA' struck through, original and reversal together",
+      "ledger: ghost 2L roll, rldnr = '0L' line, total doubles to 23,80,000",
+      "recap: 3 index tabs, 2-cause finish bar, comment question, send line"
+    ]
+  },
+  "yt_title": "SAP ABAP Report Total Doesn't Match FBL3N: Fix"
+}

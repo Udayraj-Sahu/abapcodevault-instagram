@@ -35,7 +35,7 @@ function curtain(g, x, t, flap) { g.fillStyle = '#3A3F49'; rr(g, x - 150, BELT -
 function belt(g, off) { lift(g, 10, 0.35); g.fillStyle = STEEL; rr(g, -1650, BELT, 3300, 40, 10); g.fill(); flat(g); g.fillStyle = RUB; g.fillRect(-1640, BELT - 10, 3280, 14);
   g.fillStyle = '#2A2A31'; for (let x = -1640 + (off % 80); x < 1640; x += 80) g.fillRect(x, BELT - 10, 6, 14); g.fillStyle = '#5C6370'; g.fillRect(-1650, BELT + 40, 3300, FL - BELT - 40);
   g.fillStyle = 'rgba(0,0,0,0.25)'; for (let x = -1600; x < 1650; x += 250) g.fillRect(x, BELT + 60, 8, FL - BELT - 60); }
-function bag(g, x, i, price, bad, glow) { const c = BAGC[i % BAGC.length], w = 150 + (i % 3) * 20, h = 110 + (i % 2) * 20; lift(g, 8, 0.4); g.fillStyle = c; rr(g, x - w / 2, BELT - 10 - h, w, h, 16); g.fill(); flat(g);
+function bag(g, x, i, price, bad, glow) { const ci = Math.floor(i / 7) + i, c = BAGC[ci % BAGC.length], w = 150 + (ci % 3) * 20, h = 110 + (ci % 2) * 20; lift(g, 8, 0.4); g.fillStyle = c; rr(g, x - w / 2, BELT - 10 - h, w, h, 16); g.fill(); flat(g);
   g.strokeStyle = 'rgba(0,0,0,0.3)'; g.lineWidth = 5; g.beginPath(); g.moveTo(x - w / 2 + 20, BELT - 10 - h / 2); g.lineTo(x + w / 2 - 20, BELT - 10 - h / 2); g.stroke(); g.fillStyle = '#222'; rr(g, x - 30, BELT - 26 - h, 60, 18, 8); g.fill();
   g.save(); g.translate(x + w / 2 - 10, BELT - 10 - h + 20); g.rotate(0.15 + Math.sin(x * 0.01) * 0.05); g.fillStyle = bad ? RED : PAPER; rr(g, 0, 0, 150, 62, 8); g.fill(); txt(g, '#' + String(i).padStart(4, '0'), 12, 18, 20, { color: bad ? '#fff' : '#555', wt: 800, fam: 'JBMono' }); txt(g, price, 12, 44, 24, { color: bad ? '#fff' : INK, wt: 900, fam: 'JBMono' }); g.restore();
   if (glow > 0) { g.save(); g.globalAlpha = glow * (0.5 + 0.5 * Math.sin(glow * 30)); g.strokeStyle = RED; g.lineWidth = 10; rr(g, x - w / 2 - 16, BELT - 26 - h, w + 32, h + 32, 22); g.stroke(); g.restore(); } }
@@ -82,14 +82,14 @@ const KW = /^(METHOD|DATA|IF|ENDIF|ENDMETHOD)$/;
 function code(g, y, title, lines, a, o = {}) { if (a <= 0) return; const x = 70, w = 940, lh = 48, h = 80 + lines.length * lh; g.save(); g.globalAlpha = clamp(a * 3); lift(g, 18, 0.45); g.fillStyle = '#121016'; rr(g, x, y, w, h, 16); g.fill(); flat(g);
   g.fillStyle = LIME; rr(g, x, y, w, 50, { upperLeft: 16, upperRight: 16 }); g.fill(); txt(g, title, x + 26, y + 26, 25, { color: INK, wt: 900, ls: 2 });
   lines.forEach((l, i) => { const r = o.reveal ? o.reveal(i) : 1; if (r <= 0) return; const yy = y + 94 + i * lh; g.save(); g.globalAlpha *= r; if (o.hl && o.hl(i)) { g.fillStyle = 'rgba(183,243,74,0.22)'; g.fillRect(x + 10, yy - 23, w - 20, 46); }
-    let xx = x + 26; g.font = '700 29px JBMono'; l.split(/(\s+)/).forEach(tk => { const k = KW.test(tk.replace(/[(),.]/g, '')); txt(g, tk, xx, yy, 29, { color: tk.startsWith("'") ? '#FFD08A' : k ? LIME : '#ECE9F2', fam: 'JBMono', wt: 700 }); xx += g.measureText(tk).width; }); g.restore(); });
+    let xx = x + 26; g.font = '700 26px JBMono'; l.split(/(\s+)/).forEach(tk => { const k = KW.test(tk.replace(/[(),.]/g, '')); txt(g, tk, xx, yy, 26, { color: tk.startsWith("'") ? '#FFD08A' : k ? LIME : '#ECE9F2', fam: 'JBMono', wt: 700 }); xx += g.measureText(tk).width; }); g.restore(); });
   g.restore(); }
 
 const SCRIPT = ['METHOD script.', '  DATA(lv_netpr) = cl_tpda_script_data_descr=>', "    get_simple_value( p_var_name = 'LS_ITEM-NETPR' ).", '  IF lv_netpr <= 0.', '    me->break( ).', '  ENDIF.', 'ENDMETHOD.'];
 
 function draw(g, t) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
-  const keys = [[0, { x: -300, y: 40, dolly: -0.28, rot: 0.01 }], [C.s2 - 0.2, { x: -340, y: 40, dolly: -0.24, rot: 0.01 }, 'lin'],
+  const keys = [[0, { x: -360, y: -20, dolly: -0.04, rot: 0.01 }], [C.s2 - 0.2, { x: -400, y: -20, dolly: 0.0, rot: 0.01 }, 'lin'],
     [C.s2 + 0.9, { x: DESK + 60, y: 160, dolly: 0.12 }, 'o'], [C.s3 - 0.2, { x: DESK + 100, y: 160, dolly: 0.16 }, 'lin'],
     [C.s3 + 1.2, { x: 0, y: 60, dolly: -0.55, rot: -0.01 }, 'io'], [C.s4 - 0.2, { x: 120, y: 60, dolly: -0.55, rot: -0.004 }, 'lin'],
     [C.s4 + 1.0, { x: 500, y: -260, dolly: -0.3 }, 'i'], [C.s5 - 0.2, { x: 540, y: -260, dolly: -0.3 }, 'lin'],

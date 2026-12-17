@@ -1,0 +1,13 @@
+Client says: your report total doesn't match FBL3N. SAP ABAP G/L reconciliation
+
+Report: 12,40,000. FBL3N (G/L line items): 11,90,000. Dates and account are fine. So where did 50,000 go?
+
+Don't guess. Reconcile line by line: sort both lists by document number and match every line to its partner (like closing a zipper). The line with no partner is your difference.
+
+Cause 1: a reversal. Document 162 (-50,000) cancels document 145. FBL3N shows it, but the Z report filters document type SA, and reversals are often posted with a different type (reverse document type, set per document type in OBA7). Fix: never decide what counts by document type; the original and its reversal must stay together (net zero).
+
+Cause 2 (S/4HANA): ACDOCA has one line per ledger. Without WHERE rldnr = '0L' (leading ledger), a parallel ledger counts every line twice.
+
+Which T-code reverses a document? Comment it, and send this to the developer whose total is off.
+
+#sapabap #sapfico #s4hana #acdoca #sapdeveloper
