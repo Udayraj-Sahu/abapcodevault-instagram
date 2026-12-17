@@ -1,0 +1,118 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-18",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The sniffer dog on the baggage belt",
+    "metaphor": "every loop pass is a suitcase on an airport baggage belt; the debugger script is a sniffer dog that lets every bag pass and barks only at the one with price 0, instead of a person opening 10,000 bags by pressing F8",
+    "art": "airport baggage hall at 2 AM: charcoal plum walls, night windows with plane silhouettes, steel conveyor with black rubber slats and flap curtains, colourful suitcases with paper tags, amber dot-matrix signs, yellow floor lines, lime accent",
+    "palette": [
+      "#221A2B",
+      "#8E96A3",
+      "#FFB23E",
+      "#B7F34A",
+      "#FF4747"
+    ],
+    "hook_type": "situation with a counter: amber dot-matrix sign 'One bad row in 10,000 loop passes' over a baggage belt and a PASS counter",
+    "first_frame": "baggage hall, suitcases with price tags rolling on the belt between two flap curtains, a giant F8 keycap being hammered at a desk, dot-matrix headline and PASS 212 / 10,000 counter",
+    "asker": "teammate on call at 2 AM at a desk by the belt: 'I've pressed F8 300 times'",
+    "breaks": [
+      "F8 pressed 300 times, still not found among 10,000 passes",
+      "price 0.00 on one item",
+      "a simple check vs logic and a log"
+    ],
+    "camera": [
+      "wide low drift along the belt with a slight roll",
+      "push to the teammate at the desk",
+      "pull back wide as the F8 key rides out and the dog arrives",
+      "tilt up and right toward the sign for the Script tab",
+      "push in on the dog and the red-tagged bag with a roll",
+      "pull back high and left",
+      "very wide pull-back recap"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "wide low drift left along the belt",
+        "from": "x -360, dolly -0.04",
+        "to": "x -400, dolly 0",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "push in to the teammate at the desk",
+        "from": "belt",
+        "to": "desk, dolly 0.16",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "name",
+        "move": "pull back wide across the belt with a roll",
+        "from": "desk",
+        "to": "x 120, dolly -0.55, roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "setup",
+        "move": "tilt up and truck right",
+        "from": "belt",
+        "to": "x 540, y -260, dolly -0.3",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "code",
+        "move": "push in on the dog and the bad bag with a roll",
+        "from": "x 540",
+        "to": "dog, dolly 0.1, roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "pro",
+        "move": "pull back high and left",
+        "from": "dog",
+        "to": "x -160, dolly -0.48",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "very wide pull-back",
+        "from": "dolly -0.48",
+        "to": "dolly -0.72",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous baggage hall along the belt",
+      "the F8 keycap rides the belt out through the flap curtain and the sniffer dog takes over",
+      "the red-tagged bag stops at the dog and the beacon turns on as the code's me->break line lights"
+    ],
+    "typography": "headlines on an amber dot-matrix sign with glowing letters and lime key words, labels on swinging luggage tags, mono for tags, counter and code",
+    "animations": {
+      "headline_reveal": "amber dot-matrix ticker: each line scrolls in from the right edge and locks in place with a glow",
+      "wrong_answer": "the giant F8 keycap is placed on the belt and rides out through the rubber flap curtain",
+      "object_entrance": "suitcases come in through the rubber flap curtain onto the moving belt",
+      "emphasis": "the dog barks: a rotating red beacon sweeps light and a lime WOOF burst pops",
+      "labels": "luggage tags swinging on a string with a punched hole, plain meaning big, term small",
+      "numbers": "a dot-matrix PASS counter running up to 7,342 / 10,000 and turning red"
+    },
+    "scenes": [
+      "hook: dot-matrix headline, belt of bags, PASS counter",
+      "ask: teammate hammers F8, price 0 tag",
+      "name: F8 rides out, sniffer dog = debugger scripting",
+      "setup: debugger window, Script tab, Breakpoint Reached trigger, breakpoint in the LOOP",
+      "code: script method with get_simple_value and me->break, bad bag stops at the dog, beacon + woof",
+      "pro: conditional breakpoint vs script, save and load",
+      "recap: 3 luggage tags, comment question, send line"
+    ]
+  },
+  "yt_title": "SAP ABAP Debugger Scripting: Stop Pressing F8"
+}
