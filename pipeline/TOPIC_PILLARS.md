@@ -59,7 +59,8 @@ Then: the lesser-known tool or trick, exactly where to click / what to type, wha
 4. Read a standard dump the smart way: "Active Calls/Events" from the bottom to find YOUR Z code
 5. Stop only in your code: layer-aware debugging, skip the standard layers
 6. Debugger scripting: let a script check 10,000 loop passes for you
-7. Compare two internal tables in the debugger: the Diff tool
+7. Parallel cursor (user request 19 Dec 2026): nested LOOP over headers (VBAK) and items (VBAP) with LOOP ... WHERE on a standard table scans ALL items for every header (n x m). Fix: SORT both by the key, READ TABLE items WITH KEY ... BINARY SEARCH to get the start index, LOOP AT items FROM that index and EXIT when the key changes. Show the runtime difference (SAT). Experienced layer: the trap is forgetting to SORT (wrong results, no error); today a SORTED table or a secondary key (LOOP ... USING KEY) gives the same speed with less code, parallel cursor still helps on standard tables you can't change
+7b. Compare two internal tables in the debugger: the Diff tool
 8. Breakpoint at exception: stop exactly where a CX_ class is raised, not where it is caught
 9. ST05 shows the same SELECT 10,000 times: "structure-identical statements" and a hashed-table cache
 10. LOOP AT ... WHERE inside a LOOP on a standard table is O(n squared): internal table secondary keys
