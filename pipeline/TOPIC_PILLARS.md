@@ -8,7 +8,7 @@ a creative + quality block, the repetition check, under 90 s, no music, no whoos
 |---|---|---|---|---|
 | 10:00 | CDS & RAP deep dive | cds_rap | series formulas | CDS_RAP_SERIES.md (next day in state.json viral.cds_rap.next_day) |
 | 13:00 | Real project scenario | scenario | client_says | list A below (viral.scenario.next) |
-| 18:30 | Debugging & performance | debug_perf | situation | list B below (viral.debug.next) |
+| 18:30 | Debugging & performance, ALTERNATING day by day with SAP Name Decoder (user 18 Dec 2026) | debug_perf / decode | situation / decode | list B below (viral.debug.next) or DECODE_SERIES.md (viral.decode.next); state.json viral.slot1830 says which is next, flip after queueing |
 | 21:15 | Interview question | interview | interviewer | VIRAL_PLAN.md 11.1 order (best slot: the 52K IDoc reel went live at 21:15) |
 
 Keep the pillars apart: Debugging & performance = real tools and fixes in a running system (debugger, ST22, ST05,
