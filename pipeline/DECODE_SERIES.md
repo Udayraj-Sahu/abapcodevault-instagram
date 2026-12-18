@@ -31,7 +31,12 @@ look every episode (repetition check as always).
   ../../out/<DATE>/SAP_Name_Decoder_EPNN_<topic>.pdf . Check it is ONE page (pdftoppm, look at it). Commit the .json,
   not the PDF. SEND THE PDF TO THE USER together with the reels (SendUserFile) and say: "Cheat sheet for the 6:30 PM
   decode reel, keyword DECODE: upload it where you DM it from."
-- Episode 1's sheet JSON already exists (pipeline/cheatsheets/decode_ep01.json): reuse it.
+- FULL SHEETS (user decision 18 Dec 2026): the reel says "Comment DECODE for the FULL cheat sheet", so the user sends a
+  full decoder, not a one-episode page. SD episodes send pipeline/cheatsheets/decode_sd_full.json (3 pages: letters,
+  number rules, VA/VL/VF/VK/VD codes, config codes, partner functions, 10-code quiz with answers). When an episode covers
+  a new area, keep growing the matching full sheet instead (decode_mm_full.json for purchasing/MM, decode_fi_full.json for
+  FI, decode_fields_full.json for field names): add that episode's content, re-render the PDF, send the updated PDF to the
+  user and say which keyword reel it belongs to. Only facts you are sure of; check unsure codes with WebSearch.
 
 ## Episode plan (in order)
 | Ep | Topic | Core decode |

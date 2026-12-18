@@ -1,0 +1,57 @@
+{"episode": 1, "label": "FULL SD DECODER",
+ "title": "Decode every SD T-code",
+ "subtitle": "Don't memorise 50 T-codes. Learn 6 German words and 3 number rules, then read any SD code yourself.",
+ "sections": [
+  {"heading": "1 · THE GERMAN LETTERS", "note": "The first letters tell you the area. Most SD codes start with **V** = **V**ertrieb (sales and distribution).", "rows": [
+   ["V", "**V**ertrieb", "Sales and distribution"],
+   ["A", "**A**uftrag", "Sales document (order, inquiry, quotation...)"],
+   ["L", "**L**ieferung", "Delivery"],
+   ["F", "**F**aktura", "Billing"],
+   ["K", "**K**ondition", "Condition (pricing)"],
+   ["D", "**D**ebitor", "Customer (in accounting terms)"],
+   ["X", "central (all areas at once)", "XD01 = customer, central"]]},
+  {"heading": "2 · THE NUMBER RULES", "note": "For VA codes the first digit is the document, the last digit is the action.", "rows": [
+   ["0 1 2 3 4", "document: 0 order · 1 inquiry · 2 quotation · 3 scheduling agreement · 4 contract", "VA codes, 3rd character"],
+   ["1 2 3", "action: 1 create · 2 change · 3 display", "last digit, most areas"],
+   ["5", "action: list (report of many documents)", "VA05, VA15, VA25, VA45, VF05"],
+   ["... N", "N at the end = the newer 'Enjoy' version of the transaction", "VL01N, VL02N, ME21N"]]},
+  {"heading": "3 · VA · SALES DOCUMENTS", "rows": [
+   ["VA01 / 02 / 03", "**V**ertrieb **A**uftrag · order · create / change / display", "Sales order"],
+   ["VA05", "order · list", "List of sales orders"],
+   ["VA11 / 12 / 13", "inquiry · create / change / display", "Inquiry"],
+   ["VA21 / 22 / 23", "quotation · create / change / display", "Quotation"],
+   ["VA31 / 32 / 33", "scheduling agreement · create / change / display", "Scheduling agreement"],
+   ["VA41 / 42 / 43", "contract · create / change / display", "Contract"]]},
+  {"heading": "4 · VL · DELIVERIES", "rows": [
+   ["VL01N / 02N / 03N", "**V**ertrieb **L**ieferung · create / change / display", "Outbound delivery (PGI from VL02N)"],
+   ["VL06O", "delivery monitor", "Outbound delivery monitor"],
+   ["VL09", "reverse", "Cancel goods issue for a delivery"],
+   ["VL31N", "**L**ieferung, inbound", "Create inbound delivery"]]},
+  {"heading": "5 · VF · BILLING", "rows": [
+   ["VF01 / 02 / 03", "**V**ertrieb **F**aktura · create / change / display", "Billing document"],
+   ["VF04", "billing due list", "Bill everything that is due"],
+   ["VF05", "list", "List of billing documents"],
+   ["VF11", "cancel", "Cancel a billing document"],
+   ["VF31", "output", "Print / output billing documents"]]},
+  {"heading": "6 · VK · PRICING  ·  VD / XD · CUSTOMERS", "rows": [
+   ["VK11 / 12 / 13", "**V**ertrieb **K**ondition · create / change / display", "Condition records (prices, discounts)"],
+   ["VD01 / 02 / 03", "**V**ertrieb **D**ebitor · create / change / display", "Customer, sales view"],
+   ["XD01 / 02 / 03", "central · **D**ebitor", "Customer, all views"],
+   ["VD05 / VD06", "block / flag for deletion", "Customer, sales view"],
+   ["BP", "S/4HANA: Business Partner", "XD01 / VD01 lead to BP in S/4HANA"]]},
+  {"heading": "7 · CONFIGURATION (SPRO SHORTCUTS)", "note": "Codes like **V/..** and **VOV.** are usually customizing, not daily transactions.", "rows": [
+   ["VOV8 / VOV7 / VOV6", "sales document types / item categories / schedule line categories", "Sales document config"],
+   ["V/06 / V/07 / V/08", "condition types / access sequences / pricing procedures", "Pricing config"],
+   ["OVKK", "pricing procedure determination", "Which procedure a document uses"],
+   ["VKOA", "revenue account determination", "Which G/L account billing posts to"],
+   ["VN01", "number ranges", "Number ranges for SD documents"]]},
+  {"heading": "8 · BONUS: PARTNER FUNCTIONS ARE GERMAN TOO", "note": "The screen shows English, the database (VBPA-PARVW) stores German.", "rows": [
+   ["AG = SP", "**A**uftrag**g**eber", "Sold-to party"],
+   ["WE = SH", "**W**aren**e**mpfänger", "Ship-to party"],
+   ["RE = BP", "**R**echnungs**e**mpfänger", "Bill-to party"],
+   ["RG = PY", "**R**e**g**ulierer", "Payer"]]}
+ ],
+ "pattern": "Read any SD code: **letters = area** (V + A / L / F / K / D), **digits = document + action** (1 create · 2 change · 3 display · 5 list), **N = newer version**.",
+ "quiz": ["VA13", "VA42", "VA32", "VA25", "VF02", "VK12", "VL03N", "XD03", "VD02", "VA35"],
+ "answers": "VA13 display inquiry · VA42 change contract · VA32 change scheduling agreement · VA25 list of quotations · VF02 change billing · VK12 change condition records · VL03N display delivery · XD03 display customer (central) · VD02 change customer (sales) · VA35 list of scheduling agreements",
+ "keyword": "DECODE"}
