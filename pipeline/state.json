@@ -1555,9 +1555,9 @@
     "debug": {
       "next": 7
     },
-    "slot1830": "decode",
+    "slot1830": "debug",
     "decode": {
-      "next": 1
+      "next": 2
     }
   }
 }

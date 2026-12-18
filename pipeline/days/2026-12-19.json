@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-19",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "decode",
+   "hook_formula": "decode",
+   "series": "decode",
+   "series_day": 1,
+   "time": "18:30",
+   "slug": "decode-ep01-va01",
+   "tag": "SAP NAME DECODER · EP 1",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#C9A24A",
+    "bg": "green",
+    "captions": "lower",
+    "motion": "cut",
+    "sfx": "soft",
+    "voice": "am_michael",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "g7e1d0"
+   },
+   "yt_title": "VA01 Is German: Decode SAP T-codes (SAP SD)",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "VA zero one is not random. It's German.",
+     "spoken": "VA01 is not random. It's German."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Why VA zero one, and not S O zero one? a fresher asks.",
+     "spoken": "Why VA01, and not SO01? a fresher asks."
+    },
+    {
+     "kind": "scene",
+     "scene": "rote",
+     "voiceover": "Most people memorise a list of fifty T codes, and forget it in the interview. Don't memorise. Decode.",
+     "spoken": "Most people memorise a list of 50 T-codes, and forget it in the interview. Don't memorise. Decode."
+    },
+    {
+     "kind": "scene",
+     "scene": "v",
+     "voiceover": "V is fer treeb. German for sales.",
+     "spoken": "V is Vertrieb. German for sales."
+    },
+    {
+     "kind": "scene",
+     "scene": "a",
+     "voiceover": "A is owf trahg. The sales document, the order.",
+     "spoken": "A is Auftrag. The sales document, the order."
+    },
+    {
+     "kind": "scene",
+     "scene": "doc",
+     "voiceover": "The first number is the document. Zero, order. One, inquiry. Two, quotation. Three, scheduling agreement. Four, contract.",
+     "spoken": "The first number is the document. Zero, order. One, inquiry. Two, quotation. Three, scheduling agreement. Four, contract."
+    },
+    {
+     "kind": "scene",
+     "scene": "act",
+     "voiceover": "The last number is the action. One, create. Two, change. Three, display.",
+     "spoken": "The last number is the action. One, create. Two, change. Three, display."
+    },
+    {
+     "kind": "scene",
+     "scene": "pay",
+     "voiceover": "Now read one you never learned. VA twenty two: sales, quotation, change.",
+     "spoken": "Now read one you never learned. VA22: sales, quotation, change."
+    },
+    {
+     "kind": "scene",
+     "scene": "ins",
+     "voiceover": "Same logic everywhere. VL zero one N: fer treeb, lee fer oong, delivery. And the N at the end means the newer Enjoy transaction.",
+     "spoken": "Same logic everywhere. VL01N: Vertrieb, Lieferung, delivery. And the N at the end means the newer Enjoy transaction."
+    },
+    {
+     "kind": "scene",
+     "scene": "cta",
+     "voiceover": "So, what is VA forty two? Comment it. And comment DECODE for the full cheat sheet.",
+     "spoken": "So, what is VA42? Comment it. And comment DECODE for the full cheat sheet."
+    }
+   ],
+   "caption": "VA01 is not random, it's German: decode SAP T-codes instead of memorising them\n\nSAP Name Decoder, episode 1.\n\nV = Vertrieb (sales)\nA = Auftrag (order, the sales document)\n1st number = the document: 0 order, 1 inquiry, 2 quotation, 3 scheduling agreement, 4 contract\n2nd number = the action: 1 create, 2 change, 3 display\n\nSo VA22 = change a quotation, VA13 = display an inquiry.\nSame logic: VL01N = Vertrieb Lieferung (delivery). The N at the end = the newer Enjoy transaction.\n\nWhat is VA42? Comment it.\n\nComment DECODE and I'll send you the free cheat sheet.",
+   "hashtags": [
+    "#sapabap",
+    "#sapsd",
+    "#saptcodes",
+    "#sapfresher",
+    "#s4hana"
+   ],
+   "creative": {
+    "concept": "The German ticket office",
+    "metaphor": "a T-code is a railway ticket; each letter is stamped with the German word it comes from",
+    "art": "vintage German station ticket office: dark green panelling, brass trim, cream tickets, warm lamps, red and amber stamps",
+    "palette": [
+     "#173A2E",
+     "#C9A24A",
+     "#F4ECD8",
+     "#C8402E",
+     "#F5A524"
+    ],
+    "hook_type": "curiosity: a big VA01 ticket with dark letters, 'VA01 is not random. It's German.'",
+    "first_frame": "ticket office, cream headline board, a big railway ticket VA01 with four dark letter tiles",
+    "asker": "a fresher at the ticket window: 'Why VA01 and not SO01?'",
+    "breaks": [
+     "a scroll of 18 memorised T-codes crumples into a ball and is tossed into a brass bin"
+    ],
+    "camera": [
+     "slow push on the ticket",
+     "pan to the fresher at the window",
+     "drift across the office as letters decode",
+     "pull back for the payoff",
+     "wide for the quiz"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push",
+      "from": "dolly -0.10",
+      "to": "dolly -0.06",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "pan left to the fresher at the window",
+      "from": "centre",
+      "to": "x -480, dolly 0.12",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "decode",
+      "move": "slow lateral drift across the office with a slight roll while letters light up",
+      "from": "x 0, roll +0.6 deg",
+      "to": "x 120, roll -0.5 deg",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "pay",
+      "move": "drift back left",
+      "from": "x 120",
+      "to": "x -120",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "cta",
+      "move": "pull back wide",
+      "from": "dolly -0.12",
+      "to": "dolly -0.36",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "the same big ticket stays centre stage and changes code: VA01 -> VA22 -> VL01N -> VA42"
+    ],
+    "typography": "black sans headlines on a cream board behind a roller shutter, mono letter tiles on the ticket, serif German words on stamp cards",
+    "animations": {
+     "headline_reveal": "a ticket-window roller shutter rolls up to reveal the headline board",
+     "wrong_answer": "a scroll of memorised T-codes crumples into a ball and is tossed into a brass bin",
+     "object_entrance": "tickets slide up out of the window slot",
+     "emphasis": "a validation stamp thumps down with an amber ink ring",
+     "labels": "stamp cards: German word in bold serif, English meaning below",
+     "numbers": "a brass number wheel turns from 0 to 4 with each document's name"
+    },
+    "scenes": [
+     "hook: VA01 ticket, dark letters",
+     "ask: fresher asks why VA01",
+     "rote: memorised list crumples into the bin",
+     "v: V lights, Vertrieb = Sales",
+     "a: A lights, Auftrag = Order",
+     "doc: number wheel 0-4",
+     "act: VA01/02/03 stamped create/change/display",
+     "pay: VA22 decodes itself",
+     "ins: VL01N, Lieferung, N = Enjoy",
+     "cta: quiz VA42 + Comment DECODE"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: V Vertrieb, A Auftrag, document digit 0-4, action digit 1-3 / experienced: VL01N = Vertrieb Lieferung, trailing N = newer Enjoy transaction"
+   }
+  }
+ ]
+}

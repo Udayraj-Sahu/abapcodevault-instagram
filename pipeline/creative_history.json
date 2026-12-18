@@ -4276,5 +4276,111 @@
    "learns_something": true,
    "notes": "fresher: internal table explained first (a list in memory), each type as a library picture with a step counter; idea first then the term (halve the search = binary search) / experienced: READ TABLE WITH KEY on a standard table inside a big LOOP is a linear search every pass; sorted tables use binary search automatically, hashed tables need a unique full key and have no index access"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "decode-ep01-va01",
+  "topic": "VA01 is not random, it's German: decode SAP T-codes instead of memorising them",
+  "creative": {
+   "concept": "The German ticket office",
+   "metaphor": "a T-code is a railway ticket; each letter is stamped with the German word it comes from",
+   "art": "vintage German station ticket office: dark green panelling, brass trim, cream tickets, warm lamps, red and amber stamps",
+   "palette": [
+    "#173A2E",
+    "#C9A24A",
+    "#F4ECD8",
+    "#C8402E",
+    "#F5A524"
+   ],
+   "hook_type": "curiosity: a big VA01 ticket with dark letters, 'VA01 is not random. It's German.'",
+   "first_frame": "ticket office, cream headline board, a big railway ticket VA01 with four dark letter tiles",
+   "asker": "a fresher at the ticket window: 'Why VA01 and not SO01?'",
+   "breaks": [
+    "a scroll of 18 memorised T-codes crumples into a ball and is tossed into a brass bin"
+   ],
+   "camera": [
+    "slow push on the ticket",
+    "pan to the fresher at the window",
+    "drift across the office as letters decode",
+    "pull back for the payoff",
+    "wide for the quiz"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push",
+     "from": "dolly -0.10",
+     "to": "dolly -0.06",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "pan left to the fresher at the window",
+     "from": "centre",
+     "to": "x -480, dolly 0.12",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "decode",
+     "move": "slow lateral drift across the office with a slight roll while letters light up",
+     "from": "x 0, roll +0.6 deg",
+     "to": "x 120, roll -0.5 deg",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "pay",
+     "move": "drift back left",
+     "from": "x 120",
+     "to": "x -120",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "cta",
+     "move": "pull back wide",
+     "from": "dolly -0.12",
+     "to": "dolly -0.36",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "the same big ticket stays centre stage and changes code: VA01 -> VA22 -> VL01N -> VA42"
+   ],
+   "typography": "black sans headlines on a cream board behind a roller shutter, mono letter tiles on the ticket, serif German words on stamp cards",
+   "animations": {
+    "headline_reveal": "a ticket-window roller shutter rolls up to reveal the headline board",
+    "wrong_answer": "a scroll of memorised T-codes crumples into a ball and is tossed into a brass bin",
+    "object_entrance": "tickets slide up out of the window slot",
+    "emphasis": "a validation stamp thumps down with an amber ink ring",
+    "labels": "stamp cards: German word in bold serif, English meaning below",
+    "numbers": "a brass number wheel turns from 0 to 4 with each document's name"
+   },
+   "scenes": [
+    "hook: VA01 ticket, dark letters",
+    "ask: fresher asks why VA01",
+    "rote: memorised list crumples into the bin",
+    "v: V lights, Vertrieb = Sales",
+    "a: A lights, Auftrag = Order",
+    "doc: number wheel 0-4",
+    "act: VA01/02/03 stamped create/change/display",
+    "pay: VA22 decodes itself",
+    "ins: VL01N, Lieferung, N = Enjoy",
+    "cta: quiz VA42 + Comment DECODE"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: V Vertrieb, A Auftrag, document digit 0-4, action digit 1-3 / experienced: VL01N = Vertrieb Lieferung, trailing N = newer Enjoy transaction"
+  }
  }
 ]

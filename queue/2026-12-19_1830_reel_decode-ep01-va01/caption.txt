@@ -1,0 +1,17 @@
+VA01 is not random, it's German: decode SAP T-codes instead of memorising them
+
+SAP Name Decoder, episode 1.
+
+V = Vertrieb (sales)
+A = Auftrag (order, the sales document)
+1st number = the document: 0 order, 1 inquiry, 2 quotation, 3 scheduling agreement, 4 contract
+2nd number = the action: 1 create, 2 change, 3 display
+
+So VA22 = change a quotation, VA13 = display an inquiry.
+Same logic: VL01N = Vertrieb Lieferung (delivery). The N at the end = the newer Enjoy transaction.
+
+What is VA42? Comment it.
+
+Comment DECODE and I'll send you the free cheat sheet.
+
+#sapabap #sapsd #saptcodes #sapfresher #s4hana
