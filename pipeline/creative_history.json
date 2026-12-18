@@ -4382,5 +4382,420 @@
    "learns_something": true,
    "notes": "fresher: V Vertrieb, A Auftrag, document digit 0-4, action digit 1-3 / experienced: VL01N = Vertrieb Lieferung, trailing N = newer Enjoy transaction"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "cds-rap-day08-anatomy-of-a-cds-view",
+  "topic": "Every CDS view has 4 parts: anatomy of a CDS view in SAP ABAP",
+  "creative": {
+   "concept": "A CDS view is a passport",
+   "metaphor": "the view is a passport: the cover with its name and issuing office is the header (annotations + define view entity + select from), the passport number is the key, the details page in plain words is the renamed fields, the amount stamped with its currency is the semantics annotation, visa stamps that point to another country are the exposed associations",
+   "art": "passport office counter at dusk: navy leather passport with gold foil, cream security-pattern pages with fine guilloche lines, rubber stamps in purple and red ink, a brass desk lamp, sky blue accent",
+   "palette": [
+    "#14233F",
+    "#F3EBD8",
+    "#7CB8FF",
+    "#C9A24A",
+    "#8A3FA0"
+   ],
+   "hook_type": "number: 'Every CDS view has 4 parts' foil-pressed onto a closed navy passport, four empty page tabs sticking out",
+   "first_frame": "a closed navy passport lying on a wooden counter under a desk lamp, gold title 'Every CDS view has 4 parts', four numbered page tabs 1-4 on its edge",
+   "asker": "curious fresher at the passport counter: 'What's inside a CDS view?'",
+   "breaks": [
+    "no key: the Fiori list can't open one order, a red 'which row?' flag",
+    "cryptic column names VBELN / NETWR on the details page",
+    "NetAmount 5,000 with no currency: rupees or yen?"
+   ],
+   "camera": [
+    "slow top-down creep toward the closed passport",
+    "pull back and tilt to the fresher at the counter",
+    "track right along the opened accordion pages to page 1",
+    "rack focus and drift down to page 2",
+    "dolly in tight on page 3 with a roll",
+    "crab right to the money stamp with a slight tilt",
+    "long pan right to the visa page and the customer passport beyond",
+    "high wide crane over the whole unfolded passport"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow top-down creep toward the passport",
+     "from": "dolly -0.05",
+     "to": "dolly 0.04",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "pull back and tilt left to the fresher",
+     "from": "passport",
+     "to": "fresher, dolly -0.3, roll -0.6 deg",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "header",
+     "move": "track right along the pages to page 1",
+     "from": "fresher",
+     "to": "page 1, dolly 0",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "key",
+     "move": "drift right and down to page 2",
+     "from": "page 1",
+     "to": "page 2, dolly 0.05",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "names",
+     "move": "dolly in tight on page 3 with a roll",
+     "from": "page 2",
+     "to": "page 3, dolly 0.12, roll 0.7 deg",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "money",
+     "move": "crab right to the amount stamp",
+     "from": "page 3",
+     "to": "money corner, dolly 0.1",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "link",
+     "move": "long pan right to page 4 and the customer passport",
+     "from": "page 3",
+     "to": "page 4, dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "high wide crane over the whole unfolded passport",
+     "from": "page 4",
+     "to": "dolly -0.85",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "the passport cover swings open and the pages unfold accordion-style into one long strip the camera travels along",
+    "the cryptic column names are painted over with correction fluid and rewritten",
+    "a dashed thread runs from the visa stamp to a second passport (I_Customer) beyond the counter"
+   ],
+   "typography": "headlines in gold foil serif-like heavy sans on navy, labels on brown paper luggage tags, mono for code lines on the cream pages",
+   "animations": {
+    "headline_reveal": "gold foil letters are hot-pressed into the navy cover one word at a time, each with a glint sweeping across",
+    "wrong_answer": "the cryptic German column names are painted over with white correction fluid strokes and the plain names are written on top",
+    "object_entrance": "the passport pages unfold accordion-style out of the cover",
+    "emphasis": "a round rubber stamp thumps down around the key word and leaves an inked ring",
+    "labels": "brown luggage tags swing in on a string, plain meaning big, term small in mono",
+    "numbers": "the amount 5,000 is stamped, then a currency stamp INR thumps down next to it"
+   },
+   "scenes": [
+    "hook: closed passport, gold foil '4 parts', four tabs",
+    "ask: fresher asks what is inside a CDS view, passport analogy, cover opens",
+    "header: page 1 = annotations + define view entity + select from vbak",
+    "key: page 2 = passport number, Fiori list can't open a row without key, key vbeln as SalesOrder",
+    "names: page 3 = VBELN / NETWR painted over, SalesOrder / NetAmount alias",
+    "money: 5,000 rupees or yen, @Semantics.amount.currencyCode stamp ties it to Currency",
+    "link: page 4 = association to I_Customer, _Customer exposed, thread to a second passport",
+    "recap: four tags, comment question, Day 9 chip"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: passport analogy for the four parts, each part named after the plain idea (cover = header, number = key, details = alias, stamps = association), the currency trap shown as 5,000 rupees or yen / experienced: in a view entity an amount field needs @Semantics.amount.currencyCode pointing at a currency field of the same view; an association is only usable by consumers when it is listed in the field list (exposed), and the ON condition can use $projection fields; the key must identify a row for Fiori object pages"
+  }
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "scenario-ztable-entry-vanishes-nightly",
+  "topic": "Client says: our entry vanishes every night. Who deletes a Z table row? SAP ABAP table logging + SCU3",
+  "creative": {
+   "concept": "CCTV in the night storeroom",
+   "metaphor": "the Z table is a storeroom shelf of labelled boxes (rows); table logging is a CCTV camera you switch on; SCU3 is the replay on the monitor; the cleanup job is the night cleaner who sweeps everything on his list; where-used is asking the day staff, who never saw the night cleaner",
+   "art": "night storeroom: deep ember brown walls, steel shelving with cardboard boxes and printed row labels, a ceiling CCTV camera with a red REC light, a green-phosphor CCTV monitor, cool moonlight from a high window, mint accent",
+   "palette": [
+    "#2A1712",
+    "#B07A4A",
+    "#2EE6A6",
+    "#E4483C",
+    "#D8E8DF"
+   ],
+   "hook_type": "client says: a CCTV timestamp overlay types 'our entry vanishes every night' over a shelf with one empty slot",
+   "first_frame": "steel shelf with boxes, the middle slot empty with a dust outline, CCTV REC overlay with date and time, headline typed in white mono",
+   "asker": "the finance lead (client) at the storeroom door with a box under her arm: 'Who's deleting it?'",
+   "breaks": [
+    "the row 'cost center 1000 / approver Priya' is on the shelf in the evening and gone in the morning",
+    "where-used: three programs, none deletes, dead end",
+    "the cleanup program's DELETE FROM (lv_table) is invisible to where-used"
+   ],
+   "camera": [
+    "static CCTV-style high angle with a tiny creep",
+    "handheld-style swing down to the finance lead at the door",
+    "slow truck left past the day staff desks for the where-used cards",
+    "crane up to the ceiling camera",
+    "push in to the CCTV monitor screen",
+    "pan right to the job schedule board by the back door",
+    "pull back to the shelf with the box back in place",
+    "wide high pull-back over the whole storeroom"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "static high angle with a tiny creep",
+     "from": "dolly -0.04",
+     "to": "dolly 0.0",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "swing down to the finance lead at the door",
+     "from": "shelf",
+     "to": "door, dolly 0.1, roll 0.8 deg",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "junior",
+     "move": "truck left past the day desks",
+     "from": "door",
+     "to": "desks, dolly -0.1",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "name",
+     "move": "crane up to the ceiling camera",
+     "from": "desks",
+     "to": "camera, y -700, dolly 0.05",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "log",
+     "move": "push in to the CCTV monitor",
+     "from": "camera",
+     "to": "monitor, dolly 0.22",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "job",
+     "move": "pan right to the back door job board",
+     "from": "monitor",
+     "to": "job board, dolly 0, roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "fix",
+     "move": "pull back to the shelf with the box restored",
+     "from": "job board",
+     "to": "shelf, dolly -0.25",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "wide high pull-back over the storeroom",
+     "from": "shelf",
+     "to": "dolly -0.8",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous storeroom: shelf, door, day desks, ceiling camera, monitor, back door",
+    "the CCTV camera's view cone becomes the monitor replay of the same shelf",
+    "the night cleaner on the replay walks out of the monitor to the job board by the back door"
+   ],
+   "typography": "headlines as a CCTV timestamp overlay in white mono with a red REC dot, labels on brown evidence tags tied with string, numbers in green phosphor digits",
+   "animations": {
+    "headline_reveal": "a CCTV timestamp overlay types the headline in white mono, a red REC dot blinking beside it",
+    "wrong_answer": "the junior's where-used result cards fill with TV static snow and collapse to a thin white line like an old CRT switching off",
+    "object_entrance": "the evidence boxes slide onto the shelf on little rollers",
+    "emphasis": "a CCTV zoom frame with corner brackets snaps tight around the key word",
+    "labels": "brown evidence tags tied with a string, plain meaning big, term small in mono",
+    "numbers": "green phosphor digits of the replay clock roll forward to 01:30"
+   },
+   "scenes": [
+    "hook: CCTV overlay 'our entry vanishes every night', empty shelf slot",
+    "ask: finance lead adds row cost center 1000 / Priya, it disappears overnight",
+    "junior: where-used list, 3 programs, none deletes, cards switch off",
+    "name: SE11 technical settings Log Changes = table logging = CCTV, rec/client",
+    "log: SCU3 replay: deleted 01:30 by BATCH_NIGHT",
+    "job: SM37 by user and time, cleanup program, DELETE FROM (lv_table)",
+    "fix: dynamic names invisible to where-used, remove from purge list, log only small config tables",
+    "recap: 3 evidence tags, comment question, send line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the row disappears (shown), the junior's where-used dead end, then table logging named as a CCTV camera; SCU3 shows the delete with user and time; a batch user means a job, SM37 finds it / experienced: a table name in a variable (DELETE FROM (lv_table)) never appears in the where-used list; table logging (SE11 Log Changes, written to DBTABLOG) needs the profile parameter rec/client and slows mass changes, so keep it on small config tables; logging must be on before the next delete, it has no past history"
+  }
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "interview-report-events-25d",
+  "topic": "Interviewer asks: explain the events of a report. Most freshers say START-OF-SELECTION and END-OF-SELECTION (SAP ABAP in",
+  "creative": {
+   "concept": "The stage manager's cue sheet",
+   "metaphor": "a report is a stage play; the events are the scenes the stage manager calls in a fixed order (cue sheet), whatever order the script pages lie on the desk; the selection screen is the curtain the audience sees before the play",
+   "art": "theatre backstage: deep graphite black wings, red velvet curtain edge, warm tungsten work lights, a brass cue-light box with numbered bulbs, rope fly lines, cyan accent for the follow spot",
+   "palette": [
+    "#16181D",
+    "#8E1F2C",
+    "#4FD8FF",
+    "#E8B25A",
+    "#EDE6D6"
+   ],
+   "hook_type": "interviewer: a spotlight snaps onto a closed curtain with 'explain the events of a report' painted on the house board",
+   "first_frame": "closed red curtain with a single spotlight circle, the interviewer silhouette in the front row, headline on the curtain",
+   "asker": "interviewer in the front row of the stalls with a clipboard: 'explain the events of a report'",
+   "breaks": [
+    "the fresher names only two events and freezes at 'where do you set a default date'",
+    "default date in START-OF-SELECTION: the selection screen shows an empty date",
+    "error in START-OF-SELECTION throws the user out instead of keeping the screen"
+   ],
+   "camera": [
+    "slow push toward the curtain in the spotlight",
+    "low angle tilt up to the fresher on stage",
+    "pull back wide to the stage manager's desk with the cue sheet",
+    "track right along the cue-light box from bulb 1",
+    "short crab to bulb 2 with a roll",
+    "push in on the selection screen prop for the error",
+    "track right to bulbs 4 and 5",
+    "crane up over the fly ropes to the full cue sheet",
+    "wide pull-back from the stalls"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push toward the spotlit curtain",
+     "from": "dolly -0.06",
+     "to": "dolly 0.05",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "wrong",
+     "move": "low angle tilt up to the fresher on stage",
+     "from": "curtain",
+     "to": "fresher, y -120, dolly 0.12",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "pull back wide to the stage manager desk",
+     "from": "fresher",
+     "to": "desk, dolly -0.35",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "init",
+     "move": "track right to cue bulb 1",
+     "from": "desk",
+     "to": "bulb 1, dolly 0",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "output",
+     "move": "crab right to bulb 2 with a roll",
+     "from": "bulb 1",
+     "to": "bulb 2, roll 0.7 deg",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "check",
+     "move": "push in on the selection screen prop",
+     "from": "bulb 2",
+     "to": "screen prop, dolly 0.2",
+     "easing": "ease-in",
+     "speed": "medium"
+    },
+    {
+     "shot": "main",
+     "move": "track right to bulbs 4 and 5",
+     "from": "screen prop",
+     "to": "bulb 5, dolly -0.05",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "hire",
+     "move": "crane up over the fly ropes to the cue sheet",
+     "from": "bulb 5",
+     "to": "y -600, dolly -0.45",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back from the stalls",
+     "from": "cue sheet",
+     "to": "dolly -0.85",
+     "easing": "ease-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "the curtain parts and the stage becomes the run of five cue bulbs the camera travels along",
+    "the script pages shuffled on the desk fly up and lock into the fixed cue order",
+    "the selection screen prop is lowered from the fly bars on ropes"
+   ],
+   "typography": "headlines in condensed theatre-poster sans with cyan key words, labels as programme booklet strips, event names in mono capitals on the cue bulbs",
+   "animations": {
+    "headline_reveal": "the curtain parts from the middle and a follow spot snaps on to reveal the headline painted on the back cloth",
+    "wrong_answer": "a sandbag drops from the fly loft on a rope and flattens the fresher's answer card",
+    "object_entrance": "props and cue cards are lowered from the fly bars on two ropes and bounce gently",
+    "emphasis": "a cyan follow-spot circle slides across the stage and settles on the key word",
+    "labels": "cream programme-booklet strips fold open, plain meaning big, event name small in mono",
+    "numbers": "numbered cue-light bulbs 1-5 switch from red standby to green go"
+   },
+   "scenes": [
+    "hook: spotlit curtain, interviewer in the stalls",
+    "wrong: fresher says two events, sandbag flattens the card, 'default date?' silence",
+    "term: event = code called at a fixed moment, stage manager cue sheet, shuffled pages lock into order",
+    "init: bulb 1 INITIALIZATION, default date, empty date if in START-OF-SELECTION",
+    "output: bulb 2 AT SELECTION-SCREEN OUTPUT, fields hide / show",
+    "check: bulb 3 AT SELECTION-SCREEN, error keeps the screen vs throws out",
+    "main: bulbs 4 + 5 START-OF-SELECTION (default event) and END-OF-SELECTION, TOP-OF-PAGE",
+    "hire: the fixed order on the cue sheet, LOAD-OF-PROGRAM first",
+    "recap: comment question, send line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: an event is explained first (code the system calls at a fixed moment), the play analogy, each event with one job and one break (empty default date, user thrown out) / experienced: code without an event keyword belongs to START-OF-SELECTION implicitly; an E message in AT SELECTION-SCREEN returns to the screen while in START-OF-SELECTION it ends the report; the runtime order is fixed regardless of the order in the source; AT SELECTION-SCREEN OUTPUT is PBO of the selection screen and runs on every redraw"
+  }
  }
 ]

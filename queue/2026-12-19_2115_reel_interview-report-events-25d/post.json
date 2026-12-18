@@ -1,0 +1,138 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-19",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The stage manager's cue sheet",
+    "metaphor": "a report is a stage play; the events are the scenes the stage manager calls in a fixed order (cue sheet), whatever order the script pages lie on the desk; the selection screen is the curtain the audience sees before the play",
+    "art": "theatre backstage: deep graphite black wings, red velvet curtain edge, warm tungsten work lights, a brass cue-light box with numbered bulbs, rope fly lines, cyan accent for the follow spot",
+    "palette": [
+      "#16181D",
+      "#8E1F2C",
+      "#4FD8FF",
+      "#E8B25A",
+      "#EDE6D6"
+    ],
+    "hook_type": "interviewer: a spotlight snaps onto a closed curtain with 'explain the events of a report' painted on the house board",
+    "first_frame": "closed red curtain with a single spotlight circle, the interviewer silhouette in the front row, headline on the curtain",
+    "asker": "interviewer in the front row of the stalls with a clipboard: 'explain the events of a report'",
+    "breaks": [
+      "the fresher names only two events and freezes at 'where do you set a default date'",
+      "default date in START-OF-SELECTION: the selection screen shows an empty date",
+      "error in START-OF-SELECTION throws the user out instead of keeping the screen"
+    ],
+    "camera": [
+      "slow push toward the curtain in the spotlight",
+      "low angle tilt up to the fresher on stage",
+      "pull back wide to the stage manager's desk with the cue sheet",
+      "track right along the cue-light box from bulb 1",
+      "short crab to bulb 2 with a roll",
+      "push in on the selection screen prop for the error",
+      "track right to bulbs 4 and 5",
+      "crane up over the fly ropes to the full cue sheet",
+      "wide pull-back from the stalls"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push toward the spotlit curtain",
+        "from": "dolly -0.06",
+        "to": "dolly 0.05",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "wrong",
+        "move": "low angle tilt up to the fresher on stage",
+        "from": "curtain",
+        "to": "fresher, y -120, dolly 0.12",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "pull back wide to the stage manager desk",
+        "from": "fresher",
+        "to": "desk, dolly -0.35",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "init",
+        "move": "track right to cue bulb 1",
+        "from": "desk",
+        "to": "bulb 1, dolly 0",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "output",
+        "move": "crab right to bulb 2 with a roll",
+        "from": "bulb 1",
+        "to": "bulb 2, roll 0.7 deg",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "check",
+        "move": "push in on the selection screen prop",
+        "from": "bulb 2",
+        "to": "screen prop, dolly 0.2",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "main",
+        "move": "track right to bulbs 4 and 5",
+        "from": "screen prop",
+        "to": "bulb 5, dolly -0.05",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "hire",
+        "move": "crane up over the fly ropes to the cue sheet",
+        "from": "bulb 5",
+        "to": "y -600, dolly -0.45",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back from the stalls",
+        "from": "cue sheet",
+        "to": "dolly -0.85",
+        "easing": "ease-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "the curtain parts and the stage becomes the run of five cue bulbs the camera travels along",
+      "the script pages shuffled on the desk fly up and lock into the fixed cue order",
+      "the selection screen prop is lowered from the fly bars on ropes"
+    ],
+    "typography": "headlines in condensed theatre-poster sans with cyan key words, labels as programme booklet strips, event names in mono capitals on the cue bulbs",
+    "animations": {
+      "headline_reveal": "the curtain parts from the middle and a follow spot snaps on to reveal the headline painted on the back cloth",
+      "wrong_answer": "a sandbag drops from the fly loft on a rope and flattens the fresher's answer card",
+      "object_entrance": "props and cue cards are lowered from the fly bars on two ropes and bounce gently",
+      "emphasis": "a cyan follow-spot circle slides across the stage and settles on the key word",
+      "labels": "cream programme-booklet strips fold open, plain meaning big, event name small in mono",
+      "numbers": "numbered cue-light bulbs 1-5 switch from red standby to green go"
+    },
+    "scenes": [
+      "hook: spotlit curtain, interviewer in the stalls",
+      "wrong: fresher says two events, sandbag flattens the card, 'default date?' silence",
+      "term: event = code called at a fixed moment, stage manager cue sheet, shuffled pages lock into order",
+      "init: bulb 1 INITIALIZATION, default date, empty date if in START-OF-SELECTION",
+      "output: bulb 2 AT SELECTION-SCREEN OUTPUT, fields hide / show",
+      "check: bulb 3 AT SELECTION-SCREEN, error keeps the screen vs throws out",
+      "main: bulbs 4 + 5 START-OF-SELECTION (default event) and END-OF-SELECTION, TOP-OF-PAGE",
+      "hire: the fixed order on the cue sheet, LOAD-OF-PROGRAM first",
+      "recap: comment question, send line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: Report Events in Order"
+}

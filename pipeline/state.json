@@ -1,7 +1,7 @@
 {
   "handle": "@abapcodevault",
   "mode": "reels_only",
-  "last_queued_date": "2026-12-18",
+  "last_queued_date": "2026-12-19",
   "history": [
     "4 ABAP 7.40 syntax tricks (old vs new)",
     "sy-subrc cheat sheet",
@@ -202,7 +202,10 @@
     "CDS & RAP Day 7: what is a CDS view (one data model, define view entity in ADT, sqlViewName obsolete)",
     "Client says: your report total doesn't match FBL3N. Line-by-line reconciliation, reversal with another doc type (OBA7), ACDOCA rldnr = '0L'",
     "One bad row in 10,000 loop passes: SAP ABAP debugger scripting (Script tab, Breakpoint Reached, get_simple_value, me->break)",
-    "Interviewer asks: explain the internal table types (standard pile, sorted shelf + binary search, hashed locker; READ TABLE on a standard table in a big LOOP)"
+    "Interviewer asks: explain the internal table types (standard pile, sorted shelf + binary search, hashed locker; READ TABLE on a standard table in a big LOOP)",
+    "CDS & RAP Day 8: anatomy of a CDS view (passport: header annotations + define view entity, key, aliases with AS, @Semantics.amount.currencyCode, exposed association _Customer)",
+    "Client says: our Z table entry vanishes every night (where-used misses DELETE FROM (lv_tab); SE11 Log Changes = table logging, rec/client; SCU3 shows BATCH_NIGHT 01:30; SM37 finds the purge job)",
+    "Interviewer asks: explain the events of a report (INITIALIZATION defaults, AT SELECTION-SCREEN OUTPUT, AT SELECTION-SCREEN validation, START-OF-SELECTION default event, END-OF-SELECTION, TOP-OF-PAGE; fixed runtime order)"
   ],
   "recent_formats": {
     "reel": [
@@ -783,6 +786,10 @@
       {
         "date": "2026-12-18",
         "note": "Main run 02:07. Insights 18 Dec 01:21: BREAKOUT interview-rfc-types-25d 32,645 views (15.6 s watch, 57% skip, 883 saves, 435 sends), >10x the median; debug ST22 3,356 views / 49% skip = best non-interview; 17 Dec reels 1,830-2,520 after ~1 day, CDS day06 recovered (2,473, 12.0 s). Decision: 3 interview follow-ups in the same 'explain the N types' format (internal table types today, then report events, FAE vs JOIN); keep the four pillars until the 24 Dec comparison. The 11.1 list ends with 'how a CDS view works', which collides with CDS Day 7 today, so it is skipped. Today: CDS Day 7 what is a CDS view, scenario FBL3N total mismatch (reversal doc type + ACDOCA ledger), debug debugger scripting, interview internal table types."
+      },
+      {
+        "date": "2026-12-19",
+        "note": "Main run 02:07. Insights 19 Dec 01:21: no new breakout; 18 Dec reels after ~1 day: interview internal table types 2,259 views (11.5 s, 65% skip, 18 sends), CDS day07 2,339 (9.3 s), debug scripting 1,624, scenario FBL3N 1,437 (76% skip, weakest); RFC types breakout now 34,304. Decision: keep the breakout follow-ups (report events today, FAE vs JOIN next) and the four pillars until the 24 Dec comparison. Today: CDS Day 8 anatomy of a CDS view, scenario Z table entry vanishes nightly (table logging / SCU3), 18:30 SAP Name Decoder EP 1 VA01 (queued earlier), interview report events."
       }
     ],
     "story": {

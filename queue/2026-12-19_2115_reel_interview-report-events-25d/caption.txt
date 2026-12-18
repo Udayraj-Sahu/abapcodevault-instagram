@@ -1,0 +1,15 @@
+Interviewer asks: explain the events of a report. Most freshers say START-OF-SELECTION and END-OF-SELECTION (SAP ABAP interview)
+
+An event is a block of code the system calls at a fixed moment, no matter where you wrote it (think of a play: the stage manager calls each scene in order).
+
+1. INITIALIZATION: before the selection screen appears. Defaults go here (today's date). In START-OF-SELECTION the screen would show an empty date.
+2. AT SELECTION-SCREEN OUTPUT: every time the screen is drawn. Hide / show fields (LOOP AT SCREEN).
+3. AT SELECTION-SCREEN: when the user presses Execute. Validate here: an error message keeps the user on the screen. The same error in START-OF-SELECTION throws them out of the report.
+4. START-OF-SELECTION: the main work, read the data. Code with no event keyword belongs here automatically.
+5. END-OF-SELECTION, then list events like TOP-OF-PAGE (header) and AT LINE-SELECTION (double click).
+
+The line that gets you hired: the runtime calls them in a fixed order: LOAD-OF-PROGRAM, INITIALIZATION, screen events, START-OF-SELECTION. The order in your code doesn't matter.
+
+Where do you validate a selection screen field? Comment the event. Send this to someone with an SAP interview this week.
+
+#sapabap #sapinterview #abapdeveloper #s4hana #sapfresher
