@@ -1,0 +1,128 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-19",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "CCTV in the night storeroom",
+    "metaphor": "the Z table is a storeroom shelf of labelled boxes (rows); table logging is a CCTV camera you switch on; SCU3 is the replay on the monitor; the cleanup job is the night cleaner who sweeps everything on his list; where-used is asking the day staff, who never saw the night cleaner",
+    "art": "night storeroom: deep ember brown walls, steel shelving with cardboard boxes and printed row labels, a ceiling CCTV camera with a red REC light, a green-phosphor CCTV monitor, cool moonlight from a high window, mint accent",
+    "palette": [
+      "#2A1712",
+      "#B07A4A",
+      "#2EE6A6",
+      "#E4483C",
+      "#D8E8DF"
+    ],
+    "hook_type": "client says: a CCTV timestamp overlay types 'our entry vanishes every night' over a shelf with one empty slot",
+    "first_frame": "steel shelf with boxes, the middle slot empty with a dust outline, CCTV REC overlay with date and time, headline typed in white mono",
+    "asker": "the finance lead (client) at the storeroom door with a box under her arm: 'Who's deleting it?'",
+    "breaks": [
+      "the row 'cost center 1000 / approver Priya' is on the shelf in the evening and gone in the morning",
+      "where-used: three programs, none deletes, dead end",
+      "the cleanup program's DELETE FROM (lv_table) is invisible to where-used"
+    ],
+    "camera": [
+      "static CCTV-style high angle with a tiny creep",
+      "handheld-style swing down to the finance lead at the door",
+      "slow truck left past the day staff desks for the where-used cards",
+      "crane up to the ceiling camera",
+      "push in to the CCTV monitor screen",
+      "pan right to the job schedule board by the back door",
+      "pull back to the shelf with the box back in place",
+      "wide high pull-back over the whole storeroom"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "static high angle with a tiny creep",
+        "from": "dolly -0.04",
+        "to": "dolly 0.0",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "swing down to the finance lead at the door",
+        "from": "shelf",
+        "to": "door, dolly 0.1, roll 0.8 deg",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "junior",
+        "move": "truck left past the day desks",
+        "from": "door",
+        "to": "desks, dolly -0.1",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "name",
+        "move": "crane up to the ceiling camera",
+        "from": "desks",
+        "to": "camera, y -700, dolly 0.05",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "log",
+        "move": "push in to the CCTV monitor",
+        "from": "camera",
+        "to": "monitor, dolly 0.22",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "job",
+        "move": "pan right to the back door job board",
+        "from": "monitor",
+        "to": "job board, dolly 0, roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "pull back to the shelf with the box restored",
+        "from": "job board",
+        "to": "shelf, dolly -0.25",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "wide high pull-back over the storeroom",
+        "from": "shelf",
+        "to": "dolly -0.8",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous storeroom: shelf, door, day desks, ceiling camera, monitor, back door",
+      "the CCTV camera's view cone becomes the monitor replay of the same shelf",
+      "the night cleaner on the replay walks out of the monitor to the job board by the back door"
+    ],
+    "typography": "headlines as a CCTV timestamp overlay in white mono with a red REC dot, labels on brown evidence tags tied with string, numbers in green phosphor digits",
+    "animations": {
+      "headline_reveal": "a CCTV timestamp overlay types the headline in white mono, a red REC dot blinking beside it",
+      "wrong_answer": "the junior's where-used result cards fill with TV static snow and collapse to a thin white line like an old CRT switching off",
+      "object_entrance": "the evidence boxes slide onto the shelf on little rollers",
+      "emphasis": "a CCTV zoom frame with corner brackets snaps tight around the key word",
+      "labels": "brown evidence tags tied with a string, plain meaning big, term small in mono",
+      "numbers": "green phosphor digits of the replay clock roll forward to 01:30"
+    },
+    "scenes": [
+      "hook: CCTV overlay 'our entry vanishes every night', empty shelf slot",
+      "ask: finance lead adds row cost center 1000 / Priya, it disappears overnight",
+      "junior: where-used list, 3 programs, none deletes, cards switch off",
+      "name: SE11 technical settings Log Changes = table logging = CCTV, rec/client",
+      "log: SCU3 replay: deleted 01:30 by BATCH_NIGHT",
+      "job: SM37 by user and time, cleanup program, DELETE FROM (lv_table)",
+      "fix: dynamic names invisible to where-used, remove from purge list, log only small config tables",
+      "recap: 3 evidence tags, comment question, send line"
+    ]
+  },
+  "yt_title": "SAP ABAP: Who Deletes My Z Table Entry? SCU3"
+}

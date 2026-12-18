@@ -1,0 +1,16 @@
+Client says: our entry vanishes every night. Who deletes a Z table row? SAP ABAP table logging + SCU3
+
+Every evening the finance lead adds one row to a custom table (cost center 1000, approver Priya). Next morning it's gone.
+
+Junior: where-used list on the table. 3 programs, none deletes. Dead end.
+
+Senior: switch on a camera (think CCTV in a shop):
+1. SE11 > Technical Settings > tick Log Changes. Every insert, change and delete of the table is now written to a log (table DBTABLOG). Basis must also enable the profile parameter rec/client.
+2. Next morning SCU3 (table history): deleted at 1:30 AM by user BATCH_NIGHT.
+3. A batch user at night = a background job. SM37 for that user and time: a nightly cleanup program with DELETE FROM (lv_table) ... the table name is in a variable, and your table is on its purge list.
+
+Insider: a table name built at runtime (dynamic DELETE / SELECT) never shows up in the where-used list. And logging slows mass changes, so keep it on small config tables only.
+
+Which T-code shows the table history? Comment it, and send this to the friend chasing a ghost delete.
+
+#sapabap #sapdeveloper #s4hana #sapbasis #abapdeveloper
