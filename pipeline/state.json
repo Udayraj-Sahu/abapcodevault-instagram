@@ -1533,6 +1533,66 @@
           ],
           "cast_seed": "68babbd9"
         }
+      },
+      {
+        "slug": "cds-rap-day08-anatomy-of-a-cds-view",
+        "style": {
+          "accent": "#7CB8FF",
+          "bg": "teal",
+          "captions": "toast",
+          "motion": "zoom",
+          "sfx": "standard",
+          "voice": "am_adam",
+          "pace": "fast",
+          "grid": false,
+          "cuts": [
+            "spin",
+            "flash",
+            "glitch",
+            "wipe"
+          ],
+          "cast_seed": "167a21a9"
+        }
+      },
+      {
+        "slug": "scenario-ztable-entry-vanishes-nightly",
+        "style": {
+          "accent": "#2EE6A6",
+          "bg": "ember",
+          "captions": "kinetic",
+          "motion": "horizontal",
+          "sfx": "soft",
+          "voice": "am_michael",
+          "pace": "snappy",
+          "grid": true,
+          "cuts": [
+            "slice",
+            "whip",
+            "stamp",
+            "zoomthrough"
+          ],
+          "cast_seed": "cb3c9a96"
+        }
+      },
+      {
+        "slug": "interview-report-events-25d",
+        "style": {
+          "accent": "#4FD8FF",
+          "bg": "graphite",
+          "captions": "word",
+          "motion": "zoom",
+          "sfx": "standard",
+          "voice": "am_puck",
+          "pace": "calm",
+          "grid": false,
+          "cuts": [
+            "spin",
+            "glitch",
+            "flash",
+            "wipe"
+          ],
+          "cast_seed": "a7fc0594"
+        }
       }
     ],
     "locked_style": null,
@@ -1540,7 +1600,7 @@
     "lock_views": 20000,
     "char_upgrade_step": 3,
     "cds_rap": {
-      "next_day": 8,
+      "next_day": 9,
       "started": "2026-12-10",
       "slot": "10:00"
     },

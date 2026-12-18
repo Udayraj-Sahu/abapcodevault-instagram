@@ -1,0 +1,129 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-19",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "number",
+  "creative": {
+    "concept": "A CDS view is a passport",
+    "metaphor": "the view is a passport: the cover with its name and issuing office is the header (annotations + define view entity + select from), the passport number is the key, the details page in plain words is the renamed fields, the amount stamped with its currency is the semantics annotation, visa stamps that point to another country are the exposed associations",
+    "art": "passport office counter at dusk: navy leather passport with gold foil, cream security-pattern pages with fine guilloche lines, rubber stamps in purple and red ink, a brass desk lamp, sky blue accent",
+    "palette": [
+      "#14233F",
+      "#F3EBD8",
+      "#7CB8FF",
+      "#C9A24A",
+      "#8A3FA0"
+    ],
+    "hook_type": "number: 'Every CDS view has 4 parts' foil-pressed onto a closed navy passport, four empty page tabs sticking out",
+    "first_frame": "a closed navy passport lying on a wooden counter under a desk lamp, gold title 'Every CDS view has 4 parts', four numbered page tabs 1-4 on its edge",
+    "asker": "curious fresher at the passport counter: 'What's inside a CDS view?'",
+    "breaks": [
+      "no key: the Fiori list can't open one order, a red 'which row?' flag",
+      "cryptic column names VBELN / NETWR on the details page",
+      "NetAmount 5,000 with no currency: rupees or yen?"
+    ],
+    "camera": [
+      "slow top-down creep toward the closed passport",
+      "pull back and tilt to the fresher at the counter",
+      "track right along the opened accordion pages to page 1",
+      "rack focus and drift down to page 2",
+      "dolly in tight on page 3 with a roll",
+      "crab right to the money stamp with a slight tilt",
+      "long pan right to the visa page and the customer passport beyond",
+      "high wide crane over the whole unfolded passport"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow top-down creep toward the passport",
+        "from": "dolly -0.05",
+        "to": "dolly 0.04",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "pull back and tilt left to the fresher",
+        "from": "passport",
+        "to": "fresher, dolly -0.3, roll -0.6 deg",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "header",
+        "move": "track right along the pages to page 1",
+        "from": "fresher",
+        "to": "page 1, dolly 0",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "key",
+        "move": "drift right and down to page 2",
+        "from": "page 1",
+        "to": "page 2, dolly 0.05",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "names",
+        "move": "dolly in tight on page 3 with a roll",
+        "from": "page 2",
+        "to": "page 3, dolly 0.12, roll 0.7 deg",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "money",
+        "move": "crab right to the amount stamp",
+        "from": "page 3",
+        "to": "money corner, dolly 0.1",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "link",
+        "move": "long pan right to page 4 and the customer passport",
+        "from": "page 3",
+        "to": "page 4, dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "high wide crane over the whole unfolded passport",
+        "from": "page 4",
+        "to": "dolly -0.85",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "the passport cover swings open and the pages unfold accordion-style into one long strip the camera travels along",
+      "the cryptic column names are painted over with correction fluid and rewritten",
+      "a dashed thread runs from the visa stamp to a second passport (I_Customer) beyond the counter"
+    ],
+    "typography": "headlines in gold foil serif-like heavy sans on navy, labels on brown paper luggage tags, mono for code lines on the cream pages",
+    "animations": {
+      "headline_reveal": "gold foil letters are hot-pressed into the navy cover one word at a time, each with a glint sweeping across",
+      "wrong_answer": "the cryptic German column names are painted over with white correction fluid strokes and the plain names are written on top",
+      "object_entrance": "the passport pages unfold accordion-style out of the cover",
+      "emphasis": "a round rubber stamp thumps down around the key word and leaves an inked ring",
+      "labels": "brown luggage tags swing in on a string, plain meaning big, term small in mono",
+      "numbers": "the amount 5,000 is stamped, then a currency stamp INR thumps down next to it"
+    },
+    "scenes": [
+      "hook: closed passport, gold foil '4 parts', four tabs",
+      "ask: fresher asks what is inside a CDS view, passport analogy, cover opens",
+      "header: page 1 = annotations + define view entity + select from vbak",
+      "key: page 2 = passport number, Fiori list can't open a row without key, key vbeln as SalesOrder",
+      "names: page 3 = VBELN / NETWR painted over, SalesOrder / NetAmount alias",
+      "money: 5,000 rupees or yen, @Semantics.amount.currencyCode stamp ties it to Currency",
+      "link: page 4 = association to I_Customer, _Customer exposed, thread to a second passport",
+      "recap: four tags, comment question, Day 9 chip"
+    ]
+  },
+  "series_day": 8,
+  "yt_title": "Anatomy of a CDS View in SAP ABAP: 4 Parts"
+}

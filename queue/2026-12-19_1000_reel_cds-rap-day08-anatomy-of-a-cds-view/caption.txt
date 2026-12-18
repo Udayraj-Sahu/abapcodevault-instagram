@@ -1,0 +1,16 @@
+Every CDS view has 4 parts: anatomy of a CDS view in SAP ABAP
+
+Day 8 of CDS & RAP Mastery.
+
+Think of a passport: a cover, one unique number, your details, visa stamps that link to other countries. A CDS view has the same 4 parts:
+
+1. Header: annotations (@AccessControl.authorizationCheck, @EndUserText.label), then define view entity ZI_SalesOrder as select from vbak.
+2. Key: key vbeln as SalesOrder. Without a key a Fiori app can't identify (and open) one row.
+3. Fields with plain names (alias with AS): netwr as NetAmount. Trap: an amount without its currency means nothing (5,000 rupees or yen?). @Semantics.amount.currencyCode: 'Currency' ties it to the currency field.
+4. Associations: association [0..1] to I_Customer as _Customer, then list _Customer at the end of the field list to expose it. Apps follow the link only when they need it.
+
+Which keyword marks the unique field? Comment it, and send this to a friend who is starting with CDS.
+
+Day 9 tomorrow at 10 AM: association vs JOIN.
+
+#sapabap #cdsviews #abapcds #s4hana #sapdeveloper
