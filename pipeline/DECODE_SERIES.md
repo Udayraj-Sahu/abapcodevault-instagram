@@ -21,6 +21,18 @@ look every episode (repetition check as always).
 - Facts: only use etymologies you are sure of; check with WebSearch when unsure; if a letter's origin is disputed, say
   "SAP never documented this one" or skip that letter. Never invent a German word.
 
+## Comment-for-cheat-sheet (user decision 18 Dec 2026)
+- Every decode reel ends with: "Want the full cheat sheet? Comment DECODE." (on screen as a chip, spoken once, and in the
+  caption: "Comment DECODE and I'll send you the free cheat sheet"). The user sends the DMs by hand for now, so never
+  promise an automatic or instant DM.
+- With every decode reel, make its one-page PDF: write pipeline/cheatsheets/decode_epNN.json (format: see the header of
+  pipeline/keynote/core/render/cheatsheet.mjs; **letters** in bold for the decoded letters; only facts from the reel and
+  this plan), then from pipeline/keynote run: node core/render/cheatsheet.mjs ../cheatsheets/decode_epNN.json
+  ../../out/<DATE>/SAP_Name_Decoder_EPNN_<topic>.pdf . Check it is ONE page (pdftoppm, look at it). Commit the .json,
+  not the PDF. SEND THE PDF TO THE USER together with the reels (SendUserFile) and say: "Cheat sheet for the 6:30 PM
+  decode reel, keyword DECODE: upload it where you DM it from."
+- Episode 1's sheet JSON already exists (pipeline/cheatsheets/decode_ep01.json): reuse it.
+
 ## Episode plan (in order)
 | Ep | Topic | Core decode |
 |---|---|---|

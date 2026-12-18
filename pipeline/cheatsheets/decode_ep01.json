@@ -1,0 +1,21 @@
+{"episode": 1, "title": "Decode SD T-codes: VA01 and family",
+ "subtitle": "Stop memorising. Read the letters: SAP's names follow German words.",
+ "sections": [
+  {"heading": "THE FORMULA  ·  V + A + document + action", "rows": [
+   ["V", "**V**ertrieb", "Sales"],
+   ["A", "**A**uftrag", "Sales document processing (order)"],
+   ["0 1 2 3 4", "document: 0 order · 1 inquiry · 2 quotation · 3 scheduling agreement · 4 contract", "3rd character"],
+   ["1 2 3", "action: 1 create · 2 change · 3 display", "4th character"]]},
+  {"heading": "DECODED", "rows": [
+   ["VA01 / 02 / 03", "Sales · order · create / change / display", "Sales order"],
+   ["VA11 / 12 / 13", "Sales · inquiry · create / change / display", "Inquiry"],
+   ["VA21 / 22 / 23", "Sales · quotation · create / change / display", "Quotation"],
+   ["VA31 / 32 / 33", "Sales · scheduling agreement · create / change / display", "Scheduling agreement"],
+   ["VA41 / 42 / 43", "Sales · contract · create / change / display", "Contract"]]},
+  {"heading": "SAME LOGIC, NEXT LETTER", "rows": [
+   ["VL01N", "**V**ertrieb **L**ieferung + N", "Create outbound delivery"],
+   ["VF01", "**V**ertrieb **F**aktura", "Create billing document"],
+   ["VK11", "**V**ertrieb **K**ondition", "Create condition record (pricing)"],
+   ["... N", "N at the end = the newer 'Enjoy' transaction", "e.g. VL01N, ME21N"]]}],
+ "pattern": "Read any VA code in two seconds: **VA** + document number + action number. VA22 = change a quotation.",
+ "quiz": ["VA13", "VA42", "VA32"], "keyword": "DECODE"}
