@@ -1,0 +1,906 @@
+{
+ "date": "2026-12-20",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "cds_rap",
+   "hook_formula": "stop",
+   "series": "cds_rap",
+   "series_day": 9,
+   "tag": "CDS & RAP MASTERY · DAY 9",
+   "time": "10:00",
+   "slug": "cds-rap-day09-association-vs-join",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "fast",
+   "style": {
+    "accent": "#FF5FA2",
+    "bg": "plum",
+    "captions": "lower",
+    "motion": "horizontal",
+    "sfx": "minimal",
+    "voice": "am_michael",
+    "pace": "fast",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "51b0dcb2"
+   },
+   "yt_title": "CDS Association vs JOIN in SAP ABAP (S/4HANA)",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Stop paying for joins nobody uses. Day nine.",
+     "spoken": "Stop paying for joins nobody uses. Day 9."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Why not just write a join? a fresher asks. Think of a phone. A conference call rings everyone, every time. Speed dial rings only when you press it.",
+     "spoken": "\"Why not just write a JOIN?\" a fresher asks. Think of a phone. A conference call rings everyone, every time. Speed dial rings only when you press it."
+    },
+    {
+     "kind": "scene",
+     "scene": "join",
+     "voiceover": "A join in your view is the conference call. Every read pulls the customer table too, even if the app shows only order numbers. One lakh orders, one lakh lookups.",
+     "spoken": "A JOIN in your view is the conference call. Every read pulls the customer table too, even if the app shows only order numbers. 1 lakh orders, 1 lakh lookups."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "Now unplug it. Save the link, and run it only when someone uses it. That's called an association. A lazy join.",
+     "spoken": "Now unplug it. Save the link, and run it only when someone uses it. That's called an association. A lazy JOIN."
+    },
+    {
+     "kind": "scene",
+     "scene": "compare",
+     "voiceover": "Without it, every query pays for the customer join. With it, a query for order numbers reads only the order table.",
+     "spoken": "Without it, every query pays for the customer JOIN. With it, a query for order numbers reads only the order table."
+    },
+    {
+     "kind": "scene",
+     "scene": "path",
+     "voiceover": "To use it, follow the path: underscore customer, dot, customer name. Only the view that asks for it gets the join.",
+     "spoken": "To use it, follow the path: _Customer.CustomerName. Only the view that asks for it gets the JOIN."
+    },
+    {
+     "kind": "scene",
+     "scene": "abap",
+     "voiceover": "In report code, a path starts with a backslash and uses a dash. Backslash underscore customer, dash, customer name.",
+     "spoken": "In report code, a path starts with a backslash and uses a dash. Backslash, _customer, dash, customername."
+    },
+    {
+     "kind": "scene",
+     "scene": "trap",
+     "voiceover": "The trap: write that path in the base view everyone reads. Now every app pays for the join again. Expose underscore customer instead, and let each app decide.",
+     "spoken": "The trap: write that path in the base view everyone reads. Now every app pays for the JOIN again. Expose _Customer instead, and let each app decide."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Join: always runs. Association: only when the path is used. Which symbol starts a path in report code? Comment it. Day ten, tomorrow at ten: cardinality and dollar projection. Follow so you don't miss it.",
+     "spoken": "JOIN: always runs. Association: only when the path is used. Which symbol starts a path in report code? Comment it. Day 10, tomorrow at 10: cardinality and $projection. Follow so you don't miss it."
+    }
+   ],
+   "caption": "CDS association vs JOIN in SAP ABAP: the join you pay for even when nobody uses it\n\nDay 9 of CDS & RAP Mastery.\n\nThink of a phone: a conference call rings everyone, every time (JOIN). Speed dial saves the number and rings only when you press it (association).\n\n1. JOIN in the view: every read of the view also reads the customer table, even when the app shows only order numbers.\n2. Association = a saved link, a lazy join: association [0..1] to ZI_Customer as _Customer. No join is built until someone uses it.\n3. Use it with a path: _Customer.CustomerName in a CDS view. Only the view that asks for it gets the join.\n4. In ABAP SQL the path starts with a backslash and uses a dash: SELECT FROM zi_salesorder FIELDS salesorder, \\_customer-customername AS name INTO TABLE @DATA(lt_orders).\n5. Trap: write the path inside the base view everyone reads and every app pays for the join again. Expose _Customer at the end of the field list instead and let each consumer decide.\n\nWhich symbol starts a path in ABAP SQL? Comment it, and send this to a friend who is learning CDS.\n\nDay 10 tomorrow at 10 AM: cardinality and $projection.",
+   "hashtags": [
+    "#sapabap",
+    "#cdsviews",
+    "#s4hana",
+    "#abapdeveloper",
+    "#sapfresher"
+   ],
+   "creative": {
+    "concept": "The telephone switchboard",
+    "metaphor": "a JOIN is a patch cord that is always plugged in (a conference call that rings every line on every call); an association is a speed-dial button: the number is saved, the line rings only when someone presses it (uses the path)",
+    "art": "1950s telephone exchange at night: plum wall, walnut switchboard panels with brass rails, brass ring jacks, pink jack lamps, pink cloth patch cords, a mechanical odometer counter, cream code cards on brass clips",
+    "palette": [
+     "#24142C",
+     "#4A2C1E",
+     "#C9A45C",
+     "#FF5FA2",
+     "#F2E9D8"
+    ],
+    "hook_type": "stop doing X: an always-plugged patch cord while an odometer races through wasted customer lookups",
+    "first_frame": "a walnut switchboard ZI_SalesOrder with a pink cord plugged from Orders to Customer, the customer lamp blinking, the odometer rolling, headline 'Stop paying for joins nobody uses' lit word by word",
+    "asker": "a curious fresher beside the switchboard: 'Why not just write a join?'",
+    "breaks": [
+     "the always-plugged JOIN cord: one lakh orders = one lakh customer lookups on the odometer even when the app shows only order numbers",
+     "the path written inside the base view: the cords of all three apps (Fiori, report, API) are plugged again"
+    ],
+    "camera": [
+     "slow pull-back from the blinking customer lamp",
+     "pan left along the wall to the phone desk",
+     "track back right to the board",
+     "small push-in with a roll on the yanked cord",
+     "wide pull-back crab to the compare bay",
+     "rise and push to the consumer view card",
+     "crane up to the ABAP SQL card",
+     "pull-back crab to the trap bay",
+     "huge pull-back over the whole exchange wall"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow pull-back from the blinking lamp",
+      "from": "dolly 0.12 roll -0.6 deg",
+      "to": "dolly 0.02",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "pan left along the wall to the phone desk",
+      "from": "board x 0",
+      "to": "desk x -1600, dolly -0.1",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "join",
+      "move": "track right back to the board",
+      "from": "desk",
+      "to": "board, dolly -0.12",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "push-in with a roll on the yanked cord",
+      "from": "dolly -0.02",
+      "to": "dolly 0.1, roll 0.7 deg",
+      "easing": "ease-in",
+      "speed": "fast"
+     },
+     {
+      "shot": "compare",
+      "move": "pull-back crab right to the compare bay",
+      "from": "board",
+      "to": "bay x 1550, dolly -0.22",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "path",
+      "move": "rise and push to the consumer view card",
+      "from": "bay",
+      "to": "card x 2950 y -320, dolly 0.05",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "abap",
+      "move": "crane up right to the ABAP SQL card",
+      "from": "consumer card",
+      "to": "y -420, dolly 0.08, roll -0.6 deg",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "trap",
+      "move": "pull-back crab to the trap bay",
+      "from": "SQL card",
+      "to": "trap x 5450, dolly -0.18",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "huge pull-back over the whole exchange wall",
+      "from": "trap bay",
+      "to": "x 2700 y -700, dolly -1.6",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "the always-plugged cord is yanked out with a spark and the empty jack becomes a speed-dial button",
+     "the camera travels along one continuous switchboard wall from bay to bay",
+     "the consumer view's path token plugs the cord in on the next jack pair"
+    ],
+    "typography": "bold grotesk headlines lit word by word like lamps with pink key words, engraved brass name plates (plain words big, term in mono small), cream code cards in mono with pink association names",
+    "animations": {
+     "headline_reveal": "each headline word switches on like a switchboard lamp, dark glass to lit with a soft glow, one after another",
+     "wrong_answer": "the always-plugged patch cord is yanked out of its jack with a brass spark and whips up out of frame",
+     "object_entrance": "code cards hang from brass rail clips; the speed-dial button springs out of the empty jack with an overshoot",
+     "emphasis": "a pulsing pink lamp ring around the key code token",
+     "labels": "engraved brass name plates with two screws, plain meaning big, term small in mono",
+     "numbers": "a mechanical odometer whose digit wheels roll as the wasted lookups count up to 1,00,000"
+    },
+    "scenes": [
+     "hook: always-plugged cord, odometer racing",
+     "ask: fresher asks, phone desk analogy conference call vs speed dial",
+     "join: one lakh orders = one lakh customer lookups",
+     "term: cord yanked, speed-dial button _Customer = association, lazy join",
+     "compare: JOIN bay pays, ASSOCIATION bay reads only VBAK",
+     "path: consumer view _Customer.CustomerName plugs the cord only now",
+     "abap: \\_customer-customername in ABAP SQL, backslash + dash",
+     "trap: path in the base view = every app pays; expose _Customer",
+     "recap: join always vs association on demand, comment question, Day 10 teaser"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: join vs association shown as always-plugged cord vs speed dial; association explained in plain words first ('a saved link that runs only when someone uses it'), then the term, then path syntax / experienced: the ABAP SQL path syntax differs from CDS (backslash + dash vs dot), and using the path inside the basic interface view re-creates the join for every consumer, so expose the association instead and let consumers follow it"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "scenario",
+   "hook_formula": "client_says",
+   "time": "13:00",
+   "slug": "scenario-bapi-success-no-commit",
+   "tag": "REAL PROJECT SCENARIO",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#B7F34A",
+    "bg": "forest",
+    "captions": "boxed",
+    "motion": "vertical",
+    "sfx": "standard",
+    "voice": "am_michael",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "52694610"
+   },
+   "yt_title": "SAP BAPI Says Success but No Data Saved (Fix)",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Client says: the BAPI said saved. Now V A zero three can't find the order.",
+     "spoken": "Client says: the BAPI said saved. Now VA03 can't find the order."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Our interface creates sales orders with a BAPI. The return says order one two three four five, saved. But V A zero three says it doesn't exist. Where did it go?",
+     "spoken": "Our interface creates sales orders with a BAPI. The return says order 12345, saved. But VA03 says it doesn't exist. Where did it go?"
+    },
+    {
+     "kind": "scene",
+     "scene": "junior",
+     "voiceover": "A junior checks the return table. Type S, success, no errors. So he blames the database. Wrong place.",
+     "spoken": "A junior checks the RETURN table. Type S, success, no errors. So he blames the database. Wrong place."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "Here's the real cause. A BAPI packs your changes and waits, like a parcel on the dock. When the shift ends, when the program ends, it's thrown away. Nothing is written until someone says: save it all now. That's called a commit. And a BAPI never commits for you.",
+     "spoken": "Here's the real cause. A BAPI packs your changes and waits, like a parcel on the dock. When the shift ends, when the program ends, it's thrown away. Nothing is written until someone says: save it all now. That's called a COMMIT. And a BAPI never commits for you."
+    },
+    {
+     "kind": "scene",
+     "scene": "why",
+     "voiceover": "Why not? So you can bundle steps. Create an order, then change it, and save both together, or neither. That's one logical unit of work.",
+     "spoken": "Why not? So you can bundle steps. Create an order, then change it, and save both together, or neither. That's one logical unit of work, an LUW."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "The fix: check the return table for type E or A. No errors? Call BAPI transaction commit. Errors? Call the rollback instead.",
+     "spoken": "The fix: check the RETURN table for type E or A. No errors? Call BAPI_TRANSACTION_COMMIT. Errors? Call the ROLLBACK instead."
+    },
+    {
+     "kind": "scene",
+     "scene": "wait",
+     "voiceover": "And pass wait equals X. Without it, your next step can run before the save finishes, and find nothing. With it, the program waits until the order is really saved.",
+     "spoken": "And pass WAIT = 'X'. Without it, your next step can run before the save finishes, and find nothing. With it, the program waits until the order is really saved."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "So: a success message plus no commit means no order. Which BAPI saves everything? Comment its name. Send this to the developer who owns your interfaces.",
+     "spoken": "So: a success message plus no commit means no order. Which BAPI saves everything? Comment its name. Send this to the developer who owns your interfaces."
+    }
+   ],
+   "caption": "SAP BAPI says success but nothing is saved: BAPI returns order 12345, VA03 can't find it\n\nClient says: our interface creates sales orders with a BAPI. RETURN says \"Standard Order 12345 has been saved\", but VA03 says the document is not in the database.\n\nWhat a junior checks: the RETURN table. Type S, no errors, so he blames the database. Wrong place.\n\nThe real cause: a BAPI only collects the changes (think of a parcel packed and labelled on the dock). Nothing is written to the database until a COMMIT. When the program ends without one, everything is rolled back. BAPIs never commit for you, on purpose: the caller can bundle several BAPIs (create, then change) into one LUW and save all of them or none.\n\nThe fix:\n1. Check RETURN for type E or A.\n2. Errors: CALL FUNCTION 'BAPI_TRANSACTION_ROLLBACK'.\n3. No errors: CALL FUNCTION 'BAPI_TRANSACTION_COMMIT' EXPORTING wait = abap_true.\n\nSenior detail: without WAIT = 'X' the commit doesn't wait for the update task, so the next statement (a SELECT, a second BAPI) can run before the order is in VBAK and fail with \"not found\".\n\nWhich BAPI saves everything? Comment its name, and send this to the developer who owns your interfaces.",
+   "hashtags": [
+    "#sapabap",
+    "#bapi",
+    "#abapdeveloper",
+    "#s4hana",
+    "#sapproject"
+   ],
+   "creative": {
+    "concept": "The courier dock at closing time",
+    "metaphor": "a BAPI is the packer that packs and labels the parcel ('order 12345 saved') and leaves it on the staging line; nothing ships until the truck comes (COMMIT); when the shift ends (program end) the staging line is cleared (rollback); WAIT = X means you wait until the parcel is on the shelf before the next step",
+    "art": "night loading dock of a courier warehouse: forest-green corrugated walls, sodium-orange lamps with light cones, cardboard parcels with tape and shipping labels, steel roller conveyors, a lime hazard stripe on the dock edge, a lime COMMIT truck",
+    "palette": [
+     "#10221A",
+     "#F0A040",
+     "#C8965A",
+     "#B7F34A",
+     "#F3EDE0"
+    ],
+    "hook_type": "client says, with a labelled parcel '12345 saved' on the rollers next to an empty VBAK shelf",
+    "first_frame": "a cardboard parcel labelled '12345 saved' on a roller conveyor in a sodium-lit truck bay, an empty steel shelf marked VBAK, a 'Client says:' shipping label and the stencilled headline",
+    "asker": "the client (sales head) in the dock office, arms crossed, then pointing at the VA03 monitor: 'BAPI said saved. Where is it?'",
+    "breaks": [
+     "VA03: SD document 12345 is not in the database although RETURN said saved",
+     "closing time: the staging line tips and the packed parcels slide away = rollback at program end",
+     "without WAIT = X the next step arrives at an empty shelf: order 12345 not found"
+    ],
+    "camera": [
+     "slow push into the truck bay",
+     "pan left to the VA03 monitor with a slight roll",
+     "crane up right to the RETURN board",
+     "pull-back track to the staging line and clock",
+     "push-in with a roll on the pallet",
+     "rise to the gate code card",
+     "pull-back crab to the VBAK shelf",
+     "huge crane-out over the whole dock"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push into the truck bay",
+      "from": "dolly -0.05",
+      "to": "dolly 0.06",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "pan left to the VA03 monitor with a slight roll",
+      "from": "truck bay x 0",
+      "to": "monitor x -750, roll -0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "junior",
+      "move": "crane up right to the RETURN board",
+      "from": "monitor",
+      "to": "junior desk x 1150 y -340, dolly -0.15",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "term",
+      "move": "pull-back track right to the staging line and clock",
+      "from": "junior desk",
+      "to": "staging x 2450, dolly -0.2",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "why",
+      "move": "push-in with a roll on the pallet",
+      "from": "staging",
+      "to": "pallet x 3750, dolly 0.06, roll 0.7 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "fix",
+      "move": "rise to the gate code card",
+      "from": "pallet",
+      "to": "gate x 5050 y -420",
+      "easing": "ease-in",
+      "speed": "medium"
+     },
+     {
+      "shot": "wait",
+      "move": "pull-back crab right to the VBAK shelf",
+      "from": "gate",
+      "to": "shelf x 6350, dolly -0.22",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "huge crane-out over the whole dock",
+      "from": "shelf",
+      "to": "x 2900 y -900, dolly -1.75",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous dock: the camera travels from bay to bay along the conveyor",
+     "the staging line tips at closing time and the parcels slide out of frame into the next bay",
+     "two parcels roll in from both sides and are strapped into one pallet"
+    ],
+    "typography": "heavy stencil-style grotesk headlines sprayed on dark plates with lime key words, shipping labels with a barcode (plain meaning big, term in mono small), dark terminal code card with lime abap_true",
+    "animations": {
+     "headline_reveal": "stencil spray: a spray nozzle sweeps along each line and the letters appear behind it with a speckled paint edge",
+     "wrong_answer": "the junior's 'Database problem?' card is fed into a paper shredder and drops out underneath as swaying strips",
+     "object_entrance": "parcels roll in on steel roller conveyors from both sides of the frame",
+     "emphasis": "a blinking lime-and-black hazard-stripe bracket around the key code line",
+     "labels": "cream shipping labels with a barcode block, plain meaning big, term small in mono, popping on with an overshoot",
+     "numbers": "the order number printed on the parcel label, then the parcels 12345-12347 slide away when the floor tips"
+    },
+    "scenes": [
+     "hook: parcel '12345 saved', empty VBAK shelf",
+     "ask: client points at VA03 'not in the database'",
+     "junior: RETURN type S, 'database problem?' card shredded",
+     "term: staging line, closing time tips the parcels away; COMMIT",
+     "why: create + change strapped on one pallet = one LUW",
+     "fix: check E/A, ROLLBACK lane vs COMMIT truck",
+     "wait: no WAIT = next step finds nothing; WAIT = X",
+     "recap: comment question, send line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: commit explained in plain words first ('nothing is written until someone says save it all now'), the dock analogy, junior's wrong check, fix with E/A check / experienced: BAPIs leave the commit to the caller so several BAPIs form one LUW (all or nothing); BAPI_TRANSACTION_COMMIT without WAIT = 'X' doesn't wait for the update task, so a SELECT or second BAPI right after can fail with not found"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "debug_perf",
+   "hook_formula": "situation",
+   "time": "18:30",
+   "slug": "debug-parallel-cursor",
+   "tag": "DEBUGGING & PERFORMANCE",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#7CB8FF",
+    "bg": "midnight",
+    "captions": "toast",
+    "motion": "tilt",
+    "sfx": "punchy",
+    "voice": "am_michael",
+    "pace": "calm",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "1f8bb1b2"
+   },
+   "yt_title": "Parallel Cursor in SAP ABAP: Fix Slow Nested Loops",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "One nested loop makes four billion checks.",
+     "spoken": "One nested loop makes 4 billion checks."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Two A M. Your on-call teammate pings: the delivery report has been stuck for forty minutes. Twenty thousand deliveries, two lakh items. Why so slow?",
+     "spoken": "2 AM. Your on-call teammate pings: the delivery report has been stuck for 40 minutes. 20,000 deliveries, 2 lakh items. Why so slow?"
+    },
+    {
+     "kind": "scene",
+     "scene": "slow",
+     "voiceover": "Look inside the header loop: a loop at items, where delivery equals this one. On a standard table, that where reads all two lakh items, for every header. Four billion checks.",
+     "spoken": "Look inside the header loop: LOOP AT items WHERE delivery equals this one. On a standard table, that WHERE reads all 2 lakh items, for every header. 4 billion checks."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "Think of exam sheets. Unsorted, you search the whole pile for every roll number. Sorted, you jump to the first sheet, and take sheets until the number changes. That's called a parallel cursor.",
+     "spoken": "Think of exam sheets. Unsorted, you search the whole pile for every roll number. Sorted, you jump to the first sheet, and take sheets until the number changes. That's called a parallel cursor."
+    },
+    {
+     "kind": "scene",
+     "scene": "code1",
+     "voiceover": "Step one: sort the items by delivery number, once. Step two: read table with binary search finds the first item in a few cuts. S Y tabix gives you its position.",
+     "spoken": "Step 1: SORT the items by delivery number, once. Step 2: READ TABLE with BINARY SEARCH finds the first item in a few cuts. sy-tabix gives you its position."
+    },
+    {
+     "kind": "scene",
+     "scene": "code2",
+     "voiceover": "Step three: loop at items from that position. When the delivery number changes, exit. Each item is read about once.",
+     "spoken": "Step 3: LOOP AT items FROM that position. When the delivery number changes, EXIT. Each item is read about once."
+    },
+    {
+     "kind": "scene",
+     "scene": "compare",
+     "voiceover": "Without it: four billion checks. With it: about two lakh reads, plus one quick search per header. Run both in SAT and compare the loop time.",
+     "spoken": "Without it: 4 billion checks. With it: about 2 lakh reads, plus one quick search per header. Run both in SAT and compare the loop time."
+    },
+    {
+     "kind": "scene",
+     "scene": "trap",
+     "voiceover": "The trap: forget the sort. Binary search misses rows. No dump, just wrong totals. In new code, a sorted table or a secondary key gives the same speed with less code.",
+     "spoken": "The trap: forget the SORT. BINARY SEARCH misses rows. No dump, just wrong totals. In new code, a SORTED table or a secondary key gives the same speed with less code."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Sort, search, loop from the position, exit on change. Which system field gives the start position? Comment it. Send this to your on-call buddy.",
+     "spoken": "SORT, search, LOOP FROM the position, EXIT on change. Which system field gives the start position? Comment it. Send this to your on-call buddy."
+    }
+   ],
+   "caption": "Parallel cursor in SAP ABAP: 20,000 deliveries x 2 lakh items = 4 billion checks in one nested loop\n\n2 AM, the delivery report is stuck. Inside LOOP AT lt_likp sits LOOP AT lt_lips WHERE vbeln = ls_likp-vbeln. On a STANDARD table that WHERE scans all items for every header.\n\nParallel cursor (think of a sorted pile of exam sheets: jump to the first sheet of a roll number, take sheets until the number changes):\n1. SORT lt_lips BY vbeln (once, before the header loop).\n2. READ TABLE lt_lips TRANSPORTING NO FIELDS WITH KEY vbeln = ls_likp-vbeln BINARY SEARCH. sy-tabix = position of the first item.\n3. LOOP AT lt_lips INTO DATA(ls_lips) FROM lv_from, and EXIT as soon as ls_lips-vbeln <> ls_likp-vbeln.\nEach item is read about once: ~2 lakh reads + one binary search per header. Measure both versions in SAT.\n\nTrap: forget the SORT and BINARY SEARCH silently misses rows: no dump, just wrong totals.\nNew code: a SORTED table WITH NON-UNIQUE KEY vbeln (or a secondary key, LOOP ... USING KEY) gives the same speed with plain LOOP ... WHERE. Parallel cursor still helps on standard tables you can't change.\n\nWhich system field gives the start position? Comment it, and send this to your on-call buddy.",
+   "hashtags": [
+    "#sapabap",
+    "#abapperformance",
+    "#abapdeveloper",
+    "#s4hana",
+    "#sapfresher"
+   ],
+   "creative": {
+    "concept": "The exam evaluation hall at 2 AM",
+    "metaphor": "items are answer sheets, headers are roll numbers: the slow loop flips through the whole unsorted pile for every roll number; the parallel cursor sorts the pile, cuts it in half until it finds the first sheet, takes sheets until the roll number changes",
+    "art": "a long night examination hall: midnight blue walls, a chalkboard band with chalk counters, wooden desks with piles of cream answer sheets and coloured tabs, tall arched windows, chalk-white type, soft blue accent, red examiner's pen",
+    "palette": [
+     "#0E1424",
+     "#1B2B27",
+     "#EDEDE4",
+     "#7CB8FF",
+     "#F4F0E6"
+    ],
+    "hook_type": "situation with a number: a chalk counter rolls to 4,000,000,000 checks over a nested loop card",
+    "first_frame": "a chalkboard with '4,000,000,000 checks for one report' over the nested LOOP ... WHERE code card, headline 'One nested loop: 4 billion checks' chalked on a board",
+    "asker": "the on-call teammate at 2 AM beside a laptop showing SM37 'Active 40 min': 'Delivery report stuck for 40 min!'",
+    "breaks": [
+     "LOOP ... WHERE on a standard table: 20,000 x 2,00,000 = 4 billion checks, the slow code gets the red examiner's pen",
+     "forgetting the SORT: binary search misses rows, the total shows 12 instead of 40, no dump"
+    ],
+    "camera": [
+     "slow pull-back from the chalk counter",
+     "pan left with a tilt to the on-call laptop",
+     "track back right onto the slow code card",
+     "wide pull-back over the two desks",
+     "push-in with a roll on the halving pile",
+     "crab right to the loop card",
+     "rise to the chalk counters",
+     "drop down crab to the trap desk",
+     "wide pull-back over the hall"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow pull-back from the chalk counter",
+      "from": "dolly 0.1 y -640",
+      "to": "dolly 0.02",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "pan left with a tilt to the on-call laptop",
+      "from": "chalkboard",
+      "to": "laptop x -1150, roll 0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "slow",
+      "move": "track back right onto the slow code card",
+      "from": "laptop",
+      "to": "code card x 0 y -230",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "wide pull-back over the two exam desks",
+      "from": "code card",
+      "to": "desks x 1450, dolly -0.35",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "code1",
+      "move": "push-in with a roll on the halving pile",
+      "from": "desks",
+      "to": "x 2750, dolly 0.05, roll -0.6 deg",
+      "easing": "ease-in",
+      "speed": "medium"
+     },
+     {
+      "shot": "code2",
+      "move": "crab right to the loop card",
+      "from": "code 1",
+      "to": "x 4000, dolly 0.06",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "compare",
+      "move": "rise up to the chalk counters",
+      "from": "code 2",
+      "to": "x 5250 y -650, dolly -0.15",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "trap",
+      "move": "drop down crab right to the trap desk",
+      "from": "counters",
+      "to": "x 6500 y -300",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the hall",
+      "from": "trap desk",
+      "to": "x 3300, dolly -1.0",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous exam hall the camera travels along from desk to desk",
+     "the unsorted pile next to the sorted pile becomes the halving strip of sheets under the binary search card",
+     "the strip of sheets becomes five sheets walked one by one until the roll number changes"
+    ],
+    "typography": "chalk-white rounded grotesk headlines chalked letter by letter on a framed board with blue key words, cream roll-number slips under binder clips, dark code cards in mono with amber sy-tabix",
+    "animations": {
+     "headline_reveal": "letters are chalked one by one with a bobbing chalk stick at the writing edge and chalk dust falling",
+     "wrong_answer": "a red examiner's pen slashes a cross over the slow code card and circles 0/10",
+     "object_entrance": "answer sheets are dealt onto the desk one after another like cards",
+     "emphasis": "a dashed chalk circle is drawn around the key code line",
+     "labels": "lined roll-number slips that drop in under a black binder clip",
+     "numbers": "chalk counters on the board roll up to 4,000,000,000 and 2,20,000"
+    },
+    "scenes": [
+     "hook: chalk counter 4 billion over the nested loop",
+     "ask: on-call teammate, SM37 active 40 min",
+     "slow: LOOP WHERE on a standard table, chalk circle, red pen",
+     "term: unsorted vs sorted pile, parallel cursor",
+     "code1: SORT once, READ BINARY SEARCH halves the pile, sy-tabix",
+     "code2: LOOP FROM, EXIT when vbeln changes",
+     "compare: 4 billion vs 2.2 lakh, SAT",
+     "trap: forget SORT = wrong totals; SORTED table key",
+     "recap: comment question, send line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the slow nested loop is broken first with real numbers (20,000 x 2,00,000 = 4 billion), then the sorted exam-pile idea, then the term parallel cursor, then three steps / experienced: a missing SORT makes BINARY SEARCH miss rows silently (wrong totals, no dump); a SORTED table with key vbeln or a secondary key makes LOOP ... WHERE just as fast with less code; if READ finds nothing, sy-tabix is the insert position and the EXIT check stops the loop at once"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "time": "21:15",
+   "slug": "interview-select-for-all-entries-vs-join-25d",
+   "tag": "SAP INTERVIEW",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#FF8A3D",
+    "bg": "ember",
+    "captions": "lower",
+    "motion": "horizontal",
+    "sfx": "standard",
+    "voice": "am_michael",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "29b01604"
+   },
+   "yt_title": "SAP ABAP Interview: FOR ALL ENTRIES vs JOIN",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: FOR ALL ENTRIES or JOIN?",
+     "spoken": "Interviewer asks: FOR ALL ENTRIES or JOIN?"
+    },
+    {
+     "kind": "scene",
+     "scene": "wrong",
+     "voiceover": "Most freshers say: join, it's always faster. Then: so when would you use FOR ALL ENTRIES? Silence.",
+     "spoken": "Most freshers say: JOIN, it's always faster. Then: so when would you use FOR ALL ENTRIES? Silence."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "Both read two tables together. With a join, the database matches them, in one trip. With FOR ALL ENTRIES, you start from a list in your program, and get rows for each entry. Like handing ticket numbers to a counter clerk.",
+     "spoken": "Both read two tables together. With a JOIN, the database matches them, in one trip. With FOR ALL ENTRIES, you start from a list in your program, and get rows for each entry. Like handing ticket numbers to a counter clerk."
+    },
+    {
+     "kind": "scene",
+     "scene": "join",
+     "voiceover": "One. Both tables in the database, like order headers and items? Use a join. One trip, and the database does the matching.",
+     "spoken": "1. Both tables in the database, like PO headers and items? Use a JOIN. One trip, and the database does the matching."
+    },
+    {
+     "kind": "scene",
+     "scene": "fae",
+     "voiceover": "Two. The list is only in memory, like order numbers from an Excel upload? A join can't read a file. That's FOR ALL ENTRIES.",
+     "spoken": "2. The list is only in memory, like PO numbers from an Excel upload? A JOIN can't read a file. That's FOR ALL ENTRIES."
+    },
+    {
+     "kind": "scene",
+     "scene": "empty",
+     "voiceover": "Three. An empty list ignores the whole where, and reads every row of the table. So check it's not empty first.",
+     "spoken": "3. An empty list ignores the whole WHERE, and reads every row of the table. So check it's not empty first."
+    },
+    {
+     "kind": "scene",
+     "scene": "dup",
+     "voiceover": "Four. It removes duplicate rows. Two equal lines become one, and your total drops. Select the key fields too.",
+     "spoken": "4. It removes duplicate rows. Two equal lines become one, and your total drops. Select the key fields too."
+    },
+    {
+     "kind": "scene",
+     "scene": "hire",
+     "voiceover": "The line that gets you hired: on HANA, prefer a join or a CDS view. Use FOR ALL ENTRIES only for a list in memory, never empty, with full keys.",
+     "spoken": "The line that gets you hired: on HANA, prefer a JOIN or a CDS view. Use FOR ALL ENTRIES only for a list in memory, never empty, with full keys."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "What does FOR ALL ENTRIES read with an empty list? Comment it. Send this to someone with an SAP interview this week.",
+     "spoken": "What does FOR ALL ENTRIES read with an empty list? Comment it. Send this to someone with an SAP interview this week."
+    }
+   ],
+   "caption": "Interviewer asks: FOR ALL ENTRIES or JOIN? Most freshers say JOIN is always faster (SAP ABAP interview)\n\nBoth read two tables together. With a JOIN the database matches the tables in one trip. With FOR ALL ENTRIES you start from a list already in your program and get the rows for each entry (like handing ticket numbers to a counter clerk).\n\n1. Both tables in the database (EKKO + EKPO)? JOIN: one trip, the database does the matching.\n2. List only in memory (PO numbers from an Excel upload, a BAPI result)? FOR ALL ENTRIES. A JOIN can't read an internal table.\n3. Empty driver table = the whole WHERE is ignored and every row is read. Always IF lt_upload IS NOT INITIAL first.\n4. FOR ALL ENTRIES removes duplicate rows: two equal lines become one and your total drops. Select the key fields (ebeln, ebelp).\n\nThe line that gets you hired: on HANA prefer a JOIN or a CDS view; FOR ALL ENTRIES only for a list in memory, never empty, with full keys.\n\nWhat does FOR ALL ENTRIES read with an empty list? Comment it. Send this to someone with an SAP interview this week.",
+   "hashtags": [
+    "#sapabap",
+    "#sapinterview",
+    "#abapdeveloper",
+    "#s4hana",
+    "#sapfresher"
+   ],
+   "creative": {
+    "concept": "The railway reservation counter",
+    "metaphor": "a JOIN is the back office printing one combined chart from two registers in one trip (the database matches); FOR ALL ENTRIES is handing your own list of ticket numbers through the counter window and the clerk fetching rows for each entry; a blank form makes the clerk print the whole register",
+    "art": "night railway station concourse: ember-dark brick with arches, yellow-black station signboards, a split-flap departure board, cream paper tickets with punched edges, a reservation counter window, a ticket printer",
+    "palette": [
+     "#1E1210",
+     "#F5C518",
+     "#FF8A3D",
+     "#F3E7CF",
+     "#141414"
+    ],
+    "hook_type": "interviewer: a split-flap departure board flips to 'FOR ALL ENTRIES VS JOIN' above the interviewer's desk",
+    "first_frame": "split-flap board 'FOR ALL ENTRIES / VS JOIN' over the interviewer's desk on a dark concourse, headline 'Interviewer asks: FOR ALL ENTRIES or JOIN?' in flap letters",
+    "asker": "the interviewer at a desk under the departure board, arms crossed, then pointing: 'So when would you use FOR ALL ENTRIES?'",
+    "breaks": [
+     "the fresher answers 'JOIN, always faster' and freezes at 'when would you use FOR ALL ENTRIES'",
+     "an empty driver table: the clerk prints an endless strip, WHERE ignored, every row of EKPO",
+     "two equal rows fuse into one ticket: total 100 instead of 200"
+    ],
+    "camera": [
+     "slow pull-back from the departure board",
+     "tilt down with a roll to the fresher's ticket",
+     "wide pull-back to the back office and the counter window",
+     "crab right to the registers and the printer",
+     "push with a roll to the Excel list",
+     "pull-back down to the endless printout",
+     "push-in on the two tickets",
+     "crane up to the hire board",
+     "wide pull-back over the concourse"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow pull-back from the departure board",
+      "from": "dolly 0.08 y -520",
+      "to": "dolly 0",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "wrong",
+      "move": "tilt down with a roll to the fresher's ticket",
+      "from": "board",
+      "to": "y -160, dolly -0.12, roll -0.7 deg",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "wide pull-back crab to the back office and counter",
+      "from": "desk",
+      "to": "x 1350, dolly -0.4",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "join",
+      "move": "crab right to the registers and printer",
+      "from": "counter",
+      "to": "x 2650, dolly -0.1",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "fae",
+      "move": "push with a roll to the Excel list",
+      "from": "registers",
+      "to": "x 3950, roll 0.6 deg",
+      "easing": "ease-in",
+      "speed": "medium"
+     },
+     {
+      "shot": "empty",
+      "move": "pull-back down to the endless printout",
+      "from": "Excel list",
+      "to": "x 5250 y -160, dolly -0.26",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "dup",
+      "move": "push-in on the two tickets",
+      "from": "printout",
+      "to": "x 6500, dolly 0.09",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "hire",
+      "move": "crane up to the hire departure board",
+      "from": "tickets",
+      "to": "x 7750 y -700, dolly -0.2",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the concourse",
+      "from": "hire board",
+      "to": "x 3800, dolly -1.0",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous concourse from the departure board to the hire board",
+     "the two registers slide together and become one printed chart",
+     "the Excel rows hop out as tickets through the counter window"
+    ],
+    "typography": "headlines as split-flap letters with orange key words, yellow railway signboards with black text (plain big, term small in mono), dark code cards with a yellow title band",
+    "animations": {
+     "headline_reveal": "split-flap: every character flips through letters before it settles, line by line",
+     "wrong_answer": "a red CANCELLED rubber stamp thumps onto the fresher's answer ticket, then the ticket tears in half and the halves fall",
+     "object_entrance": "tickets are ejected from a ticket printer slot and Excel rows hop out as tickets",
+     "emphasis": "a yellow-and-black station-sign underline slides in under the key code line",
+     "labels": "yellow railway signboards with a black inner border, plain meaning big, term small",
+     "numbers": "split-flap digits on the departure boards flip to their values"
+    },
+    "scenes": [
+     "hook: departure board FOR ALL ENTRIES vs JOIN",
+     "wrong: 'JOIN, always faster', CANCELLED stamp, ticket torn",
+     "term: back office matches (JOIN) vs counter list (FAE)",
+     "1: EKKO + EKPO in the database = JOIN",
+     "2: Excel list only in memory = FAE",
+     "3: empty list = WHERE ignored, endless printout; IS NOT INITIAL",
+     "4: duplicates fuse, total drops; select key fields",
+     "hire: on HANA prefer JOIN / CDS",
+     "recap: comment question, send line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: both statements explained in plain words first (database matches vs rows for each entry of your list), counter-clerk analogy, one rule per case / experienced: an empty FAE table makes the whole WHERE clause ignored (all rows read), FAE removes duplicate result rows so key fields must be selected, on HANA a JOIN or CDS view is preferred and FAE is for data that only exists in memory"
+   }
+  }
+ ]
+}

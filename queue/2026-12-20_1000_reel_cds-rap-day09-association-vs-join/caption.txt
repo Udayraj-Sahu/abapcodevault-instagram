@@ -1,0 +1,17 @@
+CDS association vs JOIN in SAP ABAP: the join you pay for even when nobody uses it
+
+Day 9 of CDS & RAP Mastery.
+
+Think of a phone: a conference call rings everyone, every time (JOIN). Speed dial saves the number and rings only when you press it (association).
+
+1. JOIN in the view: every read of the view also reads the customer table, even when the app shows only order numbers.
+2. Association = a saved link, a lazy join: association [0..1] to ZI_Customer as _Customer. No join is built until someone uses it.
+3. Use it with a path: _Customer.CustomerName in a CDS view. Only the view that asks for it gets the join.
+4. In ABAP SQL the path starts with a backslash and uses a dash: SELECT FROM zi_salesorder FIELDS salesorder, \_customer-customername AS name INTO TABLE @DATA(lt_orders).
+5. Trap: write the path inside the base view everyone reads and every app pays for the join again. Expose _Customer at the end of the field list instead and let each consumer decide.
+
+Which symbol starts a path in ABAP SQL? Comment it, and send this to a friend who is learning CDS.
+
+Day 10 tomorrow at 10 AM: cardinality and $projection.
+
+#sapabap #cdsviews #s4hana #abapdeveloper #sapfresher

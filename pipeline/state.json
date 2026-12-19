@@ -1,7 +1,7 @@
 {
   "handle": "@abapcodevault",
   "mode": "reels_only",
-  "last_queued_date": "2026-12-19",
+  "last_queued_date": "2026-12-20",
   "history": [
     "4 ABAP 7.40 syntax tricks (old vs new)",
     "sy-subrc cheat sheet",
@@ -205,7 +205,8 @@
     "Interviewer asks: explain the internal table types (standard pile, sorted shelf + binary search, hashed locker; READ TABLE on a standard table in a big LOOP)",
     "CDS & RAP Day 8: anatomy of a CDS view (passport: header annotations + define view entity, key, aliases with AS, @Semantics.amount.currencyCode, exposed association _Customer)",
     "Client says: our Z table entry vanishes every night (where-used misses DELETE FROM (lv_tab); SE11 Log Changes = table logging, rec/client; SCU3 shows BATCH_NIGHT 01:30; SM37 finds the purge job)",
-    "Interviewer asks: explain the events of a report (INITIALIZATION defaults, AT SELECTION-SCREEN OUTPUT, AT SELECTION-SCREEN validation, START-OF-SELECTION default event, END-OF-SELECTION, TOP-OF-PAGE; fixed runtime order)"
+    "Interviewer asks: explain the events of a report (INITIALIZATION defaults, AT SELECTION-SCREEN OUTPUT, AT SELECTION-SCREEN validation, START-OF-SELECTION default event, END-OF-SELECTION, TOP-OF-PAGE; fixed runtime order)",
+    "CDS & RAP Day 9: association vs JOIN (switchboard: always-plugged JOIN cord vs speed-dial association = lazy join; path _Customer.CustomerName in CDS, \\_customer-customername in ABAP SQL; trap: path inside the base view re-creates the join for every app, expose _Customer)"
   ],
   "recent_formats": {
     "reel": [
@@ -1600,6 +1601,86 @@
           ],
           "cast_seed": "a7fc0594"
         }
+      },
+      {
+        "slug": "cds-rap-day09-association-vs-join",
+        "style": {
+          "accent": "#FF5FA2",
+          "bg": "plum",
+          "captions": "lower",
+          "motion": "horizontal",
+          "sfx": "minimal",
+          "voice": "bm_lewis",
+          "pace": "fast",
+          "grid": true,
+          "cuts": [
+            "slice",
+            "stamp",
+            "whip",
+            "iris"
+          ],
+          "cast_seed": "51b0dcb2"
+        }
+      },
+      {
+        "slug": "scenario-bapi-success-no-commit",
+        "style": {
+          "accent": "#B7F34A",
+          "bg": "forest",
+          "captions": "boxed",
+          "motion": "vertical",
+          "sfx": "standard",
+          "voice": "af_bella",
+          "pace": "snappy",
+          "grid": false,
+          "cuts": [
+            "wipe",
+            "flash",
+            "spin",
+            "glitch"
+          ],
+          "cast_seed": "52694610"
+        }
+      },
+      {
+        "slug": "debug-parallel-cursor",
+        "style": {
+          "accent": "#7CB8FF",
+          "bg": "midnight",
+          "captions": "toast",
+          "motion": "tilt",
+          "sfx": "punchy",
+          "voice": "bm_george",
+          "pace": "calm",
+          "grid": true,
+          "cuts": [
+            "zoomthrough",
+            "iris",
+            "whip",
+            "stamp"
+          ],
+          "cast_seed": "1f8bb1b2"
+        }
+      },
+      {
+        "slug": "interview-select-for-all-entries-vs-join-25d",
+        "style": {
+          "accent": "#FF8A3D",
+          "bg": "ember",
+          "captions": "lower",
+          "motion": "horizontal",
+          "sfx": "standard",
+          "voice": "af_nicole",
+          "pace": "snappy",
+          "grid": false,
+          "cuts": [
+            "spin",
+            "wipe",
+            "flash",
+            "glitch"
+          ],
+          "cast_seed": "29b01604"
+        }
       }
     ],
     "locked_style": null,
@@ -1607,7 +1688,7 @@
     "lock_views": 20000,
     "char_upgrade_step": 3,
     "cds_rap": {
-      "next_day": 9,
+      "next_day": 10,
       "started": "2026-12-10",
       "slot": "10:00"
     },

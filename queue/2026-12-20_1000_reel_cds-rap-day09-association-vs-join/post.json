@@ -1,0 +1,138 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-20",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "stop",
+  "creative": {
+    "concept": "The telephone switchboard",
+    "metaphor": "a JOIN is a patch cord that is always plugged in (a conference call that rings every line on every call); an association is a speed-dial button: the number is saved, the line rings only when someone presses it (uses the path)",
+    "art": "1950s telephone exchange at night: plum wall, walnut switchboard panels with brass rails, brass ring jacks, pink jack lamps, pink cloth patch cords, a mechanical odometer counter, cream code cards on brass clips",
+    "palette": [
+      "#24142C",
+      "#4A2C1E",
+      "#C9A45C",
+      "#FF5FA2",
+      "#F2E9D8"
+    ],
+    "hook_type": "stop doing X: an always-plugged patch cord while an odometer races through wasted customer lookups",
+    "first_frame": "a walnut switchboard ZI_SalesOrder with a pink cord plugged from Orders to Customer, the customer lamp blinking, the odometer rolling, headline 'Stop paying for joins nobody uses' lit word by word",
+    "asker": "a curious fresher beside the switchboard: 'Why not just write a join?'",
+    "breaks": [
+      "the always-plugged JOIN cord: one lakh orders = one lakh customer lookups on the odometer even when the app shows only order numbers",
+      "the path written inside the base view: the cords of all three apps (Fiori, report, API) are plugged again"
+    ],
+    "camera": [
+      "slow pull-back from the blinking customer lamp",
+      "pan left along the wall to the phone desk",
+      "track back right to the board",
+      "small push-in with a roll on the yanked cord",
+      "wide pull-back crab to the compare bay",
+      "rise and push to the consumer view card",
+      "crane up to the ABAP SQL card",
+      "pull-back crab to the trap bay",
+      "huge pull-back over the whole exchange wall"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-back from the blinking lamp",
+        "from": "dolly 0.12 roll -0.6 deg",
+        "to": "dolly 0.02",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "pan left along the wall to the phone desk",
+        "from": "board x 0",
+        "to": "desk x -1600, dolly -0.1",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "join",
+        "move": "track right back to the board",
+        "from": "desk",
+        "to": "board, dolly -0.12",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "push-in with a roll on the yanked cord",
+        "from": "dolly -0.02",
+        "to": "dolly 0.1, roll 0.7 deg",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "compare",
+        "move": "pull-back crab right to the compare bay",
+        "from": "board",
+        "to": "bay x 1550, dolly -0.22",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "path",
+        "move": "rise and push to the consumer view card",
+        "from": "bay",
+        "to": "card x 2950 y -320, dolly 0.05",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "abap",
+        "move": "crane up right to the ABAP SQL card",
+        "from": "consumer card",
+        "to": "y -420, dolly 0.08, roll -0.6 deg",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "trap",
+        "move": "pull-back crab to the trap bay",
+        "from": "SQL card",
+        "to": "trap x 5450, dolly -0.18",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "huge pull-back over the whole exchange wall",
+        "from": "trap bay",
+        "to": "x 2700 y -700, dolly -1.6",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "the always-plugged cord is yanked out with a spark and the empty jack becomes a speed-dial button",
+      "the camera travels along one continuous switchboard wall from bay to bay",
+      "the consumer view's path token plugs the cord in on the next jack pair"
+    ],
+    "typography": "bold grotesk headlines lit word by word like lamps with pink key words, engraved brass name plates (plain words big, term in mono small), cream code cards in mono with pink association names",
+    "animations": {
+      "headline_reveal": "each headline word switches on like a switchboard lamp, dark glass to lit with a soft glow, one after another",
+      "wrong_answer": "the always-plugged patch cord is yanked out of its jack with a brass spark and whips up out of frame",
+      "object_entrance": "code cards hang from brass rail clips; the speed-dial button springs out of the empty jack with an overshoot",
+      "emphasis": "a pulsing pink lamp ring around the key code token",
+      "labels": "engraved brass name plates with two screws, plain meaning big, term small in mono",
+      "numbers": "a mechanical odometer whose digit wheels roll as the wasted lookups count up to 1,00,000"
+    },
+    "scenes": [
+      "hook: always-plugged cord, odometer racing",
+      "ask: fresher asks, phone desk analogy conference call vs speed dial",
+      "join: one lakh orders = one lakh customer lookups",
+      "term: cord yanked, speed-dial button _Customer = association, lazy join",
+      "compare: JOIN bay pays, ASSOCIATION bay reads only VBAK",
+      "path: consumer view _Customer.CustomerName plugs the cord only now",
+      "abap: \\_customer-customername in ABAP SQL, backslash + dash",
+      "trap: path in the base view = every app pays; expose _Customer",
+      "recap: join always vs association on demand, comment question, Day 10 teaser"
+    ]
+  },
+  "series_day": 9,
+  "yt_title": "CDS Association vs JOIN in SAP ABAP (S/4HANA)"
+}
