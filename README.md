@@ -51,3 +51,22 @@ If you used a 60-day Instagram-login token instead (no `IG_USER_ID`), add a fine
 - `scripts/check_token.py` — verifies and refreshes the token
 - `scripts/queue_week.py` — turns a generated week into dated queue folders
 - `pipeline/` — the content generator (slides, reels with voiceover) and topic plan
+
+## Comment to DM (automatic replies)
+When someone comments a keyword (for example **SD**, **CDS**, **RAP**, **PDF**) on a recent post or reel,
+`scripts/comment_dm.py` sends them the matching free PDF link by DM (Instagram "private reply") and replies
+"Sent to your DMs" under their comment. Keywords and messages live in `comment_dm.json`; edit that file to
+add a new freebie. The **Comment to DM** workflow checks every 90 seconds, around the clock.
+
+One-time setup:
+1. Instagram app → Settings → **Messages and story replies → Message controls → Connected tools** →
+   turn on **Allow access to messages**.
+2. In your Meta app's Unified login configuration, add the permissions **instagram_manage_comments** and
+   **instagram_manage_messages** (plus **pages_read_engagement**, **pages_manage_metadata** and
+   **pages_messaging** if they are offered), generate a new system-user token and replace the
+   `IG_ACCESS_TOKEN` secret with it.
+3. **Actions → Comment to DM → Run workflow**, tick **Dry run** and **Check once**: the log lists the
+   comments it would answer. Then run it once without the ticks to start the loop.
+
+Instagram allows one DM per comment, within 7 days of the comment. A comment is treated as answered once
+our account has replied under it, so nobody gets the link twice.
