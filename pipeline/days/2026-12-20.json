@@ -713,8 +713,8 @@
     {
      "kind": "scene",
      "scene": "term",
-     "voiceover": "Both read two tables together. With a join, the database matches them, in one trip. With FOR ALL ENTRIES, you start from a list in your program, and get rows for each entry. Like handing ticket numbers to a counter clerk.",
-     "spoken": "Both read two tables together. With a JOIN, the database matches them, in one trip. With FOR ALL ENTRIES, you start from a list in your program, and get rows for each entry. Like handing ticket numbers to a counter clerk."
+     "voiceover": "Both read two tables together. With a join, the database matches them, in one trip. With FOR ALL ENTRIES, you start from a list in your program. You get rows for each entry. Like handing ticket numbers to a counter clerk.",
+     "spoken": "Both read two tables together. With a JOIN, the database matches them, in one trip. With FOR ALL ENTRIES, you start from a list in your program. You get rows for each entry. Like handing ticket numbers to a counter clerk."
     },
     {
      "kind": "scene",

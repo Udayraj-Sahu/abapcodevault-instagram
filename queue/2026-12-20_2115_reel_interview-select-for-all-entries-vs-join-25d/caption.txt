@@ -1,0 +1,14 @@
+Interviewer asks: FOR ALL ENTRIES or JOIN? Most freshers say JOIN is always faster (SAP ABAP interview)
+
+Both read two tables together. With a JOIN the database matches the tables in one trip. With FOR ALL ENTRIES you start from a list already in your program and get the rows for each entry (like handing ticket numbers to a counter clerk).
+
+1. Both tables in the database (EKKO + EKPO)? JOIN: one trip, the database does the matching.
+2. List only in memory (PO numbers from an Excel upload, a BAPI result)? FOR ALL ENTRIES. A JOIN can't read an internal table.
+3. Empty driver table = the whole WHERE is ignored and every row is read. Always IF lt_upload IS NOT INITIAL first.
+4. FOR ALL ENTRIES removes duplicate rows: two equal lines become one and your total drops. Select the key fields (ebeln, ebelp).
+
+The line that gets you hired: on HANA prefer a JOIN or a CDS view; FOR ALL ENTRIES only for a list in memory, never empty, with full keys.
+
+What does FOR ALL ENTRIES read with an empty list? Comment it. Send this to someone with an SAP interview this week.
+
+#sapabap #sapinterview #abapdeveloper #s4hana #sapfresher

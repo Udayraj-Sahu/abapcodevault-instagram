@@ -58,7 +58,7 @@ function headline(g, lines, y0, size, t, t0, hot = []) {   // split-flap: every 
   g.fillStyle = 'rgba(11,11,11,0.94)'; rr(g, x0, y0, bw, bh, 12); g.fill(); g.fillStyle = 'rgba(0,0,0,0.6)'; lines.forEach((l, i) => g.fillRect(x0 + 20, y0 + 23 + lh * (i + 0.5) - 1, bw - 40, 2));
   let n = 0; lines.forEach((l, i) => { let x = CX - g.measureText(l).width / 2; const yy = y0 + 23 + lh * (i + 0.5);
     l.split(' ').forEach(w => { const on = hot.includes(w.replace(/[^\w]/g, '').toLowerCase()); [...(w + ' ')].forEach(ch => { const k = seg(t, t0 + n * 0.018, t0 + n * 0.018 + 0.22); n++; const cw = g.measureText(ch).width;
-        const show = k >= 1 || ch === ' ' ? ch : FL_CH[(Math.floor(k * 12) + n * 5) % FL_CH.length]; g.save(); g.translate(x + cw / 2, yy); g.scale(1, k >= 1 ? 1 : 0.6 + 0.4 * Math.abs(Math.cos(k * 12))); txt(g, show, 0, 0, size, { color: on ? ORG : '#F2EEE4', align: 'center', wt: 900 }); g.restore(); x += cw; }); }); }); g.restore(); }
+        const show = k >= 1 || ch === ' ' ? ch : k <= 0 ? ' ' : FL_CH[(Math.floor(k * 12) + n * 5) % FL_CH.length]; g.save(); g.translate(x + cw / 2, yy); g.scale(1, k >= 1 ? 1 : 0.6 + 0.4 * Math.abs(Math.cos(k * 12))); txt(g, show, 0, 0, size, { color: on ? ORG : '#F2EEE4', align: 'center', wt: 900 }); g.restore(); x += cw; }); }); }); g.restore(); }
 function sign(g, x, y, plain, term, a, rot = 0) {   // yellow railway signboard
   if (a <= 0) return; g.save(); g.translate(x, y); g.rotate(rot); g.globalAlpha = clamp(a * 3); const k = back(clamp(a * 1.6), 1.2); g.scale(1, k); g.font = '900 40px InterTight'; const w = Math.max(g.measureText(plain).width, term.length * 16) + 90;
   lift(g, 10, 0.4); g.fillStyle = YEL; rr(g, -w / 2, -58, w, 116, 8); g.fill(); flat(g); g.strokeStyle = INK; g.lineWidth = 4; rr(g, -w / 2 + 8, -50, w - 16, 100, 6); g.stroke();
@@ -71,10 +71,10 @@ function draw(g, t) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
   const keys = [[0, { x: 0, y: -520, dolly: 0.08 }], [C.s2 - 0.2, { x: 0, y: -500, dolly: 0.0 }, 'lin'],
     [C.s2 + 0.8, { x: 120, y: -160, dolly: -0.12, rot: -0.012 }, 'o'], [C.s3 - 0.2, { x: 140, y: -160, dolly: -0.1, rot: -0.012 }, 'lin'],
-    [C.s3 + 1.1, { x: OFF, y: -260, dolly: -0.4, rot: 0 }, 'io'], [C.s4 - 0.2, { x: OFF, y: -260, dolly: -0.37 }, 'lin'],
+    [C.s3 + 1.1, { x: OFF - 60, y: -260, dolly: -0.55, rot: 0 }, 'io'], [C.s4 - 0.2, { x: OFF - 60, y: -260, dolly: -0.52 }, 'lin'],
     [C.s4 + 1.0, { x: J1, y: -320, dolly: -0.1 }, 'io'], [C.s5 - 0.2, { x: J1, y: -320, dolly: -0.06 }, 'lin'],
-    [C.s5 + 1.0, { x: F2, y: -380, dolly: -0.08, rot: 0.01 }, 'i'], [C.s6 - 0.2, { x: F2, y: -380, dolly: -0.04, rot: 0.01 }, 'lin'],
-    [C.s6 + 1.0, { x: E3, y: -200, dolly: -0.2, rot: 0 }, 'o'], [C.s7 - 0.2, { x: E3, y: -160, dolly: -0.26 }, 'lin'],
+    [C.s5 + 1.0, { x: F2 - 100, y: -380, dolly: -0.1, rot: 0.01 }, 'i'], [C.s6 - 0.2, { x: F2 - 100, y: -380, dolly: -0.07, rot: 0.01 }, 'lin'],
+    [C.s6 + 1.0, { x: E3, y: -280, dolly: -0.2, rot: 0 }, 'o'], [C.s7 - 0.2, { x: E3, y: -260, dolly: -0.26 }, 'lin'],
     [C.s7 + 1.0, { x: D4, y: -260, dolly: 0.05 }, 'io'], [C.s8 - 0.2, { x: D4, y: -260, dolly: 0.09 }, 'lin'],
     [C.s8 + 1.4, { x: HIRE, y: -700, dolly: -0.2 }, 'io'], [C.s9 - 0.2, { x: HIRE, y: -700, dolly: -0.17 }, 'lin'],
     [C.s9 + 1.8, { x: 3800, y: -600, dolly: -1.0 }, 'io'], [C.end, { x: 3800, y: -620, dolly: -1.05 }]];
@@ -104,8 +104,8 @@ function draw(g, t) {
     // 3 empty list: blank form -> endless printout
     { window_(g2, E3 - 250, 40); ticket(g2, E3 - 250, -150, ['( empty )'], { w: 300, px: 30, a: t > C.s7 ? 1 : 0 }); printer(g2, E3 + 330, 80);
       const ek = t > C.emptyW ? seg(t, C.emptyW, C.emptyW + 2.2) : 0; if (ek > 0) { g2.fillStyle = TIX; const len = ek * 900; g2.fillRect(E3 + 210, 124, 240, len); g2.fillStyle = 'rgba(23,18,15,0.35)'; for (let y = 140; y < 124 + len; y += 30) g2.fillRect(E3 + 230, y, 200, 8);
-        g2.save(); g2.globalAlpha = clamp(ek * 3); txt(g2, 'WHERE ignored: every row of EKPO', E3 + 40, -380, 36, { color: RED, align: 'center', wt: 900 }); g2.restore(); }
-      codeCard(g2, E3, -640, '3 · NEVER EMPTY', ['IF lt_upload IS NOT INITIAL.', '  SELECT ... FOR ALL ENTRIES IN @lt_upload', 'ENDIF.'], { w: 900, px: 27, a: t > C.checkW ? seg(t, C.checkW, C.checkW + 0.5) : 0, under: i => i === 0 && t > C.checkW ? seg(t, C.checkW + 0.4, C.checkW + 0.9) : 0 }); }
+        g2.save(); g2.globalAlpha = clamp(ek * 3); txt(g2, 'WHERE ignored: every row of EKPO', E3 + 330, -220, 36, { color: RED, align: 'center', wt: 900 }); g2.restore(); }
+      codeCard(g2, E3, -760, '3 · NEVER EMPTY', ['IF lt_upload IS NOT INITIAL.', '  SELECT ... FOR ALL ENTRIES IN @lt_upload', 'ENDIF.'], { w: 900, px: 27, a: t > C.checkW ? seg(t, C.checkW, C.checkW + 0.5) : 0, under: i => i === 0 && t > C.checkW ? seg(t, C.checkW + 0.4, C.checkW + 0.9) : 0 }); }
     // 4 duplicates: two equal tickets fuse
     { const dk = t > C.dupW ? seg(t, C.dupW, C.dupW + 1.0) : 0, fix = t > C.keyW ? seg(t, C.keyW, C.keyW + 0.6) : 0;
       if (fix <= 0) { ticket(g2, D4 - 250 * (1 - eo(dk)), -260, ['4500017 · 100.00'], { w: 440, mono: true, px: 30 }); ticket(g2, D4 + 250 * (1 - eo(dk)), -150 + 110 * eo(dk) - 110 * eo(dk) - (dk >= 1 ? 110 : 0) * 0, ['4500017 · 100.00'], { w: 440, mono: true, px: 30, a: 1 - seg(dk, 0.8, 1) }); }
@@ -121,7 +121,7 @@ function draw(g, t) {
   layer(g, cam, 0.58, g2 => { g2.fillStyle = 'rgba(245,197,24,0.75)'; [[-700, 1220], [2000, 1260], [4600, 1230], [7100, 1250]].forEach(([x, y]) => { g2.fillRect(x - 24, y, 48, 600); g2.fillRect(x - 160, y, 320, 40); }); }, { dof: 0.7 });   // foreground pillars, blurred
   // ───── screen layer ─────
   if (t < C.s2) headline(g, ['Interviewer asks:', 'FOR ALL ENTRIES', 'or JOIN?'], 230, 76, t, -2, ['entries', 'join']);
-  else if (t < C.s3) { headline(g, ['"So when would you', 'use FOR ALL ENTRIES?"'], 240, 66, t, C.whenW - 0.3, ['when']); bubble(g, CX - 120, 640, 'So when would you use it?', seg(t, C.whenW - 0.2, C.whenW + 0.3), 680, -1);
+  else if (t < C.s3) { headline(g, ['"So when would you', 'use FOR ALL ENTRIES?"'], 240, 66, t, C.s2, ['when']); bubble(g, CX - 120, 640, 'So when would you use it?', seg(t, C.whenW - 0.2, C.whenW + 0.3), 680, -1);
     sign(g, CX, 1500, 'Most freshers: JOIN, always faster', 'the wrong answer', seg(t, C.sayW, C.sayW + 0.5), -0.015); }
   else if (t < C.s4) { headline(g, ['Who does', 'the matching?'], 240, 78, t, C.s3, ['matching']); sign(g, CX, 1500, 'Database matches two tables', 'JOIN', seg(t, C.dbW + 0.4, C.dbW + 0.8), 0.01); if (t > C.listW) sign(g, CX, 1500, 'Rows for each entry of your list', 'FOR ALL ENTRIES', seg(t, C.listW + 0.2, C.listW + 0.6), -0.01); }
   else if (t < C.s5) headline(g, ['1 · Both in the', 'database? JOIN'], 240, 76, t, C.s4, ['join']);

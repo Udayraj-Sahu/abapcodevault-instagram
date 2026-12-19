@@ -1,0 +1,138 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-20",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The railway reservation counter",
+    "metaphor": "a JOIN is the back office printing one combined chart from two registers in one trip (the database matches); FOR ALL ENTRIES is handing your own list of ticket numbers through the counter window and the clerk fetching rows for each entry; a blank form makes the clerk print the whole register",
+    "art": "night railway station concourse: ember-dark brick with arches, yellow-black station signboards, a split-flap departure board, cream paper tickets with punched edges, a reservation counter window, a ticket printer",
+    "palette": [
+      "#1E1210",
+      "#F5C518",
+      "#FF8A3D",
+      "#F3E7CF",
+      "#141414"
+    ],
+    "hook_type": "interviewer: a split-flap departure board flips to 'FOR ALL ENTRIES VS JOIN' above the interviewer's desk",
+    "first_frame": "split-flap board 'FOR ALL ENTRIES / VS JOIN' over the interviewer's desk on a dark concourse, headline 'Interviewer asks: FOR ALL ENTRIES or JOIN?' in flap letters",
+    "asker": "the interviewer at a desk under the departure board, arms crossed, then pointing: 'So when would you use FOR ALL ENTRIES?'",
+    "breaks": [
+      "the fresher answers 'JOIN, always faster' and freezes at 'when would you use FOR ALL ENTRIES'",
+      "an empty driver table: the clerk prints an endless strip, WHERE ignored, every row of EKPO",
+      "two equal rows fuse into one ticket: total 100 instead of 200"
+    ],
+    "camera": [
+      "slow pull-back from the departure board",
+      "tilt down with a roll to the fresher's ticket",
+      "wide pull-back to the back office and the counter window",
+      "crab right to the registers and the printer",
+      "push with a roll to the Excel list",
+      "pull-back down to the endless printout",
+      "push-in on the two tickets",
+      "crane up to the hire board",
+      "wide pull-back over the concourse"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-back from the departure board",
+        "from": "dolly 0.08 y -520",
+        "to": "dolly 0",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "wrong",
+        "move": "tilt down with a roll to the fresher's ticket",
+        "from": "board",
+        "to": "y -160, dolly -0.12, roll -0.7 deg",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "wide pull-back crab to the back office and counter",
+        "from": "desk",
+        "to": "x 1350, dolly -0.4",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "join",
+        "move": "crab right to the registers and printer",
+        "from": "counter",
+        "to": "x 2650, dolly -0.1",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "fae",
+        "move": "push with a roll to the Excel list",
+        "from": "registers",
+        "to": "x 3950, roll 0.6 deg",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "empty",
+        "move": "pull-back down to the endless printout",
+        "from": "Excel list",
+        "to": "x 5250 y -160, dolly -0.26",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "dup",
+        "move": "push-in on the two tickets",
+        "from": "printout",
+        "to": "x 6500, dolly 0.09",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "hire",
+        "move": "crane up to the hire departure board",
+        "from": "tickets",
+        "to": "x 7750 y -700, dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over the concourse",
+        "from": "hire board",
+        "to": "x 3800, dolly -1.0",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous concourse from the departure board to the hire board",
+      "the two registers slide together and become one printed chart",
+      "the Excel rows hop out as tickets through the counter window"
+    ],
+    "typography": "headlines as split-flap letters with orange key words, yellow railway signboards with black text (plain big, term small in mono), dark code cards with a yellow title band",
+    "animations": {
+      "headline_reveal": "split-flap: every character flips through letters before it settles, line by line",
+      "wrong_answer": "a red CANCELLED rubber stamp thumps onto the fresher's answer ticket, then the ticket tears in half and the halves fall",
+      "object_entrance": "tickets are ejected from a ticket printer slot and Excel rows hop out as tickets",
+      "emphasis": "a yellow-and-black station-sign underline slides in under the key code line",
+      "labels": "yellow railway signboards with a black inner border, plain meaning big, term small",
+      "numbers": "split-flap digits on the departure boards flip to their values"
+    },
+    "scenes": [
+      "hook: departure board FOR ALL ENTRIES vs JOIN",
+      "wrong: 'JOIN, always faster', CANCELLED stamp, ticket torn",
+      "term: back office matches (JOIN) vs counter list (FAE)",
+      "1: EKKO + EKPO in the database = JOIN",
+      "2: Excel list only in memory = FAE",
+      "3: empty list = WHERE ignored, endless printout; IS NOT INITIAL",
+      "4: duplicates fuse, total drops; select key fields",
+      "hire: on HANA prefer JOIN / CDS",
+      "recap: comment question, send line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: FOR ALL ENTRIES vs JOIN"
+}

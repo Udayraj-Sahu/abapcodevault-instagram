@@ -4797,5 +4797,573 @@
    "learns_something": true,
    "notes": "fresher: an event is explained first (code the system calls at a fixed moment), the play analogy, each event with one job and one break (empty default date, user thrown out) / experienced: code without an event keyword belongs to START-OF-SELECTION implicitly; an E message in AT SELECTION-SCREEN returns to the screen while in START-OF-SELECTION it ends the report; the runtime order is fixed regardless of the order in the source; AT SELECTION-SCREEN OUTPUT is PBO of the selection screen and runs on every redraw"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "cds-rap-day09-association-vs-join",
+  "topic": "CDS association vs JOIN in SAP ABAP: the join you pay for even when nobody uses it",
+  "creative": {
+   "concept": "The telephone switchboard",
+   "metaphor": "a JOIN is a patch cord that is always plugged in (a conference call that rings every line on every call); an association is a speed-dial button: the number is saved, the line rings only when someone presses it (uses the path)",
+   "art": "1950s telephone exchange at night: plum wall, walnut switchboard panels with brass rails, brass ring jacks, pink jack lamps, pink cloth patch cords, a mechanical odometer counter, cream code cards on brass clips",
+   "palette": [
+    "#24142C",
+    "#4A2C1E",
+    "#C9A45C",
+    "#FF5FA2",
+    "#F2E9D8"
+   ],
+   "hook_type": "stop doing X: an always-plugged patch cord while an odometer races through wasted customer lookups",
+   "first_frame": "a walnut switchboard ZI_SalesOrder with a pink cord plugged from Orders to Customer, the customer lamp blinking, the odometer rolling, headline 'Stop paying for joins nobody uses' lit word by word",
+   "asker": "a curious fresher beside the switchboard: 'Why not just write a join?'",
+   "breaks": [
+    "the always-plugged JOIN cord: one lakh orders = one lakh customer lookups on the odometer even when the app shows only order numbers",
+    "the path written inside the base view: the cords of all three apps (Fiori, report, API) are plugged again"
+   ],
+   "camera": [
+    "slow pull-back from the blinking customer lamp",
+    "pan left along the wall to the phone desk",
+    "track back right to the board",
+    "small push-in with a roll on the yanked cord",
+    "wide pull-back crab to the compare bay",
+    "rise and push to the consumer view card",
+    "crane up to the ABAP SQL card",
+    "pull-back crab to the trap bay",
+    "huge pull-back over the whole exchange wall"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow pull-back from the blinking lamp",
+     "from": "dolly 0.12 roll -0.6 deg",
+     "to": "dolly 0.02",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "pan left along the wall to the phone desk",
+     "from": "board x 0",
+     "to": "desk x -1600, dolly -0.1",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "join",
+     "move": "track right back to the board",
+     "from": "desk",
+     "to": "board, dolly -0.12",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "push-in with a roll on the yanked cord",
+     "from": "dolly -0.02",
+     "to": "dolly 0.1, roll 0.7 deg",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "compare",
+     "move": "pull-back crab right to the compare bay",
+     "from": "board",
+     "to": "bay x 1550, dolly -0.22",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "path",
+     "move": "rise and push to the consumer view card",
+     "from": "bay",
+     "to": "card x 2950 y -320, dolly 0.05",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "abap",
+     "move": "crane up right to the ABAP SQL card",
+     "from": "consumer card",
+     "to": "y -420, dolly 0.08, roll -0.6 deg",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "trap",
+     "move": "pull-back crab to the trap bay",
+     "from": "SQL card",
+     "to": "trap x 5450, dolly -0.18",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "huge pull-back over the whole exchange wall",
+     "from": "trap bay",
+     "to": "x 2700 y -700, dolly -1.6",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "the always-plugged cord is yanked out with a spark and the empty jack becomes a speed-dial button",
+    "the camera travels along one continuous switchboard wall from bay to bay",
+    "the consumer view's path token plugs the cord in on the next jack pair"
+   ],
+   "typography": "bold grotesk headlines lit word by word like lamps with pink key words, engraved brass name plates (plain words big, term in mono small), cream code cards in mono with pink association names",
+   "animations": {
+    "headline_reveal": "each headline word switches on like a switchboard lamp, dark glass to lit with a soft glow, one after another",
+    "wrong_answer": "the always-plugged patch cord is yanked out of its jack with a brass spark and whips up out of frame",
+    "object_entrance": "code cards hang from brass rail clips; the speed-dial button springs out of the empty jack with an overshoot",
+    "emphasis": "a pulsing pink lamp ring around the key code token",
+    "labels": "engraved brass name plates with two screws, plain meaning big, term small in mono",
+    "numbers": "a mechanical odometer whose digit wheels roll as the wasted lookups count up to 1,00,000"
+   },
+   "scenes": [
+    "hook: always-plugged cord, odometer racing",
+    "ask: fresher asks, phone desk analogy conference call vs speed dial",
+    "join: one lakh orders = one lakh customer lookups",
+    "term: cord yanked, speed-dial button _Customer = association, lazy join",
+    "compare: JOIN bay pays, ASSOCIATION bay reads only VBAK",
+    "path: consumer view _Customer.CustomerName plugs the cord only now",
+    "abap: \\_customer-customername in ABAP SQL, backslash + dash",
+    "trap: path in the base view = every app pays; expose _Customer",
+    "recap: join always vs association on demand, comment question, Day 10 teaser"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: join vs association shown as always-plugged cord vs speed dial; association explained in plain words first ('a saved link that runs only when someone uses it'), then the term, then path syntax / experienced: the ABAP SQL path syntax differs from CDS (backslash + dash vs dot), and using the path inside the basic interface view re-creates the join for every consumer, so expose the association instead and let consumers follow it"
+  }
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "scenario-bapi-success-no-commit",
+  "topic": "SAP BAPI says success but nothing is saved: BAPI returns order 12345, VA03 can't find it",
+  "creative": {
+   "concept": "The courier dock at closing time",
+   "metaphor": "a BAPI is the packer that packs and labels the parcel ('order 12345 saved') and leaves it on the staging line; nothing ships until the truck comes (COMMIT); when the shift ends (program end) the staging line is cleared (rollback); WAIT = X means you wait until the parcel is on the shelf before the next step",
+   "art": "night loading dock of a courier warehouse: forest-green corrugated walls, sodium-orange lamps with light cones, cardboard parcels with tape and shipping labels, steel roller conveyors, a lime hazard stripe on the dock edge, a lime COMMIT truck",
+   "palette": [
+    "#10221A",
+    "#F0A040",
+    "#C8965A",
+    "#B7F34A",
+    "#F3EDE0"
+   ],
+   "hook_type": "client says, with a labelled parcel '12345 saved' on the rollers next to an empty VBAK shelf",
+   "first_frame": "a cardboard parcel labelled '12345 saved' on a roller conveyor in a sodium-lit truck bay, an empty steel shelf marked VBAK, a 'Client says:' shipping label and the stencilled headline",
+   "asker": "the client (sales head) in the dock office, arms crossed, then pointing at the VA03 monitor: 'BAPI said saved. Where is it?'",
+   "breaks": [
+    "VA03: SD document 12345 is not in the database although RETURN said saved",
+    "closing time: the staging line tips and the packed parcels slide away = rollback at program end",
+    "without WAIT = X the next step arrives at an empty shelf: order 12345 not found"
+   ],
+   "camera": [
+    "slow push into the truck bay",
+    "pan left to the VA03 monitor with a slight roll",
+    "crane up right to the RETURN board",
+    "pull-back track to the staging line and clock",
+    "push-in with a roll on the pallet",
+    "rise to the gate code card",
+    "pull-back crab to the VBAK shelf",
+    "huge crane-out over the whole dock"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push into the truck bay",
+     "from": "dolly -0.05",
+     "to": "dolly 0.06",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "pan left to the VA03 monitor with a slight roll",
+     "from": "truck bay x 0",
+     "to": "monitor x -750, roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "junior",
+     "move": "crane up right to the RETURN board",
+     "from": "monitor",
+     "to": "junior desk x 1150 y -340, dolly -0.15",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "pull-back track right to the staging line and clock",
+     "from": "junior desk",
+     "to": "staging x 2450, dolly -0.2",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "why",
+     "move": "push-in with a roll on the pallet",
+     "from": "staging",
+     "to": "pallet x 3750, dolly 0.06, roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "fix",
+     "move": "rise to the gate code card",
+     "from": "pallet",
+     "to": "gate x 5050 y -420",
+     "easing": "ease-in",
+     "speed": "medium"
+    },
+    {
+     "shot": "wait",
+     "move": "pull-back crab right to the VBAK shelf",
+     "from": "gate",
+     "to": "shelf x 6350, dolly -0.22",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "huge crane-out over the whole dock",
+     "from": "shelf",
+     "to": "x 2900 y -900, dolly -1.75",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous dock: the camera travels from bay to bay along the conveyor",
+    "the staging line tips at closing time and the parcels slide out of frame into the next bay",
+    "two parcels roll in from both sides and are strapped into one pallet"
+   ],
+   "typography": "heavy stencil-style grotesk headlines sprayed on dark plates with lime key words, shipping labels with a barcode (plain meaning big, term in mono small), dark terminal code card with lime abap_true",
+   "animations": {
+    "headline_reveal": "stencil spray: a spray nozzle sweeps along each line and the letters appear behind it with a speckled paint edge",
+    "wrong_answer": "the junior's 'Database problem?' card is fed into a paper shredder and drops out underneath as swaying strips",
+    "object_entrance": "parcels roll in on steel roller conveyors from both sides of the frame",
+    "emphasis": "a blinking lime-and-black hazard-stripe bracket around the key code line",
+    "labels": "cream shipping labels with a barcode block, plain meaning big, term small in mono, popping on with an overshoot",
+    "numbers": "the order number printed on the parcel label, then the parcels 12345-12347 slide away when the floor tips"
+   },
+   "scenes": [
+    "hook: parcel '12345 saved', empty VBAK shelf",
+    "ask: client points at VA03 'not in the database'",
+    "junior: RETURN type S, 'database problem?' card shredded",
+    "term: staging line, closing time tips the parcels away; COMMIT",
+    "why: create + change strapped on one pallet = one LUW",
+    "fix: check E/A, ROLLBACK lane vs COMMIT truck",
+    "wait: no WAIT = next step finds nothing; WAIT = X",
+    "recap: comment question, send line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: commit explained in plain words first ('nothing is written until someone says save it all now'), the dock analogy, junior's wrong check, fix with E/A check / experienced: BAPIs leave the commit to the caller so several BAPIs form one LUW (all or nothing); BAPI_TRANSACTION_COMMIT without WAIT = 'X' doesn't wait for the update task, so a SELECT or second BAPI right after can fail with not found"
+  }
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "debug-parallel-cursor",
+  "topic": "Parallel cursor in SAP ABAP: 20,000 deliveries x 2 lakh items = 4 billion checks in one nested loop",
+  "creative": {
+   "concept": "The exam evaluation hall at 2 AM",
+   "metaphor": "items are answer sheets, headers are roll numbers: the slow loop flips through the whole unsorted pile for every roll number; the parallel cursor sorts the pile, cuts it in half until it finds the first sheet, takes sheets until the roll number changes",
+   "art": "a long night examination hall: midnight blue walls, a chalkboard band with chalk counters, wooden desks with piles of cream answer sheets and coloured tabs, tall arched windows, chalk-white type, soft blue accent, red examiner's pen",
+   "palette": [
+    "#0E1424",
+    "#1B2B27",
+    "#EDEDE4",
+    "#7CB8FF",
+    "#F4F0E6"
+   ],
+   "hook_type": "situation with a number: a chalk counter rolls to 4,000,000,000 checks over a nested loop card",
+   "first_frame": "a chalkboard with '4,000,000,000 checks for one report' over the nested LOOP ... WHERE code card, headline 'One nested loop: 4 billion checks' chalked on a board",
+   "asker": "the on-call teammate at 2 AM beside a laptop showing SM37 'Active 40 min': 'Delivery report stuck for 40 min!'",
+   "breaks": [
+    "LOOP ... WHERE on a standard table: 20,000 x 2,00,000 = 4 billion checks, the slow code gets the red examiner's pen",
+    "forgetting the SORT: binary search misses rows, the total shows 12 instead of 40, no dump"
+   ],
+   "camera": [
+    "slow pull-back from the chalk counter",
+    "pan left with a tilt to the on-call laptop",
+    "track back right onto the slow code card",
+    "wide pull-back over the two desks",
+    "push-in with a roll on the halving pile",
+    "crab right to the loop card",
+    "rise to the chalk counters",
+    "drop down crab to the trap desk",
+    "wide pull-back over the hall"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow pull-back from the chalk counter",
+     "from": "dolly 0.1 y -640",
+     "to": "dolly 0.02",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "pan left with a tilt to the on-call laptop",
+     "from": "chalkboard",
+     "to": "laptop x -1150, roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "slow",
+     "move": "track back right onto the slow code card",
+     "from": "laptop",
+     "to": "code card x 0 y -230",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "wide pull-back over the two exam desks",
+     "from": "code card",
+     "to": "desks x 1450, dolly -0.35",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "code1",
+     "move": "push-in with a roll on the halving pile",
+     "from": "desks",
+     "to": "x 2750, dolly 0.05, roll -0.6 deg",
+     "easing": "ease-in",
+     "speed": "medium"
+    },
+    {
+     "shot": "code2",
+     "move": "crab right to the loop card",
+     "from": "code 1",
+     "to": "x 4000, dolly 0.06",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "compare",
+     "move": "rise up to the chalk counters",
+     "from": "code 2",
+     "to": "x 5250 y -650, dolly -0.15",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap",
+     "move": "drop down crab right to the trap desk",
+     "from": "counters",
+     "to": "x 6500 y -300",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the hall",
+     "from": "trap desk",
+     "to": "x 3300, dolly -1.0",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous exam hall the camera travels along from desk to desk",
+    "the unsorted pile next to the sorted pile becomes the halving strip of sheets under the binary search card",
+    "the strip of sheets becomes five sheets walked one by one until the roll number changes"
+   ],
+   "typography": "chalk-white rounded grotesk headlines chalked letter by letter on a framed board with blue key words, cream roll-number slips under binder clips, dark code cards in mono with amber sy-tabix",
+   "animations": {
+    "headline_reveal": "letters are chalked one by one with a bobbing chalk stick at the writing edge and chalk dust falling",
+    "wrong_answer": "a red examiner's pen slashes a cross over the slow code card and circles 0/10",
+    "object_entrance": "answer sheets are dealt onto the desk one after another like cards",
+    "emphasis": "a dashed chalk circle is drawn around the key code line",
+    "labels": "lined roll-number slips that drop in under a black binder clip",
+    "numbers": "chalk counters on the board roll up to 4,000,000,000 and 2,20,000"
+   },
+   "scenes": [
+    "hook: chalk counter 4 billion over the nested loop",
+    "ask: on-call teammate, SM37 active 40 min",
+    "slow: LOOP WHERE on a standard table, chalk circle, red pen",
+    "term: unsorted vs sorted pile, parallel cursor",
+    "code1: SORT once, READ BINARY SEARCH halves the pile, sy-tabix",
+    "code2: LOOP FROM, EXIT when vbeln changes",
+    "compare: 4 billion vs 2.2 lakh, SAT",
+    "trap: forget SORT = wrong totals; SORTED table key",
+    "recap: comment question, send line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the slow nested loop is broken first with real numbers (20,000 x 2,00,000 = 4 billion), then the sorted exam-pile idea, then the term parallel cursor, then three steps / experienced: a missing SORT makes BINARY SEARCH miss rows silently (wrong totals, no dump); a SORTED table with key vbeln or a secondary key makes LOOP ... WHERE just as fast with less code; if READ finds nothing, sy-tabix is the insert position and the EXIT check stops the loop at once"
+  }
+ },
+ {
+  "date": "2026-12-20",
+  "slug": "interview-select-for-all-entries-vs-join-25d",
+  "topic": "Interviewer asks: FOR ALL ENTRIES or JOIN? Most freshers say JOIN is always faster (SAP ABAP interview)",
+  "creative": {
+   "concept": "The railway reservation counter",
+   "metaphor": "a JOIN is the back office printing one combined chart from two registers in one trip (the database matches); FOR ALL ENTRIES is handing your own list of ticket numbers through the counter window and the clerk fetching rows for each entry; a blank form makes the clerk print the whole register",
+   "art": "night railway station concourse: ember-dark brick with arches, yellow-black station signboards, a split-flap departure board, cream paper tickets with punched edges, a reservation counter window, a ticket printer",
+   "palette": [
+    "#1E1210",
+    "#F5C518",
+    "#FF8A3D",
+    "#F3E7CF",
+    "#141414"
+   ],
+   "hook_type": "interviewer: a split-flap departure board flips to 'FOR ALL ENTRIES VS JOIN' above the interviewer's desk",
+   "first_frame": "split-flap board 'FOR ALL ENTRIES / VS JOIN' over the interviewer's desk on a dark concourse, headline 'Interviewer asks: FOR ALL ENTRIES or JOIN?' in flap letters",
+   "asker": "the interviewer at a desk under the departure board, arms crossed, then pointing: 'So when would you use FOR ALL ENTRIES?'",
+   "breaks": [
+    "the fresher answers 'JOIN, always faster' and freezes at 'when would you use FOR ALL ENTRIES'",
+    "an empty driver table: the clerk prints an endless strip, WHERE ignored, every row of EKPO",
+    "two equal rows fuse into one ticket: total 100 instead of 200"
+   ],
+   "camera": [
+    "slow pull-back from the departure board",
+    "tilt down with a roll to the fresher's ticket",
+    "wide pull-back to the back office and the counter window",
+    "crab right to the registers and the printer",
+    "push with a roll to the Excel list",
+    "pull-back down to the endless printout",
+    "push-in on the two tickets",
+    "crane up to the hire board",
+    "wide pull-back over the concourse"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow pull-back from the departure board",
+     "from": "dolly 0.08 y -520",
+     "to": "dolly 0",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "wrong",
+     "move": "tilt down with a roll to the fresher's ticket",
+     "from": "board",
+     "to": "y -160, dolly -0.12, roll -0.7 deg",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "wide pull-back crab to the back office and counter",
+     "from": "desk",
+     "to": "x 1350, dolly -0.4",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "join",
+     "move": "crab right to the registers and printer",
+     "from": "counter",
+     "to": "x 2650, dolly -0.1",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "fae",
+     "move": "push with a roll to the Excel list",
+     "from": "registers",
+     "to": "x 3950, roll 0.6 deg",
+     "easing": "ease-in",
+     "speed": "medium"
+    },
+    {
+     "shot": "empty",
+     "move": "pull-back down to the endless printout",
+     "from": "Excel list",
+     "to": "x 5250 y -160, dolly -0.26",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "dup",
+     "move": "push-in on the two tickets",
+     "from": "printout",
+     "to": "x 6500, dolly 0.09",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "hire",
+     "move": "crane up to the hire departure board",
+     "from": "tickets",
+     "to": "x 7750 y -700, dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the concourse",
+     "from": "hire board",
+     "to": "x 3800, dolly -1.0",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "one continuous concourse from the departure board to the hire board",
+    "the two registers slide together and become one printed chart",
+    "the Excel rows hop out as tickets through the counter window"
+   ],
+   "typography": "headlines as split-flap letters with orange key words, yellow railway signboards with black text (plain big, term small in mono), dark code cards with a yellow title band",
+   "animations": {
+    "headline_reveal": "split-flap: every character flips through letters before it settles, line by line",
+    "wrong_answer": "a red CANCELLED rubber stamp thumps onto the fresher's answer ticket, then the ticket tears in half and the halves fall",
+    "object_entrance": "tickets are ejected from a ticket printer slot and Excel rows hop out as tickets",
+    "emphasis": "a yellow-and-black station-sign underline slides in under the key code line",
+    "labels": "yellow railway signboards with a black inner border, plain meaning big, term small",
+    "numbers": "split-flap digits on the departure boards flip to their values"
+   },
+   "scenes": [
+    "hook: departure board FOR ALL ENTRIES vs JOIN",
+    "wrong: 'JOIN, always faster', CANCELLED stamp, ticket torn",
+    "term: back office matches (JOIN) vs counter list (FAE)",
+    "1: EKKO + EKPO in the database = JOIN",
+    "2: Excel list only in memory = FAE",
+    "3: empty list = WHERE ignored, endless printout; IS NOT INITIAL",
+    "4: duplicates fuse, total drops; select key fields",
+    "hire: on HANA prefer JOIN / CDS",
+    "recap: comment question, send line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: both statements explained in plain words first (database matches vs rows for each entry of your list), counter-clerk analogy, one rule per case / experienced: an empty FAE table makes the whole WHERE clause ignored (all rows read), FAE removes duplicate result rows so key fields must be selected, on HANA a JOIN or CDS view is preferred and FAE is for data that only exists in memory"
+  }
  }
 ]

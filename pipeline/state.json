@@ -208,7 +208,8 @@
     "Interviewer asks: explain the events of a report (INITIALIZATION defaults, AT SELECTION-SCREEN OUTPUT, AT SELECTION-SCREEN validation, START-OF-SELECTION default event, END-OF-SELECTION, TOP-OF-PAGE; fixed runtime order)",
     "CDS & RAP Day 9: association vs JOIN (switchboard: always-plugged JOIN cord vs speed-dial association = lazy join; path _Customer.CustomerName in CDS, \\_customer-customername in ABAP SQL; trap: path inside the base view re-creates the join for every app, expose _Customer)",
     "Client says: BAPI said saved, VA03 can't find order 12345 (RETURN type S but no BAPI_TRANSACTION_COMMIT; rollback at program end; BAPIs leave the commit to the caller = one LUW; check E/A then COMMIT WAIT = 'X' or ROLLBACK)",
-    "One nested loop makes 4 billion checks: parallel cursor in SAP ABAP (LOOP WHERE on a standard table = n x m; SORT once, READ BINARY SEARCH -> sy-tabix, LOOP FROM + EXIT on change; trap: missing SORT = wrong totals; SORTED table / secondary key)"
+    "One nested loop makes 4 billion checks: parallel cursor in SAP ABAP (LOOP WHERE on a standard table = n x m; SORT once, READ BINARY SEARCH -> sy-tabix, LOOP FROM + EXIT on change; trap: missing SORT = wrong totals; SORTED table / secondary key)",
+    "Interviewer asks: FOR ALL ENTRIES or JOIN? (both tables in the DB = JOIN, one trip; list only in memory = FAE; empty driver table ignores the whole WHERE; FAE removes duplicates, select key fields; on HANA prefer JOIN / CDS)"
   ],
   "recent_formats": {
     "reel": [
@@ -793,6 +794,10 @@
       {
         "date": "2026-12-19",
         "note": "Main run 02:07. Insights 19 Dec 01:21: no new breakout; 18 Dec reels after ~1 day: interview internal table types 2,259 views (11.5 s, 65% skip, 18 sends), CDS day07 2,339 (9.3 s), debug scripting 1,624, scenario FBL3N 1,437 (76% skip, weakest); RFC types breakout now 34,304. Decision: keep the breakout follow-ups (report events today, FAE vs JOIN next) and the four pillars until the 24 Dec comparison. Today: CDS Day 8 anatomy of a CDS view, scenario Z table entry vanishes nightly (table logging / SCU3), 18:30 SAP Name Decoder EP 1 VA01 (queued earlier), interview report events."
+      },
+      {
+        "date": "2026-12-20",
+        "note": "Main run 02:07. Insights 20 Dec 00:52: no new breakout; CDS day08 anatomy 5,896 views / 12.0 s / 161 saves / 71 sends = best CDS reel so far; decode EP1 VA01 2,516 views with 14 comments (first reel with real comments: the 'Comment DECODE' ending works); 19 Dec scenario 1,640 and interview report events 1,823 after ~1 day; RFC breakout now 35,086. Decision: keep the four pillars until the 24 Dec comparison and finish the breakout follow-ups with FAE vs JOIN; CDS association vs JOIN, parallel cursor and FAE vs JOIN all touch combining header + item data, so each uses its own tables (VBAK/KNA1, LIKP/LIPS, EKKO/EKPO) and its own idea (lazy join / loop speed / which statement when). Today: CDS Day 9 association vs JOIN, scenario BAPI success but no commit, 18:30 debug parallel cursor (decode EP2 tomorrow), interview FOR ALL ENTRIES vs JOIN."
       }
     ],
     "story": {
