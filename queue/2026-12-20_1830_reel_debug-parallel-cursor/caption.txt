@@ -1,0 +1,16 @@
+Parallel cursor in SAP ABAP: 20,000 deliveries x 2 lakh items = 4 billion checks in one nested loop
+
+2 AM, the delivery report is stuck. Inside LOOP AT lt_likp sits LOOP AT lt_lips WHERE vbeln = ls_likp-vbeln. On a STANDARD table that WHERE scans all items for every header.
+
+Parallel cursor (think of a sorted pile of exam sheets: jump to the first sheet of a roll number, take sheets until the number changes):
+1. SORT lt_lips BY vbeln (once, before the header loop).
+2. READ TABLE lt_lips TRANSPORTING NO FIELDS WITH KEY vbeln = ls_likp-vbeln BINARY SEARCH. sy-tabix = position of the first item.
+3. LOOP AT lt_lips INTO DATA(ls_lips) FROM lv_from, and EXIT as soon as ls_lips-vbeln <> ls_likp-vbeln.
+Each item is read about once: ~2 lakh reads + one binary search per header. Measure both versions in SAT.
+
+Trap: forget the SORT and BINARY SEARCH silently misses rows: no dump, just wrong totals.
+New code: a SORTED table WITH NON-UNIQUE KEY vbeln (or a secondary key, LOOP ... USING KEY) gives the same speed with plain LOOP ... WHERE. Parallel cursor still helps on standard tables you can't change.
+
+Which system field gives the start position? Comment it, and send this to your on-call buddy.
+
+#sapabap #abapperformance #abapdeveloper #s4hana #sapfresher

@@ -207,7 +207,8 @@
     "Client says: our Z table entry vanishes every night (where-used misses DELETE FROM (lv_tab); SE11 Log Changes = table logging, rec/client; SCU3 shows BATCH_NIGHT 01:30; SM37 finds the purge job)",
     "Interviewer asks: explain the events of a report (INITIALIZATION defaults, AT SELECTION-SCREEN OUTPUT, AT SELECTION-SCREEN validation, START-OF-SELECTION default event, END-OF-SELECTION, TOP-OF-PAGE; fixed runtime order)",
     "CDS & RAP Day 9: association vs JOIN (switchboard: always-plugged JOIN cord vs speed-dial association = lazy join; path _Customer.CustomerName in CDS, \\_customer-customername in ABAP SQL; trap: path inside the base view re-creates the join for every app, expose _Customer)",
-    "Client says: BAPI said saved, VA03 can't find order 12345 (RETURN type S but no BAPI_TRANSACTION_COMMIT; rollback at program end; BAPIs leave the commit to the caller = one LUW; check E/A then COMMIT WAIT = 'X' or ROLLBACK)"
+    "Client says: BAPI said saved, VA03 can't find order 12345 (RETURN type S but no BAPI_TRANSACTION_COMMIT; rollback at program end; BAPIs leave the commit to the caller = one LUW; check E/A then COMMIT WAIT = 'X' or ROLLBACK)",
+    "One nested loop makes 4 billion checks: parallel cursor in SAP ABAP (LOOP WHERE on a standard table = n x m; SORT once, READ BINARY SEARCH -> sy-tabix, LOOP FROM + EXIT on change; trap: missing SORT = wrong totals; SORTED table / secondary key)"
   ],
   "recent_formats": {
     "reel": [
@@ -1702,9 +1703,9 @@
       "next": 8
     },
     "debug": {
-      "next": 7
+      "next": 8
     },
-    "slot1830": "debug",
+    "slot1830": "decode",
     "decode": {
       "next": 2
     }

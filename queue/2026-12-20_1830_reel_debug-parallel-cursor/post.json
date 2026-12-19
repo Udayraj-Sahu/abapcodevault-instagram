@@ -1,0 +1,137 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-20",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The exam evaluation hall at 2 AM",
+    "metaphor": "items are answer sheets, headers are roll numbers: the slow loop flips through the whole unsorted pile for every roll number; the parallel cursor sorts the pile, cuts it in half until it finds the first sheet, takes sheets until the roll number changes",
+    "art": "a long night examination hall: midnight blue walls, a chalkboard band with chalk counters, wooden desks with piles of cream answer sheets and coloured tabs, tall arched windows, chalk-white type, soft blue accent, red examiner's pen",
+    "palette": [
+      "#0E1424",
+      "#1B2B27",
+      "#EDEDE4",
+      "#7CB8FF",
+      "#F4F0E6"
+    ],
+    "hook_type": "situation with a number: a chalk counter rolls to 4,000,000,000 checks over a nested loop card",
+    "first_frame": "a chalkboard with '4,000,000,000 checks for one report' over the nested LOOP ... WHERE code card, headline 'One nested loop: 4 billion checks' chalked on a board",
+    "asker": "the on-call teammate at 2 AM beside a laptop showing SM37 'Active 40 min': 'Delivery report stuck for 40 min!'",
+    "breaks": [
+      "LOOP ... WHERE on a standard table: 20,000 x 2,00,000 = 4 billion checks, the slow code gets the red examiner's pen",
+      "forgetting the SORT: binary search misses rows, the total shows 12 instead of 40, no dump"
+    ],
+    "camera": [
+      "slow pull-back from the chalk counter",
+      "pan left with a tilt to the on-call laptop",
+      "track back right onto the slow code card",
+      "wide pull-back over the two desks",
+      "push-in with a roll on the halving pile",
+      "crab right to the loop card",
+      "rise to the chalk counters",
+      "drop down crab to the trap desk",
+      "wide pull-back over the hall"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-back from the chalk counter",
+        "from": "dolly 0.1 y -640",
+        "to": "dolly 0.02",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "pan left with a tilt to the on-call laptop",
+        "from": "chalkboard",
+        "to": "laptop x -1150, roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "slow",
+        "move": "track back right onto the slow code card",
+        "from": "laptop",
+        "to": "code card x 0 y -230",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "wide pull-back over the two exam desks",
+        "from": "code card",
+        "to": "desks x 1450, dolly -0.35",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "code1",
+        "move": "push-in with a roll on the halving pile",
+        "from": "desks",
+        "to": "x 2750, dolly 0.05, roll -0.6 deg",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "code2",
+        "move": "crab right to the loop card",
+        "from": "code 1",
+        "to": "x 4000, dolly 0.06",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "compare",
+        "move": "rise up to the chalk counters",
+        "from": "code 2",
+        "to": "x 5250 y -650, dolly -0.15",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "trap",
+        "move": "drop down crab right to the trap desk",
+        "from": "counters",
+        "to": "x 6500 y -300",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over the hall",
+        "from": "trap desk",
+        "to": "x 3300, dolly -1.0",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous exam hall the camera travels along from desk to desk",
+      "the unsorted pile next to the sorted pile becomes the halving strip of sheets under the binary search card",
+      "the strip of sheets becomes five sheets walked one by one until the roll number changes"
+    ],
+    "typography": "chalk-white rounded grotesk headlines chalked letter by letter on a framed board with blue key words, cream roll-number slips under binder clips, dark code cards in mono with amber sy-tabix",
+    "animations": {
+      "headline_reveal": "letters are chalked one by one with a bobbing chalk stick at the writing edge and chalk dust falling",
+      "wrong_answer": "a red examiner's pen slashes a cross over the slow code card and circles 0/10",
+      "object_entrance": "answer sheets are dealt onto the desk one after another like cards",
+      "emphasis": "a dashed chalk circle is drawn around the key code line",
+      "labels": "lined roll-number slips that drop in under a black binder clip",
+      "numbers": "chalk counters on the board roll up to 4,000,000,000 and 2,20,000"
+    },
+    "scenes": [
+      "hook: chalk counter 4 billion over the nested loop",
+      "ask: on-call teammate, SM37 active 40 min",
+      "slow: LOOP WHERE on a standard table, chalk circle, red pen",
+      "term: unsorted vs sorted pile, parallel cursor",
+      "code1: SORT once, READ BINARY SEARCH halves the pile, sy-tabix",
+      "code2: LOOP FROM, EXIT when vbeln changes",
+      "compare: 4 billion vs 2.2 lakh, SAT",
+      "trap: forget SORT = wrong totals; SORTED table key",
+      "recap: comment question, send line"
+    ]
+  },
+  "yt_title": "Parallel Cursor in SAP ABAP: Fix Slow Nested Loops"
+}
