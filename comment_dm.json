@@ -1,0 +1,36 @@
+{
+  "_help": "Comment-to-DM rules (scripts/comment_dm.py). A comment matching any word in 'match' (whole word, any case) gets that 'dm' by private reply, then one of 'public_replies' under the comment. First matching rule wins, so put specific words first.",
+  "keywords": [
+    {
+      "match": ["SD", "T-code", "TCODE", "TCODES", "DECODER"],
+      "dm": "Hey! 👋 Here's your free SD T-code Decoder:\n\nhttps://abapcodevault.gumroad.com/l/sd-tcode-decoder\n\nEnter ₹0 at checkout and it downloads instantly. Learn 6 German words and 3 number rules, then read any SD T-code yourself. Try the 10-code self-test at the end 🔥\n\nMore free stuff: https://abapcodevault.gumroad.com/resources"
+    },
+    {
+      "match": ["CDS", "ANNOTATION", "ANNOTATIONS"],
+      "dm": "Hey! 👋 Here's your free CDS Annotations Cheat Sheet:\n\nhttps://abapcodevault.gumroad.com/l/cds-annotations-cheat-sheet\n\nEnter ₹0 at checkout. Every annotation you'll actually use, on 2 pages 🚀\n\nMore free stuff: https://abapcodevault.gumroad.com/resources"
+    },
+    {
+      "match": ["RAP"],
+      "dm": "Hey! 👋 Here's the free 11-page preview of the CDS & RAP Mastery Guide:\n\nhttps://abapcodevault.gumroad.com/l/cds-rap-preview\n\nEnter ₹0 at checkout. It has the full CDS chapter and the first half of a real RAP app build 🚀"
+    },
+    {
+      "match": ["INTERVIEW", "S4", "S4HANA", "S/4HANA"],
+      "dm": "Hey! 👋 Here are your free 25 S/4HANA Interview Questions:\n\nhttps://abapcodevault.gumroad.com/l/s4hana-interview-questions\n\nEnter ₹0 at checkout. Short answers that explain the why 💡\n\nMore free stuff: https://abapcodevault.gumroad.com/resources"
+    },
+    {
+      "match": ["HANA", "STARTER"],
+      "dm": "Hey! 👋 Here's your free ABAP on HANA Starter Guide:\n\nhttps://abapcodevault.gumroad.com/l/abap-hana-starter\n\nEnter ₹0 at checkout. New Open SQL, your first CDS view and a roadmap to RAP 🚀"
+    },
+    {
+      "match": ["PDF", "LINK", "FREE", "NOTES"],
+      "dm": "Hey! 👋 All our free ABAP PDFs, articles and code are here:\n\nhttps://abapcodevault.gumroad.com/resources\n\nEnter ₹0 at checkout for any free PDF. Happy learning 🚀"
+    }
+  ],
+  "public_replies": [
+    "Sent it to your DMs 📩 Check message requests if you don't see it!",
+    "Check your DMs! 📩",
+    "Sent! 📩 Look in your message requests if it's not in your inbox.",
+    "Done, it's in your DMs 🚀",
+    "Sent to your inbox 📩 Happy learning!"
+  ]
+}
