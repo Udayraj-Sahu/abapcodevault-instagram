@@ -1,0 +1,128 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-20",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "The courier dock at closing time",
+    "metaphor": "a BAPI is the packer that packs and labels the parcel ('order 12345 saved') and leaves it on the staging line; nothing ships until the truck comes (COMMIT); when the shift ends (program end) the staging line is cleared (rollback); WAIT = X means you wait until the parcel is on the shelf before the next step",
+    "art": "night loading dock of a courier warehouse: forest-green corrugated walls, sodium-orange lamps with light cones, cardboard parcels with tape and shipping labels, steel roller conveyors, a lime hazard stripe on the dock edge, a lime COMMIT truck",
+    "palette": [
+      "#10221A",
+      "#F0A040",
+      "#C8965A",
+      "#B7F34A",
+      "#F3EDE0"
+    ],
+    "hook_type": "client says, with a labelled parcel '12345 saved' on the rollers next to an empty VBAK shelf",
+    "first_frame": "a cardboard parcel labelled '12345 saved' on a roller conveyor in a sodium-lit truck bay, an empty steel shelf marked VBAK, a 'Client says:' shipping label and the stencilled headline",
+    "asker": "the client (sales head) in the dock office, arms crossed, then pointing at the VA03 monitor: 'BAPI said saved. Where is it?'",
+    "breaks": [
+      "VA03: SD document 12345 is not in the database although RETURN said saved",
+      "closing time: the staging line tips and the packed parcels slide away = rollback at program end",
+      "without WAIT = X the next step arrives at an empty shelf: order 12345 not found"
+    ],
+    "camera": [
+      "slow push into the truck bay",
+      "pan left to the VA03 monitor with a slight roll",
+      "crane up right to the RETURN board",
+      "pull-back track to the staging line and clock",
+      "push-in with a roll on the pallet",
+      "rise to the gate code card",
+      "pull-back crab to the VBAK shelf",
+      "huge crane-out over the whole dock"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push into the truck bay",
+        "from": "dolly -0.05",
+        "to": "dolly 0.06",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "pan left to the VA03 monitor with a slight roll",
+        "from": "truck bay x 0",
+        "to": "monitor x -750, roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "junior",
+        "move": "crane up right to the RETURN board",
+        "from": "monitor",
+        "to": "junior desk x 1150 y -340, dolly -0.15",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "pull-back track right to the staging line and clock",
+        "from": "junior desk",
+        "to": "staging x 2450, dolly -0.2",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "why",
+        "move": "push-in with a roll on the pallet",
+        "from": "staging",
+        "to": "pallet x 3750, dolly 0.06, roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "rise to the gate code card",
+        "from": "pallet",
+        "to": "gate x 5050 y -420",
+        "easing": "ease-in",
+        "speed": "medium"
+      },
+      {
+        "shot": "wait",
+        "move": "pull-back crab right to the VBAK shelf",
+        "from": "gate",
+        "to": "shelf x 6350, dolly -0.22",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "huge crane-out over the whole dock",
+        "from": "shelf",
+        "to": "x 2900 y -900, dolly -1.75",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous dock: the camera travels from bay to bay along the conveyor",
+      "the staging line tips at closing time and the parcels slide out of frame into the next bay",
+      "two parcels roll in from both sides and are strapped into one pallet"
+    ],
+    "typography": "heavy stencil-style grotesk headlines sprayed on dark plates with lime key words, shipping labels with a barcode (plain meaning big, term in mono small), dark terminal code card with lime abap_true",
+    "animations": {
+      "headline_reveal": "stencil spray: a spray nozzle sweeps along each line and the letters appear behind it with a speckled paint edge",
+      "wrong_answer": "the junior's 'Database problem?' card is fed into a paper shredder and drops out underneath as swaying strips",
+      "object_entrance": "parcels roll in on steel roller conveyors from both sides of the frame",
+      "emphasis": "a blinking lime-and-black hazard-stripe bracket around the key code line",
+      "labels": "cream shipping labels with a barcode block, plain meaning big, term small in mono, popping on with an overshoot",
+      "numbers": "the order number printed on the parcel label, then the parcels 12345-12347 slide away when the floor tips"
+    },
+    "scenes": [
+      "hook: parcel '12345 saved', empty VBAK shelf",
+      "ask: client points at VA03 'not in the database'",
+      "junior: RETURN type S, 'database problem?' card shredded",
+      "term: staging line, closing time tips the parcels away; COMMIT",
+      "why: create + change strapped on one pallet = one LUW",
+      "fix: check E/A, ROLLBACK lane vs COMMIT truck",
+      "wait: no WAIT = next step finds nothing; WAIT = X",
+      "recap: comment question, send line"
+    ]
+  },
+  "yt_title": "SAP BAPI Says Success but No Data Saved (Fix)"
+}

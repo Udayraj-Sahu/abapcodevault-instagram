@@ -479,14 +479,14 @@
     {
      "kind": "scene",
      "scene": "ask",
-     "voiceover": "Two A M. Your on-call teammate pings: the delivery report has been stuck for forty minutes. Twenty thousand deliveries, two lakh items. Why so slow?",
-     "spoken": "2 AM. Your on-call teammate pings: the delivery report has been stuck for 40 minutes. 20,000 deliveries, 2 lakh items. Why so slow?"
+     "voiceover": "Two A M. Your on-call teammate pings: the delivery report is stuck. Twenty thousand deliveries, two lakh items.",
+     "spoken": "2 AM. Your on-call teammate pings: the delivery report is stuck. 20,000 deliveries, 2 lakh items."
     },
     {
      "kind": "scene",
      "scene": "slow",
-     "voiceover": "Look inside the header loop: a loop at items, where delivery equals this one. On a standard table, that where reads all two lakh items, for every header. Four billion checks.",
-     "spoken": "Look inside the header loop: LOOP AT items WHERE delivery equals this one. On a standard table, that WHERE reads all 2 lakh items, for every header. 4 billion checks."
+     "voiceover": "Inside the header loop: loop at items, where delivery equals this one. On a standard table, that where reads all two lakh items, for every header. Four billion checks.",
+     "spoken": "Inside the header loop: LOOP AT items WHERE delivery equals this one. On a standard table, that WHERE reads all 2 lakh items, for every header. 4 billion checks."
     },
     {
      "kind": "scene",
@@ -497,8 +497,8 @@
     {
      "kind": "scene",
      "scene": "code1",
-     "voiceover": "Step one: sort the items by delivery number, once. Step two: read table with binary search finds the first item in a few cuts. S Y tabix gives you its position.",
-     "spoken": "Step 1: SORT the items by delivery number, once. Step 2: READ TABLE with BINARY SEARCH finds the first item in a few cuts. sy-tabix gives you its position."
+     "voiceover": "Step one: sort the items by delivery, once. Step two: read table with binary search finds the first item fast. S Y tabix is its position.",
+     "spoken": "Step 1: SORT the items by delivery, once. Step 2: READ TABLE with BINARY SEARCH finds the first item fast. sy-tabix is its position."
     },
     {
      "kind": "scene",
@@ -509,20 +509,20 @@
     {
      "kind": "scene",
      "scene": "compare",
-     "voiceover": "Without it: four billion checks. With it: about two lakh reads, plus one quick search per header. Run both in SAT and compare the loop time.",
-     "spoken": "Without it: 4 billion checks. With it: about 2 lakh reads, plus one quick search per header. Run both in SAT and compare the loop time."
+     "voiceover": "Without it: four billion checks. With it: about two lakh reads. Check both in SAT.",
+     "spoken": "Without it: 4 billion checks. With it: about 2 lakh reads. Check both in SAT."
     },
     {
      "kind": "scene",
      "scene": "trap",
-     "voiceover": "The trap: forget the sort. Binary search misses rows. No dump, just wrong totals. In new code, a sorted table or a secondary key gives the same speed with less code.",
-     "spoken": "The trap: forget the SORT. BINARY SEARCH misses rows. No dump, just wrong totals. In new code, a SORTED table or a secondary key gives the same speed with less code."
+     "voiceover": "The trap: forget the sort. Binary search misses rows. No dump, just wrong totals. In new code, a sorted table or a secondary key does the same with less code.",
+     "spoken": "The trap: forget the SORT. BINARY SEARCH misses rows. No dump, just wrong totals. In new code, a SORTED table or a secondary key does the same with less code."
     },
     {
      "kind": "scene",
      "scene": "recap",
-     "voiceover": "Sort, search, loop from the position, exit on change. Which system field gives the start position? Comment it. Send this to your on-call buddy.",
-     "spoken": "SORT, search, LOOP FROM the position, EXIT on change. Which system field gives the start position? Comment it. Send this to your on-call buddy."
+     "voiceover": "Sort, search, loop from there, exit on change. Which system field gives the start position? Comment it. Send this to your on-call buddy.",
+     "spoken": "SORT, search, LOOP FROM there, EXIT on change. Which system field gives the start position? Comment it. Send this to your on-call buddy."
     }
    ],
    "caption": "Parallel cursor in SAP ABAP: 20,000 deliveries x 2 lakh items = 4 billion checks in one nested loop\n\n2 AM, the delivery report is stuck. Inside LOOP AT lt_likp sits LOOP AT lt_lips WHERE vbeln = ls_likp-vbeln. On a STANDARD table that WHERE scans all items for every header.\n\nParallel cursor (think of a sorted pile of exam sheets: jump to the first sheet of a roll number, take sheets until the number changes):\n1. SORT lt_lips BY vbeln (once, before the header loop).\n2. READ TABLE lt_lips TRANSPORTING NO FIELDS WITH KEY vbeln = ls_likp-vbeln BINARY SEARCH. sy-tabix = position of the first item.\n3. LOOP AT lt_lips INTO DATA(ls_lips) FROM lv_from, and EXIT as soon as ls_lips-vbeln <> ls_likp-vbeln.\nEach item is read about once: ~2 lakh reads + one binary search per header. Measure both versions in SAT.\n\nTrap: forget the SORT and BINARY SEARCH silently misses rows: no dump, just wrong totals.\nNew code: a SORTED table WITH NON-UNIQUE KEY vbeln (or a secondary key, LOOP ... USING KEY) gives the same speed with plain LOOP ... WHERE. Parallel cursor still helps on standard tables you can't change.\n\nWhich system field gives the start position? Comment it, and send this to your on-call buddy.",

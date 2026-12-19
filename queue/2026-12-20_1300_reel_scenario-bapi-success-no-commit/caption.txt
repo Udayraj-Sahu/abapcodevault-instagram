@@ -1,0 +1,18 @@
+SAP BAPI says success but nothing is saved: BAPI returns order 12345, VA03 can't find it
+
+Client says: our interface creates sales orders with a BAPI. RETURN says "Standard Order 12345 has been saved", but VA03 says the document is not in the database.
+
+What a junior checks: the RETURN table. Type S, no errors, so he blames the database. Wrong place.
+
+The real cause: a BAPI only collects the changes (think of a parcel packed and labelled on the dock). Nothing is written to the database until a COMMIT. When the program ends without one, everything is rolled back. BAPIs never commit for you, on purpose: the caller can bundle several BAPIs (create, then change) into one LUW and save all of them or none.
+
+The fix:
+1. Check RETURN for type E or A.
+2. Errors: CALL FUNCTION 'BAPI_TRANSACTION_ROLLBACK'.
+3. No errors: CALL FUNCTION 'BAPI_TRANSACTION_COMMIT' EXPORTING wait = abap_true.
+
+Senior detail: without WAIT = 'X' the commit doesn't wait for the update task, so the next statement (a SELECT, a second BAPI) can run before the order is in VBAK and fail with "not found".
+
+Which BAPI saves everything? Comment its name, and send this to the developer who owns your interfaces.
+
+#sapabap #bapi #abapdeveloper #s4hana #sapproject

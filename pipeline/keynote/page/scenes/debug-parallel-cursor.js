@@ -84,7 +84,7 @@ function draw(g, t) {
   layer(g, cam, 1.9, g2 => { g2.fillStyle = '#0A0F1C'; g2.fillRect(-4200, -2800, 14800, 3400); g2.fillStyle = 'rgba(124,184,255,0.06)'; for (let x = -4200; x < 10600; x += 700) { rr(g2, x, -2200, 260, 600, 120); g2.fill(); } }, { dof: 0.4 });   // tall arched windows
   layer(g, cam, 1, g2 => { hall(g2);
     // chalkboard counter over the slow code (hook)
-    const cnt = t < C.s4 ? 4e9 * (t < C.s2 ? lerp(0.3, 1, eo(seg(t, 0, 2.0))) : 1) : 4e9; chalkCounter(g2, SLOW, -900, cnt, 'checks for one report', t < C.s2 ? CHK : RED);
+    const cnt = t < C.s4 ? 4e9 * (t < C.s2 ? lerp(0.3, 1, eo(seg(t, 0, 2.0))) : 1) : 4e9; if (t < C.s2 + 1.2) chalkCounter(g2, SLOW, -900, cnt, 'checks for one report', t < C.s2 ? CHK : RED);
     codeCard(g2, SLOW, -250, 'ZDELIVERY_SUM · the slow way', ['LOOP AT lt_likp INTO DATA(ls_likp).', '  LOOP AT lt_lips INTO DATA(ls_lips)', '       WHERE vbeln = ls_likp-vbeln.', '    " add up the item quantity', '  ENDLOOP.', 'ENDLOOP.'],
       { circle: i => i === 2 && t > C.whereW ? seg(t, C.whereW, C.whereW + 0.6) : 0, pen: t > C.penW ? seg(t, C.penW, C.penW + 1.0) : 0 });
     // on-call laptop
@@ -107,7 +107,7 @@ function draw(g, t) {
     desk(g2, CODE2, 900); { const wk = t > C.fromW ? seg(t, C.fromW, C.chW + 0.6) : 0; ['4711', '4711', '4711', '4712', '4712'].forEach((r, i) => { const vis = wk * 5 > i, stop = i === 3 && t > C.chW;
         sheet(g2, CODE2 - 360 + i * 180, 0, r, { a: vis ? 1 : 0.25, col: stop ? RED : i < 3 ? GRN : INK, rot: 0 }); if (stop) txt(g2, 'EXIT', CODE2 - 360 + i * 180, 160, 40, { color: RED, align: 'center', wt: 900 }); }); }
     // counters
-    { const a = t > C.woW ? seg(t, C.woW, C.woW + 1.2) : 0, b = t > C.wiW ? seg(t, C.wiW, C.wiW + 1.2) : 0; chalkCounter(g2, CNT - 10, -930, 4e9 * eo(a), 'without: checks', RED); chalkCounter(g2, CNT - 10, -620, 220000 * eo(b), 'with: reads + searches', GRN);
+    { const a = t > C.woW ? seg(t, C.woW, C.woW + 1.2) : 0, b = t > C.wiW ? seg(t, C.wiW, C.wiW + 1.2) : 0; chalkCounter(g2, CNT - 10, -930, 4e9 * eo(a), 'without: checks', RED); chalkCounter(g2, CNT - 10, -620, 200000 * eo(b), 'with: reads', GRN);
       if (b >= 1) { g2.save(); g2.globalAlpha = seg(t, C.wiW + 1.2, C.wiW + 1.6); txt(g2, 'SAT: compare the loop time', CNT, -380, 36, { color: BLUE, align: 'center', wt: 900 }); g2.restore(); } }
     // trap desk
     desk(g2, TRAP, 900); const fk = t > C.forgetW ? seg(t, C.forgetW, C.forgetW + 0.8) : 0; pile(g2, TRAP - 220, 110, 22, {}); txt(g2, 'not sorted', TRAP - 220, -110, 34, { color: RED, align: 'center', wt: 900 });
@@ -122,12 +122,12 @@ function draw(g, t) {
   // ───── screen layer ─────
   if (t < C.s2) headline(g, ['One nested loop:', '4 billion checks'], 230, 78, t, -2, ['billion']);
   else if (t < C.s3) { headline(g, ['2 AM: the report', 'is stuck'], 240, 76, t, C.s2, ['stuck']); bubble(g, CX + 40, 640, 'Delivery report stuck for 40 min!', seg(t, C.s2 + 0.2, C.s2 + 0.6), 760, -1); }
-  else if (t < C.s4) { headline(g, ['WHERE reads', 'every item'], 240, 80, t, C.s3, ['every']); slip(g, CX, 1500, '20,000 x 2,00,000 = 4 billion', 'LOOP ... WHERE on a standard table', seg(t, C.billW - 0.2, C.billW + 0.3), -0.01); }
-  else if (t < C.s5) { headline(g, ['Sorted pile:', 'jump, take, stop'], 240, 76, t, C.s4, ['jump', 'stop']); slip(g, CX, 1500, 'Jump to the first, stop on change', 'parallel cursor', seg(t, C.parW - 0.1, C.parW + 0.4), 0.01); }
-  else if (t < C.s6) { headline(g, ['Find the start', 'in a few cuts'], 240, 76, t, C.s5, ['start']); slip(g, CX, 1500, 'Position of the first item', 'sy-tabix', seg(t, C.tabW, C.tabW + 0.4), -0.01); }
-  else if (t < C.s7) { headline(g, ['Walk, then stop'], 260, 80, t, C.s6, ['stop']); slip(g, CX, 1500, 'Each item read about once', 'EXIT when vbeln changes', seg(t, C.chW + 0.4, C.chW + 0.8), 0.01); }
+  else if (t < C.s4) { headline(g, ['WHERE reads', 'every item'], 240, 80, t, C.s3, ['every']); slip(g, CX, 1320, '20,000 x 2,00,000 = 4 billion', 'LOOP ... WHERE on a standard table', seg(t, C.billW - 0.2, C.billW + 0.3), -0.01); }
+  else if (t < C.s5) { headline(g, ['Sorted pile:', 'jump, take, stop'], 240, 76, t, C.s4, ['jump', 'stop']); slip(g, CX, 1320, 'Jump to the first, stop on change', 'parallel cursor', seg(t, C.parW - 0.1, C.parW + 0.4), 0.01); }
+  else if (t < C.s6) { headline(g, ['Find the start', 'in a few cuts'], 240, 76, t, C.s5, ['start']); slip(g, CX, 1320, 'Position of the first item', 'sy-tabix', seg(t, C.tabW, C.tabW + 0.4), -0.01); }
+  else if (t < C.s7) { headline(g, ['Walk, then stop'], 260, 80, t, C.s6, ['stop']); slip(g, CX, 1320, 'Each item read about once', 'EXIT when vbeln changes', seg(t, C.chW + 0.4, C.chW + 0.8), 0.01); }
   else if (t < C.s8) { headline(g, ['Without vs with'], 260, 80, t, C.s7, ['with']); }
-  else if (t < C.s9) { headline(g, ['The trap:', 'forget the SORT'], 240, 78, t, C.s8, ['sort']); slip(g, CX, 1500, 'Same speed, less code', 'SORTED table or secondary key', seg(t, C.secW + 0.3, C.secW + 0.7), -0.01); }
+  else if (t < C.s9) { headline(g, ['The trap:', 'forget the SORT'], 240, 78, t, C.s8, ['sort']); slip(g, CX, 1320, 'Same speed, less code', 'SORTED table or secondary key', seg(t, C.secW + 0.3, C.secW + 0.7), -0.01); }
   else { headline(g, ['Sort, search,', 'loop FROM, exit'], 240, 76, t, C.s9, ['from', 'exit']);
     chip(g, 1180, 'Which field gives the start position?', seg(t, C.cmW - 0.1, C.cmW + 0.4), BLUE, INK, 32);
     chip(g, 1290, 'Send this to your on-call buddy', seg(t, C.sendW - 0.1, C.sendW + 0.4), PAP, INK, 30); }
