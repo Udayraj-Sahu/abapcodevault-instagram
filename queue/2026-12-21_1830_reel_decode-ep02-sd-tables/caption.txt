@@ -1,0 +1,18 @@
+Stop memorising VBAK, decode it: SAP SD table names are German
+
+SAP Name Decoder, episode 2.
+
+VB = Vertriebsbeleg (sales document), then the last letter tells you which part of the order:
+K = Kopf (head) -> VBAK header
+P = Position (line) -> VBAP items
+E = Einteilung (schedule line) -> VBEP delivery dates and quantities
+PA = Partner -> VBPA, FA = Fluss (document flow) -> VBFA, KD = kaufmännische Daten (business data, e.g. payment terms) -> VBKD
+LI = Lieferung (delivery): LIKP delivery header, LIPS delivery items.
+
+Senior tip: in S/4HANA the status tables VBUK and VBUP are gone; the status fields now sit in VBAK and VBAP (and LIKP / LIPS).
+
+Which table holds the delivery date, VBAP or VBEP? Comment it.
+
+Comment DECODE and I'll send you the free cheat sheet. Send this to a friend who still memorises table names.
+
+#sapabap #sapsd #saptables #sapfresher #s4hana

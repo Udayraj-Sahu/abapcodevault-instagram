@@ -1,0 +1,159 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-21",
+  "publish_time": "18:30",
+  "pillar": "decode",
+  "hook_formula": "decode",
+  "creative": {
+    "concept": "The dot-matrix order printout",
+    "metaphor": "a sales order is a shop bill on one long printout: the top is the head (Kopf), each line a position, under a line its schedule lines (Einteilung); the table name is VB (sales document) plus the part of the bill",
+    "art": "night office desk: forest-green leather blotter with stitching, a grey dot-matrix printer, cream tractor-feed paper with sprocket holes and faint green bars, mint index tabs, dark-green letter tiles that light mint",
+    "palette": [
+      "#10291C",
+      "#F6F1E3",
+      "#2EE6A6",
+      "#1A1F1C",
+      "#E5484D"
+    ],
+    "hook_type": "decode: printout feeding out of the printer under a printed headline 'Stop memorising VBAK. It's German.' with four dark letter tiles V B A K",
+    "first_frame": "printed tractor-feed headline 'Stop memorising VBAK. It's German.', four dark tiles VBAK, the printer still feeding the order printout VERTRIEBSBELEG 4711",
+    "asker": "a fresher at a pinboard full of memorised flashcards, pointing: 'Why is it called VBAK?'",
+    "breaks": [
+      "8 memorised flashcards with VBAP and VBEP swapped ('VBAP = schedule line?'), the fresher facepalms, a gust blows the cards away",
+      "VBUK / VBUP status tables an ECC habit that no longer exists in S/4HANA"
+    ],
+    "camera": [
+      "slow pull-back from the printer as the paper feeds",
+      "crab left to the pinboard",
+      "slow push with a roll as the gust hits",
+      "fast pan back to the paper title",
+      "tilt down to the header zone",
+      "tilt down to the item lines",
+      "push-in with a roll on the schedule lines",
+      "pull back over partner, business data and flow",
+      "crab right to the delivery note",
+      "tilt down to its items",
+      "big pull-back between both printouts",
+      "wide over the whole desk"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-back from the printer while the paper feeds",
+        "from": "dolly 0.08 roll 0.3 deg",
+        "to": "dolly -0.04",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "crab left to the pinboard",
+        "from": "paper x 0",
+        "to": "pinboard x -1550",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "rote",
+        "move": "slow push with a roll as the gust hits, then drift right",
+        "from": "dolly 0.04",
+        "to": "dolly 0.08 roll -0.6 deg",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "vb",
+        "move": "fast pan back to the paper title",
+        "from": "pinboard x -1350",
+        "to": "paper title y -640",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "k",
+        "move": "tilt down to the header zone",
+        "from": "title",
+        "to": "y -330",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "p",
+        "move": "tilt down to the item lines",
+        "from": "y -330",
+        "to": "y 120",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "e",
+        "move": "push-in with a roll on the schedule lines",
+        "from": "dolly 0.02",
+        "to": "dolly 0.12 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "more",
+        "move": "pull back over partner, business data and flow",
+        "from": "dolly 0.12",
+        "to": "dolly -0.24 y 1180",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "pay",
+        "move": "crab right to the delivery note, then tilt down to its items",
+        "from": "order printout x 0",
+        "to": "delivery note x 1450 y 120",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "senior",
+        "move": "big pull-back between both printouts",
+        "from": "dolly 0.02",
+        "to": "x 700 dolly -0.75",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "cta",
+        "move": "wide pull-back over the whole desk",
+        "from": "dolly -0.75",
+        "to": "dolly -1.05",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "the printout feeds out of the printer and the camera travels down it zone by zone",
+      "the delivery note slides in on its tractor feed next to the order",
+      "the ECC status cards fly into VBAK / VBAP and shrink into a '+ status fields' chip"
+    ],
+    "typography": "black grotesk headlines printed on a tractor-feed strip with dotted print rows, mono letter tiles that light mint, mint index tabs (plain word big, German term small in mono)",
+    "animations": {
+      "headline_reveal": "a dot-matrix print head sweeps across each line and leaves dotted words behind it",
+      "wrong_answer": "a gust of wind streaks across and blows the memorised flashcards off the pinboard, tumbling out of frame",
+      "object_entrance": "paper feeds out of the printer; the delivery note slides in on its tractor feed",
+      "emphasis": "a mint highlighter sweep across the bill zone and the letter tile",
+      "labels": "mint index tabs sticking out of the paper edge",
+      "numbers": "a 'decoded n/8' meter of sprocket holes filling mint"
+    },
+    "scenes": [
+      "hook: printout feeding, VBAK dark tiles",
+      "ask: fresher at the flashcard pinboard",
+      "rote: VBAP/VBEP mixed up, cards blown away, read it like a bill",
+      "vb: VB = Vertriebsbeleg, sales document",
+      "k: skip the A, K = Kopf, header zone",
+      "p: P = Position, item lines",
+      "e: E = Einteilung, schedule lines",
+      "more: PA Partner, FA Fluss, KD kaufm\u00e4nnische Daten",
+      "pay: delivery note LIKP / LIPS decodes itself",
+      "senior: VBUK/VBUP gone in S/4HANA, status inside VBAK/VBAP",
+      "cta: quiz VBAP or VBEP + Comment DECODE"
+    ]
+  },
+  "series_day": 2,
+  "yt_title": "VBAK Is German: Decode SAP SD Table Names"
+}
