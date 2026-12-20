@@ -1,0 +1,138 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-21",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The night hotel",
+    "metaphor": "SAP memory is the guest's key card: it belongs to the guest (user) and opens every door on every floor (every window of the logon) until check-out (log off), but holds one short value; ABAP memory is a room service trolley: it carries big loads (whole internal tables) from room to room along ONE corridor (one window's call chain) and never reaches another floor",
+    "art": "a cut-away hotel at night: midnight-blue facade, warm gold window light, burgundy corridor carpets, numbered doors with card readers and green LEDs, a brass pneumatic tube in the lobby, a vintage elevator floor-indicator dial, cream room-service menu cards with a gold double border, a rooftop notice board",
+    "palette": [
+      "#0B1424",
+      "#16233D",
+      "#7CB8FF",
+      "#D9B45A",
+      "#6A1F2F",
+      "#F1EBDD"
+    ],
+    "hook_type": "interviewer question with the two proof objects on the reception desk at t = 0: the blue key card 'SAP memory' and the room service trolley 'ABAP memory' with a question mark between them",
+    "first_frame": "hotel reception at night, the interviewer behind the desk, a big blue key card and a silver room service trolley side by side under a '?', headline 'Interviewer asks: SAP memory or ABAP memory?' already open behind the elevator doors",
+    "asker": "the interviewer behind the hotel reception desk ('So why can't window 2 see your data?'), the fresher in front of the desk",
+    "breaks": [
+      "the fresher's answer card 'Same thing, just storage' is shot up the lobby's pneumatic tube",
+      "EXPORT in window 1, IMPORT in window 2: the ZAUDIT door on floor 2 gets 0 rows, sy-subrc = 4, while the trolley is stopped by the barrier at the service lift"
+    ],
+    "camera": [
+      "slow pull-back from the reception desk",
+      "hard cut push-in on the fresher and the tube",
+      "long truck right to the concierge display",
+      "crane up and pull back to the hotel cut-away (both floors)",
+      "track right along the floor 1 corridor with the trolley",
+      "crab right and tilt to the service lift and floor 2",
+      "whip right to the luggage room scale",
+      "crane up to the rooftop notice board",
+      "huge pull-back over the whole hotel"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-back from the reception desk",
+        "from": "x 150 y -80 dolly 0.12",
+        "to": "dolly 0.04",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "wrong",
+        "move": "hard cut push-in on the fresher and the tube",
+        "from": "desk wide",
+        "to": "x -260 y -200 dolly 0.22",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "long truck right to the concierge display",
+        "from": "lobby",
+        "to": "x 1300 y -60 dolly 0.02",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "one",
+        "move": "crane up and pull back to the cut-away",
+        "from": "concierge",
+        "to": "x 2700 y -270 dolly -0.12",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "two",
+        "move": "track right along floor 1 with the trolley",
+        "from": "x 3150 y -140 dolly 0",
+        "to": "x 3750 y -140 dolly 0.04 roll 0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "three",
+        "move": "crab right and tilt up to the lift and floor 2",
+        "from": "floor 1",
+        "to": "x 4250 y -270 dolly -0.12 roll -0.6 deg",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "four",
+        "move": "whip right to the luggage room scale",
+        "from": "hotel",
+        "to": "x 6250 y -80 dolly 0.06",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "hire",
+        "move": "crane up to the rooftop notice board",
+        "from": "luggage room",
+        "to": "x 3550 y -900 dolly -0.05",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "huge pull-back over the whole hotel",
+        "from": "roof",
+        "to": "x 3600 y -380 dolly -1.4",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "the camera travels through one continuous hotel world: lobby -> concierge -> cut-away floors -> luggage room -> roof",
+      "the key card flies from the VA01 door on floor 1 up to the VA03 door on floor 2 and becomes the filled order field",
+      "the room service menu card flips from the EXPORT side to the IMPORT side when the trolley arrives"
+    ],
+    "typography": "bold grotesk headlines behind sliding brushed-steel elevator doors with blue key words, cream room-service menu cards with a gold double border for code (mono), white enamel door plates with a blue corner tab (plain words big, term small in mono)",
+    "animations": {
+      "headline_reveal": "elevator doors: two brushed-steel leaves cover the headline panel and slide apart from the centre seam, a floor arrow lamp lights above",
+      "wrong_answer": "the fresher's answer card rolls into a capsule and is sucked up the lobby's brass pneumatic tube with a puff of air rings",
+      "object_entrance": "objects rise up through the floor on small elevator platforms with a soft overshoot",
+      "emphasis": "a card-reader LED strip sweeps green under the key code token, with a blinking LED dot at its end",
+      "labels": "white enamel door plates with a blue room-number corner tab, plain meaning big, term small in mono",
+      "numbers": "a vintage elevator floor-indicator dial whose needle swings to 1, 2, 3, 4 for the four answer points"
+    },
+    "scenes": [
+      "hook: reception desk, key card vs trolley, interviewer question",
+      "wrong: 'same thing, just storage' shot up the pneumatic tube; interviewer asks why window 2 can't see it",
+      "term: hotel analogy on the concierge display: key card = SAP memory (every door until check-out), trolley = ABAP memory (big loads, one corridor)",
+      "one: SAP memory per user, all windows; SET PARAMETER ID 'AUN', key card flies to VA03 and fills the order field",
+      "two: ABAP memory inside one window; EXPORT TO MEMORY ID, SUBMIT AND RETURN, IMPORT FROM MEMORY ID, trolley rolls to ZDETAIL",
+      "three: window 2 IMPORT gets 0 rows, sy-subrc 4; trolley stopped at the service lift",
+      "four: luggage scale: key card one short value vs trolley whole internal table",
+      "hire: hire line + rooftop notice board = SHARED MEMORY / SHARED BUFFER for other users",
+      "recap: comment question GET PARAMETER, send prompt"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: SAP Memory vs ABAP Memory"
+}

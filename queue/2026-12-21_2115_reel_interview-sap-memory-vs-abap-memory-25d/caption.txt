@@ -1,0 +1,14 @@
+Interviewer asks: SAP memory or ABAP memory? Most freshers say it's the same thing (SAP ABAP interview)
+
+Both let one program leave data for the next. Think of a hotel: SAP memory is your key card (opens every door until you check out), ABAP memory is a room service trolley (carries big things, but only along one corridor).
+
+1. SAP memory = per user, shared by every window (main session) of your logon. SET PARAMETER ID 'AUN' FIELD lv_vbeln and VA03 opens with the order filled in (GET PARAMETER ID reads it).
+2. ABAP memory = inside one window. EXPORT orders = lt_orders TO MEMORY ID 'ZORD', then SUBMIT ... AND RETURN or CALL TRANSACTION; the called program does IMPORT orders = lt_orders FROM MEMORY ID 'ZORD'.
+3. EXPORT in window 1, IMPORT in window 2 = nothing, sy-subrc 4. Clean up with FREE MEMORY ID 'ZORD'.
+4. SAP memory holds short values (an order number); ABAP memory can carry a whole internal table.
+
+The line that gets you hired: SAP memory for small values across your windows, ABAP memory to pass data down one call chain, SHARED MEMORY / SHARED BUFFER for other users.
+
+Which statement reads SAP memory? Comment it. Send this to someone with an SAP interview this week.
+
+#sapabap #sapinterview #abapdeveloper #sapfresher #s4hana

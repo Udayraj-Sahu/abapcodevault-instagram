@@ -1,7 +1,7 @@
 {
   "handle": "@abapcodevault",
   "mode": "reels_only",
-  "last_queued_date": "2026-12-20",
+  "last_queued_date": "2026-12-21",
   "history": [
     "4 ABAP 7.40 syntax tricks (old vs new)",
     "sy-subrc cheat sheet",
@@ -212,7 +212,8 @@
     "Interviewer asks: FOR ALL ENTRIES or JOIN? (both tables in the DB = JOIN, one trip; list only in memory = FAE; empty driver table ignores the whole WHERE; FAE removes duplicates, select key fields; on HANA prefer JOIN / CDS)",
     "CDS & RAP Day 10: cardinality and $projection",
     "Scenario: Excel material 12 not found, leading zeros (ALPHA / MATN1)",
-    "SAP Name Decoder EP 2: SD tables (VBAK, VBAP, VBEP, VBPA, VBFA, VBKD, LIKP/LIPS)"
+    "SAP Name Decoder EP 2: SD tables (VBAK, VBAP, VBEP, VBPA, VBFA, VBKD, LIKP/LIPS)",
+    "Interview: SAP memory vs ABAP memory"
   ],
   "recent_formats": {
     "reel": [
