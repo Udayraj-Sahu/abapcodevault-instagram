@@ -210,7 +210,8 @@
     "Client says: BAPI said saved, VA03 can't find order 12345 (RETURN type S but no BAPI_TRANSACTION_COMMIT; rollback at program end; BAPIs leave the commit to the caller = one LUW; check E/A then COMMIT WAIT = 'X' or ROLLBACK)",
     "One nested loop makes 4 billion checks: parallel cursor in SAP ABAP (LOOP WHERE on a standard table = n x m; SORT once, READ BINARY SEARCH -> sy-tabix, LOOP FROM + EXIT on change; trap: missing SORT = wrong totals; SORTED table / secondary key)",
     "Interviewer asks: FOR ALL ENTRIES or JOIN? (both tables in the DB = JOIN, one trip; list only in memory = FAE; empty driver table ignores the whole WHERE; FAE removes duplicates, select key fields; on HANA prefer JOIN / CDS)",
-    "CDS & RAP Day 10: cardinality and $projection"
+    "CDS & RAP Day 10: cardinality and $projection",
+    "Scenario: Excel material 12 not found, leading zeros (ALPHA / MATN1)"
   ],
   "recent_formats": {
     "reel": [
@@ -1790,7 +1791,7 @@
       "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
     },
     "scenario": {
-      "next": 8
+      "next": 9
     },
     "debug": {
       "next": 8

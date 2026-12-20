@@ -1,0 +1,129 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-21",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "The bank locker vault",
+    "metaphor": "the database is a bank vault where every locker door carries its full 18-digit label (zeros, then 12); the clerk compares labels character by character, so a slip that says '12' opens nothing; the conversion exit is the counter clerk who writes the zeros onto your slip on the way in and covers them on the way out; Excel walks past the counter",
+    "art": "a teal-tiled bank locker vault: rows of brushed-steel locker doors with red enamel number plates, a round vault door with a spoked wheel, a brass-free steel counter window with a slip tray, cream deposit slips, a green Excel sheet pinned on a clipboard",
+    "palette": [
+      "#0E3B3D",
+      "#9FB7B8",
+      "#FF4D4D",
+      "#F3EEDF",
+      "#1F7A4D"
+    ],
+    "hook_type": "client says, with the Excel row 'material 12' rejected next to an MM03 card showing material 12",
+    "first_frame": "a green Excel sheet with the row 12 | 50 and three red 'does not exist' tags, next to a grey MM03 card that shows material 12 with a green tick, headline 'The upload can't find material 12' on the dial tumbler strip",
+    "asker": "the client (plant manager) with the Excel clipboard: 'MM03 shows it. Why does your upload say it doesn't exist?'",
+    "breaks": [
+      "every Excel row fails with 'material 12 does not exist' while MM03 shows material 12",
+      "the slip '12' is pushed under locker 000000000000000012 and no door opens",
+      "SELECT WHERE matnr = '12' returns 0 rows",
+      "ALPHA in S/4HANA pads to 40 digits and still finds nothing"
+    ],
+    "camera": [
+      "slow push-in on the Excel row",
+      "pan left to the junior's checklist board",
+      "whip-free long crab right into the vault aisle",
+      "push-in with a roll on the locker label",
+      "pull-back crab to the two SELECT tickets",
+      "rise to the code slip on the counter",
+      "track right to the 40 vs 18 digit tags",
+      "huge pull-back over the whole vault"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the Excel row",
+        "from": "dolly -0.08",
+        "to": "dolly 0.04",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "small drift right with a slight roll toward the client",
+        "from": "x 0",
+        "to": "x 60, roll 0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "junior",
+        "move": "pan left to the checklist board",
+        "from": "x 60",
+        "to": "x -1500, dolly -0.06",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "long crab right into the vault aisle then push-in on locker 12",
+        "from": "x -1500",
+        "to": "x 1500, dolly 0.1, roll -0.6 deg",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "compare",
+        "move": "pull-back crab to the two SELECT tickets",
+        "from": "vault",
+        "to": "x 3000, dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "rise and push to the code slip",
+        "from": "tickets",
+        "to": "x 4400 y -320, dolly 0.04",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "senior",
+        "move": "track right with a tilt to the digit tags",
+        "from": "code slip",
+        "to": "x 5800, dolly -0.12, roll 0.6 deg",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "recap",
+        "move": "huge pull-back over the whole vault",
+        "from": "digit tags",
+        "to": "x 2900, dolly -1.5",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "the rejected slip '12' slides along the counter into the vault aisle",
+      "the zeros pour onto the slip and it becomes the locker's own label",
+      "the found row drops out of the locker as the green SELECT ticket"
+    ],
+    "typography": "heavy condensed grotesk headlines whose letters spin into place on vertical combination-lock tumblers, red enamel number plates in mono, cream deposit slips with a mono code body and red key tokens",
+    "animations": {
+      "headline_reveal": "each letter turns on a vertical combination-lock tumbler (rolling through characters) and clicks into place left to right",
+      "wrong_answer": "the junior's 'Blame the Excel file' card is fed into a deposit box slot, the steel flap slams shut and a red LOCKED light comes on",
+      "object_entrance": "locker doors swing open on their hinges to reveal each new object",
+      "emphasis": "a red security-laser line scans across the key token and leaves it outlined",
+      "labels": "steel key tags hanging from a ring with a red enamel stripe, plain meaning big, term small in mono",
+      "numbers": "zeros pour onto the slip one by one from the left until 12 becomes 000000000000000012; later a second slip fills to 40 digits"
+    },
+    "scenes": [
+      "hook: Excel row 12 rejected, MM03 shows 12",
+      "ask: client with the clipboard, every row fails",
+      "junior: checklist ticks, 'blame the Excel file' locked away",
+      "term: vault, slip 12 opens no door, counter clerk adds zeros = conversion exit",
+      "compare: SELECT '12' 0 rows vs converted 1 row",
+      "fix: CONVERSION_EXIT_MATN1_INPUT before the SELECT",
+      "senior: ALPHA pads 40 digits in S/4, MATN1 follows OMSL settings",
+      "recap: screen shows 12, table stores zeros, comment question, send prompt"
+    ]
+  },
+  "yt_title": "SAP ABAP Excel Upload: Material Not Found"
+}

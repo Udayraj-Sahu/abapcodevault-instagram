@@ -1,0 +1,17 @@
+Client says: the upload can't find material 12. But MM03 shows it right there.
+
+SAP ABAP Excel upload: "material does not exist" although it does. The cause is leading zeros.
+
+What a junior checks: master data, plant, spelling, authorization. All fine, so he blames the Excel file.
+
+The real cause: MARA stores material 12 as 000000000000000012. MM03 hides the zeros because of the conversion exit on the domain (MATN1). Excel data never passes the screen, so SELECT ... WHERE matnr = '12' finds nothing.
+
+The fix: convert before the SELECT, not the table.
+CALL FUNCTION 'CONVERSION_EXIT_MATN1_INPUT' EXPORTING input = ls_row-matnr IMPORTING output = lv_matnr.
+For customers, vendors and document numbers it is usually ALPHA: CONVERSION_EXIT_ALPHA_INPUT or |{ lv_kunnr ALPHA = IN }|.
+
+Senior detail: in S/4HANA MATNR is 40 characters, so ALPHA pads to 40 digits and still misses. MATN1 follows the material number settings of the system (transaction OMSL).
+
+Which conversion exit fits material numbers? Comment it, and send this to the developer who writes your uploads.
+
+#sapabap #abapdeveloper #s4hana #sapproject #sapdeveloper
