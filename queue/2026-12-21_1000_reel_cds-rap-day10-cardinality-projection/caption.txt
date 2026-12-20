@@ -1,0 +1,17 @@
+One material, three plants, three rows: CDS cardinality and $projection in SAP ABAP
+
+Day 10 of CDS & RAP Mastery.
+
+Think of your wallet: one Aadhaar card [1..1], a passport or none [0..1], any number of bank cards [0..*].
+
+1. Cardinality = how many rows can sit on the other side of an association: [min..max].
+2. A path to a to-many association (_Plant.werks) in the field list adds rows: one material in 3 plants = 3 rows.
+3. No brackets? The association is treated as to one, [0..1]. If the data has more rows, the result is undefined: usually only a syntax check warning, never a runtime error.
+4. $projection.Material in the ON condition = the field by its new name after matnr as Material.
+5. If you expose the association, the source fields of its ON condition must be in the field list.
+
+What is the default cardinality when you write no brackets? Comment it, and send this to a friend who is learning CDS.
+
+Day 11 tomorrow at 10 AM: CDS parameters.
+
+#sapabap #cdsviews #s4hana #abapdeveloper #sapfresher

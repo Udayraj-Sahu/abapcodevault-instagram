@@ -1,0 +1,70 @@
+{
+ "episode": 2,
+ "title": "Decode SD table names: VBAK and family",
+ "subtitle": "Stop memorising. VB = sales document, the last letters tell you which part of the order.",
+ "sections": [
+  {
+   "heading": "DECODED  ·  PARTS OF THE ORDER AND THE DELIVERY",
+   "rows": [
+    [
+     "VBAK",
+     "VB + **K**opf (head)",
+     "Header: customer, order date"
+    ],
+    [
+     "VBAP",
+     "VB + **P**osition (line)",
+     "Items: material, quantity"
+    ],
+    [
+     "VBEP",
+     "VB + **E**inteilung (schedule line)",
+     "When and how much is delivered"
+    ],
+    [
+     "VBPA",
+     "VB + **Pa**rtner",
+     "Partners: sold-to, ship-to, ..."
+    ],
+    [
+     "VBFA",
+     "VB + **F**lu**ss** (flow)",
+     "Document flow: order -> delivery -> invoice"
+    ],
+    [
+     "VBKD",
+     "VB + **k**aufmännische **D**aten",
+     "Business data: payment terms, ..."
+    ],
+    [
+     "LIKP",
+     "**Li**eferung + **K**opf",
+     "Delivery header"
+    ],
+    [
+     "LIPS",
+     "**Li**eferung + **P**osition",
+     "Delivery items"
+    ]
+   ],
+   "note": "**VB** = **V**ertriebs**b**eleg (sales document), **LI** = **Li**eferung (delivery). The A in VBAK / VBAP: SAP never documented it, read the last letter."
+  },
+  {
+   "heading": "SENIOR TIP  ·  S/4HANA",
+   "rows": [
+    [
+     "VBUK / VBUP",
+     "status tables (header / item) in ECC",
+     "Gone in S/4HANA: status fields now sit in VBAK / VBAP (and LIKP / LIPS)"
+    ]
+   ]
+  }
+ ],
+ "pattern": "Read any SD table in two seconds: **VB** (sales document) or **LI** (delivery) + the part: **K** head · **P** line · **E** schedule line.",
+ "quiz": [
+  "VBEP",
+  "LIKP",
+  "VBFA"
+ ],
+ "keyword": "DECODE"
+}

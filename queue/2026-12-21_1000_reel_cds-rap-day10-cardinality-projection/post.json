@@ -1,0 +1,138 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-21",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "hidden_cost",
+  "creative": {
+    "concept": "The wallet",
+    "metaphor": "cardinality is how many cards of a kind your wallet can hold: exactly one Aadhaar [1..1], zero or one passport [0..1], zero to many bank cards [0..*]; $projection is the name printed on the card, not the birth name",
+    "art": "wine-red leather pinboard wall with cyan saddle stitching, cream paper ledger, stitched leather tags with brass eyelets, an ID card station, a mechanical flip counter",
+    "palette": [
+      "#2A0F18",
+      "#5A2230",
+      "#4FD8FF",
+      "#F7F1E6",
+      "#E8C27A"
+    ],
+    "hook_type": "hidden cost: one material printed three times on a paper ledger, a red flip counter says 3",
+    "first_frame": "the material list ledger with M-100 printed three times (two rows red), flip counter 'Materials counted 3' in red, path tag _Plant.werks above, headline 'One material. Three rows.' pulled out of a leather slot",
+    "asker": "a curious fresher beside the wallet: 'Why does my list show doubles?'",
+    "breaks": [
+      "the path _Plant.werks in the base view: material M-100 in three plants is listed three times and counted three times",
+      "no brackets on the plant association: treated as to one while the data has three plants, no error, just wrong numbers"
+    ],
+    "camera": [
+      "slow push-in on the ledger",
+      "pull-back crab left to the wallet",
+      "drift back right to the ledger",
+      "push-in with a slight roll on the counter",
+      "crab right to the tag rail",
+      "crab right to the code card",
+      "long pull-back travel back to the ledger",
+      "long crab right to the ID card station",
+      "wide crane-up pull-back over the wall"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the ledger",
+        "from": "dolly -0.04 roll 0.5 deg",
+        "to": "dolly 0.06",
+        "easing": "ease-in",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "pull-back crab left to the wallet",
+        "from": "ledger x 0",
+        "to": "wallet x -1500, dolly -0.08",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "break",
+        "move": "drift right back to the ledger with a counter-roll",
+        "from": "wallet",
+        "to": "ledger x 0, dolly -0.06, roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "push-in and rise onto the rows",
+        "from": "dolly -0.02",
+        "to": "dolly 0.03, y -215, roll 0.6 deg",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "compare",
+        "move": "crab right to the tag rail",
+        "from": "ledger",
+        "to": "tags x 1500, dolly -0.1",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "trap",
+        "move": "crab right with a tilt to the code card",
+        "from": "tag rail",
+        "to": "code x 2950, dolly 0.05, roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "long pull-back travel left to the ledger",
+        "from": "code card",
+        "to": "ledger x 0, dolly -0.14",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "projection",
+        "move": "long crab right to the ID card station",
+        "from": "ledger",
+        "to": "ID card x 4400, dolly 0.02, roll 0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "recap",
+        "move": "wide crane-up pull-back over the wall",
+        "from": "ID station",
+        "to": "x 750 y -340, dolly -0.9",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "the camera travels along one continuous leather wall between the wallet, the ledger, the tag rail, the code card and the ID station",
+      "the wallet's three card slots become the three cardinality tags on the rail",
+      "the ghost [0..1] on the code card becomes [0..*] when the duplicate rows are cut off"
+    ],
+    "typography": "heavy grotesk headlines pulled up out of a leather card slot with cyan key words, stitched leather tags (plain words big, term small in mono), cream code cards in mono with cyan brackets and $projection",
+    "animations": {
+      "headline_reveal": "each headline line is pulled up out of a leather card slot, masked at the slot edge, one line after another",
+      "wrong_answer": "the duplicate ledger rows are cut along a dashed line by snipping scissors and the strip tumbles down out of frame",
+      "object_entrance": "cards slide down into wallet pockets; tags drop onto a brass rail on a cord",
+      "emphasis": "a cyan saddle stitch sews itself around the key token",
+      "labels": "stitched leather tags with a brass eyelet",
+      "numbers": "a mechanical flip counter whose number card flips over 1 -> 3 and back to 1"
+    },
+    "scenes": [
+      "hook: M-100 printed three times, counter 3",
+      "ask: fresher asks, wallet analogy Aadhaar [1..1], passport [0..1], bank cards [0..*]",
+      "break: path to plants prints the material three times",
+      "term: cardinality = rows on the other side, [min..max]",
+      "compare: _Text [0..1], _Plant [0..*], _Type [1..1] tags",
+      "trap: no brackets = treated as to one, ghost [0..1], no error",
+      "fix: [0..*], path out of the base view, duplicate rows cut off, counter 1",
+      "projection: matnr as Material, $projection.Material = the name on the card",
+      "recap: two terms, comment question, Day 11 teaser"
+    ]
+  },
+  "series_day": 10,
+  "yt_title": "CDS Cardinality and $projection in SAP ABAP"
+}
