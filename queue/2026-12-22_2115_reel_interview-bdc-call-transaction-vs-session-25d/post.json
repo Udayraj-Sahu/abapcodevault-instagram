@@ -86,7 +86,7 @@
         "shot": "code",
         "move": "pull-back travel right to the code desk",
         "from": "SM35 room",
-        "to": "code x 4550, dolly -0.02",
+        "to": "code x 4550, y -300, dolly -0.02",
         "easing": "ease-in-out",
         "speed": "fast"
       },
