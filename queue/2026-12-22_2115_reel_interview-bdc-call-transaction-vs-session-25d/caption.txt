@@ -1,0 +1,14 @@
+Interviewer asks: call transaction or session method? Most freshers say it's the same thing (SAP ABAP BDC interview)
+
+BDC = your program fills SAP screens for you, from a recording made in SHDB (the BDCDATA table: program, screen, field name, field value).
+
+1. CALL TRANSACTION 'MM01' USING lt_bdc MODE 'N' UPDATE 'S' MESSAGES INTO lt_msg: processed right now, one transaction at a time, fast; no log, you read lt_msg yourself.
+2. Session method: BDC_OPEN_GROUP, BDC_INSERT (one per transaction), BDC_CLOSE_GROUP; processed later in SM35, with an automatic log; errors can be corrected and processed again.
+3. Classic table: call transaction = synchronous processing, synchronous or asynchronous update; session = asynchronous processing, synchronous update.
+4. MODE 'A' shows all screens, 'E' only errors, 'N' none.
+
+The line that gets you hired: now and you handle errors, or later with a log. If a BAPI exists, use the BAPI first.
+
+Which T-code processes the sessions? Comment it. Send this to someone with an SAP interview this week.
+
+#sapabap #sapinterview #abapdeveloper #sapfresher

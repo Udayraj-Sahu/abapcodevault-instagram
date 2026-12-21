@@ -716,8 +716,8 @@
     {
      "kind": "scene",
      "scene": "code",
-     "voiceover": "In code: call transaction M M zero one, using your B D C table, mode N for no screens, messages into a table. For a session: B D C open group, insert, close group.",
-     "spoken": "In code: CALL TRANSACTION 'MM01' USING your BDC table, MODE 'N' for no screens, MESSAGES INTO a table. For a session: BDC_OPEN_GROUP, BDC_INSERT, BDC_CLOSE_GROUP."
+     "voiceover": "In code: call transaction, then the tee code, using your B D C table. Mode N means no screens. Messages go into a table. For a session: B D C open group, insert, close group.",
+     "spoken": "In code: CALL TRANSACTION, then the T-code, USING your BDC table. MODE 'N' means no screens. MESSAGES go INTO a table. For a session: BDC open group, insert, close group."
     },
     {
      "kind": "scene",
@@ -821,7 +821,7 @@
       "shot": "code",
       "move": "pull-back travel right to the code desk",
       "from": "SM35 room",
-      "to": "code x 4550, dolly -0.02",
+      "to": "code x 4550, y -300, dolly -0.02",
       "easing": "ease-in-out",
       "speed": "fast"
      },

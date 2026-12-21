@@ -1,0 +1,137 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-22",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The post office",
+    "metaphor": "a thousand forms to hand in: call transaction is the counter where the clerk enters each form now and keeps no note of failures; the session method is the drop box, entered later in SM35 with every rejected form waiting in a log tray",
+    "art": "graphite post-office hall with wainscot panels and far pendant lamps, an interview desk, a grey SAP screen MM01 with a BDCDATA table card, a counter window with glass and a red LED NOW SERVING display, a red Indian pillar post box, an SM35 sorting screen with a wooden log tray, cream code cards, kraft parcel labels tied with string",
+    "palette": [
+      "#15181C",
+      "#22272E",
+      "#B7F34A",
+      "#D8322E",
+      "#C9A26B",
+      "#F3EEE3"
+    ],
+    "hook_type": "interviewer: 'call transaction or session method?' printed on a sheet sliding out of an opening envelope",
+    "first_frame": "the interview desk with the parcel label 'BDC: call transaction vs session', headline 'Call transaction or session method?' sliding out of an envelope",
+    "asker": "a grey-haired interviewer at the desk asks; a fresher answers 'Same thing, session is just slower'",
+    "breaks": [
+      "the fresher's 'same thing, session is just slower' answer is folded into a paper plane and flies out of the room",
+      "at the counter one form fails and no note is kept"
+    ],
+    "camera": [
+      "slow pull-back from the interview desk",
+      "drift right with a roll on the fresher",
+      "travel right to the recorder booth",
+      "big pull-back to show the counter and the post box together",
+      "push-in on the counter window",
+      "crab right past the post box to the SM35 room",
+      "pull-back travel to the code desk",
+      "high crane-up over the whole hall for the hire line"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-back from the interview desk",
+        "from": "dolly 0.05 roll 0.5 deg",
+        "to": "dolly -0.02",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "wrong",
+        "move": "drift right with a counter-roll on the fresher",
+        "from": "desk x -1550",
+        "to": "x -1390, dolly -0.05, roll -0.5 deg",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "term",
+        "move": "travel right to the recorder booth",
+        "from": "desk",
+        "to": "recorder x 0, dolly -0.02",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "analogy",
+        "move": "big pull-back to show the counter and the post box together",
+        "from": "recorder",
+        "to": "x 2300, dolly -0.5",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "ct",
+        "move": "push-in on the counter window with a roll",
+        "from": "dolly -0.5",
+        "to": "counter x 1550, dolly 0, roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "session",
+        "move": "crab right past the post box to the SM35 room",
+        "from": "counter",
+        "to": "x 3500, dolly -0.18",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "code",
+        "move": "pull-back travel right to the code desk",
+        "from": "SM35 room",
+        "to": "code x 4550, dolly -0.02",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "hired",
+        "move": "high crane-up over the whole hall",
+        "from": "code desk",
+        "to": "x 1500 y -820, dolly -1.05",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "hold high and drift a little higher",
+        "from": "dolly -1.05",
+        "to": "y -840, dolly -1.1",
+        "easing": "linear",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous post-office hall: interview desk, recorder booth, counter, post box, SM35 room, code desk",
+      "the recorded BDCDATA rows become the forms carried to the counter and the drop box",
+      "the rejected forms in the log tray turn green and the PROCESSED display reaches 1000"
+    ],
+    "typography": "heavy grotesk headlines on cream envelope paper with dark-green key words over lime cancellation waves, kraft parcel labels (plain words big, term small in mono), cream code cards in mono",
+    "animations": {
+      "headline_reveal": "an envelope flap folds open and each headline line slides up out of the envelope",
+      "wrong_answer": "the fresher's answer card is folded into a paper plane and flies up out of frame",
+      "object_entrance": "forms slide through the mail slot and drop; code cards drop in from above",
+      "emphasis": "wavy lime postal cancellation lines sweep behind the key word or line",
+      "labels": "kraft parcel labels with a cream inner card, tied on a string",
+      "numbers": "a red-LED NOW SERVING token display counting up, and a PROCESSED counter reaching 1000"
+    },
+    "scenes": [
+      "hook: interviewer asks call transaction or session",
+      "wrong: 'same thing, session is just slower' folded into a paper plane",
+      "term: BDC = program fills screens, MM01 typed by itself, BDCDATA recorded in SHDB",
+      "analogy: post office, 1,000 forms, two ways in",
+      "ct: counter, now, no note kept, catch the messages",
+      "session: drop box, SM35, log tray, fix and process again",
+      "code: CALL TRANSACTION ... MODE 'N' MESSAGES INTO / BDC_OPEN_GROUP, BDC_INSERT, BDC_CLOSE_GROUP",
+      "hired: now + you handle errors vs later + automatic log, BAPI first",
+      "recap: comment question, send prompt"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: BDC Call Transaction vs Session"
+}

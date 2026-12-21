@@ -216,7 +216,8 @@
   "Interview: SAP memory vs ABAP memory",
   "CDS & RAP Day 11: CDS parameters (with parameters, $parameters, colon in CDS, #SYSTEM_DATE)",
   "Scenario: US users see yesterday's date (date saved as midnight UTC; TYPE d, CONVERT TIME STAMP with sy-zonlo, sy-datlo)",
-  "Debug: breakpoint at exception (stop where it is raised, CX_SY_ZERODIVIDE, CX_ROOT noisy, get_source_position)"
+  "Debug: breakpoint at exception (stop where it is raised, CX_SY_ZERODIVIDE, CX_ROOT noisy, get_source_position)",
+  "Interview: BDC call transaction vs session method (counter vs drop box, SM35 log, MODE A/E/N, BAPI first)"
  ],
  "recent_formats": {
   "reel": [

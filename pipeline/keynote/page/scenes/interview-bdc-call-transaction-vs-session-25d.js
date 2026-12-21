@@ -71,7 +71,7 @@ function recorder(g, t) {   // BDC = the program types into screens for you; rec
   BDC.forEach((r, i) => { const a = clamp(rows - i); if (a <= 0) return; g.save(); g.globalAlpha = a; r.forEach((v, j) => txt(g, v, x + cols[j][1], -184 + i * 56 + lerp(-16, 0, eo(a)), 22, { color: INK, wt: 700, fam: 'JBMono' })); g.restore(); });
 }
 function counter(g, t) {   // call transaction: the clerk enters each form now
-  const x = CNT; g.fillStyle = '#2D343C'; rr(g, x - 480, -900, 960, 140, 14); g.fill(); txt(g, 'COUNTER 1  ·  RIGHT NOW', x, -830, 36, { color: LIME, align: 'center', wt: 900, ls: 3 });
+  const x = CNT; if (!(t > C.ctNameW)) { g.fillStyle = '#2D343C'; rr(g, x - 480, -900, 960, 140, 14); g.fill(); txt(g, 'COUNTER 1  ·  RIGHT NOW', x, -830, 36, { color: LIME, align: 'center', wt: 900, ls: 3 }); }
   g.fillStyle = '#0E1013'; rr(g, x - 360, -720, 720, 520, 20); g.fill(); g.fillStyle = 'rgba(124,184,255,0.10)'; rr(g, x - 340, -700, 680, 480, 16); g.fill();   // glass window
   g.fillStyle = '#4A3C32'; g.fillRect(x - 480, -200, 960, 40); g.fillStyle = '#3A2E26'; rr(g, x - 480, -160, 960, 490, 10); g.fill();
   const k = at(C.ctW, 3.0)(t), n = Math.floor(k * 3), fail = at(C.ctFailW, 0.5)(t);
@@ -101,7 +101,7 @@ function codeDesk(g, t) {
     lift(g, 16, 0.45); g.fillStyle = CRM; rr(g, x - w / 2, y - h / 2, w, h, 8); g.fill(); flat(g); g.fillStyle = INK; rr(g, x - w / 2, y - h / 2, w, 58, { upperLeft: 8, upperRight: 8 }); g.fill(); txt(g, title, x - w / 2 + 24, y - h / 2 + 30, 24, { color: LIME, wt: 900, ls: 2 });
     lines.forEach((l, i) => { const yy = y - h / 2 + 100 + i * 58; if (hot(i)) cancel(g, x - w / 2 + 20, yy, 520, at(C.msgW, 0.8)(t));
       txt(g, l, x - w / 2 + 28, yy, 27, { color: l.includes('"') && !l.startsWith('C') ? INK : INK, wt: 700, fam: 'JBMono' }); }); g.restore(); });
-  plabel(g, x, 300, "MODE: 'A' all screens, 'E' errors, 'N' none", 'no screens = fastest', at(C.modeW)(t), 0.015);
+  plabel(g, x, 140, "MODE: 'A' all screens, 'E' errors, 'N' none", 'no screens = fastest', at(C.modeW)(t), 0.015);
 }
 function hireCard(g, a) {   // the hire line: two columns
   if (a <= 0) return; g.save(); g.globalAlpha = clamp(a * 2); const y0 = 470, k = eo(clamp(a * 1.3));
@@ -136,20 +136,20 @@ function draw(g, t) {
     [C.s4 + 1.4, { x: (CNT + BOX) / 2, y: -350, dolly: -0.55, rot: 0 }, 'io'], [C.s5 - 0.2, { x: (CNT + BOX) / 2, y: -350, dolly: -0.5 }, 'lin'],
     [C.s5 + 1.0, { x: CNT, y: -380, dolly: -0.06, rot: 0.01 }, 'io'], [C.s6 - 0.2, { x: CNT, y: -360, dolly: 0.0, rot: 0.01 }, 'lin'],
     [C.s6 + 1.0, { x: BOX + 300, y: -350, dolly: -0.22, rot: -0.006 }, 'io'], [C.s7 - 0.2, { x: BOX + 450, y: -360, dolly: -0.18, rot: -0.006 }, 'lin'],
-    [C.s7 + 1.4, { x: CODE, y: -330, dolly: -0.08, rot: 0 }, 'io'], [C.s8 - 0.2, { x: CODE, y: -330, dolly: -0.02 }, 'lin'],
+    [C.s7 + 1.4, { x: CODE, y: -300, dolly: -0.08, rot: 0 }, 'io'], [C.s8 - 0.2, { x: CODE, y: -300, dolly: -0.02 }, 'lin'],
     [C.s8 + 1.8, { x: 1500, y: -800, dolly: -1.0, rot: 0 }, 'io'], [C.s9 - 0.2, { x: 1500, y: -820, dolly: -1.05 }, 'lin'], [C.end, { x: 1500, y: -840, dolly: -1.1 }]];
   const cam = camAt(keys, t);
   g.fillStyle = GR; g.fillRect(0, 0, W, H); keyLight(g, { x: 220, y: 240, r: 1500, warm: 'rgba(255,230,190,0.11)' });
   layer(g, cam, 1.8, g2 => { g2.fillStyle = '#101215'; g2.fillRect(-4600, -3000, 14000, 3600); g2.fillStyle = 'rgba(183,243,74,0.04)'; for (let x = -4600; x < 9400; x += 380) { g2.beginPath(); g2.arc(x, -1100, 60, 0, TAU); g2.fill(); } }, { dof: 0.4 });   // far pendant lamps
   layer(g, cam, 1, g2 => { hall(g2); deskPlace(g2, t); recorder(g2, t); counter(g2, t); postbox(g2, t); codeDesk(g2, t);
     plabel(g2, REC, 150, 'Your program types into screens', 'BDC = batch data communication', at(C.bdcW + 0.3)(t), -0.015);
-    plabel(g2, CNT, 420 - 60, 'At the counter, now', 'CALL TRANSACTION', at(C.ctNameW)(t), 0.015);
-    plabel(g2, BOX, 420 - 60, 'Drop box, entered later', 'session method  ·  SM35', at(C.sessNameW)(t), -0.015);
+    plabel(g2, CNT, -830, 'At the counter, now', 'CALL TRANSACTION', at(C.ctNameW)(t), 0.015);
+    plabel(g2, BOX + 400, -930, 'Drop box, entered later', 'session method  ·  SM35', at(C.sessNameW)(t), -0.015);
     if (t < C.s3 + 1.0) { actor(g2, DESK - 300, FL - 170, 1.25, t, 'boss', SEED() + 'iv', { pose: t < C.s2 ? 'point' : 'cross', mood: t > C.wrongW ? 'smug' : 'neutral', look: 1, talk: t < C.s2 });
-      actor(g2, DESK + 330, FL - 170, 1.2, t, 'intern', SEED(), { pose: t > C.planeW ? 'facepalm' : 'shrug', mood: t > C.planeW ? 'sweat' : 'happy', look: -1, talk: t > C.s2 && t < C.planeW }); }
+      actor(g2, DESK + 330, FL - 170, 1.2, t, 'intern', SEED() + 'f2', { pose: t > C.planeW ? 'facepalm' : 'shrug', mood: t > C.planeW ? 'sweat' : 'happy', look: -1, talk: t > C.s2 && t < C.planeW }); }
   });
   layer(g, cam, 0.6, g2 => { g2.fillStyle = 'rgba(10,11,13,0.85)'; [[-800, 1150], [2300, 1150], [5300, 1150]].forEach(([x, y]) => { rr(g2, x - 300, y, 600, 500, 30); g2.fill(); g2.fillRect(x - 20, y - 900, 40, 900); }); }, { dof: 0.8 });   // near queue posts, blurred
-  if (t < C.s2) headline(g, ['Call transaction or', 'session method?'], 150, 76, t, -0.6, ['session']);
+  if (t < C.s2) headline(g, ['Call transaction or', 'session method?'], 150, 76, t, -2, ['session']);
   else if (t < C.s3) headline(g, ['Most freshers say:', '"Same thing."'], 150, 78, t, C.s2, ['same']);
   else if (t < C.s4) headline(g, ['A program that', 'types for you'], 150, 82, t, C.s3, ['types']);
   else if (t < C.s5) headline(g, ['1,000 forms.', 'Two ways in.'], 150, 82, t, C.s4, ['two']);
