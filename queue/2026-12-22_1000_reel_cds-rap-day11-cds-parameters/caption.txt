@@ -1,0 +1,17 @@
+12 monthly views? One is enough: CDS view with parameters in SAP ABAP
+
+Day 11 of CDS & RAP Mastery.
+
+Think of a tailor: one shirt pattern, he asks your size first, then he cuts.
+
+1. define view entity ZI_SalesByDate with parameters p_from : abap.dats, p_to : abap.dats
+2. Use them in the view as $parameters.p_from (WHERE erdat BETWEEN $parameters.p_from AND $parameters.p_to).
+3. ABAP SQL: SELECT FROM zi_salesbydate( p_from = '20261201', p_to = '20261231' ) FIELDS ... INTO TABLE @DATA(lt_dec).
+4. Inside another CDS view you pass them with a colon: zi_salesbydate( p_from: $parameters.p_from, ... ).
+5. @Environment.systemField with the value SYSTEM_DATE on a parameter: leave it out in ABAP SQL and sy-datum is passed for you.
+
+Inside CDS, colon or equals? Comment it, and send this to a friend who is learning CDS.
+
+Day 12 tomorrow at 10 AM: CASE and CAST in CDS.
+
+#sapabap #cdsviews #s4hana #abapdeveloper #sapfresher

@@ -1,0 +1,883 @@
+{
+ "date": "2026-12-22",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "cds_rap",
+   "hook_formula": "number",
+   "series": "cds_rap",
+   "series_day": 11,
+   "tag": "CDS & RAP MASTERY · DAY 11",
+   "time": "10:00",
+   "slug": "cds-rap-day11-cds-parameters",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "fast",
+   "style": {
+    "accent": "#FF5FA2",
+    "bg": "plum",
+    "captions": "word",
+    "motion": "tilt",
+    "sfx": "punchy",
+    "voice": "am_michael",
+    "pace": "fast",
+    "grid": true,
+    "cuts": [],
+    "cast_seed": "286d8d46"
+   },
+   "yt_title": "CDS View with Parameters in SAP ABAP",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Twelve monthly views? One is enough. Day eleven.",
+     "spoken": "12 monthly views? One is enough. Day 11."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Do I need a new view for every month? a fresher asks. Think of a tailor. He keeps one shirt pattern. He asks your size first, then he cuts.",
+     "spoken": "\"Do I need a new view for every month?\" a fresher asks. Think of a tailor. He keeps one shirt pattern. He asks your size first, then he cuts."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Her report needs December orders. So she makes copies: sales January, sales February, twelve views. Or she reads every order, and throws most of them away in a loop.",
+     "spoken": "Her report needs December orders. So she makes copies: Sales_Jan, Sales_Feb, 12 views. Or she reads every order, and throws most of them away in a LOOP."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "A view that asks for values before it reads. That's called a C D S parameter. Each one gets a name and a type, like from date and to date.",
+     "spoken": "A view that asks for values before it reads. That's called a CDS parameter. Each one gets a name and a type, like from date and to date."
+    },
+    {
+     "kind": "scene",
+     "scene": "code",
+     "voiceover": "You write with parameters, p from and p to, both dates. Then in the where clause, dollar parameters dot p from. That's the size the tailor asked for.",
+     "spoken": "You write WITH PARAMETERS, p_from and p_to, both dates. Then in the WHERE clause, $parameters.p_from. That's the size the tailor asked for."
+    },
+    {
+     "kind": "scene",
+     "scene": "call",
+     "voiceover": "In your program, pass the values in brackets right after the view name. P from equals the first of December. Now only December rows come back.",
+     "spoken": "In your program, pass the values in brackets right after the view name. p_from = the first of December. Now only December rows come back."
+    },
+    {
+     "kind": "scene",
+     "scene": "insider",
+     "voiceover": "Insider tip. Inside another C D S view, you pass it with a colon, not equals. And mark p to with environment system field, system date. Skip it in your select, and it's filled with today.",
+     "spoken": "Insider tip. Inside another CDS view, you pass it with a colon, not equals. And mark p_to with @Environment.systemField: #SYSTEM_DATE. Skip it in your SELECT, and it's filled with today."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Parameters: the view asks first, then reads. Inside C D S, colon or equals? Comment it. Day twelve, tomorrow at ten: case and cast in C D S. Follow so you don't miss it.",
+     "spoken": "Parameters: the view asks first, then reads. Inside CDS, colon or equals? Comment it. Day 12, tomorrow at 10: CASE and CAST in CDS. Follow so you don't miss it."
+    }
+   ],
+   "caption": "12 monthly views? One is enough: CDS view with parameters in SAP ABAP\n\nDay 11 of CDS & RAP Mastery.\n\nThink of a tailor: one shirt pattern, he asks your size first, then he cuts.\n\n1. define view entity ZI_SalesByDate with parameters p_from : abap.dats, p_to : abap.dats\n2. Use them in the view as $parameters.p_from (WHERE erdat BETWEEN $parameters.p_from AND $parameters.p_to).\n3. ABAP SQL: SELECT FROM zi_salesbydate( p_from = '20261201', p_to = '20261231' ) FIELDS ... INTO TABLE @DATA(lt_dec).\n4. Inside another CDS view you pass them with a colon: zi_salesbydate( p_from: $parameters.p_from, ... ).\n5. @Environment.systemField with the value SYSTEM_DATE on a parameter: leave it out in ABAP SQL and sy-datum is passed for you.\n\nInside CDS, colon or equals? Comment it, and send this to a friend who is learning CDS.\n\nDay 12 tomorrow at 10 AM: CASE and CAST in CDS.",
+   "hashtags": [
+    "#sapabap",
+    "#cdsviews",
+    "#s4hana",
+    "#abapdeveloper",
+    "#sapfresher"
+   ],
+   "creative": {
+    "concept": "The tailor shop",
+    "metaphor": "a CDS view with parameters is a tailor with one shirt pattern who asks your size before he cuts; copying a view per month is keeping twelve ready-made sizes",
+    "art": "plum pinstripe tailor shop with a long cutting table and ruler edge, hanging paper shirt patterns on a brass rail, a pink-headed dressmaker pin, cream pattern-paper code cards with a dot grid, a cutting machine with a spinning blade, a dress form wrapped in a yellow measuring tape",
+    "palette": [
+     "#22142E",
+     "#4A2F5E",
+     "#FF5FA2",
+     "#F2B33D",
+     "#F3E9D2"
+    ],
+    "hook_type": "number: twelve copied monthly views hang on a rail, headline '12 monthly views? One is enough.'",
+    "first_frame": "the brass rail with the first copied paper pattern ZI_Sales_Jan, remnants bin below, headline '12 monthly views? One is enough.' drawn out by a measuring tape",
+    "asker": "a curious fresher at the cutting table: 'Do I need a new view for every month?', answered by a smug tailor",
+    "breaks": [
+     "twelve copied views ZI_Sales_Jan ... ZI_Sales_Dec fill the rail, or every order is read and most are thrown away in a LOOP"
+    ],
+    "camera": [
+     "slow push-in on the pattern rail",
+     "crab right to the tailor at the slip",
+     "crab back left to the rail with a roll",
+     "travel right to the order slip",
+     "crab right with a counter-roll to the code card",
+     "pull-back drop to the cutting machine",
+     "pull-back travel to the dress form",
+     "wide crane-up pull-back over the whole shop"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push-in on the pattern rail",
+      "from": "dolly -0.12 roll -0.6 deg",
+      "to": "dolly -0.02",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "crab right to the tailor and the fresher",
+      "from": "rail x -1350",
+      "to": "x -700, dolly -0.16",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "crab back left to the rail with a slight roll",
+      "from": "x -700",
+      "to": "rail x -1470, dolly -0.06, roll 0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "term",
+      "move": "travel right and rise onto the order slip",
+      "from": "rail",
+      "to": "slip x 0, y -300, dolly 0.05",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "code",
+      "move": "crab right with a counter-roll to the code card",
+      "from": "slip",
+      "to": "code x 1500, dolly 0.02, roll -0.5 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "call",
+      "move": "pull-back drop to the cutting machine",
+      "from": "code card",
+      "to": "machine x 3000, y -150, dolly -0.1",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "insider",
+      "move": "pull-back travel right to the dress form",
+      "from": "machine",
+      "to": "dress form x 4370, dolly -0.14, roll 0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "recap",
+      "move": "wide crane-up pull-back over the whole shop",
+      "from": "dress form",
+      "to": "x 1450 y -390, dolly -1.0",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "the camera travels along one continuous cutting table: pattern rail, order slip, code card, cutting machine, dress form",
+     "the twelve copied patterns roll up into one fabric bolt and drop into the remnants bin",
+     "the slip's two boxes become the two parameter lines on the code card and the values in the machine's brackets"
+    ],
+    "typography": "heavy grotesk headlines revealed by a sliding yellow measuring tape with pink key words, paper pattern tags (plain words big, term small in mono), cream pattern-paper code cards in mono with pink $parameters",
+    "animations": {
+     "headline_reveal": "a yellow measuring tape slides out under each headline line and each word appears as the brass tape tip passes it",
+     "wrong_answer": "the twelve copied paper patterns roll up into one fabric bolt that tumbles into the remnants bin",
+     "object_entrance": "tags and pieces are pinned on with a pink-headed dressmaker pin that pokes in from above",
+     "emphasis": "a white zigzag tailor's chalk mark is drawn under the key token",
+     "labels": "arrow-shaped paper pattern tags with a dashed sewing line and a pin head",
+     "numbers": "a tape-measure readout where the yellow tape slides in until it shows the value"
+    },
+    "scenes": [
+     "hook: twelve copied monthly views on the rail",
+     "ask: fresher asks, tailor analogy one pattern, size first",
+     "break: twelve copies or read all and throw away in a LOOP, copies rolled into the bin",
+     "term: CDS parameter = values the view asks for, order slip p_from / p_to",
+     "code: with parameters + $parameters.p_from in WHERE",
+     "call: ABAP SQL zi_salesbydate( p_from = ..., p_to = ... ), only December pieces",
+     "insider: colon inside CDS, @Environment.systemField #SYSTEM_DATE fills sy-datum",
+     "recap: comment question, Day 12 teaser"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the problem first (twelve monthly copies or read-all-then-filter), then the term CDS parameter = values the view asks for, declared WITH PARAMETERS name : type and used as $parameters.name, passed in brackets in ABAP SQL / experienced: inside CDS the actual parameter is passed with a colon (view( p: value )) while ABAP SQL uses =; @Environment.systemField: #SYSTEM_DATE makes the parameter optional in ABAP SQL and passes sy-datum implicitly (ABAP keyword docs, CDS parameter annotations)"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "scenario",
+   "hook_formula": "client_says",
+   "time": "13:00",
+   "slug": "scenario-utc-date-one-day-earlier",
+   "tag": "REAL PROJECT SCENARIO",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#FFD23F",
+    "bg": "wine",
+    "captions": "toast",
+    "motion": "cut",
+    "sfx": "minimal",
+    "voice": "am_michael",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "d531e907"
+   },
+   "yt_title": "SAP ABAP Date One Day Early for US Users: UTC",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Client says: US users see yesterday's date.",
+     "spoken": "Client says: US users see yesterday's date."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Same order, same field. In Pune it says the twenty second. In New York, the twenty first. Why only them? the lead asks.",
+     "spoken": "Same order, same field. In Pune it says the 22nd. In New York, the 21st. \"Why only them?\" the lead asks."
+    },
+    {
+     "kind": "scene",
+     "scene": "junior",
+     "voiceover": "The junior checks the table. The date is right. He checks the date format in S U three. Also fine. So he blames the US team.",
+     "spoken": "The junior checks the table. The date is right. He checks the date format in SU3. Also fine. So he blames the US team."
+    },
+    {
+     "kind": "scene",
+     "scene": "cause",
+     "voiceover": "Think of New Year's Eve. London cheers at midnight. New York is still at seven in the evening, the day before. The interface saved a plain date as a moment: midnight in London.",
+     "spoken": "Think of New Year's Eve. London cheers at midnight. New York is still at 7 in the evening, the day before. The interface saved a plain date as a moment: midnight in London."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "That world base clock is called U T C. A time stamp is one moment on it. The screen shows it in your own time zone. India is ahead, still the twenty second. New York is five hours behind.",
+     "spoken": "That world base clock is called UTC. A timestamp is one moment on it. The screen shows it in your own time zone. India is ahead, still the 22nd. New York is 5 hours behind."
+    },
+    {
+     "kind": "scene",
+     "scene": "senior",
+     "voiceover": "A senior opens S E sixteen N and reads the raw value. Twenty second December, then six zeros. Midnight U T C. That's the clue.",
+     "spoken": "A senior opens SE16N and reads the raw value. 22 December, then six zeros. Midnight UTC. That's the clue."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "The fix. A calendar date stays a date, with no time zone at all. A real moment stays a U T C time stamp. Convert it with the user's zone: S Y zonlo.",
+     "spoken": "The fix. A calendar date stays a date, with no time zone at all. A real moment stays a UTC timestamp. Convert it with the user's zone: sy-zonlo."
+    },
+    {
+     "kind": "scene",
+     "scene": "insider",
+     "voiceover": "Insider tip. S Y datum is the server's date. S Y dat lo is the user's own date. For anything a user sees, use the user's date.",
+     "spoken": "Insider tip. sy-datum is the server's date. sy-datlo is the user's own date. For anything a user sees, use the user's date."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Dates stay dates, moments stay U T C. Which field holds the user's time zone? Comment it. Send this to the dev on your US rollout.",
+     "spoken": "Dates stay dates, moments stay UTC. Which field holds the user's time zone? Comment it. Send this to the dev on your US rollout."
+    }
+   ],
+   "caption": "Client says: US users see yesterday's date (SAP ABAP time zone bug, UTC timestamps)\n\nNew Year's Eve: London cheers at midnight while New York is still at 7 PM on the 31st. Save a plain date as midnight UTC and New York sees the day before.\n\n1. A calendar date (valid from, delivery date) stays TYPE d. No time zone.\n2. A real moment (created at, posted at) is a UTC timestamp: CONVERT TIME STAMP lv_ts TIME ZONE sy-zonlo INTO DATE lv_d TIME lv_t.\n3. The clue in SE16N: 20261222000000 = midnight UTC.\n4. sy-datum / sy-uzeit = the server's date and time; sy-datlo / sy-timlo = the user's, from the time zone in their user settings.\n\nWhich field holds the user's time zone? Comment it, and send this to the dev on your US rollout.",
+   "hashtags": [
+    "#sapabap",
+    "#abapdeveloper",
+    "#s4hana",
+    "#sapdeveloper"
+   ],
+   "creative": {
+    "concept": "The airport world-clock wall",
+    "metaphor": "a timestamp is one moment on the world's base clock (UTC): New Year's Eve is midnight in London but still 7 PM the day before in New York, so a plain date saved as midnight UTC shows a day early west of London",
+    "art": "wine-red airport departures hall with tall window bays, a far runway of lights behind glass, three cream world clocks (London, Pune, New York), a baggage conveyor with a rubber flap curtain, an SE16N screen, dark departures-style code boards with a yellow title strip, a steel check-in desk",
+    "palette": [
+     "#261018",
+     "#3A1824",
+     "#FFD23F",
+     "#F6EFE2",
+     "#7CC6FF"
+    ],
+    "hook_type": "client says: the world clock wall shows New York one day behind, headline 'US users see yesterday's date' printed on a boarding pass",
+    "first_frame": "the world-clock wall with London at 00:00 and its 22.12 date tile, headline 'US users see yesterday's date' sliding out of a boarding-pass printer slot",
+    "asker": "the project lead at gate 22 of the US rollout: 'Pune says 22nd, New York 21st. Why only them?'",
+    "breaks": [
+     "the junior checks the table (date right) and SU3 date format (fine), then blames the US team",
+     "the interface saved a plain date as midnight UTC, so New York (UTC-5) sees 7 PM on the 21st"
+    ],
+    "camera": [
+     "slow pull-back from the London clock",
+     "crab left to the gate lounge",
+     "slow creep right along the conveyor",
+     "long travel right back to the clock wall",
+     "settle with a counter-roll on the three clocks",
+     "crab right and push-in on the SE16N screen",
+     "pull-back crab to the code boards",
+     "pull-back drift right to the check-in desk",
+     "high crane-up pull-back over the whole hall"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow pull-back from the London clock",
+      "from": "dolly 0.06 roll 0.6 deg",
+      "to": "dolly -0.02",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "crab left to the gate lounge",
+      "from": "clock wall x 0",
+      "to": "gate x -1420, dolly -0.1, roll -0.5 deg",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "junior",
+      "move": "slow creep right along the conveyor",
+      "from": "x -1440",
+      "to": "x -1240, dolly 0",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "cause",
+      "move": "long travel right back to the clock wall",
+      "from": "gate",
+      "to": "clock wall x 0, dolly -0.18",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "settle with a counter-roll on the three clocks",
+      "from": "dolly -0.12",
+      "to": "dolly -0.16, roll -0.4 deg",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "senior",
+      "move": "crab right and push-in on the SE16N screen",
+      "from": "clock wall",
+      "to": "screen x 1550, dolly 0.06",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "fix",
+      "move": "pull-back crab to the code boards",
+      "from": "screen",
+      "to": "boards x 3050, dolly -0.08",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "insider",
+      "move": "pull-back drift right to the check-in desk",
+      "from": "boards",
+      "to": "desk x 4500, dolly -0.12, roll -0.6 deg",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "high crane-up pull-back over the whole hall",
+      "from": "desk",
+      "to": "x 1500 y -430, dolly -1.05",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous departures hall: gate lounge, world-clock wall, SE16N screen, code boards, check-in desk",
+     "the junior's checks ride the baggage belt out through the flap curtain",
+     "the London clock's midnight becomes the six zeros in the SE16N timestamp"
+    ],
+    "typography": "heavy grotesk headlines printed on cream boarding passes with a yellow tear-off stub, yellow luggage tags (plain words big, term small in mono), dark departures code boards in mono with yellow sy- fields",
+    "animations": {
+     "headline_reveal": "each headline line slides down out of a boarding-pass printer slot and its yellow perforated stub tears off and falls away",
+     "wrong_answer": "the junior's 'Blame the US team' card rides off on the baggage conveyor through the rubber flap curtain",
+     "object_entrance": "cards drop onto the moving belt with a small bump; desk clocks spring up from behind the counter",
+     "emphasis": "a row of yellow runway lights blinks on one by one under the key token",
+     "labels": "rounded luggage tags hanging on a dark strap loop",
+     "numbers": "world-clock hands sweep from twelve to the city's time, then the date tile appears"
+    },
+    "scenes": [
+     "hook: world clock wall, New York one day behind",
+     "ask: lead asks why only New York",
+     "junior: table OK, SU3 OK, blames the US team, cards ride off",
+     "cause: New Year's Eve analogy, date saved as midnight London",
+     "term: UTC = base clock, timestamp = a moment, Pune 05:30 22nd, New York 19:00 21st",
+     "senior: SE16N raw value 20261222000000",
+     "fix: a date stays TYPE d; a moment stays UTC, CONVERT TIME STAMP with sy-zonlo",
+     "insider: sy-datum server vs sy-datlo user",
+     "recap: comment question, send prompt"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the wrong date shown first with a concrete example (22nd in Pune, 21st in New York), then UTC as the world's base clock and a timestamp as one moment on it, then why the shift happens (midnight UTC = 19:00 previous day at UTC-5, 05:30 same day at UTC+5:30) and the fix / experienced: the SE16N clue of a midnight timestamp, keep pure dates as TYPE d, convert moments with CONVERT TIME STAMP ... TIME ZONE sy-zonlo, and sy-datum/sy-uzeit are server values while sy-datlo/sy-timlo/sy-zonlo are the user's (ABAP system fields docs)"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "debug_perf",
+   "hook_formula": "situation",
+   "time": "18:30",
+   "slug": "debug-breakpoint-at-exception",
+   "tag": "DEBUGGING & PERFORMANCE",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#FF4D4D",
+    "bg": "ember",
+    "captions": "boxed",
+    "motion": "horizontal",
+    "sfx": "punchy",
+    "voice": "am_michael",
+    "pace": "calm",
+    "grid": true,
+    "cuts": [],
+    "cast_seed": "2f495fb9"
+   },
+   "yt_title": "Breakpoint at Exception in SAP ABAP Debugger",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Something went wrong. But where?",
+     "spoken": "\"Something went wrong.\" But where?"
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Two A M, on call. Your teammate rings: the order save just says something went wrong. Which line broke?",
+     "spoken": "2 AM, on call. Your teammate rings: \"The order save just says something went wrong. Which line broke?\""
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "High up, a try block catches every error, and shows one friendly message. You set breakpoints in twenty places. Still nothing. The alarm beeps in the hall, but the smoke came from the kitchen.",
+     "spoken": "High up, a TRY block catches every error, and shows one friendly message. You set breakpoints in 20 places. Still nothing. The alarm beeps in the hall, but the smoke came from the kitchen."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "When code breaks, it throws an error object. That's called an exception. Where it's raised is the place you need. Not where it's caught.",
+     "spoken": "When code breaks, it throws an error object. That's called an exception. Where it's raised is the place you need. Not where it's caught."
+    },
+    {
+     "kind": "scene",
+     "scene": "tool",
+     "voiceover": "So in the debugger: breakpoints, breakpoint at, breakpoint at exception. Type the class, like C X S Y zero divide. C X root stops at every exception, even the standard ones.",
+     "spoken": "So in the debugger: Breakpoints, Breakpoint at, Breakpoint at Exception. Type the class, like CX_SY_ZERODIVIDE. CX_ROOT stops at every exception, even the standard ones."
+    },
+    {
+     "kind": "scene",
+     "scene": "hit",
+     "voiceover": "Save the order again. The debugger stops on the exact line that raised it. A price divided by a quantity of zero.",
+     "spoken": "Save the order again. The debugger stops on the exact line that raised it. A price divided by a quantity of 0."
+    },
+    {
+     "kind": "scene",
+     "scene": "insider",
+     "voiceover": "Insider tip. Catch C X root into a variable, and the object knows where it came from. Get source position gives you the program and the line. Log that, not just the message.",
+     "spoken": "Insider tip. CATCH cx_root INTO a variable, and the object knows where it came from. get_source_position gives you the program and the line. Log that, not just the message."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Stop where it's raised, not where it's caught. Which class catches every exception? Comment it. Send this to your on call teammate.",
+     "spoken": "Stop where it's raised, not where it's caught. Which class catches every exception? Comment it. Send this to your on-call teammate."
+    }
+   ],
+   "caption": "Something went wrong. But where? Breakpoint at exception in the SAP ABAP debugger\n\nThe alarm beeps in the hall (the CATCH block), but the fire is in the kitchen (the line that RAISED the exception).\n\n1. New debugger: Breakpoints > Breakpoint at > Breakpoint at Exception, enter the class (CX_SY_ZERODIVIDE, CX_SY_CONVERSION_NO_NUMBER or your ZCX_...).\n2. Run again: it stops on the raising line, not in the CATCH.\n3. CX_ROOT stops at every exception, also the ones standard code raises and handles itself. Use the exact class first.\n4. In code: CATCH cx_root INTO DATA(lx), then lx->get_source_position( ) gives program, include and line. Log it with lx->get_text( ).\n\nWhich class catches every exception? Comment it, and send this to your on-call teammate.",
+   "hashtags": [
+    "#sapabap",
+    "#abapdebugging",
+    "#abapdeveloper",
+    "#sapdeveloper"
+   ],
+   "creative": {
+    "concept": "The 2 AM house fire drill",
+    "metaphor": "the smoke alarm in the hall is the CATCH block that shows 'Something went wrong'; the fire started in the kitchen, the line that raised the exception; a breakpoint at exception is a camera on the matchstick",
+    "art": "dark ember-lit cut-away house on one long floor: a moonlit bedroom with a red 7-segment alarm clock, a hall with a beeping smoke alarm and the CATCH code card, a kitchen with stove flames and the raising METHOD card, a light-grey SAP debugger panel, a cream code card; near door frames blurred in front",
+    "palette": [
+     "#140C0A",
+     "#2A1A14",
+     "#FF4D4D",
+     "#FFB35C",
+     "#F7EEE2"
+    ],
+    "hook_type": "situation: the only error text is 'Something went wrong', headline 'But where?' lit by a torch beam",
+    "first_frame": "the hall at night: the smoke alarm on the ceiling and the CATCH cx_root card with MESSAGE 'Something went wrong', headline lit by a sweeping torch beam",
+    "asker": "an on-call teammate at 02:07 AM on the phone: 'The order save just says something went wrong. Which line broke?'",
+    "breaks": [
+     "CATCH cx_root high up turns every error into one friendly message; twenty breakpoints find nothing"
+    ],
+    "camera": [
+     "slow pull-back under the smoke alarm",
+     "crab left to the moonlit bedroom",
+     "long travel right back to the hall",
+     "crab right into the kitchen with a roll",
+     "pull-back travel to the debugger panel",
+     "rush back left and push-in on the raising line",
+     "long travel right to the code card",
+     "high crane-up pull-back over the whole house"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow pull-back under the smoke alarm",
+      "from": "dolly 0.08 roll -0.6 deg",
+      "to": "dolly 0",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "crab left to the moonlit bedroom",
+      "from": "hall x 0",
+      "to": "bedroom x -1450, dolly -0.08, roll 0.5 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "long travel right back to the hall",
+      "from": "bedroom",
+      "to": "hall x 0, dolly -0.1",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "crab right into the kitchen with a slight roll",
+      "from": "hall",
+      "to": "kitchen x 1500, dolly 0.02, roll -0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "tool",
+      "move": "pull-back travel to the debugger panel",
+      "from": "kitchen",
+      "to": "debugger x 3000, dolly -0.12",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "hit",
+      "move": "rush back left and push-in on the raising line",
+      "from": "debugger",
+      "to": "kitchen x 1470, y -440, dolly 0.1",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "insider",
+      "move": "long travel right to the code card",
+      "from": "kitchen",
+      "to": "code card x 4450, dolly -0.1",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "recap",
+      "move": "high crane-up pull-back over the whole house",
+      "from": "code card",
+      "to": "x 1450 y -450, dolly -1.05",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous cut-away house floor: bedroom, hall, kitchen, debugger panel, code card",
+     "smoke drifts from the kitchen into the hall and leads the camera to the fire",
+     "the kitchen fire becomes the highlighted raising line under the debugger's blue arrow"
+    ],
+    "typography": "heavy grotesk headlines on a dark board revealed by a sweeping torch beam with red key words, red fire-safety signs with a white inner border (plain words big, term small in mono), cream code cards in mono",
+    "animations": {
+     "headline_reveal": "a torch beam sweeps left to right across a dark board and each word lights up as the beam passes it",
+     "wrong_answer": "the twenty red breakpoint dots are blown out like candles, a thin smoke curl rising from each",
+     "object_entrance": "signs rise up from below like through a floor trapdoor; debugger menu items open one under the other",
+     "emphasis": "a warm torch spotlight circle lands on the key line",
+     "labels": "red fire-safety signs with a white inner border",
+     "numbers": "a red 7-segment alarm clock showing 02:07"
+    },
+    "scenes": [
+     "hook: 'Something went wrong.' But where?",
+     "ask: on-call teammate at 02:07",
+     "break: CATCH cx_root in the hall, twenty breakpoints blown out, smoke from the kitchen",
+     "term: exception = the error object, raised vs caught",
+     "tool: Breakpoints > Breakpoint at > Breakpoint at Exception, CX_SY_ZERODIVIDE, CX_ROOT noisy",
+     "hit: the debugger stops on rv_price = iv_total / iv_qty",
+     "insider: CATCH INTO lx, get_source_position, get_text",
+     "recap: comment question, send prompt"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the useless 'Something went wrong' message and twenty breakpoints first, then exception = the error object thrown where code breaks, raised vs caught, then the debugger menu path and a concrete division by a zero quantity / experienced: CX_ROOT as exception breakpoint also stops at exceptions that standard code raises and handles itself, so start with the exact class; CX_ROOT->GET_SOURCE_POSITION returns program_name, include_name and source_line of the raising point, worth logging instead of only get_text"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "time": "21:15",
+   "slug": "interview-bdc-call-transaction-vs-session-25d",
+   "tag": "SAP INTERVIEW",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#B7F34A",
+    "bg": "graphite",
+    "captions": "kinetic",
+    "motion": "tilt",
+    "sfx": "standard",
+    "voice": "am_michael",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "5c66d290"
+   },
+   "yt_title": "SAP ABAP Interview: BDC Call Transaction vs Session",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: call transaction or session method?",
+     "spoken": "Interviewer asks: call transaction or session method?"
+    },
+    {
+     "kind": "scene",
+     "scene": "wrong",
+     "voiceover": "Most freshers say: same thing, session is just slower. That answer flies straight out of the room.",
+     "spoken": "Most freshers say: \"Same thing, session is just slower.\" That answer flies straight out of the room."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "First, the term. Your program fills SAP screens for you, field by field, like a robot clerk. That's called B D C, batch data communication. You record the screens once in S H D B.",
+     "spoken": "First, the term. Your program fills SAP screens for you, field by field, like a robot clerk. That's called BDC, batch data communication. You record the screens once in SHDB."
+    },
+    {
+     "kind": "scene",
+     "scene": "analogy",
+     "voiceover": "Now picture a post office. A thousand forms to hand in. There are two ways in.",
+     "spoken": "Now picture a post office. A thousand forms to hand in. There are two ways in."
+    },
+    {
+     "kind": "scene",
+     "scene": "ct",
+     "voiceover": "One. The counter. The clerk enters each form right now, and you see the result at once. That's call transaction. Fast. But when a form fails, nobody keeps a note. You catch the messages yourself.",
+     "spoken": "1. The counter. The clerk enters each form right now, and you see the result at once. That's CALL TRANSACTION. Fast. But when a form fails, nobody keeps a note. You catch the messages yourself."
+    },
+    {
+     "kind": "scene",
+     "scene": "session",
+     "voiceover": "Two. The drop box. You drop all the forms in, and they're entered later, in S M thirty five. That's the session method. Slower, but every rejected form waits in a log. Fix it, and process it again.",
+     "spoken": "2. The drop box. You drop all the forms in, and they're entered later, in SM35. That's the session method. Slower, but every rejected form waits in a log. Fix it, and process it again."
+    },
+    {
+     "kind": "scene",
+     "scene": "code",
+     "voiceover": "In code: call transaction M M zero one, using your B D C table, mode N for no screens, messages into a table. For a session: B D C open group, insert, close group.",
+     "spoken": "In code: CALL TRANSACTION 'MM01' USING your BDC table, MODE 'N' for no screens, MESSAGES INTO a table. For a session: BDC_OPEN_GROUP, BDC_INSERT, BDC_CLOSE_GROUP."
+    },
+    {
+     "kind": "scene",
+     "scene": "hired",
+     "voiceover": "The line that gets you hired: call transaction runs now, and you handle the errors. A session runs later, with an automatic error log. And if a bappy exists, use the bappy first.",
+     "spoken": "The line that gets you hired: CALL TRANSACTION runs now, and you handle the errors. A session runs later, with an automatic error log. And if a BAPI exists, use the BAPI first."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Now, or later with a log. Which tee code processes the sessions? Comment it. Send this to someone with an SAP interview this week.",
+     "spoken": "Now, or later with a log. Which T-code processes the sessions? Comment it. Send this to someone with an SAP interview this week."
+    }
+   ],
+   "caption": "Interviewer asks: call transaction or session method? Most freshers say it's the same thing (SAP ABAP BDC interview)\n\nBDC = your program fills SAP screens for you, from a recording made in SHDB (the BDCDATA table: program, screen, field name, field value).\n\n1. CALL TRANSACTION 'MM01' USING lt_bdc MODE 'N' UPDATE 'S' MESSAGES INTO lt_msg: processed right now, one transaction at a time, fast; no log, you read lt_msg yourself.\n2. Session method: BDC_OPEN_GROUP, BDC_INSERT (one per transaction), BDC_CLOSE_GROUP; processed later in SM35, with an automatic log; errors can be corrected and processed again.\n3. Classic table: call transaction = synchronous processing, synchronous or asynchronous update; session = asynchronous processing, synchronous update.\n4. MODE 'A' shows all screens, 'E' only errors, 'N' none.\n\nThe line that gets you hired: now and you handle errors, or later with a log. If a BAPI exists, use the BAPI first.\n\nWhich T-code processes the sessions? Comment it. Send this to someone with an SAP interview this week.",
+   "hashtags": [
+    "#sapabap",
+    "#sapinterview",
+    "#abapdeveloper",
+    "#sapfresher"
+   ],
+   "creative": {
+    "concept": "The post office",
+    "metaphor": "a thousand forms to hand in: call transaction is the counter where the clerk enters each form now and keeps no note of failures; the session method is the drop box, entered later in SM35 with every rejected form waiting in a log tray",
+    "art": "graphite post-office hall with wainscot panels and far pendant lamps, an interview desk, a grey SAP screen MM01 with a BDCDATA table card, a counter window with glass and a red LED NOW SERVING display, a red Indian pillar post box, an SM35 sorting screen with a wooden log tray, cream code cards, kraft parcel labels tied with string",
+    "palette": [
+     "#15181C",
+     "#22272E",
+     "#B7F34A",
+     "#D8322E",
+     "#C9A26B",
+     "#F3EEE3"
+    ],
+    "hook_type": "interviewer: 'call transaction or session method?' printed on a sheet sliding out of an opening envelope",
+    "first_frame": "the interview desk with the parcel label 'BDC: call transaction vs session', headline 'Call transaction or session method?' sliding out of an envelope",
+    "asker": "a grey-haired interviewer at the desk asks; a fresher answers 'Same thing, session is just slower'",
+    "breaks": [
+     "the fresher's 'same thing, session is just slower' answer is folded into a paper plane and flies out of the room",
+     "at the counter one form fails and no note is kept"
+    ],
+    "camera": [
+     "slow pull-back from the interview desk",
+     "drift right with a roll on the fresher",
+     "travel right to the recorder booth",
+     "big pull-back to show the counter and the post box together",
+     "push-in on the counter window",
+     "crab right past the post box to the SM35 room",
+     "pull-back travel to the code desk",
+     "high crane-up over the whole hall for the hire line"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow pull-back from the interview desk",
+      "from": "dolly 0.05 roll 0.5 deg",
+      "to": "dolly -0.02",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "wrong",
+      "move": "drift right with a counter-roll on the fresher",
+      "from": "desk x -1550",
+      "to": "x -1390, dolly -0.05, roll -0.5 deg",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "term",
+      "move": "travel right to the recorder booth",
+      "from": "desk",
+      "to": "recorder x 0, dolly -0.02",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "analogy",
+      "move": "big pull-back to show the counter and the post box together",
+      "from": "recorder",
+      "to": "x 2300, dolly -0.5",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "ct",
+      "move": "push-in on the counter window with a roll",
+      "from": "dolly -0.5",
+      "to": "counter x 1550, dolly 0, roll 0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "session",
+      "move": "crab right past the post box to the SM35 room",
+      "from": "counter",
+      "to": "x 3500, dolly -0.18",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "code",
+      "move": "pull-back travel right to the code desk",
+      "from": "SM35 room",
+      "to": "code x 4550, dolly -0.02",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "hired",
+      "move": "high crane-up over the whole hall",
+      "from": "code desk",
+      "to": "x 1500 y -820, dolly -1.05",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "recap",
+      "move": "hold high and drift a little higher",
+      "from": "dolly -1.05",
+      "to": "y -840, dolly -1.1",
+      "easing": "linear",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "one continuous post-office hall: interview desk, recorder booth, counter, post box, SM35 room, code desk",
+     "the recorded BDCDATA rows become the forms carried to the counter and the drop box",
+     "the rejected forms in the log tray turn green and the PROCESSED display reaches 1000"
+    ],
+    "typography": "heavy grotesk headlines on cream envelope paper with dark-green key words over lime cancellation waves, kraft parcel labels (plain words big, term small in mono), cream code cards in mono",
+    "animations": {
+     "headline_reveal": "an envelope flap folds open and each headline line slides up out of the envelope",
+     "wrong_answer": "the fresher's answer card is folded into a paper plane and flies up out of frame",
+     "object_entrance": "forms slide through the mail slot and drop; code cards drop in from above",
+     "emphasis": "wavy lime postal cancellation lines sweep behind the key word or line",
+     "labels": "kraft parcel labels with a cream inner card, tied on a string",
+     "numbers": "a red-LED NOW SERVING token display counting up, and a PROCESSED counter reaching 1000"
+    },
+    "scenes": [
+     "hook: interviewer asks call transaction or session",
+     "wrong: 'same thing, session is just slower' folded into a paper plane",
+     "term: BDC = program fills screens, MM01 typed by itself, BDCDATA recorded in SHDB",
+     "analogy: post office, 1,000 forms, two ways in",
+     "ct: counter, now, no note kept, catch the messages",
+     "session: drop box, SM35, log tray, fix and process again",
+     "code: CALL TRANSACTION ... MODE 'N' MESSAGES INTO / BDC_OPEN_GROUP, BDC_INSERT, BDC_CLOSE_GROUP",
+     "hired: now + you handle errors vs later + automatic log, BAPI first",
+     "recap: comment question, send prompt"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: BDC explained first as a program that fills SAP screens field by field (recorded in SHDB, BDCDATA rows), then the counter vs drop box comparison with what happens to a failed form / experienced: CALL TRANSACTION ... MODE 'N' UPDATE 'S' MESSAGES INTO gives no log, so you must evaluate the BDCMSGCOLL table; sessions via BDC_OPEN_GROUP / BDC_INSERT / BDC_CLOSE_GROUP are processed in SM35 with a log and reprocessing; classic answer: call transaction = synchronous processing with sync or async update, session = asynchronous processing with synchronous update; prefer a BAPI when one exists"
+   }
+  }
+ ]
+}

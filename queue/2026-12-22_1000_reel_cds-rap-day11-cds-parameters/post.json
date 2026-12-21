@@ -1,0 +1,127 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-22",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "number",
+  "creative": {
+    "concept": "The tailor shop",
+    "metaphor": "a CDS view with parameters is a tailor with one shirt pattern who asks your size before he cuts; copying a view per month is keeping twelve ready-made sizes",
+    "art": "plum pinstripe tailor shop with a long cutting table and ruler edge, hanging paper shirt patterns on a brass rail, a pink-headed dressmaker pin, cream pattern-paper code cards with a dot grid, a cutting machine with a spinning blade, a dress form wrapped in a yellow measuring tape",
+    "palette": [
+      "#22142E",
+      "#4A2F5E",
+      "#FF5FA2",
+      "#F2B33D",
+      "#F3E9D2"
+    ],
+    "hook_type": "number: twelve copied monthly views hang on a rail, headline '12 monthly views? One is enough.'",
+    "first_frame": "the brass rail with the first copied paper pattern ZI_Sales_Jan, remnants bin below, headline '12 monthly views? One is enough.' drawn out by a measuring tape",
+    "asker": "a curious fresher at the cutting table: 'Do I need a new view for every month?', answered by a smug tailor",
+    "breaks": [
+      "twelve copied views ZI_Sales_Jan ... ZI_Sales_Dec fill the rail, or every order is read and most are thrown away in a LOOP"
+    ],
+    "camera": [
+      "slow push-in on the pattern rail",
+      "crab right to the tailor at the slip",
+      "crab back left to the rail with a roll",
+      "travel right to the order slip",
+      "crab right with a counter-roll to the code card",
+      "pull-back drop to the cutting machine",
+      "pull-back travel to the dress form",
+      "wide crane-up pull-back over the whole shop"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the pattern rail",
+        "from": "dolly -0.12 roll -0.6 deg",
+        "to": "dolly -0.02",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "crab right to the tailor and the fresher",
+        "from": "rail x -1350",
+        "to": "x -700, dolly -0.16",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "crab back left to the rail with a slight roll",
+        "from": "x -700",
+        "to": "rail x -1470, dolly -0.06, roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "travel right and rise onto the order slip",
+        "from": "rail",
+        "to": "slip x 0, y -300, dolly 0.05",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "code",
+        "move": "crab right with a counter-roll to the code card",
+        "from": "slip",
+        "to": "code x 1500, dolly 0.02, roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "call",
+        "move": "pull-back drop to the cutting machine",
+        "from": "code card",
+        "to": "machine x 3000, y -150, dolly -0.1",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "insider",
+        "move": "pull-back travel right to the dress form",
+        "from": "machine",
+        "to": "dress form x 4370, dolly -0.14, roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "recap",
+        "move": "wide crane-up pull-back over the whole shop",
+        "from": "dress form",
+        "to": "x 1450 y -390, dolly -1.0",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "the camera travels along one continuous cutting table: pattern rail, order slip, code card, cutting machine, dress form",
+      "the twelve copied patterns roll up into one fabric bolt and drop into the remnants bin",
+      "the slip's two boxes become the two parameter lines on the code card and the values in the machine's brackets"
+    ],
+    "typography": "heavy grotesk headlines revealed by a sliding yellow measuring tape with pink key words, paper pattern tags (plain words big, term small in mono), cream pattern-paper code cards in mono with pink $parameters",
+    "animations": {
+      "headline_reveal": "a yellow measuring tape slides out under each headline line and each word appears as the brass tape tip passes it",
+      "wrong_answer": "the twelve copied paper patterns roll up into one fabric bolt that tumbles into the remnants bin",
+      "object_entrance": "tags and pieces are pinned on with a pink-headed dressmaker pin that pokes in from above",
+      "emphasis": "a white zigzag tailor's chalk mark is drawn under the key token",
+      "labels": "arrow-shaped paper pattern tags with a dashed sewing line and a pin head",
+      "numbers": "a tape-measure readout where the yellow tape slides in until it shows the value"
+    },
+    "scenes": [
+      "hook: twelve copied monthly views on the rail",
+      "ask: fresher asks, tailor analogy one pattern, size first",
+      "break: twelve copies or read all and throw away in a LOOP, copies rolled into the bin",
+      "term: CDS parameter = values the view asks for, order slip p_from / p_to",
+      "code: with parameters + $parameters.p_from in WHERE",
+      "call: ABAP SQL zi_salesbydate( p_from = ..., p_to = ... ), only December pieces",
+      "insider: colon inside CDS, @Environment.systemField #SYSTEM_DATE fills sy-datum",
+      "recap: comment question, Day 12 teaser"
+    ]
+  },
+  "series_day": 11,
+  "yt_title": "CDS View with Parameters in SAP ABAP"
+}
