@@ -48,15 +48,15 @@ function clock(g, x, y, city, zone, hh, mm, date, k, col) {   // world clock: ha
 }
 function belt(g, x, y, w) { g.fillStyle = '#2A1A20'; rr(g, x - w / 2, y, w, 70, 20); g.fill(); g.fillStyle = 'rgba(255,255,255,0.08)'; for (let i = 0; i < w; i += 60) g.fillRect(x - w / 2 + i, y + 8, 4, 54);
   g.fillStyle = '#140A0E'; rr(g, x + w / 2 - 140, y - 300, 160, 300, 12); g.fill(); g.fillStyle = 'rgba(255,255,255,0.12)'; for (let i = 0; i < 6; i++) g.fillRect(x + w / 2 - 128 + i * 24, y - 280, 18, 270); }
-function card(g, x, y, s, sub, col, a = 1, rot = 0) { if (a <= 0) return; g.save(); g.translate(x, y); g.rotate(rot); g.globalAlpha = clamp(a * 3); lift(g, 8, 0.4); g.fillStyle = col; rr(g, -210, -60, 420, 120, 12); g.fill(); flat(g);
-  txt(g, s, 0, -14, 32, { color: INK, align: 'center', wt: 900 }); if (sub) txt(g, sub, 0, 24, 22, { color: 'rgba(28,18,22,0.7)', align: 'center', wt: 800, fam: 'JBMono' }); g.restore(); }
+function card(g, x, y, s, sub, col, a = 1, rot = 0) { if (a <= 0) return; g.save(); g.translate(x, y); g.rotate(rot); g.globalAlpha = clamp(a * 3); lift(g, 8, 0.4); g.fillStyle = col; rr(g, -160, -60, 320, 120, 12); g.fill(); flat(g);
+  txt(g, s, 0, -14, 25, { color: INK, align: 'center', wt: 900 }); if (sub) txt(g, sub, 0, 24, 22, { color: 'rgba(28,18,22,0.7)', align: 'center', wt: 800, fam: 'JBMono' }); g.restore(); }
 function gate(g, t) {   // the lounge: the junior's checks ride onto the belt and off through the curtain
   const x = GATE; g.fillStyle = '#140A0E'; rr(g, x - 560, -860, 1120, 120, 14); g.fill(); txt(g, 'GATE 22  ·  US ROLLOUT', x, -800, 36, { color: YEL, align: 'center', wt: 900, fam: 'JBMono', ls: 3 });
   belt(g, x + 60, 120, 1040);
   const out = at(C.blameW + 0.9, 1.6)(t);
   [['Table says 22.12', 'VBAK-VDATU', GRN, C.tableW], ['SU3 format: fine', 'DD.MM.YYYY', GRN, C.su3W], ['Blame the US team', 'junior guess', RED, C.blameW]].forEach(([s, sub, col, w], i) => {
     const a = at(w, 0.4)(t); if (a <= 0) return; const drop = lerp(-260, 0, Math.min(1, eo(a))), bump = Math.sin(clamp(a) * Math.PI) * -18;
-    const xx = x - 380 + i * 300 + out * 1200, yy = 50 + drop + bump - i * 0; card(g, xx, yy - (i === 2 ? 0 : 0), s, sub, col === RED ? '#FFC9CC' : '#D9F7E6', a * (1 - seg(out, 0.75, 1)), (i - 1) * 0.03); });
+    const xx = x - 330 + i * 330 + out * 1200, yy = 50 + drop + bump - i * 0; card(g, xx, yy - (i === 2 ? 0 : 0), s, sub, col === RED ? '#FFC9CC' : '#D9F7E6', a * (1 - seg(out, 0.75, 1)), (i - 1) * 0.03); });
 }
 function se16n(g, t) {   // the raw value on screen
   const x = SCR, y = -360, k = at(C.rawW, 0.9)(t); lift(g, 18, 0.45); g.fillStyle = '#E9EDF2'; rr(g, x - 470, y - 300, 940, 600, 12); g.fill(); flat(g);
@@ -114,13 +114,13 @@ function vs(g, y, a, left, right) { if (a <= 0) return; g.save(); g.globalAlpha 
 
 function draw(g, t) {
   g.save(); g.setTransform(1, 0, 0, 1, 0, 0);
-  const keys = [[0, { x: CLK, y: -330, dolly: 0.06, rot: 0.01 }], [C.s2 - 0.2, { x: CLK, y: -320, dolly: -0.02, rot: 0 }, 'o'],
-    [C.s2 + 1.0, { x: GATE + 80, y: -260, dolly: -0.1, rot: -0.008 }, 'io'], [C.s3 - 0.2, { x: GATE + 60, y: -250, dolly: -0.06, rot: -0.008 }, 'lin'],
-    [C.s3 + 0.6, { x: GATE + 160, y: -200, dolly: -0.04, rot: 0 }, 'o'], [C.s4 - 0.2, { x: GATE + 260, y: -200, dolly: 0.0 }, 'lin'],
-    [C.s4 + 1.2, { x: CLK, y: -320, dolly: -0.18, rot: 0.006 }, 'io'], [C.s5 - 0.2, { x: CLK, y: -320, dolly: -0.12 }, 'lin'],
-    [C.s5 + 0.8, { x: CLK, y: -340, dolly: -0.16, rot: -0.006 }, 'o'], [C.s6 - 0.2, { x: CLK, y: -340, dolly: -0.1 }, 'lin'],
+  const keys = [[0, { x: CLK, y: -300, dolly: -0.1, rot: 0.01 }], [C.s2 - 0.2, { x: CLK, y: -290, dolly: -0.16, rot: 0 }, 'o'],
+    [C.s2 + 1.0, { x: GATE, y: -200, dolly: -0.34, rot: -0.008 }, 'io'], [C.s3 - 0.2, { x: GATE, y: -200, dolly: -0.3, rot: -0.008 }, 'lin'],
+    [C.s3 + 0.6, { x: GATE + 40, y: -180, dolly: -0.3, rot: 0 }, 'o'], [C.s4 - 0.2, { x: GATE + 120, y: -180, dolly: -0.26 }, 'lin'],
+    [C.s4 + 1.2, { x: CLK, y: -260, dolly: -0.18, rot: 0.006 }, 'io'], [C.s5 - 0.2, { x: CLK, y: -260, dolly: -0.14 }, 'lin'],
+    [C.s5 + 0.8, { x: CLK, y: -260, dolly: -0.18, rot: -0.006 }, 'o'], [C.s6 - 0.2, { x: CLK, y: -260, dolly: -0.15 }, 'lin'],
     [C.s6 + 1.1, { x: SCR, y: -330, dolly: 0.0, rot: 0.01 }, 'io'], [C.s7 - 0.2, { x: SCR + 40, y: -330, dolly: 0.06 }, 'lin'],
-    [C.s7 + 1.1, { x: CODE, y: -330, dolly: -0.08, rot: 0 }, 'io'], [C.s8 - 0.2, { x: CODE, y: -330, dolly: -0.03 }, 'lin'],
+    [C.s7 + 1.1, { x: CODE, y: -250, dolly: -0.18, rot: 0 }, 'io'], [C.s8 - 0.2, { x: CODE, y: -250, dolly: -0.15 }, 'lin'],
     [C.s8 + 1.2, { x: DESK, y: -250, dolly: -0.12, rot: -0.01 }, 'o'], [C.s9 - 0.2, { x: DESK, y: -250, dolly: -0.06, rot: -0.01 }, 'lin'],
     [C.s9 + 2.0, { x: 1500, y: -420, dolly: -1.0, rot: 0 }, 'io'], [C.end, { x: 1500, y: -430, dolly: -1.05 }]];
   const cam = camAt(keys, t);
@@ -131,9 +131,9 @@ function draw(g, t) {
     // clock wall
     g2.fillStyle = '#140A0E'; rr(g2, CLK - 560, -880, 1120, 90, 14); g2.fill(); txt(g2, 'WORLD CLOCK  ·  22 DEC', CLK, -835, 32, { color: YEL, align: 'center', wt: 900, fam: 'JBMono', ls: 3 });
     clock(g2, CLK, -560, 'London', 'UTC +0', 0, 0, '22.12', t < C.s4 ? 1 : at(C.utcW, 1.2)(t), YEL);
-    clock(g2, CLK - 330, -110, 'Pune', 'IST +5:30', 5, 30, '22.12', at(C.indiaW, 1.2)(t), GRN);
-    clock(g2, CLK + 330, -110, 'New York', 'EST -5', 19, 0, '21.12', at(C.nyW, 1.2)(t), RED);
-    ltag(g2, CLK, 220 + 40, "The world's base clock", 'UTC  ·  a timestamp = a moment on it', at(C.baseW)(t), -0.015);
+    clock(g2, CLK - 330, -110, 'Pune', 'IST +5:30', 5, 30, '22.12', t < C.s2 ? 1 : at(C.indiaW, 1.2)(t), GRN);
+    clock(g2, CLK + 330, -110, 'New York', 'EST -5', 19, 0, '21.12', t < C.s2 ? 1 : at(C.nyW, 1.2)(t), RED);
+    ltag(g2, CLK, 200, "The world's base clock", 'UTC  ·  a timestamp = a moment on it', at(C.baseW)(t), -0.015);
     se16n(g2, t);
     const fixd = t > C.dateW;
     board(g2, CODE, -620, 'WRONG  ·  INTERFACE', ["CONVERT DATE lv_date TIME '000000'", "  INTO TIME STAMP lv_ts TIME ZONE 'UTC'."], { w: 980, px: 27, bad: i => (t > C.dateW ? seg(t, C.dateW, C.dateW + 0.6) : 0) });
@@ -141,8 +141,8 @@ function draw(g, t) {
     board(g2, CODE, 170, 'RIGHT  ·  A MOMENT: USER ZONE', ['CONVERT TIME STAMP lv_ts', '  TIME ZONE sy-zonlo', '  INTO DATE lv_d TIME lv_t.'], { w: 980, px: 27, a: at(C.momentW)(t), hot: (i, tk) => (i === 1 && tk === 'sy-zonlo' ? at(C.zoneW, 0.8)(t) : 0) });
     desk(g2, t);
     // cast: lead (asker), junior, senior
-    if (t < C.s4 + 1.0) { actor(g2, GATE - 560, FL - 170, 1.25, t, 'boss', SEED(), { pose: t < C.s3 ? 'point' : 'cross', mood: t < C.s3 ? 'angry' : 'neutral', look: 1, talk: t > C.s2 && t < C.s2 + 2.5 });
-      actor(g2, GATE + 560, FL - 170, 1.2, t, 'dev', SEED() + 'jr', { pose: t > C.blameW ? 'shrug' : 'type', mood: t > C.blameW ? 'sweat' : 'think', look: -1 }); }
+    if (t < C.s4 + 1.0) { actor(g2, GATE - 600, FL - 170, 1.25, t, 'boss', SEED(), { pose: t < C.s3 ? 'point' : 'cross', mood: t < C.s3 ? 'angry' : 'neutral', look: 1, talk: t > C.s2 && t < C.s2 + 2.5 });
+      actor(g2, GATE + 600, FL - 170, 1.2, t, 'dev', SEED() + 'jr', { pose: t > C.blameW ? 'shrug' : 'type', mood: t > C.blameW ? 'sweat' : 'think', look: -1 }); }
     if (t > C.s6 && t < C.s7 + 0.6) actor(g2, SCR - 620, FL - 170, 1.2, t, 'dev', SEED() + 'sr', { pose: 'point', mood: 'smug', look: 1, alpha: seg(t, C.s6, C.s6 + 0.5) });
   });
   layer(g, cam, 0.6, g2 => { g2.fillStyle = 'rgba(20,10,14,0.7)'; [[-1900, 1120], [1500, 1180], [4300, 1100]].forEach(([x, y]) => { rr(g2, x - 260, y, 520, 420, 40); g2.fill(); g2.fillRect(x - 200, y - 140, 26, 160); }); }, { dof: 0.8 });   // foreground trolleys, blurred
@@ -153,7 +153,7 @@ function draw(g, t) {
   else if (t < C.s5) headline(g, ['A date saved', 'as a moment'], 150, 80, t, C.s4, ['moment']);
   else if (t < C.s6) headline(g, ['Same moment,', 'different date'], 150, 80, t, C.s5, ['different']);
   else if (t < C.s7) headline(g, ['The clue:', 'six zeros'], 150, 82, t, C.s6, ['zeros']);
-  else if (t < C.s8) { headline(g, ['Dates stay dates.', 'Moments stay UTC.'], 150, 74, t, C.s7, ['dates.', 'utc.']); vs(g, 560, at(C.momentW, 0.6)(t), ['date -> UTC', 'NY sees 21.12'], ['date stays d', 'everyone 22.12']); }
+  else if (t < C.s8) { headline(g, ['Dates stay dates.', 'Moments stay UTC.'], 150, 74, t, C.s7, ['dates.', 'utc.']); }
   else if (t < C.s9) headline(g, ['Insider:', 'datum vs datlo'], 150, 82, t, C.s8, ['datlo']);
   else { headline(g, ['Dates stay dates,', 'moments stay UTC'], 150, 74, t, C.s9, ['utc']);
     chip(g, 1180, "Which field holds the user's time zone?", at(C.cmW - 0.1)(t), YEL, INK, 30);

@@ -214,7 +214,8 @@
   "Scenario: Excel material 12 not found, leading zeros (ALPHA / MATN1)",
   "SAP Name Decoder EP 2: SD tables (VBAK, VBAP, VBEP, VBPA, VBFA, VBKD, LIKP/LIPS)",
   "Interview: SAP memory vs ABAP memory",
-  "CDS & RAP Day 11: CDS parameters (with parameters, $parameters, colon in CDS, #SYSTEM_DATE)"
+  "CDS & RAP Day 11: CDS parameters (with parameters, $parameters, colon in CDS, #SYSTEM_DATE)",
+  "Scenario: US users see yesterday's date (date saved as midnight UTC; TYPE d, CONVERT TIME STAMP with sy-zonlo, sy-datlo)"
  ],
  "recent_formats": {
   "reel": [
@@ -1878,7 +1879,7 @@
    "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
   },
   "scenario": {
-   "next": 9
+   "next": 10
   },
   "debug": {
    "next": 8

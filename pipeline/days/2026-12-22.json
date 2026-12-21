@@ -335,8 +335,8 @@
      {
       "shot": "hook",
       "move": "slow pull-back from the London clock",
-      "from": "dolly 0.06 roll 0.6 deg",
-      "to": "dolly -0.02",
+      "from": "dolly -0.1 roll 0.6 deg",
+      "to": "dolly -0.16",
       "easing": "ease-out",
       "speed": "slow"
      },
@@ -344,7 +344,7 @@
       "shot": "ask",
       "move": "crab left to the gate lounge",
       "from": "clock wall x 0",
-      "to": "gate x -1420, dolly -0.1, roll -0.5 deg",
+      "to": "gate x -1500, dolly -0.34, roll -0.5 deg",
       "easing": "ease-in-out",
       "speed": "fast"
      },

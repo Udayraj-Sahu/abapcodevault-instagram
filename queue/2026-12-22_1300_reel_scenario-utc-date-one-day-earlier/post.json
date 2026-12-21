@@ -1,0 +1,137 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-22",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "The airport world-clock wall",
+    "metaphor": "a timestamp is one moment on the world's base clock (UTC): New Year's Eve is midnight in London but still 7 PM the day before in New York, so a plain date saved as midnight UTC shows a day early west of London",
+    "art": "wine-red airport departures hall with tall window bays, a far runway of lights behind glass, three cream world clocks (London, Pune, New York), a baggage conveyor with a rubber flap curtain, an SE16N screen, dark departures-style code boards with a yellow title strip, a steel check-in desk",
+    "palette": [
+      "#261018",
+      "#3A1824",
+      "#FFD23F",
+      "#F6EFE2",
+      "#7CC6FF"
+    ],
+    "hook_type": "client says: the world clock wall shows New York one day behind, headline 'US users see yesterday's date' printed on a boarding pass",
+    "first_frame": "the world-clock wall with London at 00:00 and its 22.12 date tile, headline 'US users see yesterday's date' sliding out of a boarding-pass printer slot",
+    "asker": "the project lead at gate 22 of the US rollout: 'Pune says 22nd, New York 21st. Why only them?'",
+    "breaks": [
+      "the junior checks the table (date right) and SU3 date format (fine), then blames the US team",
+      "the interface saved a plain date as midnight UTC, so New York (UTC-5) sees 7 PM on the 21st"
+    ],
+    "camera": [
+      "slow pull-back from the London clock",
+      "crab left to the gate lounge",
+      "slow creep right along the conveyor",
+      "long travel right back to the clock wall",
+      "settle with a counter-roll on the three clocks",
+      "crab right and push-in on the SE16N screen",
+      "pull-back crab to the code boards",
+      "pull-back drift right to the check-in desk",
+      "high crane-up pull-back over the whole hall"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-back from the London clock",
+        "from": "dolly -0.1 roll 0.6 deg",
+        "to": "dolly -0.16",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "crab left to the gate lounge",
+        "from": "clock wall x 0",
+        "to": "gate x -1500, dolly -0.34, roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "junior",
+        "move": "slow creep right along the conveyor",
+        "from": "x -1440",
+        "to": "x -1240, dolly 0",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "cause",
+        "move": "long travel right back to the clock wall",
+        "from": "gate",
+        "to": "clock wall x 0, dolly -0.18",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "settle with a counter-roll on the three clocks",
+        "from": "dolly -0.12",
+        "to": "dolly -0.16, roll -0.4 deg",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "senior",
+        "move": "crab right and push-in on the SE16N screen",
+        "from": "clock wall",
+        "to": "screen x 1550, dolly 0.06",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "pull-back crab to the code boards",
+        "from": "screen",
+        "to": "boards x 3050, dolly -0.08",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "insider",
+        "move": "pull-back drift right to the check-in desk",
+        "from": "boards",
+        "to": "desk x 4500, dolly -0.12, roll -0.6 deg",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "high crane-up pull-back over the whole hall",
+        "from": "desk",
+        "to": "x 1500 y -430, dolly -1.05",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous departures hall: gate lounge, world-clock wall, SE16N screen, code boards, check-in desk",
+      "the junior's checks ride the baggage belt out through the flap curtain",
+      "the London clock's midnight becomes the six zeros in the SE16N timestamp"
+    ],
+    "typography": "heavy grotesk headlines printed on cream boarding passes with a yellow tear-off stub, yellow luggage tags (plain words big, term small in mono), dark departures code boards in mono with yellow sy- fields",
+    "animations": {
+      "headline_reveal": "each headline line slides down out of a boarding-pass printer slot and its yellow perforated stub tears off and falls away",
+      "wrong_answer": "the junior's 'Blame the US team' card rides off on the baggage conveyor through the rubber flap curtain",
+      "object_entrance": "cards drop onto the moving belt with a small bump; desk clocks spring up from behind the counter",
+      "emphasis": "a row of yellow runway lights blinks on one by one under the key token",
+      "labels": "rounded luggage tags hanging on a dark strap loop",
+      "numbers": "world-clock hands sweep from twelve to the city's time, then the date tile appears"
+    },
+    "scenes": [
+      "hook: world clock wall, New York one day behind",
+      "ask: lead asks why only New York",
+      "junior: table OK, SU3 OK, blames the US team, cards ride off",
+      "cause: New Year's Eve analogy, date saved as midnight London",
+      "term: UTC = base clock, timestamp = a moment, Pune 05:30 22nd, New York 19:00 21st",
+      "senior: SE16N raw value 20261222000000",
+      "fix: a date stays TYPE d; a moment stays UTC, CONVERT TIME STAMP with sy-zonlo",
+      "insider: sy-datum server vs sy-datlo user",
+      "recap: comment question, send prompt"
+    ]
+  },
+  "yt_title": "SAP ABAP Date One Day Early for US Users: UTC"
+}

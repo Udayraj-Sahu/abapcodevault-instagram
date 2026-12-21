@@ -1,0 +1,12 @@
+Client says: US users see yesterday's date (SAP ABAP time zone bug, UTC timestamps)
+
+New Year's Eve: London cheers at midnight while New York is still at 7 PM on the 31st. Save a plain date as midnight UTC and New York sees the day before.
+
+1. A calendar date (valid from, delivery date) stays TYPE d. No time zone.
+2. A real moment (created at, posted at) is a UTC timestamp: CONVERT TIME STAMP lv_ts TIME ZONE sy-zonlo INTO DATE lv_d TIME lv_t.
+3. The clue in SE16N: 20261222000000 = midnight UTC.
+4. sy-datum / sy-uzeit = the server's date and time; sy-datlo / sy-timlo = the user's, from the time zone in their user settings.
+
+Which field holds the user's time zone? Comment it, and send this to the dev on your US rollout.
+
+#sapabap #abapdeveloper #s4hana #sapdeveloper
