@@ -1,0 +1,126 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-22",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The 2 AM house fire drill",
+    "metaphor": "the smoke alarm in the hall is the CATCH block that shows 'Something went wrong'; the fire started in the kitchen, the line that raised the exception; a breakpoint at exception is a camera on the matchstick",
+    "art": "dark ember-lit cut-away house on one long floor: a moonlit bedroom with a red 7-segment alarm clock, a hall with a beeping smoke alarm and the CATCH code card, a kitchen with stove flames and the raising METHOD card, a light-grey SAP debugger panel, a cream code card; near door frames blurred in front",
+    "palette": [
+      "#140C0A",
+      "#2A1A14",
+      "#FF4D4D",
+      "#FFB35C",
+      "#F7EEE2"
+    ],
+    "hook_type": "situation: the only error text is 'Something went wrong', headline 'But where?' lit by a torch beam",
+    "first_frame": "the hall at night: the smoke alarm on the ceiling and the CATCH cx_root card with MESSAGE 'Something went wrong', headline lit by a sweeping torch beam",
+    "asker": "an on-call teammate at 02:07 AM on the phone: 'The order save just says something went wrong. Which line broke?'",
+    "breaks": [
+      "CATCH cx_root high up turns every error into one friendly message; twenty breakpoints find nothing"
+    ],
+    "camera": [
+      "slow pull-back under the smoke alarm",
+      "crab left to the moonlit bedroom",
+      "long travel right back to the hall",
+      "crab right into the kitchen with a roll",
+      "pull-back travel to the debugger panel",
+      "rush back left and push-in on the raising line",
+      "long travel right to the code card",
+      "high crane-up pull-back over the whole house"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-back under the smoke alarm",
+        "from": "dolly 0.08 roll -0.6 deg",
+        "to": "dolly 0",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "crab left to the moonlit bedroom",
+        "from": "hall x 0",
+        "to": "bedroom x -1450, dolly -0.08, roll 0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "long travel right back to the hall",
+        "from": "bedroom",
+        "to": "hall x 0, dolly -0.1",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "crab right into the kitchen with a slight roll",
+        "from": "hall",
+        "to": "kitchen x 1500, dolly 0.02, roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tool",
+        "move": "pull-back travel to the debugger panel",
+        "from": "kitchen",
+        "to": "debugger x 3000, dolly -0.12",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "hit",
+        "move": "rush back left and push-in on the raising line",
+        "from": "debugger",
+        "to": "kitchen x 1470, y -440, dolly 0.1",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "insider",
+        "move": "long travel right to the code card",
+        "from": "kitchen",
+        "to": "code card x 4450, dolly -0.1",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "recap",
+        "move": "high crane-up pull-back over the whole house",
+        "from": "code card",
+        "to": "x 1450 y -450, dolly -1.05",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "one continuous cut-away house floor: bedroom, hall, kitchen, debugger panel, code card",
+      "smoke drifts from the kitchen into the hall and leads the camera to the fire",
+      "the kitchen fire becomes the highlighted raising line under the debugger's blue arrow"
+    ],
+    "typography": "heavy grotesk headlines on a dark board revealed by a sweeping torch beam with red key words, red fire-safety signs with a white inner border (plain words big, term small in mono), cream code cards in mono",
+    "animations": {
+      "headline_reveal": "a torch beam sweeps left to right across a dark board and each word lights up as the beam passes it",
+      "wrong_answer": "the twenty red breakpoint dots are blown out like candles, a thin smoke curl rising from each",
+      "object_entrance": "signs rise up from below like through a floor trapdoor; debugger menu items open one under the other",
+      "emphasis": "a warm torch spotlight circle lands on the key line",
+      "labels": "red fire-safety signs with a white inner border",
+      "numbers": "a red 7-segment alarm clock showing 02:07"
+    },
+    "scenes": [
+      "hook: 'Something went wrong.' But where?",
+      "ask: on-call teammate at 02:07",
+      "break: CATCH cx_root in the hall, twenty breakpoints blown out, smoke from the kitchen",
+      "term: exception = the error object, raised vs caught",
+      "tool: Breakpoints > Breakpoint at > Breakpoint at Exception, CX_SY_ZERODIVIDE, CX_ROOT noisy",
+      "hit: the debugger stops on rv_price = iv_total / iv_qty",
+      "insider: CATCH INTO lx, get_source_position, get_text",
+      "recap: comment question, send prompt"
+    ]
+  },
+  "yt_title": "Breakpoint at Exception in SAP ABAP Debugger"
+}

@@ -128,8 +128,8 @@ function draw(g, t) {
   g.fillStyle = NIGHT; g.fillRect(0, 0, W, H); keyLight(g, { x: 240, y: 260, r: 1400, warm: 'rgba(255,170,100,0.12)' });
   layer(g, cam, 1.8, g2 => { g2.fillStyle = '#0C0705'; g2.fillRect(-4600, -3000, 14000, 3600); g2.fillStyle = 'rgba(255,240,220,0.5)'; for (let i = 0; i < 90; i++) { const x = -4600 + (i * 157) % 14000, y = -2900 + (i * 389) % 1600; g2.fillRect(x, y, 3, 3); } }, { dof: 0.4 });   // night sky
   layer(g, cam, 1, g2 => { house(g2); bedroom(g2, t); hall(g2, t); kitchen(g2, t); debuggerPanel(g2, t); codeCard(g2, t);
-    sign(g2, KIT, 200, 'Exception = the error object', 'thrown here: RAISED', at(C.objW)(t), 0.015);
-    sign(g2, HALL, 210, 'The alarm, not the fire', 'CATCH cx_root', at(C.alarmW)(t), -0.015);
+    if (t < C.s5 + 0.6) sign(g2, KIT, 120, 'Exception = the error object', 'thrown here: RAISED', at(C.objW)(t), 0.015);
+    if (t < C.s4 + 0.6) sign(g2, HALL, 40, 'The alarm, not the fire', 'CATCH cx_root', at(C.alarmW)(t), -0.015);
     sign(g2, CODE, 120, 'Where did it come from?', 'get_source_position( )', at(C.posW)(t), 0.01, '#1E6B45');
     if (t < C.s3 + 1.0) actor(g2, BED - 120, FL - 170, 1.25, t, 'dev', SEED(), { pose: 'shrug', mood: t < C.s2 + 1.5 ? 'sweat' : 'think', look: 1, talk: t > C.s2 && t < C.s2 + 2.8 });
     if (t > C.s5 && t < C.s7 + 0.4) actor(g2, DBG - 640, FL - 170, 1.2, t, 'dev', SEED() + 'b', { pose: t > C.hitW ? 'cheer' : 'type', mood: t > C.hitW ? 'happy' : 'neutral', look: 1, alpha: seg(t, C.s5, C.s5 + 0.5) });
@@ -140,7 +140,7 @@ function draw(g, t) {
   else if (t < C.s4) headline(g, ['The alarm is in the hall.', 'The fire is not.'], 150, 66, t, C.s3, ['fire']);
   else if (t < C.s5) headline(g, ['Raised here,', 'caught far away'], 150, 80, t, C.s4, ['raised']);
   else if (t < C.s6) headline(g, ['Breakpoint at', 'exception'], 150, 84, t, C.s5, ['exception']);
-  else if (t < C.s7) { headline(g, ['It stops on', 'the exact line'], 150, 80, t, C.s6, ['exact']); vs(g, 560, at(C.hitW, 0.6)(t), ['20 breakpoints', 'still guessing'], ['1 exception bp', 'the raising line']); }
+  else if (t < C.s7) { headline(g, ['It stops on', 'the exact line'], 150, 80, t, C.s6, ['exact']); }
   else if (t < C.s8) headline(g, ['The object knows', 'where it came from'], 150, 72, t, C.s7, ['knows']);
   else { headline(g, ["Stop where it's raised,", "not where it's caught"], 150, 66, t, C.s8, ["raised,"]);
     chip(g, 1180, 'Which class catches every exception?', at(C.cmW - 0.1)(t), RED, '#FFFFFF', 30);

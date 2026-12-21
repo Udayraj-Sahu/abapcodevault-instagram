@@ -1,0 +1,12 @@
+Something went wrong. But where? Breakpoint at exception in the SAP ABAP debugger
+
+The alarm beeps in the hall (the CATCH block), but the fire is in the kitchen (the line that RAISED the exception).
+
+1. New debugger: Breakpoints > Breakpoint at > Breakpoint at Exception, enter the class (CX_SY_ZERODIVIDE, CX_SY_CONVERSION_NO_NUMBER or your ZCX_...).
+2. Run again: it stops on the raising line, not in the CATCH.
+3. CX_ROOT stops at every exception, also the ones standard code raises and handles itself. Use the exact class first.
+4. In code: CATCH cx_root INTO DATA(lx), then lx->get_source_position( ) gives program, include and line. Log it with lx->get_text( ).
+
+Which class catches every exception? Comment it, and send this to your on-call teammate.
+
+#sapabap #abapdebugging #abapdeveloper #sapdeveloper

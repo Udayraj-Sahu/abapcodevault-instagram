@@ -215,7 +215,8 @@
   "SAP Name Decoder EP 2: SD tables (VBAK, VBAP, VBEP, VBPA, VBFA, VBKD, LIKP/LIPS)",
   "Interview: SAP memory vs ABAP memory",
   "CDS & RAP Day 11: CDS parameters (with parameters, $parameters, colon in CDS, #SYSTEM_DATE)",
-  "Scenario: US users see yesterday's date (date saved as midnight UTC; TYPE d, CONVERT TIME STAMP with sy-zonlo, sy-datlo)"
+  "Scenario: US users see yesterday's date (date saved as midnight UTC; TYPE d, CONVERT TIME STAMP with sy-zonlo, sy-datlo)",
+  "Debug: breakpoint at exception (stop where it is raised, CX_SY_ZERODIVIDE, CX_ROOT noisy, get_source_position)"
  ],
  "recent_formats": {
   "reel": [
@@ -1882,9 +1883,9 @@
    "next": 10
   },
   "debug": {
-   "next": 8
+   "next": 9
   },
-  "slot1830": "debug",
+  "slot1830": "decode",
   "decode": {
    "next": 3
   }
