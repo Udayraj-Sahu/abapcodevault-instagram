@@ -835,3 +835,18 @@ The viewer should stop scrolling, enjoy watching, understand the subject, and re
    - Record it in the creative block: "asker" (who asks), "breaks" (the problem shown before each term).
    This is HOW the reel teaches; the look (world, palette, camera, animations) still changes every reel under rules 8-9
    and the repetition check.
+13. **Isometric map camera (user decision 22 Dec 2026, learned from an isometric SAP explainer reel; default camera style for new reels):**
+   - **One big isometric board, many stations.** The whole reel lives on ONE isometric map (3/4 top-down, like a strategy
+     game). Each step of the script is a small diorama on that board (an interview table, number blocks, a warehouse, a
+     plant). Build it with the _depth.js kit: isoPt, isoBox (solid extruded blocks), isoTile (diorama bases), isoGrid,
+     isoCam (camera target for a station).
+   - **The camera glides between stations instead of cutting**, one continuous journey; earlier stations stay visible and
+     softly blurred at the frame edges (use layer dof / low-res depth blur, not glow). On each station a slow push-in or a
+     small orbit-like drift.
+   - **NO glow, NO bloom, NO neon light effects** (user: "dont use glow"). Clean solid faces: top face light, side faces
+     shaded darker, a thin crisp edge line. Depth comes from shading, soft drop shadows and blur only.
+   - Characters (cast.js actor) stand on the board like game pieces; text panels stay in screen space, never on the board.
+   - Do NOT copy the reference look: never their dark-navy-neon palette with the same top-left headline + bottom glass
+     card layout. Palette, board material (paper, wood, concrete, felt, plastic toy...) and diorama props change every
+     reel (rules 8-9 and the repetition check still apply). No progress bar (rule 5).
+   - Record it in the creative block: "camera": include "isometric map glide", and list the stations in camera_paths.

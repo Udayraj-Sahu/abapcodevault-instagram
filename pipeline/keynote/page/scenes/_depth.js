@@ -64,3 +64,24 @@ export const TR = {
 
 // morph (8 Dec 2026): blend between two shapes' point lists (same length), so one object can become the next idea
 export const morph = (A, B, k) => A.map((p, i) => [p[0] + (B[i][0] - p[0]) * k, p[1] + (B[i][1] - p[1]) * k]);
+
+// ── Isometric map kit (user decision 22 Dec 2026): one big isometric board, the camera glides between dioramas. NO glow/bloom.
+// World coords: x to the right-down, y to the left-down, z up (world units). isoPt maps them to the 2D world layer.
+export const ISO = { a: Math.PI / 6, s: 1 };
+export const isoPt = (x, y, z = 0) => [(x - y) * Math.cos(ISO.a) * ISO.s, ((x + y) * Math.sin(ISO.a) - z) * ISO.s];
+const shade = (hex, f) => { const n = parseInt(hex.slice(1), 16), c = [n >> 16, (n >> 8) & 255, n & 255].map(v => Math.max(0, Math.min(255, Math.round(v * f)))); return `rgb(${c[0]},${c[1]},${c[2]})`; };
+// Solid extruded block: top face = col, left face darker, right face darker still, thin crisp edge line (no glow).
+export function isoBox(g, x, y, z, w, d, h, col, { edge = 'rgba(255,255,255,0.18)', lw = 2 } = {}) {
+  const P = (a, b, c) => isoPt(a, b, c), poly = (pts, fill) => { g.beginPath(); pts.forEach(([px, py], i) => i ? g.lineTo(px, py) : g.moveTo(px, py)); g.closePath(); g.fillStyle = fill; g.fill(); if (edge) { g.strokeStyle = edge; g.lineWidth = lw; g.stroke(); } };
+  poly([P(x, y + d, z), P(x + w, y + d, z), P(x + w, y + d, z + h), P(x, y + d, z + h)], shade(col, 0.72));   // left (front-left) face
+  poly([P(x + w, y, z), P(x + w, y + d, z), P(x + w, y + d, z + h), P(x + w, y, z + h)], shade(col, 0.55));   // right (front-right) face
+  poly([P(x, y, z + h), P(x + w, y, z + h), P(x + w, y + d, z + h), P(x, y + d, z + h)], col);                // top
+}
+// Flat tile / platform on the board (a diorama base).
+export function isoTile(g, x, y, w, d, col, { z = 0, edge = 'rgba(255,255,255,0.12)', lw = 2 } = {}) { isoBox(g, x, y, z - 14, w, d, 14, col, { edge, lw }); }
+// Grid on the floor of the board.
+export function isoGrid(g, x0, y0, x1, y1, step, col = 'rgba(255,255,255,0.05)') { g.strokeStyle = col; g.lineWidth = 2;
+  for (let x = x0; x <= x1; x += step) { const [a, b] = isoPt(x, y0), [c, d] = isoPt(x, y1); g.beginPath(); g.moveTo(a, b); g.lineTo(c, d); g.stroke(); }
+  for (let y = y0; y <= y1; y += step) { const [a, b] = isoPt(x0, y), [c, d] = isoPt(x1, y); g.beginPath(); g.moveTo(a, b); g.lineTo(c, d); g.stroke(); } }
+// Camera target for a diorama centred at board point (x, y, z): returns {x, y} for camAt keys.
+export const isoCam = (x, y, z = 0) => { const [px, py] = isoPt(x, y, z); return { x: px, y: py }; };
