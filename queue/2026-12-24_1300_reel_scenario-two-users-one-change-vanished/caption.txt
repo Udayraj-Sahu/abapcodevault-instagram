@@ -1,0 +1,12 @@
+Client says: two users saved, one change vanished (SAP ABAP lock objects, lost update in a Z table)
+
+Priya saved price 120, Arjun saved the discount a minute later from a screen that still showed 100, and his save wrote the old price back. The log shows both saves, no error.
+
+1. Create a lock object in SE11 (name starts with EZ or EY, e.g. EZ_ZMATPRICE). SAP generates ENQUEUE_EZ_ZMATPRICE and DEQUEUE_EZ_ZMATPRICE.
+2. Call ENQUEUE before the edit screen. EXCEPTIONS foreign_lock = 1: sy-msgv1 holds the user who has it.
+3. Lock, then read the record again, change, save, DEQUEUE.
+4. Locks are logical (the lock table, SM12): a program that never calls ENQUEUE is not stopped.
+
+Which T-code shows the locks? Comment it, and send this to the dev who builds Z table screens.
+
+#sapabap #abapdeveloper #s4hana #sapdeveloper

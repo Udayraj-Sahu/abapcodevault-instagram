@@ -1,0 +1,127 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-24",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "The open-plan office floor plan",
+    "metaphor": "a lock object is a name on the meeting-room door before you go in; without it two people walk in and the last one out decides how the room looks",
+    "art": "one cream concrete isometric floor plan on cocoa brown with slab joints and a mint carpet path between rooms: two wooden desks and a steel cabinet holding the Z-record card, a change-log printer, a walled meeting room with teal and amber chairs, a door with brushed name plates, a dark SM12 wall screen, a door with an open side passage; solid shaded blocks, no glow",
+    "palette": [
+      "#3B2A25",
+      "#EFE6D8",
+      "#2BB3A3",
+      "#F2A541",
+      "#D9483B"
+    ],
+    "hook_type": "client says: two users saved, one change vanished, the record card at the shared cabinet",
+    "first_frame": "isometric office corner: Priya's and Arjun's desks around a steel cabinet with the record card ZMAT_PRICE price 100, headline 'Two users saved. One change vanished.' behind a sliding door panel",
+    "asker": "an angry client pointing at the record: 'Who deleted my change?', answered by a senior at the SM12 screen",
+    "breaks": [
+      "price 120 flips back to 100 while the log shows both saves OK and the junior blames Priya",
+      "in the meeting room the chairs move twice and the last save wins (red vs green: no lock vs lock object)",
+      "a program without ENQUEUE walks past the name plate through the side passage"
+    ],
+    "camera": [
+      "slow push-in on the two desks",
+      "glide down-right along the carpet to the log printer",
+      "glide down-left into the meeting room with a roll",
+      "glide down-right to the door with the name plate",
+      "glide down-left to the SM12 screen",
+      "glide down-right to the side passage",
+      "crane-up pull-back over the whole floor"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the two desks",
+        "from": "desks dolly -0.04 roll 0.6 deg",
+        "to": "desks dolly 0.04",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "hold on the desks while the price flips",
+        "from": "desks dolly 0.02",
+        "to": "desks dolly 0.04",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "junior",
+        "move": "glide down-right along the carpet to the log printer",
+        "from": "desks",
+        "to": "log dolly -0.06 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "cause",
+        "move": "glide down-left into the meeting room, slight pull-back with a roll",
+        "from": "log",
+        "to": "room dolly -0.1 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "glide down-right to the door and push in on the name plate",
+        "from": "room",
+        "to": "door dolly 0.04",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "glide down-left to the SM12 wall screen",
+        "from": "door",
+        "to": "sm12 dolly -0.08 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "insider",
+        "move": "glide down-right to the side passage with a counter-roll",
+        "from": "sm12",
+        "to": "gap dolly 0.0 roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "crane-up pull-back over the whole office floor",
+        "from": "gap",
+        "to": "floor centre dolly -1.8",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera follows the mint carpet path room to room, earlier rooms soft-blurred",
+      "the record card moves from the cabinet to the meeting-room table and its price flips from 120 to 100",
+      "the 'Priya inside' plate on the door reappears on the SM12 screen as a lock entry"
+    ],
+    "typography": "heavy grotesk headlines on white panels revealed by a sliding grey office door, teal key words; brushed door name plates for labels; off-white code card with a teal edge bar, blue keywords, green literals",
+    "animations": {
+      "headline_reveal": "a grey sliding office door panel slides open across each headline line and reveals the words behind it",
+      "wrong_answer": "the junior's yellow sticky note 'Priya forgot to save' is peeled off, curls and falls out of frame",
+      "object_entrance": "props rise up out of the floor on a lift platform",
+      "emphasis": "a teal marching-ants dashed selection box runs around the key token",
+      "labels": "brushed metal door name plates with two screws",
+      "numbers": "odometer rollers roll each digit into place"
+    },
+    "scenes": [
+      "hook: two users saved, one change vanished",
+      "ask: Priya 120, Arjun discount, price back to 100, client asks",
+      "junior: log shows both saves, junior blames Priya, sticky note peeled off",
+      "cause: meeting room analogy, the last save wins, Arjun's screen had the old price",
+      "term: lock object in SE11 EZ..., ENQUEUE locks DEQUEUE releases",
+      "fix: ENQUEUE before the edit screen, sy-subrc, locked by sy-msgv1, SM12",
+      "insider: locks are logical, lock then read again",
+      "recap: lock read change save release, comment question"
+    ]
+  },
+  "yt_title": "SAP ABAP Lock Object: Lost Update in a Z Table"
+}

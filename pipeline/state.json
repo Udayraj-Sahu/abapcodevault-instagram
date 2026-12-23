@@ -218,12 +218,8 @@
   "Scenario: US users see yesterday's date (date saved as midnight UTC; TYPE d, CONVERT TIME STAMP with sy-zonlo, sy-datlo)",
   "Debug: breakpoint at exception (stop where it is raised, CX_SY_ZERODIVIDE, CX_ROOT noisy, get_source_position)",
   "Interview: BDC call transaction vs session method (counter vs drop box, SM35 log, MODE A/E/N, BAPI first)",
-  {
-   "date": "2026-12-24",
-   "slot": "10:00",
-   "slug": "cds-rap-day12-case-and-cast",
-   "topic": "CDS Day 12: CASE and CAST in CDS"
-  }
+  "CDS Day 12: CASE and CAST in CDS (mango sorter, simple vs searched CASE on GBSTK, ELSE / null, cast netwr as fltp, FLTP never casts back)",
+  "Scenario: two users edit the same Z-record, one change vanishes (lost update, lock object EZ_ in SE11, ENQUEUE/DEQUEUE, FOREIGN_LOCK sy-msgv1, SM12, locks are logical, lock then read)"
  ],
  "recent_formats": {
   "reel": [
@@ -1910,6 +1906,46 @@
      ],
      "cast_seed": "b8b60e4f"
     }
+   },
+   {
+    "slug": "decode-ep03-field-names",
+    "style": {
+     "accent": "#2EE6A6",
+     "bg": "wine",
+     "captions": "kinetic",
+     "motion": "drift",
+     "sfx": "minimal",
+     "voice": "am_fenrir",
+     "pace": "snappy",
+     "grid": true,
+     "cuts": [
+      "stamp",
+      "iris",
+      "slice",
+      "spin"
+     ],
+     "cast_seed": "4e3527c7"
+    }
+   },
+   {
+    "slug": "interview-field-symbol-vs-work-area-25d",
+    "style": {
+     "accent": "#FF4D4D",
+     "bg": "navy",
+     "captions": "toast",
+     "motion": "cut",
+     "sfx": "standard",
+     "voice": "af_heart",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "zoomthrough",
+      "flash",
+      "whip",
+      "wipe"
+     ],
+     "cast_seed": "833696b3"
+    }
    }
   ],
   "locked_style": null,
@@ -1927,7 +1963,7 @@
    "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
   },
   "scenario": {
-   "next": 10
+   "next": 11
   },
   "debug": {
    "next": 9
