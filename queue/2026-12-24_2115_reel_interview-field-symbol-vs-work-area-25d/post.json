@@ -1,0 +1,127 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-24",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The toy shop counter",
+    "metaphor": "a work area is a photocopy of one line of the shop register; a field symbol is your finger on the line itself",
+    "art": "one white plastic toy-brick board with studs on mustard yellow, a blue toy road between dioramas: a coral interview table, a lilac counter with a shop register book, a grey photocopier, a coral toy pointing finger, a dark dump screen; rounded toy tags, solid shaded blocks, no glow",
+    "palette": [
+      "#F2C14E",
+      "#F7F3EA",
+      "#F25C54",
+      "#3A6EA5",
+      "#9C89B8"
+    ],
+    "hook_type": "interviewer: field symbol vs work area, go - interviewer and fresher at a toy interview table",
+    "first_frame": "isometric toy interview table with the interviewer pointing and the fresher thinking, black bubble 'Interviewer asks', headline 'Field symbol vs work area. Go.' flipping up word by word",
+    "asker": "a blazer-wearing interviewer at the toy table: 'Field symbol vs work area. Go.'; the fresher answers wrong first",
+    "breaks": [
+      "the fresher's 'same thing' answer balloon is popped",
+      "the price is changed on the photocopy and the register still says 100 until MODIFY (red vs green: work area copy vs field symbol row)",
+      "READ TABLE finds nothing, the finger points at an empty line and the dump screen appears"
+    ],
+    "camera": [
+      "slow push-in on the interview table",
+      "glide right along the toy road to the register",
+      "glide right to the photocopier with a roll",
+      "glide down-left to the finger on the register",
+      "glide down-left to the loop track, slight pull-back",
+      "glide right to the empty slot and the dump",
+      "crane-up pull-back over the whole toy board"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the interview table",
+        "from": "table dolly -0.02 roll 0.6 deg",
+        "to": "table dolly 0.06",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "wrong",
+        "move": "hold close on the table while the balloon pops",
+        "from": "table dolly 0.04",
+        "to": "table dolly 0.06",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "term",
+        "move": "glide right along the toy road to the register",
+        "from": "table",
+        "to": "register dolly -0.06 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "copy",
+        "move": "glide right to the photocopier with a roll and slight pull-back",
+        "from": "register",
+        "to": "copier dolly -0.08 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "finger",
+        "move": "glide down-left and push in on the finger",
+        "from": "copier",
+        "to": "finger dolly 0.06",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "code",
+        "move": "glide down-left to the loop track, pull-back and rise",
+        "from": "finger",
+        "to": "track dolly -0.1, camera up",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "trap",
+        "move": "glide right to the empty slot with a counter-roll",
+        "from": "track",
+        "to": "trap dolly 0.04 roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "hired",
+        "move": "crane-up pull-back over the whole toy board",
+        "from": "trap",
+        "to": "board centre dolly -1.75",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera rides the blue toy road from diorama to diorama, earlier ones soft-blurred",
+      "the register line is photocopied onto a sheet that slides out of the copier",
+      "the coral finger lands on the register line and later points at an empty dashed line"
+    ],
+    "typography": "heavy grotesk headlines on a white rounded toy panel with a thick ink outline, each word flipping up, coral key words; rounded white code cards with a blue title pill, blue keywords, coral field symbols; plastic toy tags on a string",
+    "animations": {
+      "headline_reveal": "each headline word is a toy tile that flips up from flat with a springy overshoot",
+      "wrong_answer": "the fresher's answer balloon is popped by a pin and bursts into coloured confetti bits",
+      "object_entrance": "pieces bounce in with squash and stretch",
+      "emphasis": "a blue toy magnifying glass slides over the key token",
+      "labels": "rounded plastic toy tags with a hole on a string",
+      "numbers": "the price on the register line pops from 100 to 110 as the row turns green"
+    },
+    "scenes": [
+      "hook: interviewer asks field symbol vs work area",
+      "wrong: 'same thing' balloon popped",
+      "term: work area = copy of a row, field symbol = points at the row, register analogy photocopy vs finger",
+      "copy: LOOP INTO copies, change on the copy, MODIFY needed",
+      "finger: LOOP ASSIGNING, row changes in place, no MODIFY, faster for wide rows",
+      "code: LOOP AT ... ASSIGNING FIELD-SYMBOL(<ls_mat>), price * 1.1",
+      "trap: READ TABLE finds nothing, unassigned, dump, check sy-subrc / IS ASSIGNED",
+      "hired: copy vs the row itself, comment question, send prompt"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: Field Symbol vs Work Area"
+}

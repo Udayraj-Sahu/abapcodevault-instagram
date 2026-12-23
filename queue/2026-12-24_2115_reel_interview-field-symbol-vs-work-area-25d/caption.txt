@@ -1,0 +1,13 @@
+Interviewer asks: field symbol vs work area? Most freshers say it's the same thing (SAP ABAP interview)
+
+A work area is a copy of one row (a photocopy of the line). A field symbol points at the row itself (your finger on the line).
+
+1. LOOP AT lt_mat INTO ls_mat: every row is copied; change ls_mat and the table stays the same until MODIFY lt_mat FROM ls_mat.
+2. LOOP AT lt_mat ASSIGNING FIELD-SYMBOL(<ls_mat>): no copy; <ls_mat>-price = ... changes the row in the table at once. Faster for wide rows.
+3. READ TABLE ... ASSIGNING finds nothing: the field symbol stays unassigned. Check sy-subrc or IS ASSIGNED before you use it.
+
+The line that gets you hired: a work area is a copy, a field symbol is the row itself.
+
+Which dump hits an unassigned field symbol? Comment it. Send this to someone with an SAP interview this week.
+
+#sapabap #sapinterview #abapdeveloper #sapfresher

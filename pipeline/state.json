@@ -220,7 +220,8 @@
   "Interview: BDC call transaction vs session method (counter vs drop box, SM35 log, MODE A/E/N, BAPI first)",
   "CDS Day 12: CASE and CAST in CDS (mango sorter, simple vs searched CASE on GBSTK, ELSE / null, cast netwr as fltp, FLTP never casts back)",
   "Scenario: two users edit the same Z-record, one change vanishes (lost update, lock object EZ_ in SE11, ENQUEUE/DEQUEUE, FOREIGN_LOCK sy-msgv1, SM12, locks are logical, lock then read)",
-  "Decode EP3: 10 field names (letterpress type case, NR = Nummer: MATNR KUNNR LIFNR BELNR, DAT = Datum: BUDAT BLDAT ERDAT AEDAT, BUKRS Buchungskreis, MANDT Mandant, BLDAT vs BUDAT period, quiz ERNAM)"
+  "Decode EP3: 10 field names (letterpress type case, NR = Nummer: MATNR KUNNR LIFNR BELNR, DAT = Datum: BUDAT BLDAT ERDAT AEDAT, BUKRS Buchungskreis, MANDT Mandant, BLDAT vs BUDAT period, quiz ERNAM)",
+  "Interview: field symbol vs work area (shop register, photocopy vs finger, LOOP INTO + MODIFY vs LOOP ASSIGNING, READ TABLE unassigned dump, IS ASSIGNED)"
  ],
  "recent_formats": {
   "reel": [
@@ -817,6 +818,10 @@
    {
     "date": "2026-12-22",
     "note": "Main run 02:07. Insights REPORT.md not refreshed since 21 Dec 00:56 (no data on the 21 Dec reels yet), so no new reading; RFC breakout 35,525, decode EP1 4,269 with 16 comments, CDS day08 6,607 remain the reference. Decision: keep the four pillars until the 24 Dec comparison; 21:15 continues technical classics (today BDC call transaction vs session). Today: CDS Day 11 parameters (tailor shop), scenario US users see yesterday's date (UTC / sy-datlo), debug breakpoint at exception (slot1830 = debug), interview BDC call transaction vs session."
+   },
+   {
+    "date": "2026-12-24",
+    "note": "Main run 02:07. No reels were made for 23 Dec (no run, counters unchanged). Insights 23 Dec 02:26: no new breakout; 22 Dec reels after ~1 day all weak (BDC interview 1,844 / 66% skip best, CDS day11 1,405 / 5.6 s weakest); 21 Dec SAP memory vs ABAP memory 2,731 / 61 saves. 14-day pillar comparison (medians, REPORT.md): interview (22 reels) wins: 3,196 views, 69% skip (best), 11.4 s watch, 8.8 sends + 23.9 saves per 1k reach; decode only 2 reels but 4,439 views, 9.3 sends / 26.2 saves per 1k (promising); debug_perf 2,009 / 73% / 10.9 s / 5.8 / 17.2; scenario 1,831 / 72% / 8.9 s / 3.0 / 12.0 (lowest sends); cds_rap 1,532 / 73% / 8.5 s / 3.8 / 11.7 (lowest views and watch). Decision: report to the user and propose moving the weakest slot (scenario or CDS) toward interview / decode; no rotation change without the user since the four slots are a user decision. First night of the isometric map camera (REEL_ENGINE_RULES 7.13) on all four reels. Today: CDS Day 12 CASE and CAST (mango mandi), scenario two users one change vanished (lock object), 18:30 decode EP3 10 field names (slot1830 = decode, next = debug), interview field symbol vs work area."
    }
   ],
   "story": {
