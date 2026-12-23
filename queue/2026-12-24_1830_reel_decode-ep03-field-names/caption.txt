@@ -1,0 +1,15 @@
+Stop memorising MATNR, decode it: SAP field names are German
+
+SAP Name Decoder, episode 3: 10 field names from 2 blocks.
+
+NR = Nummer (number): MATNR material, KUNNR Kunde (customer), LIFNR Lieferant (vendor), BELNR Beleg (document).
+DAT = Datum (date): BUDAT Buchung (posting date), BLDAT Beleg (document date), ERDAT created on, AEDAT changed on (Änderung).
+BUKRS = Buchungskreis (company code), MANDT = Mandant (client).
+
+Senior tip: BLDAT is the date on the invoice, BUDAT is the posting date, and BUDAT decides the posting period.
+
+Your turn: what is ERNAM? Comment it.
+
+Comment DECODE and I'll send you the free cheat sheet. Send this to a friend who still memorises field names.
+
+#sapabap #sapfico #saptables #sapfresher #s4hana

@@ -1,0 +1,127 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-24",
+  "publish_time": "18:30",
+  "pillar": "decode",
+  "hook_formula": "decode",
+  "creative": {
+    "concept": "The letterpress type case",
+    "metaphor": "a printer sets every word from the same few metal type blocks; SAP builds every field name from the same few German blocks (NR = Nummer, DAT = Datum)",
+    "art": "one walnut isometric board on ink green: a printer's type case with dark compartments, grey lead type blocks with the letter on the top face, a steel composing stick, paper proof strips, an ink roller, cream calendar blocks; solid shaded blocks, no glow",
+    "palette": [
+      "#14261F",
+      "#7A5230",
+      "#9AA3A8",
+      "#D4A24C",
+      "#E0412F"
+    ],
+    "hook_type": "decode: MATNR set in metal type blocks in a composing stick, it opens into MAT | NR",
+    "first_frame": "isometric composing stick holding the type blocks M A T N R on a walnut type case, headline 'Stop memorising MATNR. Decode it.' set letter by letter",
+    "asker": "a curious fresher beside the type case: 'Why not MATERIAL_ID?', answered by the voice; a senior accountant at the calendar blocks",
+    "breaks": [
+      "a memorised list of 50 fields and a freeze on BUDAT in the interview, then the list is inked out by a roller",
+      "invoice dated 28 Dec vs posted 2 Jan: the wrong date decides the period"
+    ],
+    "camera": [
+      "slow push-in on the composing stick",
+      "glide down-left to the memorised list",
+      "glide down-right to the NR compartment",
+      "glide down-left to the DAT compartment with a roll",
+      "glide down-right to the two everywhere blocks",
+      "glide down-left to the calendar blocks, slight pull-back",
+      "glide down-right to the ERNAM quiz and push in"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the composing stick",
+        "from": "stick dolly -0.04 roll -0.6 deg",
+        "to": "stick dolly 0.06",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "hold close on the stick while MAT and NR stand apart",
+        "from": "stick dolly 0.04",
+        "to": "stick dolly 0.06",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "rote",
+        "move": "glide down-left to the memorised list",
+        "from": "stick",
+        "to": "list dolly -0.06 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "nr",
+        "move": "glide down-right to the NR compartment",
+        "from": "list",
+        "to": "nr dolly -0.04 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "dat",
+        "move": "glide down-left to the DAT compartment with a roll",
+        "from": "nr",
+        "to": "dat dolly -0.04 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "two",
+        "move": "glide down-right and push in on BUKRS and MANDT",
+        "from": "dat",
+        "to": "two dolly 0.06",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "senior",
+        "move": "glide down-left to the calendar blocks with a pull-back",
+        "from": "two",
+        "to": "cal dolly -0.1 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "cta",
+        "move": "glide down-right to the ERNAM quiz and push in",
+        "from": "cal",
+        "to": "quiz dolly 0.08",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera travels across one type case from compartment to compartment, earlier ones soft-blurred",
+      "MATNR in the composing stick opens into MAT | NR and the NR blocks turn red with ink",
+      "the D A T blocks reappear inked in every date field, then become the calendar blocks"
+    ],
+    "typography": "heavy grotesk headlines on cream proof paper with each letter dropped in like type, red key words; paper proof strips with the plain meaning big and the German word small in mono; a 'DECODED n/10' meter of brass quads",
+    "animations": {
+      "headline_reveal": "each letter of the headline drops into place like a metal type block set into a composing stick",
+      "wrong_answer": "an ink roller rolls across the memorised list of fields and blacks it out",
+      "object_entrance": "type blocks slide out of their compartment into a row",
+      "emphasis": "the type block is pressed down and its face turns red with ink",
+      "labels": "paper proof strips: plain meaning big, German word small in mono",
+      "numbers": "a 'decoded n/10' meter of ten brass quads filling one by one"
+    },
+    "scenes": [
+      "hook: stop memorising MATNR, MAT | NR",
+      "ask: fresher asks why MATNR, type case analogy",
+      "rote: memorised list, freeze on BUDAT, list inked out",
+      "nr: NR Nummer: MATNR, KUNNR, LIFNR, BELNR",
+      "dat: DAT Datum: BUDAT, BLDAT, ERDAT, AEDAT",
+      "two: BUKRS Buchungskreis, MANDT Mandant",
+      "senior: BLDAT invoice date vs BUDAT posting date decides the period",
+      "cta: decode ERNAM, comment DECODE"
+    ]
+  },
+  "series_day": 3,
+  "yt_title": "MATNR, BUDAT, BUKRS: SAP Field Names Decoded"
+}

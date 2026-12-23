@@ -56,7 +56,7 @@ function record(g, x, y, z, price, disc, hl = 0) {   // the Z-table record card 
 function deskSet(g, x, y, name) { isoBox(g, x, y, 18, 200, 130, 80, WOOD); isoBox(g, x + 50, y + 20, 98, 90, 14, 70, '#2E3440'); const [nx, ny] = P2(x + 100, y + 160, 18); txt(g, name, nx, ny + 26, 26, { color: INK, align: 'center', wt: 900 }); }
 // station A: two desks and the shared record
 function desks(g, t) {
-  base(g, 'desks'); const [x, y] = ST.desks; deskSet(g, x + 40, y + 330, 'Priya'); deskSet(g, x + 330, y + 40, 'Arjun');
+  base(g, 'desks'); const [x, y] = ST.desks; deskSet(g, x + 40, y + 330, 'Arjun'); deskSet(g, x + 330, y + 40, 'Priya');
   isoBox(g, x + 330, y + 330, 18, 150, 150, 120, '#8E9AA6');   // cabinet = the Z table
   const p = t > C.arjunW ? 100 : t > C.priyaW ? 120 : 100, d = t > C.arjunW ? 8 : 5; record(g, x + 400, y + 400, 140, p, d, t > C.arjunW ? 1 : 0);
 }
@@ -88,7 +88,7 @@ function sm12(g, t) {
   const [sx, sy] = P2(x + 270, y + 92, 200); g.save(); g.translate(sx, sy); g.transform(1, -0.577 * 0, 0, 1, 0, 0);
   g.fillStyle = '#10161C'; rr(g, -190, -110, 380, 200, 8); g.fill(); txt(g, 'SM12  ·  lock entries', -170, -84, 22, { color: TEAL, wt: 900, fam: 'JBMono' });
   if (k > 0) { g.globalAlpha = clamp(k * 2); txt(g, 'PRIYA   EZ_ZMATPRICE', -170, -30, 22, { color: '#FFF', wt: 800, fam: 'JBMono' }); txt(g, 'M-4711        E', -170, 10, 22, { color: AMBER, wt: 800, fam: 'JBMono' }); }
-  g.restore(); const busy = at(C.busyW, 0.6)(t); if (busy > 0) { const [ax, ay] = P2(x + 400, y + 400, 18); actor(g, ax, ay - 136, 0.85, t, 'dev', SEED() + 'arjun', { pose: 'shrug', mood: 'think', label: 'Arjun', alpha: busy }); }
+  g.restore(); const busy = at(C.busyW, 0.6)(t); if (busy > 0) { const [ax, ay] = P2(x + 400, y + 400, 18); actor(g, ax, ay - 136, 0.85, t, 'accountant', SEED() + 'priya', { pose: 'shrug', mood: 'think', label: 'Arjun', alpha: busy }); }
 }
 // station F: a side passage around the door = locks are only logical
 function gap(g, t) {
@@ -146,8 +146,8 @@ function draw(g, t) {
   layer(g, { ...cam, focus: 1.6 }, 1, g2 => ORDER.forEach(k => { if (!near(k)) DRAW[k](g2, t); }), { blurMax: 10 });
   layer(g, cam, 1, g2 => { ORDER.forEach(k => { if (near(k)) DRAW[k](g2, t); });
     if (t < C.s3 + 0.6) { const [px, py] = P2(ST.desks[0] + 60, ST.desks[1] + 250, 18), [ax, ay] = P2(ST.desks[0] + 250, ST.desks[1] + 20, 18), s = 0.85;
-      actor(g2, px, py - 136, s, t, 'accountant', SEED() + 'priya', { pose: t > C.arjunW ? 'panic' : t > C.priyaW ? 'type' : 'stand', mood: t > C.arjunW ? 'shock' : 'neutral', label: '' });
-      actor(g2, ax, ay - 136, s, t, 'sales', SEED() + 'arjun', { pose: t > C.arjunW ? 'shrug' : 'type', mood: t > C.arjunW ? 'think' : 'neutral' }); }
+      actor(g2, px, py - 136, s, t, 'accountant', SEED() + 'priya', { pose: t > C.arjunW ? 'shrug' : t > C.priyaW ? 'type' : 'stand', mood: t > C.arjunW ? 'think' : 'neutral', label: '' });   // Arjun (left desk)
+      actor(g2, ax, ay - 136, s, t, 'sales', SEED() + 'arjun', { pose: t > C.arjunW ? 'panic' : 'type', mood: t > C.arjunW ? 'shock' : 'neutral' }); }   // Priya (right desk)
     if (t > C.s2 - 0.2 && t < C.s3 + 0.6) { const [cx, cy] = P2(ST.desks[0] + 500, ST.desks[1] + 220, 18); actor(g2, cx, cy - 136, 0.9, t, 'customer', SEED() + 'client', { pose: 'point', mood: 'angry', look: -1, talk: t > C.askW && t < C.askW + 1.6, alpha: seg(t, C.s2 - 0.2, C.s2 + 0.4) }); }
     if (t > C.s3 && t < C.s4 + 0.8) { const [jx, jy] = P2(ST.log[0] + 60, ST.log[1] + 400, 18); actor(g2, jx, jy - 136, 0.85, t, 'intern', SEED() + 'junior', { pose: t > C.blameW ? 'point' : 'type', mood: t > C.blameW ? 'smug' : 'think' }); }
     if (t > C.s6 && t < C.s7 + 0.8) { const [sx, sy] = P2(ST.sm12[0] + 60, ST.sm12[1] + 420, 18); actor(g2, sx, sy - 136, 0.85, t, 'boss', SEED() + 'senior', { pose: 'point', mood: 'happy', look: 1 }); }

@@ -1,0 +1,79 @@
+{
+ "episode": 3,
+ "label": "FULL FIELD NAME DECODER",
+ "title": "Decode SAP field names",
+ "subtitle": "Don't memorise field lists. SAP builds field names from a few German blocks: learn the blocks, read any field.",
+ "sections": [
+  {
+   "heading": "BLOCK NR  ·  NUMMER = NUMBER",
+   "rows": [
+    [
+     "MATNR",
+     "**Mat**erial + **N**umme**r**",
+     "Material number"
+    ],
+    [
+     "KUNNR",
+     "**Kun**de (customer) + **N**umme**r**",
+     "Customer number"
+    ],
+    [
+     "LIFNR",
+     "**Lif** = **Li**e**f**erant (vendor) + **N**umme**r**",
+     "Vendor (supplier) number"
+    ],
+    [
+     "BELNR",
+     "**Bel**eg (document) + **N**umme**r**",
+     "Document number"
+    ]
+   ]
+  },
+  {
+   "heading": "BLOCK DAT  ·  DATUM = DATE",
+   "rows": [
+    [
+     "BUDAT",
+     "**Bu**chung (posting) + **Dat**um",
+     "Posting date: decides the posting period"
+    ],
+    [
+     "BLDAT",
+     "**B**e**l**eg (document) + **Dat**um",
+     "Document date: the date on the invoice"
+    ],
+    [
+     "ERDAT",
+     "**Er**stellt (created) + **Dat**um",
+     "Created on"
+    ],
+    [
+     "AEDAT",
+     "**Ä**nderung (change) + **Dat**um",
+     "Changed on (Ä is written AE)"
+    ]
+   ]
+  },
+  {
+   "heading": "TWO YOU SEE EVERYWHERE",
+   "rows": [
+    [
+     "BUKRS",
+     "**Bu**chungs**kr**ei**s**",
+     "Company code"
+    ],
+    [
+     "MANDT",
+     "**Mand**an**t**",
+     "Client"
+    ]
+   ]
+  }
+ ],
+ "pattern": "Read any field: **...NR = Nummer (number)**, **...DAT = Datum (date)**, the first letters say **what** (MAT material, KUN customer, LIF vendor, BEL document, BU posting, ER created, AE changed).",
+ "quiz": [
+  "ERNAM"
+ ],
+ "answers": "ERNAM = ER (created) + NAM (name): the user who created the record",
+ "keyword": "DECODE"
+}

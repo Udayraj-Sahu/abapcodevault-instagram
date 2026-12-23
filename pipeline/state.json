@@ -219,7 +219,8 @@
   "Debug: breakpoint at exception (stop where it is raised, CX_SY_ZERODIVIDE, CX_ROOT noisy, get_source_position)",
   "Interview: BDC call transaction vs session method (counter vs drop box, SM35 log, MODE A/E/N, BAPI first)",
   "CDS Day 12: CASE and CAST in CDS (mango sorter, simple vs searched CASE on GBSTK, ELSE / null, cast netwr as fltp, FLTP never casts back)",
-  "Scenario: two users edit the same Z-record, one change vanishes (lost update, lock object EZ_ in SE11, ENQUEUE/DEQUEUE, FOREIGN_LOCK sy-msgv1, SM12, locks are logical, lock then read)"
+  "Scenario: two users edit the same Z-record, one change vanishes (lost update, lock object EZ_ in SE11, ENQUEUE/DEQUEUE, FOREIGN_LOCK sy-msgv1, SM12, locks are logical, lock then read)",
+  "Decode EP3: 10 field names (letterpress type case, NR = Nummer: MATNR KUNNR LIFNR BELNR, DAT = Datum: BUDAT BLDAT ERDAT AEDAT, BUKRS Buchungskreis, MANDT Mandant, BLDAT vs BUDAT period, quiz ERNAM)"
  ],
  "recent_formats": {
   "reel": [
@@ -1968,9 +1969,9 @@
   "debug": {
    "next": 9
   },
-  "slot1830": "decode",
+  "slot1830": "debug",
   "decode": {
-   "next": 3
+   "next": 4
   }
  }
 }
