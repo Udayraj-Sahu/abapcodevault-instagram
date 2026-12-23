@@ -6509,5 +6509,538 @@
    "learns_something": true,
    "notes": "fresher: BDC explained first as a program that fills SAP screens field by field (recorded in SHDB, BDCDATA rows), then the counter vs drop box comparison with what happens to a failed form / experienced: CALL TRANSACTION ... MODE 'N' UPDATE 'S' MESSAGES INTO gives no log, so you must evaluate the BDCMSGCOLL table; sessions via BDC_OPEN_GROUP / BDC_INSERT / BDC_CLOSE_GROUP are processed in SM35 with a log and reprocessing; classic answer: call transaction = synchronous processing with sync or async update, session = asynchronous processing with synchronous update; prefer a BAPI when one exists"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "cds-rap-day12-case-and-cast",
+  "topic": "Stop writing IF A, IF B, IF C: CASE and CAST in SAP ABAP CDS views",
+  "creative": {
+   "concept": "The mango mandi sorting yard",
+   "metaphor": "a CASE expression is a mango sorter who reads the stamp on each crate and sends it down the right lane; CAST is repacking the mangoes into a different box",
+   "art": "one plywood isometric board on deep green with a dark rubber conveyor belt zigzagging between dioramas: a dispatch desk with stencilled A/B/C crates, a sorting gate with four lanes, a steel weighing scale with a cream dial, a repacking press, a one-way chute; solid shaded blocks, no glow",
+   "palette": [
+    "#183A33",
+    "#E3C48F",
+    "#FFB000",
+    "#D9442B",
+    "#2E9E5B"
+   ],
+   "hook_type": "stop doing x: the copied IF A / IF B / IF C block on a stencil card over the dispatch desk",
+   "first_frame": "isometric dispatch desk with three mango crates stamped A, B, C, cream stencil card with the copied IF block, headline 'Stop writing IF A, IF B, IF C' hauled up on a rope pulley",
+   "asker": "a curious fresher at the dispatch desk: 'What does C even mean?', answered by a smiling mango sorter at the gate",
+   "breaks": [
+    "the same IF block is copied into ten reports and the tenth forgets C (red sticker on the missing line), then the sheets are crushed in the press",
+    "a float column used for posted money (red vs green: estimates only)"
+   ],
+   "camera": [
+    "slow push-in on the dispatch desk",
+    "glide down-right along the belt to the sorting gate",
+    "glide down-left to the weighing scale with a counter-roll",
+    "glide down-right to the repacking press",
+    "glide down-left to the one-way chute",
+    "crane-up pull-back over the whole yard"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-in on the dispatch desk",
+     "from": "desk dolly -0.06 roll -0.6 deg",
+     "to": "desk dolly 0.02",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "hold and drift on the desk while the fresher asks",
+     "from": "desk dolly 0.0",
+     "to": "desk dolly 0.02",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "break",
+     "move": "hold close on the desk as the copied sheets stack up",
+     "from": "desk dolly 0.02",
+     "to": "desk dolly 0.02",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "term",
+     "move": "glide down-right along the belt to the sorting gate",
+     "from": "desk",
+     "to": "gate dolly -0.1 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "searched",
+     "move": "glide down-left to the weighing scale with a counter-roll",
+     "from": "gate",
+     "to": "scale dolly -0.08 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "cast",
+     "move": "glide down-right to the repacking press, slight pull-back",
+     "from": "scale",
+     "to": "press dolly -0.12 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "insider",
+     "move": "glide down-left to the one-way chute and push in",
+     "from": "press",
+     "to": "chute dolly 0.02",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "crane-up pull-back over the whole yard",
+     "from": "chute",
+     "to": "board centre dolly -1.4",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera follows the conveyor belt from diorama to diorama, earlier dioramas soft-blurred",
+    "a crate stamped C rides the belt through the sorting gate and drops into the Completed lane",
+    "the square CURR crate goes into the press and comes out as a long flat FLTP tray"
+   ],
+   "typography": "heavy grotesk headlines on a cream board hanging from two ropes, red key words; stencilled crate slats for lane labels; cream stencil code cards in mono with red keywords and green literals, a yellow sticker on the key token",
+   "animations": {
+    "headline_reveal": "each headline line is hauled up from below on a rope pulley and settles with a small swing",
+    "wrong_answer": "the copied IF sheets are fed into a mango press and come out as yellow pulp",
+    "object_entrance": "crates ride in on the moving conveyor belt and slide down into their sorting lane",
+    "emphasis": "a mango-yellow sticker is slapped onto the key token at a slight angle",
+    "labels": "stencilled wooden crate slats standing on the board",
+    "numbers": "a weighing-scale needle swings to the rupee value while the digits count up"
+   },
+   "scenes": [
+    "hook: copied IF A / IF B / IF C card over the dispatch desk",
+    "ask: fresher asks what C means, mango sorter analogy",
+    "break: IF block copied into 10 reports, one forgets C, sheets crushed",
+    "term: CASE expression = the view translates the code, simple CASE on gbstk with ELSE, crates sorted into lanes",
+    "searched: simple vs searched, condition per WHEN, first match wins, scale reads one lakh",
+    "cast: CAST changes the type, netwr as abap.fltp * 0.03, crate repacked",
+    "insider: FLTP never casts back, not for posted money",
+    "recap: comment question, Day 13 teaser"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the problem first (a one-letter status and an IF block copied into every report), then CASE = the view translates the code once, simple CASE compares one field with values, ELSE for unknown codes, CAST changes the type / experienced: searched CASE takes a full condition per WHEN and the first match wins; no ELSE and no match gives the null value; FLTP cannot be CAST to other numeric types (ABAP keyword docs, CDS cast rules) and floats are no type for posted amounts; GBSTK sits in VBAK in S/4HANA (VBUK in ECC)"
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "scenario-two-users-one-change-vanished",
+  "topic": "Client says: two users saved, one change vanished (SAP ABAP lock objects, lost update in a Z table)",
+  "creative": {
+   "concept": "The open-plan office floor plan",
+   "metaphor": "a lock object is a name on the meeting-room door before you go in; without it two people walk in and the last one out decides how the room looks",
+   "art": "one cream concrete isometric floor plan on cocoa brown with slab joints and a mint carpet path between rooms: two wooden desks and a steel cabinet holding the Z-record card, a change-log printer, a walled meeting room with teal and amber chairs, a door with brushed name plates, a dark SM12 wall screen, a door with an open side passage; solid shaded blocks, no glow",
+   "palette": [
+    "#3B2A25",
+    "#EFE6D8",
+    "#2BB3A3",
+    "#F2A541",
+    "#D9483B"
+   ],
+   "hook_type": "client says: two users saved, one change vanished, the record card at the shared cabinet",
+   "first_frame": "isometric office corner: Priya's and Arjun's desks around a steel cabinet with the record card ZMAT_PRICE price 100, headline 'Two users saved. One change vanished.' behind a sliding door panel",
+   "asker": "an angry client pointing at the record: 'Who deleted my change?', answered by a senior at the SM12 screen",
+   "breaks": [
+    "price 120 flips back to 100 while the log shows both saves OK and the junior blames Priya",
+    "in the meeting room the chairs move twice and the last save wins (red vs green: no lock vs lock object)",
+    "a program without ENQUEUE walks past the name plate through the side passage"
+   ],
+   "camera": [
+    "slow push-in on the two desks",
+    "glide down-right along the carpet to the log printer",
+    "glide down-left into the meeting room with a roll",
+    "glide down-right to the door with the name plate",
+    "glide down-left to the SM12 screen",
+    "glide down-right to the side passage",
+    "crane-up pull-back over the whole floor"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-in on the two desks",
+     "from": "desks dolly -0.04 roll 0.6 deg",
+     "to": "desks dolly 0.04",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "hold on the desks while the price flips",
+     "from": "desks dolly 0.02",
+     "to": "desks dolly 0.04",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "junior",
+     "move": "glide down-right along the carpet to the log printer",
+     "from": "desks",
+     "to": "log dolly -0.06 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "cause",
+     "move": "glide down-left into the meeting room, slight pull-back with a roll",
+     "from": "log",
+     "to": "room dolly -0.1 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "glide down-right to the door and push in on the name plate",
+     "from": "room",
+     "to": "door dolly 0.04",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "fix",
+     "move": "glide down-left to the SM12 wall screen",
+     "from": "door",
+     "to": "sm12 dolly -0.08 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "insider",
+     "move": "glide down-right to the side passage with a counter-roll",
+     "from": "sm12",
+     "to": "gap dolly 0.0 roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "crane-up pull-back over the whole office floor",
+     "from": "gap",
+     "to": "floor centre dolly -1.8",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera follows the mint carpet path room to room, earlier rooms soft-blurred",
+    "the record card moves from the cabinet to the meeting-room table and its price flips from 120 to 100",
+    "the 'Priya inside' plate on the door reappears on the SM12 screen as a lock entry"
+   ],
+   "typography": "heavy grotesk headlines on white panels revealed by a sliding grey office door, teal key words; brushed door name plates for labels; off-white code card with a teal edge bar, blue keywords, green literals",
+   "animations": {
+    "headline_reveal": "a grey sliding office door panel slides open across each headline line and reveals the words behind it",
+    "wrong_answer": "the junior's yellow sticky note 'Priya forgot to save' is peeled off, curls and falls out of frame",
+    "object_entrance": "props rise up out of the floor on a lift platform",
+    "emphasis": "a teal marching-ants dashed selection box runs around the key token",
+    "labels": "brushed metal door name plates with two screws",
+    "numbers": "odometer rollers roll each digit into place"
+   },
+   "scenes": [
+    "hook: two users saved, one change vanished",
+    "ask: Priya 120, Arjun discount, price back to 100, client asks",
+    "junior: log shows both saves, junior blames Priya, sticky note peeled off",
+    "cause: meeting room analogy, the last save wins, Arjun's screen had the old price",
+    "term: lock object in SE11 EZ..., ENQUEUE locks DEQUEUE releases",
+    "fix: ENQUEUE before the edit screen, sy-subrc, locked by sy-msgv1, SM12",
+    "insider: locks are logical, lock then read again",
+    "recap: lock read change save release, comment question"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the lost update shown with real values (120 saved, then overwritten with 100 from a stale screen), then the term lock object = a name on the door, created in SE11 with a name starting EZ/EY, generating ENQUEUE_/DEQUEUE_ function modules, FOREIGN_LOCK with the owner in sy-msgv1, SM12 lists the locks / experienced: SAP locks are logical entries in the lock table, so code that never calls ENQUEUE is not stopped; lock first, then read the record again, otherwise the stale copy is still saved"
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "decode-ep03-field-names",
+  "topic": "Stop memorising MATNR, decode it: SAP field names are German",
+  "creative": {
+   "concept": "The letterpress type case",
+   "metaphor": "a printer sets every word from the same few metal type blocks; SAP builds every field name from the same few German blocks (NR = Nummer, DAT = Datum)",
+   "art": "one walnut isometric board on ink green: a printer's type case with dark compartments, grey lead type blocks with the letter on the top face, a steel composing stick, paper proof strips, an ink roller, cream calendar blocks; solid shaded blocks, no glow",
+   "palette": [
+    "#14261F",
+    "#7A5230",
+    "#9AA3A8",
+    "#D4A24C",
+    "#E0412F"
+   ],
+   "hook_type": "decode: MATNR set in metal type blocks in a composing stick, it opens into MAT | NR",
+   "first_frame": "isometric composing stick holding the type blocks M A T N R on a walnut type case, headline 'Stop memorising MATNR. Decode it.' set letter by letter",
+   "asker": "a curious fresher beside the type case: 'Why not MATERIAL_ID?', answered by the voice; a senior accountant at the calendar blocks",
+   "breaks": [
+    "a memorised list of 50 fields and a freeze on BUDAT in the interview, then the list is inked out by a roller",
+    "invoice dated 28 Dec vs posted 2 Jan: the wrong date decides the period"
+   ],
+   "camera": [
+    "slow push-in on the composing stick",
+    "glide down-left to the memorised list",
+    "glide down-right to the NR compartment",
+    "glide down-left to the DAT compartment with a roll",
+    "glide down-right to the two everywhere blocks",
+    "glide down-left to the calendar blocks, slight pull-back",
+    "glide down-right to the ERNAM quiz and push in"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-in on the composing stick",
+     "from": "stick dolly -0.04 roll -0.6 deg",
+     "to": "stick dolly 0.06",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "hold close on the stick while MAT and NR stand apart",
+     "from": "stick dolly 0.04",
+     "to": "stick dolly 0.06",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "rote",
+     "move": "glide down-left to the memorised list",
+     "from": "stick",
+     "to": "list dolly -0.06 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "nr",
+     "move": "glide down-right to the NR compartment",
+     "from": "list",
+     "to": "nr dolly -0.04 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "dat",
+     "move": "glide down-left to the DAT compartment with a roll",
+     "from": "nr",
+     "to": "dat dolly -0.04 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "two",
+     "move": "glide down-right and push in on BUKRS and MANDT",
+     "from": "dat",
+     "to": "two dolly 0.06",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "senior",
+     "move": "glide down-left to the calendar blocks with a pull-back",
+     "from": "two",
+     "to": "cal dolly -0.1 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "cta",
+     "move": "glide down-right to the ERNAM quiz and push in",
+     "from": "cal",
+     "to": "quiz dolly 0.08",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera travels across one type case from compartment to compartment, earlier ones soft-blurred",
+    "MATNR in the composing stick opens into MAT | NR and the NR blocks turn red with ink",
+    "the D A T blocks reappear inked in every date field, then become the calendar blocks"
+   ],
+   "typography": "heavy grotesk headlines on cream proof paper with each letter dropped in like type, red key words; paper proof strips with the plain meaning big and the German word small in mono; a 'DECODED n/10' meter of brass quads",
+   "animations": {
+    "headline_reveal": "each letter of the headline drops into place like a metal type block set into a composing stick",
+    "wrong_answer": "an ink roller rolls across the memorised list of fields and blacks it out",
+    "object_entrance": "type blocks slide out of their compartment into a row",
+    "emphasis": "the type block is pressed down and its face turns red with ink",
+    "labels": "paper proof strips: plain meaning big, German word small in mono",
+    "numbers": "a 'decoded n/10' meter of ten brass quads filling one by one"
+   },
+   "scenes": [
+    "hook: stop memorising MATNR, MAT | NR",
+    "ask: fresher asks why MATNR, type case analogy",
+    "rote: memorised list, freeze on BUDAT, list inked out",
+    "nr: NR Nummer: MATNR, KUNNR, LIFNR, BELNR",
+    "dat: DAT Datum: BUDAT, BLDAT, ERDAT, AEDAT",
+    "two: BUKRS Buchungskreis, MANDT Mandant",
+    "senior: BLDAT invoice date vs BUDAT posting date decides the period",
+    "cta: decode ERNAM, comment DECODE"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: two blocks NR = Nummer (number) and DAT = Datum (date) decode 8 of 10 fields: MATNR, KUNNR (Kunde), LIFNR (Lieferant), BELNR (Beleg), BUDAT (Buchung), BLDAT (Beleg), ERDAT (created), AEDAT (Änderung), plus BUKRS = Buchungskreis (company code) and MANDT = Mandant (client) / experienced: BLDAT is the document (invoice) date, BUDAT the posting date that determines the posting period; quiz ERNAM = created by (name of the person who created the record)"
+  }
+ },
+ {
+  "date": "2026-12-24",
+  "slug": "interview-field-symbol-vs-work-area-25d",
+  "topic": "Interviewer asks: field symbol vs work area? Most freshers say it's the same thing (SAP ABAP interview)",
+  "creative": {
+   "concept": "The toy shop counter",
+   "metaphor": "a work area is a photocopy of one line of the shop register; a field symbol is your finger on the line itself",
+   "art": "one white plastic toy-brick board with studs on mustard yellow, a blue toy road between dioramas: a coral interview table, a lilac counter with a shop register book, a grey photocopier, a coral toy pointing finger, a dark dump screen; rounded toy tags, solid shaded blocks, no glow",
+   "palette": [
+    "#F2C14E",
+    "#F7F3EA",
+    "#F25C54",
+    "#3A6EA5",
+    "#9C89B8"
+   ],
+   "hook_type": "interviewer: field symbol vs work area, go - interviewer and fresher at a toy interview table",
+   "first_frame": "isometric toy interview table with the interviewer pointing and the fresher thinking, black bubble 'Interviewer asks', headline 'Field symbol vs work area. Go.' flipping up word by word",
+   "asker": "a blazer-wearing interviewer at the toy table: 'Field symbol vs work area. Go.'; the fresher answers wrong first",
+   "breaks": [
+    "the fresher's 'same thing' answer balloon is popped",
+    "the price is changed on the photocopy and the register still says 100 until MODIFY (red vs green: work area copy vs field symbol row)",
+    "READ TABLE finds nothing, the finger points at an empty line and the dump screen appears"
+   ],
+   "camera": [
+    "slow push-in on the interview table",
+    "glide right along the toy road to the register",
+    "glide right to the photocopier with a roll",
+    "glide down-left to the finger on the register",
+    "glide down-left to the loop track, slight pull-back",
+    "glide right to the empty slot and the dump",
+    "crane-up pull-back over the whole toy board"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-in on the interview table",
+     "from": "table dolly -0.02 roll 0.6 deg",
+     "to": "table dolly 0.06",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "wrong",
+     "move": "hold close on the table while the balloon pops",
+     "from": "table dolly 0.04",
+     "to": "table dolly 0.06",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "term",
+     "move": "glide right along the toy road to the register",
+     "from": "table",
+     "to": "register dolly -0.06 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "copy",
+     "move": "glide right to the photocopier with a roll and slight pull-back",
+     "from": "register",
+     "to": "copier dolly -0.08 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "finger",
+     "move": "glide down-left and push in on the finger",
+     "from": "copier",
+     "to": "finger dolly 0.06",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "code",
+     "move": "glide down-left to the loop track, pull-back and rise",
+     "from": "finger",
+     "to": "track dolly -0.1, camera up",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "trap",
+     "move": "glide right to the empty slot with a counter-roll",
+     "from": "track",
+     "to": "trap dolly 0.04 roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "hired",
+     "move": "crane-up pull-back over the whole toy board",
+     "from": "trap",
+     "to": "board centre dolly -1.75",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera rides the blue toy road from diorama to diorama, earlier ones soft-blurred",
+    "the register line is photocopied onto a sheet that slides out of the copier",
+    "the coral finger lands on the register line and later points at an empty dashed line"
+   ],
+   "typography": "heavy grotesk headlines on a white rounded toy panel with a thick ink outline, each word flipping up, coral key words; rounded white code cards with a blue title pill, blue keywords, coral field symbols; plastic toy tags on a string",
+   "animations": {
+    "headline_reveal": "each headline word is a toy tile that flips up from flat with a springy overshoot",
+    "wrong_answer": "the fresher's answer balloon is popped by a pin and bursts into coloured confetti bits",
+    "object_entrance": "pieces bounce in with squash and stretch",
+    "emphasis": "a blue toy magnifying glass slides over the key token",
+    "labels": "rounded plastic toy tags with a hole on a string",
+    "numbers": "the price on the register line pops from 100 to 110 as the row turns green"
+   },
+   "scenes": [
+    "hook: interviewer asks field symbol vs work area",
+    "wrong: 'same thing' balloon popped",
+    "term: work area = copy of a row, field symbol = points at the row, register analogy photocopy vs finger",
+    "copy: LOOP INTO copies, change on the copy, MODIFY needed",
+    "finger: LOOP ASSIGNING, row changes in place, no MODIFY, faster for wide rows",
+    "code: LOOP AT ... ASSIGNING FIELD-SYMBOL(<ls_mat>), price * 1.1",
+    "trap: READ TABLE finds nothing, unassigned, dump, check sy-subrc / IS ASSIGNED",
+    "hired: copy vs the row itself, comment question, send prompt"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: work area = a copy of one row, field symbol = points at the row itself (photocopy vs finger), LOOP INTO needs MODIFY, LOOP ASSIGNING changes the row in place / experienced: no copy = faster on wide rows; READ TABLE ... ASSIGNING with no hit leaves the field symbol unassigned and using it dumps (the dump name is the comment question, GETWA_NOT_ASSIGNED), so check sy-subrc or IS ASSIGNED first"
+  }
  }
 ]
