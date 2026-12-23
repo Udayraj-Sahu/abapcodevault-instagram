@@ -1,0 +1,17 @@
+Stop writing IF A, IF B, IF C: CASE and CAST in SAP ABAP CDS views
+
+Day 12 of CDS & RAP Mastery.
+
+Think of a mango sorter at the mandi: he reads the stamp on each crate and sends it down the right lane.
+
+1. Simple CASE: case gbstk when 'A' then 'Open' when 'B' then 'In process' when 'C' then 'Completed' else 'Unknown' end as StatusText (one field compared with fixed values).
+2. Searched CASE: case when netwr > 100000 then 'Big' when netwr > 10000 then 'Medium' else 'Small' end (a full condition per WHEN, the first match wins).
+3. No ELSE and no match = the null value.
+4. CAST( operand AS dtype ) changes the type, e.g. cast( netwr as abap.fltp ) * 0.03.
+5. FLTP cannot be CAST to other numeric types, and floats round: estimates yes, posted money no.
+
+Simple or searched, which one checks greater than? Comment it, and send this to a friend who is learning CDS.
+
+Day 13 tomorrow at 10 AM: annotations you must know.
+
+#sapabap #cdsviews #s4hana #abapdeveloper #sapfresher

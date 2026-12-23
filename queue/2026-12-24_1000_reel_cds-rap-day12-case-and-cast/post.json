@@ -1,0 +1,126 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-24",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "stop_doing_x",
+  "creative": {
+    "concept": "The mango mandi sorting yard",
+    "metaphor": "a CASE expression is a mango sorter who reads the stamp on each crate and sends it down the right lane; CAST is repacking the mangoes into a different box",
+    "art": "one plywood isometric board on deep green with a dark rubber conveyor belt zigzagging between dioramas: a dispatch desk with stencilled A/B/C crates, a sorting gate with four lanes, a steel weighing scale with a cream dial, a repacking press, a one-way chute; solid shaded blocks, no glow",
+    "palette": [
+      "#183A33",
+      "#E3C48F",
+      "#FFB000",
+      "#D9442B",
+      "#2E9E5B"
+    ],
+    "hook_type": "stop doing x: the copied IF A / IF B / IF C block on a stencil card over the dispatch desk",
+    "first_frame": "isometric dispatch desk with three mango crates stamped A, B, C, cream stencil card with the copied IF block, headline 'Stop writing IF A, IF B, IF C' hauled up on a rope pulley",
+    "asker": "a curious fresher at the dispatch desk: 'What does C even mean?', answered by a smiling mango sorter at the gate",
+    "breaks": [
+      "the same IF block is copied into ten reports and the tenth forgets C (red sticker on the missing line), then the sheets are crushed in the press",
+      "a float column used for posted money (red vs green: estimates only)"
+    ],
+    "camera": [
+      "slow push-in on the dispatch desk",
+      "glide down-right along the belt to the sorting gate",
+      "glide down-left to the weighing scale with a counter-roll",
+      "glide down-right to the repacking press",
+      "glide down-left to the one-way chute",
+      "crane-up pull-back over the whole yard"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the dispatch desk",
+        "from": "desk dolly -0.06 roll -0.6 deg",
+        "to": "desk dolly 0.02",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "hold and drift on the desk while the fresher asks",
+        "from": "desk dolly 0.0",
+        "to": "desk dolly 0.02",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "break",
+        "move": "hold close on the desk as the copied sheets stack up",
+        "from": "desk dolly 0.02",
+        "to": "desk dolly 0.02",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "term",
+        "move": "glide down-right along the belt to the sorting gate",
+        "from": "desk",
+        "to": "gate dolly -0.1 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "searched",
+        "move": "glide down-left to the weighing scale with a counter-roll",
+        "from": "gate",
+        "to": "scale dolly -0.08 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "cast",
+        "move": "glide down-right to the repacking press, slight pull-back",
+        "from": "scale",
+        "to": "press dolly -0.12 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "insider",
+        "move": "glide down-left to the one-way chute and push in",
+        "from": "press",
+        "to": "chute dolly 0.02",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "crane-up pull-back over the whole yard",
+        "from": "chute",
+        "to": "board centre dolly -1.4",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera follows the conveyor belt from diorama to diorama, earlier dioramas soft-blurred",
+      "a crate stamped C rides the belt through the sorting gate and drops into the Completed lane",
+      "the square CURR crate goes into the press and comes out as a long flat FLTP tray"
+    ],
+    "typography": "heavy grotesk headlines on a cream board hanging from two ropes, red key words; stencilled crate slats for lane labels; cream stencil code cards in mono with red keywords and green literals, a yellow sticker on the key token",
+    "animations": {
+      "headline_reveal": "each headline line is hauled up from below on a rope pulley and settles with a small swing",
+      "wrong_answer": "the copied IF sheets are fed into a mango press and come out as yellow pulp",
+      "object_entrance": "crates ride in on the moving conveyor belt and slide down into their sorting lane",
+      "emphasis": "a mango-yellow sticker is slapped onto the key token at a slight angle",
+      "labels": "stencilled wooden crate slats standing on the board",
+      "numbers": "a weighing-scale needle swings to the rupee value while the digits count up"
+    },
+    "scenes": [
+      "hook: copied IF A / IF B / IF C card over the dispatch desk",
+      "ask: fresher asks what C means, mango sorter analogy",
+      "break: IF block copied into 10 reports, one forgets C, sheets crushed",
+      "term: CASE expression = the view translates the code, simple CASE on gbstk with ELSE, crates sorted into lanes",
+      "searched: simple vs searched, condition per WHEN, first match wins, scale reads one lakh",
+      "cast: CAST changes the type, netwr as abap.fltp * 0.03, crate repacked",
+      "insider: FLTP never casts back, not for posted money",
+      "recap: comment question, Day 13 teaser"
+    ]
+  },
+  "series_day": 12,
+  "yt_title": "CASE and CAST in SAP ABAP CDS Views"
+}

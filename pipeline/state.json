@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-12-22",
+ "last_queued_date": "2026-12-24",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -217,7 +217,13 @@
   "CDS & RAP Day 11: CDS parameters (with parameters, $parameters, colon in CDS, #SYSTEM_DATE)",
   "Scenario: US users see yesterday's date (date saved as midnight UTC; TYPE d, CONVERT TIME STAMP with sy-zonlo, sy-datlo)",
   "Debug: breakpoint at exception (stop where it is raised, CX_SY_ZERODIVIDE, CX_ROOT noisy, get_source_position)",
-  "Interview: BDC call transaction vs session method (counter vs drop box, SM35 log, MODE A/E/N, BAPI first)"
+  "Interview: BDC call transaction vs session method (counter vs drop box, SM35 log, MODE A/E/N, BAPI first)",
+  {
+   "date": "2026-12-24",
+   "slot": "10:00",
+   "slug": "cds-rap-day12-case-and-cast",
+   "topic": "CDS Day 12: CASE and CAST in CDS"
+  }
  ],
  "recent_formats": {
   "reel": [
@@ -1864,6 +1870,46 @@
      ],
      "cast_seed": "5c66d290"
     }
+   },
+   {
+    "slug": "cds-rap-day12-case-and-cast",
+    "style": {
+     "accent": "#4FD8FF",
+     "bg": "teal",
+     "captions": "toast",
+     "motion": "drift",
+     "sfx": "soft",
+     "voice": "af_heart",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [
+      "slice",
+      "iris",
+      "whip",
+      "stamp"
+     ],
+     "cast_seed": "6edac471"
+    }
+   },
+   {
+    "slug": "scenario-two-users-one-change-vanished",
+    "style": {
+     "accent": "#FF8A3D",
+     "bg": "plum",
+     "captions": "word",
+     "motion": "vertical",
+     "sfx": "standard",
+     "voice": "bm_daniel",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "flash",
+      "wipe",
+      "glitch",
+      "zoomthrough"
+     ],
+     "cast_seed": "b8b60e4f"
+    }
    }
   ],
   "locked_style": null,
@@ -1871,7 +1917,7 @@
   "lock_views": 20000,
   "char_upgrade_step": 3,
   "cds_rap": {
-   "next_day": 12,
+   "next_day": 13,
    "started": "2026-12-10",
    "slot": "10:00"
   },
