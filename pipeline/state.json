@@ -224,7 +224,8 @@
   "Interview: field symbol vs work area (shop register, photocopy vs finger, LOOP INTO + MODIFY vs LOOP ASSIGNING, READ TABLE unassigned dump, IS ASSIGNED)",
   "CDS Day 13: annotations you must know (post office parcel labels: authorizationCheck #CHECK, EndUserText.label, Semantics.amount.currencyCode, ObjectModel.text.element, Metadata.allowExtensions, UI.lineItem/selectionField, same SQL CREATE)",
   "Scenario: invoice numbers skip (number range buffering, app server blocks lost on restart / failed save, GST consecutive serial number, SNRO RV_BELEG Edit > Set Buffering, no buffering vs parallel NRIV_RESTE, NRIV queue, order not time order)",
-  "Interview: types of views in SE11 (four windows into one godown: database view inner join read only over 2+ tables, projection view one table no conditions, maintenance view foreign keys SM30, help view search help selection method, CDS in S/4HANA)"
+  "Interview: types of views in SE11 (four windows into one godown: database view inner join read only over 2+ tables, projection view one table no conditions, maintenance view foreign keys SM30, help view search help selection method, CDS in S/4HANA)",
+  "Debug: ST05 shows the same SELECT 10,000 times (directory enquiry vs pocket diary: Structure-Identical Statements, Executions + Identical 99%, SELECT SINGLE KNA1 in a loop, hashed table cache READ TABLE WITH TABLE KEY / SELECT once / INSERT, HASHED UNIQUE KEY trap)"
  ],
  "recent_formats": {
   "reel": [
@@ -825,6 +826,10 @@
    {
     "date": "2026-12-24",
     "note": "Main run 02:07. No reels were made for 23 Dec (no run, counters unchanged). Insights 23 Dec 02:26: no new breakout; 22 Dec reels after ~1 day all weak (BDC interview 1,844 / 66% skip best, CDS day11 1,405 / 5.6 s weakest); 21 Dec SAP memory vs ABAP memory 2,731 / 61 saves. 14-day pillar comparison (medians, REPORT.md): interview (22 reels) wins: 3,196 views, 69% skip (best), 11.4 s watch, 8.8 sends + 23.9 saves per 1k reach; decode only 2 reels but 4,439 views, 9.3 sends / 26.2 saves per 1k (promising); debug_perf 2,009 / 73% / 10.9 s / 5.8 / 17.2; scenario 1,831 / 72% / 8.9 s / 3.0 / 12.0 (lowest sends); cds_rap 1,532 / 73% / 8.5 s / 3.8 / 11.7 (lowest views and watch). Decision: report to the user and propose moving the weakest slot (scenario or CDS) toward interview / decode; no rotation change without the user since the four slots are a user decision. First night of the isometric map camera (REEL_ENGINE_RULES 7.13) on all four reels. Today: CDS Day 12 CASE and CAST (mango mandi), scenario two users one change vanished (lock object), 18:30 decode EP3 10 field names (slot1830 = decode, next = debug), interview field symbol vs work area."
+   },
+   {
+    "date": "2026-12-25",
+    "note": "Main run 02:07. Insights 24 Dec 16:53: no new breakout; 22 Dec reels after ~2 days: interview BDC 2,286 views / 66% skip / 42 saves best, CDS day11 1,495 / 5.6 s watch weakest; 24 Dec after ~7 h: CDS day12 634 (66% skip), scenario lost update 427. Decision: keep the four slots as the user set them (the 14-day pillar comparison went to the user yesterday; no rotation change without an answer). Scenario item 11 (lock stays in SM12 after a dump) skipped: its cause depends on _SCOPE / the update task and could not be stated accurately, so item 12 was made. Today: CDS Day 13 annotations (post office parcel labels), scenario invoice numbers skip (number range buffering, bus depot booklets), 18:30 debug ST05 structure-identical statements (slot1830 = debug, next = decode), interview SE11 view types."
    }
   ],
   "story": {
@@ -2062,9 +2067,9 @@
    ]
   },
   "debug": {
-   "next": 9
+   "next": 10
   },
-  "slot1830": "debug",
+  "slot1830": "decode",
   "decode": {
    "next": 4
   }

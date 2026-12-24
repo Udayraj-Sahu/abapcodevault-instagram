@@ -7317,5 +7317,271 @@
    "learns_something": true,
    "notes": "fresher: invoice numbers come from a number range; for speed each app server keeps a block of numbers in memory (buffering), so a restart or a failed save leaves gaps; GST in India expects a consecutive serial number / experienced: SNRO > Edit > Set Buffering per object (billing RV_BELEG), no buffering serialises every save on the NRIV row, parallel buffering keeps unused numbers in NRIV_RESTE, and buffered numbers are not in time order across servers"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "debug-st05-identical-selects",
+  "topic": "ST05 shows one SELECT 10,000 times: find repeated reads in SAP ABAP with Structure-Identical Statements",
+  "creative": {
+   "concept": "The night-shift directory enquiry desk",
+   "metaphor": "a SELECT SINGLE inside a loop is calling directory enquiry 10,000 times for the same 40 numbers; a hashed-table cache is writing them once in a pocket diary",
+   "art": "one dark-green self-healing cutting mat isometric board with a white measuring grid and a dotted lime path linking six dioramas: on-call desk with an SM37 clock showing 20 min, an ST05 trace printer spitting endless paper, a lime press flattening the paper stack into one row, a red phone booth with a blue pocket diary, a code desk, a trap shelf of standard vs hashed drawers; solid shaded blocks, no glow",
+   "palette": [
+    "#0B1F17",
+    "#2F6B4F",
+    "#B7F34A",
+    "#D94A3D",
+    "#F7F5EE"
+   ],
+   "hook_type": "situation: an ST05 list scrolling the same SELECT SINGLE on KNA1 line after line",
+   "first_frame": "plotter-drawn paper headline 'Same SELECT, 10,000 times', an ST05 trace list repeating SELECT SINGLE kunnr, name1 FROM kna1, the on-call developer panicking at a night desk on a green cutting mat",
+   "asker": "a teammate on call at 2 AM: the billing job takes 20 minutes and only reads names",
+   "breaks": [
+    "the 'add more memory' guess is shredded, then the trace list never ends with the same SELECT",
+    "a standard-table cache read with a plain key scans every drawer"
+   ],
+   "camera": [
+    "slow push-in on the on-call desk",
+    "glide right along the dotted path to the trace printer",
+    "glide down to the press with a counter-roll",
+    "glide right to the phone booth",
+    "glide down to the code desk",
+    "glide left to the trap shelf",
+    "crane-up pull-back over the mat"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-in on the on-call desk",
+     "from": "desk dolly -0.08 roll -0.6 deg",
+     "to": "desk dolly 0.0",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "creep in on the desk while the teammate panics",
+     "from": "desk dolly 0.0",
+     "to": "desk dolly 0.02",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "break",
+     "move": "glide right along the dotted path to the trace printer",
+     "from": "desk",
+     "to": "trace dolly -0.08 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "glide down to the grouping press, pull back a little",
+     "from": "trace",
+     "to": "press dolly -0.12 roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "analogy",
+     "move": "glide right to the phone booth",
+     "from": "press",
+     "to": "phone dolly -0.1 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "glide down to the code desk and push in",
+     "from": "phone",
+     "to": "code dolly 0.02",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "trap",
+     "move": "glide left to the trap shelf, slight pull-back",
+     "from": "code",
+     "to": "trap dolly -0.1 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "crane-up pull-back over the whole cutting mat",
+     "from": "trap",
+     "to": "board centre dolly -1.42",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera follows the dotted lime path from desk to desk, earlier ones soft-blurred",
+    "the endless trace paper is pressed flat into one row",
+    "the 10,000 calls counter becomes the 40-number diary"
+   ],
+   "typography": "heavy grotesk headlines drawn by a pen-plotter on graph paper, green key words; dark code cards with lime titles, blue keywords and a lime highlighter on the key token; white index cards with a red top rule for labels",
+   "animations": {
+    "headline_reveal": "a pen-plotter head runs along a rail and draws each headline line left to right",
+    "wrong_answer": "the yellow 'add more memory?' note is fed into a shredder and falls out as strips",
+    "object_entrance": "trace paper rolls out of the printer and grows across the board",
+    "emphasis": "a lime highlighter stroke sweeps behind the key token",
+    "labels": "white index cards with a red top rule standing on the board",
+    "numbers": "a counter races up to 10,000 calls, then the Identical figure rolls to 99%"
+   },
+   "scenes": [
+    "hook: ST05 shows one SELECT 10,000 times",
+    "ask: on-call teammate, billing job 20 minutes, only reads names",
+    "break: more memory guess shredded, trace list of the same SELECT SINGLE on KNA1",
+    "term: Structure-Identical Statements, one row, 10,000 executions, Identical 99%",
+    "analogy: directory enquiry 10,000 calls vs a pocket diary",
+    "fix: hashed table cache, READ TABLE first, SELECT once, INSERT, 40 SELECTs",
+    "trap: HASHED with UNIQUE KEY vs standard table scan",
+    "recap: comment question and send prompt"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: a SELECT inside a loop repeats the same database question; ST05 records every SQL statement; a cache (an internal table you read first) asks the database only once per key / experienced: ST05 Structure-Identical Statements groups statements by shape and its Identical column shows the share of fully repeated executions (same values), so you find redundant reads without scrolling; trace a background job by the job's user; the cache must be a HASHED table with a UNIQUE KEY (or sorted), or the READ becomes a linear scan; KNA1 is not table-buffered, so the reads really hit the database"
+  }
+ },
+ {
+  "date": "2026-12-25",
+  "slug": "interview-se11-view-types-25d",
+  "topic": "Interviewer asks: types of views in SE11? Most freshers say a view is a copy of a table (SAP ABAP interview)",
+  "creative": {
+   "concept": "Four windows into one godown",
+   "metaphor": "a view stores no data, it is a window into the godown's goods (tables): a big shop window joining two rooms, a keyhole on one room, a staff hatch where clerks edit, an enquiry desk for F4",
+   "art": "one pale terrazzo isometric board with coloured stone chips on graphite, orange footprint dots between six dioramas: interview table, a brick godown with swinging shutters, two crates VBAK/VBAP joined by an orange bridge, a tall MARA crate with a keyhole, a staff hatch with a clerk at SM30, an enquiry desk with an F4 sign; solid shaded blocks, no glow",
+   "palette": [
+    "#1E2124",
+    "#E4DDD2",
+    "#FF8A3D",
+    "#B8644A",
+    "#FAF6EE"
+   ],
+   "hook_type": "interviewer asks: four dark window tiles numbered 1-4 waiting to flip open",
+   "first_frame": "cream headline 'Interviewer asks: types of views?' revealed by a rolling shutter, four numbered window tiles, an orange 'SE11 · Go.' chip, the interviewer pointing across a table on a terrazzo floor",
+   "asker": "the interviewer at the table: types of views in SE11, go",
+   "breaks": [
+    "the fresher's 'a view is a copy of a table' card cracks like glass",
+    "a database view over two tables is read only (padlock)"
+   ],
+   "camera": [
+    "slow push-in on the interview table",
+    "glide right along the footprints to the godown",
+    "glide down to the joined crates with a counter-roll",
+    "glide right to the keyhole crate",
+    "glide down to the staff hatch",
+    "glide left to the enquiry desk",
+    "crane-up pull-back over the terrazzo"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-in on the interview table",
+     "from": "table dolly -0.08 roll 0.6 deg",
+     "to": "table dolly 0.0",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "wrong",
+     "move": "creep in on the fresher as the answer cracks",
+     "from": "table dolly 0.0",
+     "to": "table dolly 0.02",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "term",
+     "move": "glide right along the footprints to the godown, pull back",
+     "from": "table",
+     "to": "store dolly -0.12 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "dbv",
+     "move": "glide down to the joined crates",
+     "from": "store",
+     "to": "dbv dolly -0.08 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "proj",
+     "move": "glide right to the keyhole crate, slight pull-back",
+     "from": "dbv",
+     "to": "proj dolly -0.12 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "maint",
+     "move": "glide down to the staff hatch and push in",
+     "from": "proj",
+     "to": "maint dolly 0.02",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "help",
+     "move": "glide left to the enquiry desk",
+     "from": "maint",
+     "to": "help dolly -0.1 roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "hired",
+     "move": "crane-up pull-back over the whole godown yard",
+     "from": "help",
+     "to": "board centre dolly -1.42",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera walks the orange footprints from window to window, earlier ones soft-blurred",
+    "the godown shutters swing open and the crates inside become the database view's tables",
+    "each window type flips one of the four tiles open"
+   ],
+   "typography": "heavy grotesk headlines on cream boards revealed by a grey roller shutter, orange key words; cream code card with a black title bar and orange corner brackets on the key token; brass door plates for labels",
+   "animations": {
+    "headline_reveal": "a grey roller shutter rolls up from the headline board and uncovers the words",
+    "wrong_answer": "the fresher's answer card cracks into glass shards that fall off screen",
+    "object_entrance": "window shutters swing open on their hinges",
+    "emphasis": "orange corner brackets snap in around the key token",
+    "labels": "brass door plates with two screws",
+    "numbers": "four window tiles numbered 1-4 flip over to show each view type"
+   },
+   "scenes": [
+    "hook: interviewer asks types of views in SE11",
+    "wrong: a copy of a table, name just one, card cracks",
+    "term: a view stores no data, a window into the godown, four kinds",
+    "dbv: database view, inner join in the DB, SELECT like a table, 2+ tables read only",
+    "proj: projection view, one table, chosen fields, no joins or conditions",
+    "maint: maintenance view, foreign keys, table maintenance generator, SM30",
+    "help: help view, selection method of a search help, no SELECT",
+    "hired: window not a copy, CDS in S/4HANA, comment question, send prompt"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: a view stores no data, it is a saved way to look at one or more tables; the four SE11 view types each with one plain job / experienced: database views use an inner join and are read only over more than one table; projection views allow no selection conditions; maintenance views link tables by foreign keys and get SM30 through the table maintenance generator; help views are only the selection method of a search help and cannot be read with SELECT; in S/4HANA new reads go through CDS view entities"
+  }
  }
 ]

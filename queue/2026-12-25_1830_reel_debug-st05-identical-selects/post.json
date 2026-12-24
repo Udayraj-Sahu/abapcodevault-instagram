@@ -1,0 +1,126 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-25",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The night-shift directory enquiry desk",
+    "metaphor": "a SELECT SINGLE inside a loop is calling directory enquiry 10,000 times for the same 40 numbers; a hashed-table cache is writing them once in a pocket diary",
+    "art": "one dark-green self-healing cutting mat isometric board with a white measuring grid and a dotted lime path linking six dioramas: on-call desk with an SM37 clock showing 20 min, an ST05 trace printer spitting endless paper, a lime press flattening the paper stack into one row, a red phone booth with a blue pocket diary, a code desk, a trap shelf of standard vs hashed drawers; solid shaded blocks, no glow",
+    "palette": [
+      "#0B1F17",
+      "#2F6B4F",
+      "#B7F34A",
+      "#D94A3D",
+      "#F7F5EE"
+    ],
+    "hook_type": "situation: an ST05 list scrolling the same SELECT SINGLE on KNA1 line after line",
+    "first_frame": "plotter-drawn paper headline 'Same SELECT, 10,000 times', an ST05 trace list repeating SELECT SINGLE kunnr, name1 FROM kna1, the on-call developer panicking at a night desk on a green cutting mat",
+    "asker": "a teammate on call at 2 AM: the billing job takes 20 minutes and only reads names",
+    "breaks": [
+      "the 'add more memory' guess is shredded, then the trace list never ends with the same SELECT",
+      "a standard-table cache read with a plain key scans every drawer"
+    ],
+    "camera": [
+      "slow push-in on the on-call desk",
+      "glide right along the dotted path to the trace printer",
+      "glide down to the press with a counter-roll",
+      "glide right to the phone booth",
+      "glide down to the code desk",
+      "glide left to the trap shelf",
+      "crane-up pull-back over the mat"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the on-call desk",
+        "from": "desk dolly -0.08 roll -0.6 deg",
+        "to": "desk dolly 0.0",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "creep in on the desk while the teammate panics",
+        "from": "desk dolly 0.0",
+        "to": "desk dolly 0.02",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "break",
+        "move": "glide right along the dotted path to the trace printer",
+        "from": "desk",
+        "to": "trace dolly -0.08 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "glide down to the grouping press, pull back a little",
+        "from": "trace",
+        "to": "press dolly -0.12 roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "analogy",
+        "move": "glide right to the phone booth",
+        "from": "press",
+        "to": "phone dolly -0.1 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "glide down to the code desk and push in",
+        "from": "phone",
+        "to": "code dolly 0.02",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "trap",
+        "move": "glide left to the trap shelf, slight pull-back",
+        "from": "code",
+        "to": "trap dolly -0.1 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "crane-up pull-back over the whole cutting mat",
+        "from": "trap",
+        "to": "board centre dolly -1.42",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera follows the dotted lime path from desk to desk, earlier ones soft-blurred",
+      "the endless trace paper is pressed flat into one row",
+      "the 10,000 calls counter becomes the 40-number diary"
+    ],
+    "typography": "heavy grotesk headlines drawn by a pen-plotter on graph paper, green key words; dark code cards with lime titles, blue keywords and a lime highlighter on the key token; white index cards with a red top rule for labels",
+    "animations": {
+      "headline_reveal": "a pen-plotter head runs along a rail and draws each headline line left to right",
+      "wrong_answer": "the yellow 'add more memory?' note is fed into a shredder and falls out as strips",
+      "object_entrance": "trace paper rolls out of the printer and grows across the board",
+      "emphasis": "a lime highlighter stroke sweeps behind the key token",
+      "labels": "white index cards with a red top rule standing on the board",
+      "numbers": "a counter races up to 10,000 calls, then the Identical figure rolls to 99%"
+    },
+    "scenes": [
+      "hook: ST05 shows one SELECT 10,000 times",
+      "ask: on-call teammate, billing job 20 minutes, only reads names",
+      "break: more memory guess shredded, trace list of the same SELECT SINGLE on KNA1",
+      "term: Structure-Identical Statements, one row, 10,000 executions, Identical 99%",
+      "analogy: directory enquiry 10,000 calls vs a pocket diary",
+      "fix: hashed table cache, READ TABLE first, SELECT once, INSERT, 40 SELECTs",
+      "trap: HASHED with UNIQUE KEY vs standard table scan",
+      "recap: comment question and send prompt"
+    ]
+  },
+  "yt_title": "SAP ST05: Find the Same SELECT Run 10,000 Times"
+}

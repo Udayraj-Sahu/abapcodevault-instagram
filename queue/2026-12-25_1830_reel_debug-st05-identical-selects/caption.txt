@@ -1,0 +1,15 @@
+ST05 shows one SELECT 10,000 times: find repeated reads in SAP ABAP with Structure-Identical Statements
+
+2 AM, the billing job takes 20 minutes and only reads customer names.
+
+1. Switch on ST05 (SQL trace) for the job's user and run it once.
+2. Don't scroll the list: open Structure-Identical Statements. Every SELECT with the same shape becomes one row with its executions.
+3. Executions 10,000 and Identical 99% = the program asked the exact same question again and again (SELECT SINGLE on KNA1 inside a LOOP).
+4. Fix: a cache. READ TABLE gt_name WITH TABLE KEY kunnr = ... first; not found? SELECT SINGLE once and INSERT into gt_name. 40 SELECTs instead of 10,000.
+5. Trap: declare the cache TYPE HASHED TABLE ... WITH UNIQUE KEY kunnr. A standard table read by a plain key scans row by row.
+
+Like calling directory enquiry 10,000 times for the same 40 numbers instead of writing them in a pocket diary.
+
+Which column shows repeated reads? Comment it, and send this to whoever's on call tonight.
+
+#sapabap #abapperformance #s4hana #abapdeveloper #sapfresher
