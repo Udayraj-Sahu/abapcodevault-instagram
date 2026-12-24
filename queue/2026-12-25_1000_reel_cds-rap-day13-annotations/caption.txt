@@ -1,0 +1,20 @@
+6 annotations you must know in SAP ABAP CDS views
+
+Day 13 of CDS & RAP Mastery.
+
+An annotation is the label on a parcel: it doesn't change what's inside, it tells every counter how to handle it. Header annotations sit above DEFINE, field annotations right above the field. Each one starts with the at sign.
+
+1. AccessControl.authorizationCheck: CHECK (the access role / DCL applies to every read)
+2. EndUserText.label: 'Sales order items' (the readable name)
+3. Semantics.amount.currencyCode: 'Currency' (500 becomes 500 INR)
+4. ObjectModel.text.element: ['MaterialName'] (M-100 shows Laptop)
+5. Metadata.allowExtensions: true (UI annotations can live in a metadata extension)
+6. UI.lineItem / UI.selectionField (a column in the list, a filter on top)
+
+Insider tip: Show SQL CREATE Statement is the same with or without them; the frameworks around the view read them.
+
+Which one gives 500 its currency? Comment it, and send this to a friend who is learning CDS.
+
+Day 14 tomorrow at 10 AM: debug a CDS view.
+
+#sapabap #cdsviews #s4hana #sapfiori #abapdeveloper

@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-12-24",
+ "last_queued_date": "2026-12-25",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -221,7 +221,8 @@
   "CDS Day 12: CASE and CAST in CDS (mango sorter, simple vs searched CASE on GBSTK, ELSE / null, cast netwr as fltp, FLTP never casts back)",
   "Scenario: two users edit the same Z-record, one change vanishes (lost update, lock object EZ_ in SE11, ENQUEUE/DEQUEUE, FOREIGN_LOCK sy-msgv1, SM12, locks are logical, lock then read)",
   "Decode EP3: 10 field names (letterpress type case, NR = Nummer: MATNR KUNNR LIFNR BELNR, DAT = Datum: BUDAT BLDAT ERDAT AEDAT, BUKRS Buchungskreis, MANDT Mandant, BLDAT vs BUDAT period, quiz ERNAM)",
-  "Interview: field symbol vs work area (shop register, photocopy vs finger, LOOP INTO + MODIFY vs LOOP ASSIGNING, READ TABLE unassigned dump, IS ASSIGNED)"
+  "Interview: field symbol vs work area (shop register, photocopy vs finger, LOOP INTO + MODIFY vs LOOP ASSIGNING, READ TABLE unassigned dump, IS ASSIGNED)",
+  "cds-rap-day13-annotations"
  ],
  "recent_formats": {
   "reel": [
@@ -1952,6 +1953,86 @@
      ],
      "cast_seed": "833696b3"
     }
+   },
+   {
+    "slug": "cds-rap-day13-annotations",
+    "style": {
+     "accent": "#7CB8FF",
+     "bg": "ember",
+     "captions": "boxed",
+     "motion": "zoom",
+     "sfx": "punchy",
+     "voice": "bf_isabella",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [
+      "spin",
+      "slice",
+      "iris",
+      "stamp"
+     ],
+     "cast_seed": "d577d3d6"
+    }
+   },
+   {
+    "slug": "scenario-lock-stuck-in-sm12",
+    "style": {
+     "accent": "#4FD8FF",
+     "bg": "teal",
+     "captions": "lower",
+     "motion": "vertical",
+     "sfx": "minimal",
+     "voice": "af_heart",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "zoomthrough",
+      "flash",
+      "whip",
+      "glitch"
+     ],
+     "cast_seed": "7e7494c4"
+    }
+   },
+   {
+    "slug": "debug-st05-identical-selects",
+    "style": {
+     "accent": "#B7F34A",
+     "bg": "forest",
+     "captions": "boxed",
+     "motion": "zoom",
+     "sfx": "punchy",
+     "voice": "af_sarah",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [
+      "iris",
+      "slice",
+      "spin",
+      "wipe"
+     ],
+     "cast_seed": "6e93fb72"
+    }
+   },
+   {
+    "slug": "interview-se11-view-types-25d",
+    "style": {
+     "accent": "#FF8A3D",
+     "bg": "graphite",
+     "captions": "kinetic",
+     "motion": "tilt",
+     "sfx": "soft",
+     "voice": "am_onyx",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "glitch",
+      "whip",
+      "zoomthrough",
+      "stamp"
+     ],
+     "cast_seed": "d49cb062"
+    }
    }
   ],
   "locked_style": null,
@@ -1959,7 +2040,7 @@
   "lock_views": 20000,
   "char_upgrade_step": 3,
   "cds_rap": {
-   "next_day": 13,
+   "next_day": 14,
    "started": "2026-12-10",
    "slot": "10:00"
   },

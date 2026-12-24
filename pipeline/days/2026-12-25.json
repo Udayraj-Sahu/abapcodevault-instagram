@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-25",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "cds_rap",
+   "hook_formula": "number",
+   "series": "cds_rap",
+   "series_day": 13,
+   "tag": "CDS & RAP MASTERY · DAY 13",
+   "time": "10:00",
+   "slug": "cds-rap-day13-annotations",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "fast",
+   "style": {
+    "accent": "#7CB8FF",
+    "bg": "ember",
+    "captions": "boxed",
+    "motion": "zoom",
+    "sfx": "punchy",
+    "voice": "am_michael",
+    "pace": "fast",
+    "grid": true,
+    "cuts": [],
+    "cast_seed": "d577d3d6"
+   },
+   "yt_title": "6 CDS Annotations You Must Know in SAP ABAP",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Six annotations you must know. Day thirteen.",
+     "spoken": "6 annotations you must know. Day 13."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "What are these at sign lines? a fresher asks. Think of a parcel label. It doesn't change what's inside. It tells every counter how to handle it.",
+     "spoken": "\"What are these @ lines?\" a fresher asks. Think of a parcel label. It doesn't change what's inside. It tells every counter how to handle it."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Her view has no labels. In the Fiori preview, the amount says five hundred. Five hundred what? Material M one hundred, no name. And an empty list.",
+     "spoken": "Her view has no labels. In the Fiori preview, the amount says 500. 500 what? Material M-100, no name. And an empty list."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "Labels on the view, read by the tools around it. That's called an annotation. It starts with an at sign. Header ones sit above define. Field ones sit above the field.",
+     "spoken": "Labels on the view, read by the tools around it. That's called an annotation. It starts with an @ sign. Header ones sit above DEFINE. Field ones sit above the field."
+    },
+    {
+     "kind": "scene",
+     "scene": "guard",
+     "voiceover": "One. Access control, authorization check, check. The guard applies your access role to every read. Two. End user text label. The name people see.",
+     "spoken": "One. AccessControl authorizationCheck #CHECK. The guard applies your access role to every read. Two. EndUserText label. The name people see."
+    },
+    {
+     "kind": "scene",
+     "scene": "scale",
+     "voiceover": "Three. Semantics amount, currency code. Now it's five hundred rupees. Four. Object model, text element. M one hundred now shows Laptop.",
+     "spoken": "Three. Semantics amount currencyCode. Now it's 500 rupees. Four. ObjectModel text element. M-100 now shows Laptop."
+    },
+    {
+     "kind": "scene",
+     "scene": "window",
+     "voiceover": "Five. Metadata, allow extensions. U I labels can move to a separate file. Six. U I line item and selection field. A column, and a filter.",
+     "spoken": "Five. Metadata allowExtensions. UI labels can move to a separate file. Six. UI lineItem and selectionField. A column, and a filter."
+    },
+    {
+     "kind": "scene",
+     "scene": "insider",
+     "voiceover": "Insider tip. Open show S Q L create statement, with and without them. Same S Q L. The frameworks around the view read the labels.",
+     "spoken": "Insider tip. Open Show SQL CREATE Statement, with and without them. Same SQL. The frameworks around the view read the labels."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Labels on the parcel, not the parcel. Which one gives five hundred its currency? Comment it. Day fourteen tomorrow: debug a CDS view. Follow for it.",
+     "spoken": "Labels on the parcel, not the parcel. Which one gives 500 its currency? Comment it. Day 14 tomorrow: debug a CDS view. Follow for it."
+    }
+   ],
+   "caption": "6 annotations you must know in SAP ABAP CDS views\n\nDay 13 of CDS & RAP Mastery.\n\nAn annotation is the label on a parcel: it doesn't change what's inside, it tells every counter how to handle it. Header annotations sit above DEFINE, field annotations right above the field. Each one starts with the at sign.\n\n1. AccessControl.authorizationCheck: CHECK (the access role / DCL applies to every read)\n2. EndUserText.label: 'Sales order items' (the readable name)\n3. Semantics.amount.currencyCode: 'Currency' (500 becomes 500 INR)\n4. ObjectModel.text.element: ['MaterialName'] (M-100 shows Laptop)\n5. Metadata.allowExtensions: true (UI annotations can live in a metadata extension)\n6. UI.lineItem / UI.selectionField (a column in the list, a filter on top)\n\nInsider tip: Show SQL CREATE Statement is the same with or without them; the frameworks around the view read them.\n\nWhich one gives 500 its currency? Comment it, and send this to a friend who is learning CDS.\n\nDay 14 tomorrow at 10 AM: debug a CDS view.",
+   "hashtags": [
+    "#sapabap",
+    "#cdsviews",
+    "#s4hana",
+    "#sapfiori",
+    "#abapdeveloper"
+   ],
+   "creative": {
+    "concept": "The post office parcel counter",
+    "metaphor": "an annotation is the label stuck on a parcel: it never changes what is inside, it tells every counter how to handle it (security gate, name board, scale, shop window)",
+    "art": "one corrugated-cardboard isometric board on dark terracotta with a red dashed painted route between six post office dioramas: counter with a Fiori monitor, label printer, striped guard barrier, platform scale with a franking counter, shop window with a mini list report, x-ray tunnel; one kraft parcel with a twine cross hops along the route; solid shaded blocks, no glow",
+    "palette": [
+     "#3E231C",
+     "#C99A62",
+     "#C8312B",
+     "#2F5DA8",
+     "#FFF4DE"
+    ],
+    "hook_type": "number: 6 annotations, six empty luggage tags waiting to be filled under an airmail-envelope headline",
+    "first_frame": "airmail-striped cream envelope headline '6 annotations you must know', a row of six numbered luggage tags, a kraft customs slip listing the @ lines, the kraft parcel on the post counter behind",
+    "asker": "a curious fresher at the post counter: 'What are these @ lines?', answered by a smiling postmaster",
+    "breaks": [
+     "the Fiori preview of a view without annotations: 500 what?, M-100 with no name, an empty list, stamped RETURN TO SENDER",
+     "the striped barrier stays down until #CHECK"
+    ],
+    "camera": [
+     "slow push-in on the counter",
+     "glide right along the route to the label printer",
+     "glide down to the guard gate with a counter-roll",
+     "glide right to the scale",
+     "glide down to the shop window",
+     "glide left to the x-ray tunnel",
+     "crane-up pull-back over the whole board"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push-in on the post counter",
+      "from": "counter dolly -0.08 roll -0.6 deg",
+      "to": "counter dolly 0.0",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "hold and drift on the counter while the fresher asks",
+      "from": "counter dolly 0.0",
+      "to": "counter dolly 0.0",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "break",
+      "move": "slow creep in as the preview fills with red flags",
+      "from": "counter dolly 0.0",
+      "to": "counter dolly 0.02",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "term",
+      "move": "glide right after the hopping parcel to the label printer",
+      "from": "counter",
+      "to": "printer dolly -0.1 roll 0.7 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "guard",
+      "move": "glide down to the guard gate with a counter-roll, pull back a little",
+      "from": "printer",
+      "to": "guard dolly -0.14 roll -0.7 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "scale",
+      "move": "glide right to the scale and push in",
+      "from": "guard",
+      "to": "scale dolly -0.06 roll 0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "window",
+      "move": "glide down to the shop window, slight pull-back",
+      "from": "scale",
+      "to": "window dolly -0.12 roll -0.5 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "insider",
+      "move": "glide left to the x-ray tunnel and push in",
+      "from": "window",
+      "to": "xray dolly 0.03",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "crane-up pull-back over the whole post office board",
+      "from": "xray",
+      "to": "board centre dolly -1.42",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: the parcel is tossed in an arc along the red route and the camera glides after it, earlier stations soft-blurred",
+     "each annotation adds a coloured luggage tag to the parcel",
+     "the empty preview is stamped RETURN TO SENDER and slides out of frame"
+    ],
+    "typography": "heavy grotesk headlines on a cream airmail envelope with red and blue diagonal border stripes, red key words; kraft customs-slip code cards in mono with red @ annotations, blue keywords and green literals; brown luggage tags for labels",
+    "animations": {
+     "headline_reveal": "each headline word is slammed down onto the envelope like a rubber stamp, from big and tilted to flat",
+     "wrong_answer": "the empty Fiori preview gets a red RETURN TO SENDER stamp and slides back out of frame to the left",
+     "object_entrance": "the parcel is tossed in an arc between stations and lands with a squash",
+     "emphasis": "a red postmark ring is drawn around the key token",
+     "labels": "brown luggage tags on a string with a punched hole",
+     "numbers": "a franking-machine counter clicks 500 in digit by digit and a rupee sign appears"
+    },
+    "scenes": [
+     "hook: 6 annotations, six empty tags, the customs slip of @ lines",
+     "ask: fresher asks what the @ lines are, parcel label analogy",
+     "break: Fiori preview without annotations (500 what, no name, empty list), return to sender",
+     "term: annotation = a label read by the tools, header above define vs field above the field",
+     "guard: authorizationCheck #CHECK and EndUserText.label",
+     "scale: Semantics.amount.currencyCode gives 500 INR, ObjectModel.text.element shows Laptop",
+     "window: Metadata.allowExtensions, UI.lineItem and UI.selectionField",
+     "insider: Show SQL CREATE Statement is the same with or without them",
+     "recap: comment question, Day 14 teaser"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the problem first (a bare Fiori preview: 500 what, M-100 without a name, no columns), then annotation = a label on the view that the tools read, and the six everyday ones with one plain job each / experienced: header vs element annotations, @Metadata.allowExtensions is what lets UI annotations move into a metadata extension, and the generated SQL (Show SQL CREATE Statement) is the same with or without them because frameworks (Fiori elements, access control, analytics) consume them"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "scenario",
+   "hook_formula": "client_says",
+   "tag": "REAL PROJECT SCENARIO",
+   "time": "13:00",
+   "slug": "scenario-invoice-numbers-skip-buffering",
+   "voice": "am_michael",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#4FD8FF",
+    "bg": "teal",
+    "captions": "lower",
+    "motion": "vertical",
+    "sfx": "minimal",
+    "voice": "am_michael",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [],
+    "cast_seed": "7e7494c4"
+   },
+   "yt_title": "SAP Invoice Numbers Skip: Number Range Buffering",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Client says: our invoice numbers skip.",
+     "spoken": "Client says: our invoice numbers skip."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "The auditor points at the list. Ten forty three, then ten fifty one. Where did seven invoices go? In India, G S T wants a consecutive serial number.",
+     "spoken": "The auditor points at the list. 1043, then 1051. Where did 7 invoices go? In India, GST wants a consecutive serial number."
+    },
+    {
+     "kind": "scene",
+     "scene": "junior",
+     "voiceover": "The junior checks for deleted and cancelled invoices. Nothing. So he says, someone must have deleted them in the database.",
+     "spoken": "The junior checks for deleted and cancelled invoices. Nothing. So he says, someone must have deleted them in the database."
+    },
+    {
+     "kind": "scene",
+     "scene": "cause",
+     "voiceover": "Think of bus conductors. Each one takes a booklet of ten tickets from the depot safe, so nobody queues at the safe. If a bus breaks down, its unused tickets go in the bin.",
+     "spoken": "Think of bus conductors. Each one takes a booklet of 10 tickets from the depot safe, so nobody queues at the safe. If a bus breaks down, its unused tickets go in the bin."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "SAP does the same for speed. That's called number range buffering. Each app server takes a block of numbers into memory. Restart it, and the unused rest is gone. And a save that fails after taking a number loses it too.",
+     "spoken": "SAP does the same for speed. That's called number range buffering. Each app server takes a block of numbers into memory. Restart it, and the unused rest is gone. And a save that fails after taking a number loses it too."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "The fix. Open S N R O, the number range object. For billing, that's R V beleg. Edit, set buffering. Where the law wants no gaps, pick no buffering, or parallel buffering, which keeps the leftovers.",
+     "spoken": "The fix. Open SNRO, the number range object. For billing, that's RV_BELEG. Edit, Set Buffering. Where the law wants no gaps, pick No buffering, or Parallel buffering, which keeps the leftovers."
+    },
+    {
+     "kind": "scene",
+     "scene": "insider",
+     "voiceover": "Insider tip. No buffering means every save waits in line for one row in table N R I V. So switch it off only where the law needs it. And with buffering, number order isn't time order.",
+     "spoken": "Insider tip. No buffering means every save waits in line for one row in table NRIV. So switch it off only where the law needs it. And with buffering, number order isn't time order."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Gaps from buffering, fixed in S N R O. Which table holds the current number? Comment it. Send this to the dev who owns billing.",
+     "spoken": "Gaps from buffering, fixed in SNRO. Which table holds the current number? Comment it. Send this to the dev who owns billing."
+    }
+   ],
+   "caption": "Client says: our invoice numbers skip (SAP number range buffering, gaps in billing document numbers)\n\nThe auditor sees 1043, then 1051. Nothing was deleted or cancelled. In India, GST wants a consecutive serial number on invoices.\n\nThink of bus conductors: each takes a booklet of 10 tickets from the depot safe, so nobody queues at the safe. A bus breaks down, its unused tickets go in the bin.\n\n1. Number range buffering: each application server takes a block of numbers into memory. A restart loses the unused rest; a save that fails after taking a number loses it too.\n2. Check it in SNRO (billing: RV_BELEG), Edit > Set Buffering.\n3. Where the law wants no gaps: No buffering, or Parallel buffering (unused numbers are kept in NRIV_RESTE).\n4. No buffering = every save waits for one row in table NRIV, so use it only where it is required.\n5. With buffering, number order is not time order across servers.\n\nWhich table holds the current number? Comment it, and send this to the dev who owns billing.",
+   "hashtags": [
+    "#sapabap",
+    "#sapsd",
+    "#s4hana",
+    "#abapdeveloper",
+    "#sapfresher"
+   ],
+   "creative": {
+    "concept": "The bus depot ticket booklets",
+    "metaphor": "number range buffering is a conductor taking a booklet of ten tickets from the depot safe so nobody queues; a bus that breaks down bins its unused tickets, which leaves gaps in the ticket numbers",
+    "art": "one asphalt isometric board on deep teal with dashed yellow lane lines and zebra crossings linking six dioramas: auditor office with a ledger, junior desk with an empty bin, steel depot safe handing out booklets, a bus lane with a red bus breaking down and a blue bus driving, an SNRO control cabin with a three-position lever, one NRIV ticket window with a growing queue; solid shaded blocks, no glow",
+    "palette": [
+     "#0F3438",
+     "#555B61",
+     "#F2C230",
+     "#D6453A",
+     "#FBF3E0"
+    ],
+    "hook_type": "client says: the billing ledger jumps from 1043 to 1051 with a red dashed gap",
+    "first_frame": "cream ticket headline 'Client says: invoice numbers skip' coming out of a ticket-machine slot, a billing ledger card with split-flap numbers 1041 1042 1043 1051, the auditor at her desk on the asphalt board behind",
+    "asker": "the client's auditor at her desk pointing at the ledger: where did 7 invoices go?",
+    "breaks": [
+     "the ledger jumps from 1043 to 1051 and nothing was deleted (junior's wrong guess torn up)",
+     "app server memory 1041-1050: three used, a restart crosses out 1044-1050"
+    ],
+    "camera": [
+     "slow push-in on the auditor's office",
+     "glide right along the lane to the junior desk",
+     "glide down to the depot safe with a counter-roll",
+     "glide right to the bus lane",
+     "glide down to the SNRO cabin",
+     "glide left to the NRIV window queue",
+     "crane-up pull-back over the depot"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "slow push-in on the auditor's office",
+      "from": "office dolly -0.07 roll 0.6 deg",
+      "to": "office dolly 0.0",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "creep in on the ledger desk while the auditor asks",
+      "from": "office dolly 0.0",
+      "to": "office dolly 0.02",
+      "easing": "ease-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "junior",
+      "move": "glide right along the yellow lane to the junior desk",
+      "from": "office",
+      "to": "junior dolly -0.06 roll -0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "cause",
+      "move": "glide down to the depot safe, pull back a little",
+      "from": "junior",
+      "to": "safe dolly -0.12 roll 0.7 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "term",
+      "move": "glide right to the bus lane",
+      "from": "safe",
+      "to": "bus dolly -0.1 roll -0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "fix",
+      "move": "glide down to the SNRO cabin and push in",
+      "from": "bus",
+      "to": "snro dolly 0.02",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "insider",
+      "move": "glide left to the one-window queue, slight pull-back",
+      "from": "snro",
+      "to": "queue dolly -0.12 roll -0.7 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "crane-up pull-back over the whole depot",
+      "from": "queue",
+      "to": "board centre dolly -1.42",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: the camera drives along the yellow lane from diorama to diorama, earlier ones soft-blurred",
+     "booklets slide out of the safe and become the app servers' number blocks",
+     "the broken bus's tickets fly into the bin and become the crossed-out memory cells"
+    ],
+    "typography": "heavy grotesk headlines on cream paper tickets with side notches and a perforation line, red key words; black destination blinds with amber mono letters for labels; split-flap mono digits for numbers",
+    "animations": {
+     "headline_reveal": "each headline line slides down out of a ticket-machine slot like a printed ticket",
+     "wrong_answer": "the junior's 'someone deleted them' ticket is clipped by a conductor's punch and torn in two along the middle, both halves falling away",
+     "object_entrance": "booklets and buses drive in along the painted lanes",
+     "emphasis": "a yellow road-marking arrow paints itself towards the chosen option",
+     "labels": "black destination roller blinds with amber letters on two poles",
+     "numbers": "split-flap digits flip through values to the invoice number"
+    },
+    "scenes": [
+     "hook: client says invoice numbers skip, ledger 1043 to 1051",
+     "ask: auditor asks where 7 invoices went, GST consecutive serial number",
+     "junior: nothing deleted, wrong guess torn up",
+     "cause: bus conductors take booklets of ten, a broken bus bins its tickets",
+     "term: number range buffering, app server memory block, restart and failed save lose numbers",
+     "fix: SNRO RV_BELEG Edit Set Buffering, no buffering or parallel",
+     "insider: one NRIV row means one queue, only where the law needs it, order is not time order",
+     "recap: comment question and send prompt"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: invoice numbers come from a number range; for speed each app server keeps a block of numbers in memory (buffering), so a restart or a failed save leaves gaps; GST in India expects a consecutive serial number / experienced: SNRO > Edit > Set Buffering per object (billing RV_BELEG), no buffering serialises every save on the NRIV row, parallel buffering keeps unused numbers in NRIV_RESTE, and buffered numbers are not in time order across servers"
+   }
+  }
+ ]
+}

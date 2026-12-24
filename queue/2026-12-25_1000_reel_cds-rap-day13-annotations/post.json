@@ -1,0 +1,136 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-25",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "number",
+  "creative": {
+    "concept": "The post office parcel counter",
+    "metaphor": "an annotation is the label stuck on a parcel: it never changes what is inside, it tells every counter how to handle it (security gate, name board, scale, shop window)",
+    "art": "one corrugated-cardboard isometric board on dark terracotta with a red dashed painted route between six post office dioramas: counter with a Fiori monitor, label printer, striped guard barrier, platform scale with a franking counter, shop window with a mini list report, x-ray tunnel; one kraft parcel with a twine cross hops along the route; solid shaded blocks, no glow",
+    "palette": [
+      "#3E231C",
+      "#C99A62",
+      "#C8312B",
+      "#2F5DA8",
+      "#FFF4DE"
+    ],
+    "hook_type": "number: 6 annotations, six empty luggage tags waiting to be filled under an airmail-envelope headline",
+    "first_frame": "airmail-striped cream envelope headline '6 annotations you must know', a row of six numbered luggage tags, a kraft customs slip listing the @ lines, the kraft parcel on the post counter behind",
+    "asker": "a curious fresher at the post counter: 'What are these @ lines?', answered by a smiling postmaster",
+    "breaks": [
+      "the Fiori preview of a view without annotations: 500 what?, M-100 with no name, an empty list, stamped RETURN TO SENDER",
+      "the striped barrier stays down until #CHECK"
+    ],
+    "camera": [
+      "slow push-in on the counter",
+      "glide right along the route to the label printer",
+      "glide down to the guard gate with a counter-roll",
+      "glide right to the scale",
+      "glide down to the shop window",
+      "glide left to the x-ray tunnel",
+      "crane-up pull-back over the whole board"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the post counter",
+        "from": "counter dolly -0.08 roll -0.6 deg",
+        "to": "counter dolly 0.0",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "hold and drift on the counter while the fresher asks",
+        "from": "counter dolly 0.0",
+        "to": "counter dolly 0.0",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "break",
+        "move": "slow creep in as the preview fills with red flags",
+        "from": "counter dolly 0.0",
+        "to": "counter dolly 0.02",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "term",
+        "move": "glide right after the hopping parcel to the label printer",
+        "from": "counter",
+        "to": "printer dolly -0.1 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "guard",
+        "move": "glide down to the guard gate with a counter-roll, pull back a little",
+        "from": "printer",
+        "to": "guard dolly -0.14 roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "scale",
+        "move": "glide right to the scale and push in",
+        "from": "guard",
+        "to": "scale dolly -0.06 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "window",
+        "move": "glide down to the shop window, slight pull-back",
+        "from": "scale",
+        "to": "window dolly -0.12 roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "insider",
+        "move": "glide left to the x-ray tunnel and push in",
+        "from": "window",
+        "to": "xray dolly 0.03",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "crane-up pull-back over the whole post office board",
+        "from": "xray",
+        "to": "board centre dolly -1.42",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the parcel is tossed in an arc along the red route and the camera glides after it, earlier stations soft-blurred",
+      "each annotation adds a coloured luggage tag to the parcel",
+      "the empty preview is stamped RETURN TO SENDER and slides out of frame"
+    ],
+    "typography": "heavy grotesk headlines on a cream airmail envelope with red and blue diagonal border stripes, red key words; kraft customs-slip code cards in mono with red @ annotations, blue keywords and green literals; brown luggage tags for labels",
+    "animations": {
+      "headline_reveal": "each headline word is slammed down onto the envelope like a rubber stamp, from big and tilted to flat",
+      "wrong_answer": "the empty Fiori preview gets a red RETURN TO SENDER stamp and slides back out of frame to the left",
+      "object_entrance": "the parcel is tossed in an arc between stations and lands with a squash",
+      "emphasis": "a red postmark ring is drawn around the key token",
+      "labels": "brown luggage tags on a string with a punched hole",
+      "numbers": "a franking-machine counter clicks 500 in digit by digit and a rupee sign appears"
+    },
+    "scenes": [
+      "hook: 6 annotations, six empty tags, the customs slip of @ lines",
+      "ask: fresher asks what the @ lines are, parcel label analogy",
+      "break: Fiori preview without annotations (500 what, no name, empty list), return to sender",
+      "term: annotation = a label read by the tools, header above define vs field above the field",
+      "guard: authorizationCheck #CHECK and EndUserText.label",
+      "scale: Semantics.amount.currencyCode gives 500 INR, ObjectModel.text.element shows Laptop",
+      "window: Metadata.allowExtensions, UI.lineItem and UI.selectionField",
+      "insider: Show SQL CREATE Statement is the same with or without them",
+      "recap: comment question, Day 14 teaser"
+    ]
+  },
+  "series_day": 13,
+  "yt_title": "6 CDS Annotations You Must Know in SAP ABAP"
+}
