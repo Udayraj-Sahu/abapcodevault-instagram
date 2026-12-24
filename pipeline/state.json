@@ -223,7 +223,8 @@
   "Decode EP3: 10 field names (letterpress type case, NR = Nummer: MATNR KUNNR LIFNR BELNR, DAT = Datum: BUDAT BLDAT ERDAT AEDAT, BUKRS Buchungskreis, MANDT Mandant, BLDAT vs BUDAT period, quiz ERNAM)",
   "Interview: field symbol vs work area (shop register, photocopy vs finger, LOOP INTO + MODIFY vs LOOP ASSIGNING, READ TABLE unassigned dump, IS ASSIGNED)",
   "CDS Day 13: annotations you must know (post office parcel labels: authorizationCheck #CHECK, EndUserText.label, Semantics.amount.currencyCode, ObjectModel.text.element, Metadata.allowExtensions, UI.lineItem/selectionField, same SQL CREATE)",
-  "Scenario: invoice numbers skip (number range buffering, app server blocks lost on restart / failed save, GST consecutive serial number, SNRO RV_BELEG Edit > Set Buffering, no buffering vs parallel NRIV_RESTE, NRIV queue, order not time order)"
+  "Scenario: invoice numbers skip (number range buffering, app server blocks lost on restart / failed save, GST consecutive serial number, SNRO RV_BELEG Edit > Set Buffering, no buffering vs parallel NRIV_RESTE, NRIV queue, order not time order)",
+  "Interview: types of views in SE11 (four windows into one godown: database view inner join read only over 2+ tables, projection view one table no conditions, maintenance view foreign keys SM30, help view search help selection method, CDS in S/4HANA)"
  ],
  "recent_formats": {
   "reel": [

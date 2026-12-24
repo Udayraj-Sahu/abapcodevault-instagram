@@ -1,0 +1,126 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-25",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "Four windows into one godown",
+    "metaphor": "a view stores no data, it is a window into the godown's goods (tables): a big shop window joining two rooms, a keyhole on one room, a staff hatch where clerks edit, an enquiry desk for F4",
+    "art": "one pale terrazzo isometric board with coloured stone chips on graphite, orange footprint dots between six dioramas: interview table, a brick godown with swinging shutters, two crates VBAK/VBAP joined by an orange bridge, a tall MARA crate with a keyhole, a staff hatch with a clerk at SM30, an enquiry desk with an F4 sign; solid shaded blocks, no glow",
+    "palette": [
+      "#1E2124",
+      "#E4DDD2",
+      "#FF8A3D",
+      "#B8644A",
+      "#FAF6EE"
+    ],
+    "hook_type": "interviewer asks: four dark window tiles numbered 1-4 waiting to flip open",
+    "first_frame": "cream headline 'Interviewer asks: types of views?' revealed by a rolling shutter, four numbered window tiles, an orange 'SE11 \u00b7 Go.' chip, the interviewer pointing across a table on a terrazzo floor",
+    "asker": "the interviewer at the table: types of views in SE11, go",
+    "breaks": [
+      "the fresher's 'a view is a copy of a table' card cracks like glass",
+      "a database view over two tables is read only (padlock)"
+    ],
+    "camera": [
+      "slow push-in on the interview table",
+      "glide right along the footprints to the godown",
+      "glide down to the joined crates with a counter-roll",
+      "glide right to the keyhole crate",
+      "glide down to the staff hatch",
+      "glide left to the enquiry desk",
+      "crane-up pull-back over the terrazzo"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the interview table",
+        "from": "table dolly -0.08 roll 0.6 deg",
+        "to": "table dolly 0.0",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "wrong",
+        "move": "creep in on the fresher as the answer cracks",
+        "from": "table dolly 0.0",
+        "to": "table dolly 0.02",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "term",
+        "move": "glide right along the footprints to the godown, pull back",
+        "from": "table",
+        "to": "store dolly -0.12 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "dbv",
+        "move": "glide down to the joined crates",
+        "from": "store",
+        "to": "dbv dolly -0.08 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "proj",
+        "move": "glide right to the keyhole crate, slight pull-back",
+        "from": "dbv",
+        "to": "proj dolly -0.12 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "maint",
+        "move": "glide down to the staff hatch and push in",
+        "from": "proj",
+        "to": "maint dolly 0.02",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "help",
+        "move": "glide left to the enquiry desk",
+        "from": "maint",
+        "to": "help dolly -0.1 roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "hired",
+        "move": "crane-up pull-back over the whole godown yard",
+        "from": "help",
+        "to": "board centre dolly -1.42",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera walks the orange footprints from window to window, earlier ones soft-blurred",
+      "the godown shutters swing open and the crates inside become the database view's tables",
+      "each window type flips one of the four tiles open"
+    ],
+    "typography": "heavy grotesk headlines on cream boards revealed by a grey roller shutter, orange key words; cream code card with a black title bar and orange corner brackets on the key token; brass door plates for labels",
+    "animations": {
+      "headline_reveal": "a grey roller shutter rolls up from the headline board and uncovers the words",
+      "wrong_answer": "the fresher's answer card cracks into glass shards that fall off screen",
+      "object_entrance": "window shutters swing open on their hinges",
+      "emphasis": "orange corner brackets snap in around the key token",
+      "labels": "brass door plates with two screws",
+      "numbers": "four window tiles numbered 1-4 flip over to show each view type"
+    },
+    "scenes": [
+      "hook: interviewer asks types of views in SE11",
+      "wrong: a copy of a table, name just one, card cracks",
+      "term: a view stores no data, a window into the godown, four kinds",
+      "dbv: database view, inner join in the DB, SELECT like a table, 2+ tables read only",
+      "proj: projection view, one table, chosen fields, no joins or conditions",
+      "maint: maintenance view, foreign keys, table maintenance generator, SM30",
+      "help: help view, selection method of a search help, no SELECT",
+      "hired: window not a copy, CDS in S/4HANA, comment question, send prompt"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: Types of Views in SE11"
+}

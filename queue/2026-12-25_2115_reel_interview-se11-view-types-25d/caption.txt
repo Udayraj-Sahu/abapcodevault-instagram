@@ -1,0 +1,14 @@
+Interviewer asks: types of views in SE11? Most freshers say a view is a copy of a table (SAP ABAP interview)
+
+A view stores no data. It's a saved way to look at tables, like a window into a godown: same goods, different windows.
+
+1. Database view: joins tables (inner join) in the database. SELECT from it like a table. More than one table = read only.
+2. Projection view: one table, only the fields you pick. No joins, no selection conditions.
+3. Maintenance view: tables linked by foreign keys, maintained together. Generate table maintenance, users edit in SM30.
+4. Help view: for F4 search helps, used as the selection method of a search help. Not readable with SELECT.
+
+The line that gets you hired: a view is a window, not a copy. In S/4HANA, new reads use CDS views.
+
+Which view feeds SM30? Comment it. Send this to someone with an SAP interview this week.
+
+#sapabap #sapinterview #abapdeveloper #sapfresher

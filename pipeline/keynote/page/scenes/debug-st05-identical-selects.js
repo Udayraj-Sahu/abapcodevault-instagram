@@ -154,7 +154,7 @@ function draw(g, t) {
   else if (t < C.s4) { plotHead(g, ['Not memory.', 'Trace it once'], 160, 86, t, C.s3, ['trace']); shredNote(g, 1000, t); if (t > C.traceW) traceList(g, 980, t); }
   else if (t < C.s5) { plotHead(g, ["Don't scroll:", 'group the SELECTs'], 160, 82, t, C.s4, ['group']); grouped(g, 1020, t); }
   else if (t < C.s6) { plotHead(g, ['Same 40 numbers,', '10,000 calls'], 160, 80, t, C.s5, ['40']);
-    vs(g, 1150, at(C.diaryW)(t), ['EVERY TIME', 'call enquiry'], ['ONCE', 'write it in a diary']); }
+    if (t < C.callW + 1.2) grouped(g, 1020, Math.max(t, C.identW + 0.9)); else vs(g, 1150, at(C.diaryW)(t), ['EVERY TIME', 'call enquiry'], ['ONCE', 'write it in a diary']); }
   else if (t < C.s7) { plotHead(g, ['A hashed-table', 'cache'], 160, 86, t, C.s6, ['cache']);
     codeCard(g, CX, 990, 'CACHE  ·  INSIDE THE LOOP', ['READ TABLE gt_name INTO ls_name', '  WITH TABLE KEY kunnr = lv_kunnr.', 'IF sy-subrc <> 0.', '  SELECT SINGLE kunnr, name1 FROM kna1', '    WHERE kunnr = @lv_kunnr INTO @ls_name.', '  INSERT ls_name INTO TABLE gt_name.', 'ENDIF.'],
       { a: at(C.cacheW - 0.2)(t), lit: i => (i < 2 ? 1 : i < 5 ? at(C.notW)(t) : at(C.insW)(t)), hot: (i, tk) => (i === 1 && tk === 'TABLE' ? at(C.readW)(t) : i === 5 && tk === 'INSERT' ? at(C.insW)(t) : 0) }); }
@@ -175,7 +175,7 @@ export default {
   ask: S(2, s => { C.twentyW = K(s, 'twenty', 0.4); return [['pop', s.t0 + 0.3], ['tick', C.twentyW]]; }),
   break: S(3, s => { C.wrongW = Math.max(s.t0 + 1.0, K(s, 'wrong', 0.25)); C.traceW = Math.max(C.wrongW + 1.3, K(s, 'switch', 0.45, C.wrongW)); return [['snap', C.wrongW], ['tick', C.traceW]]; }),
   term: S(4, s => { C.groupW = Math.max(s.t0 + 0.6, K(s, 'structure', 0.25)); C.identW = Math.max(C.groupW + 2.0, K(s, 'identical', 0.85, C.groupW + 1.2)); return [['land', C.groupW], ['tick', C.identW]]; }),
-  analogy: S(5, s => { C.sameQW = s.t0 + 0.3; C.callW = Math.max(s.t0 + 0.8, K(s, 'calling', 0.35)); C.diaryW = Math.max(C.callW + 1.5, K(s, 'diary', 0.85, C.callW)); return [['tick', C.callW], ['land', C.diaryW]]; }),
+  analogy: S(5, s => { C.sameQW = s.t0 + 0.2; C.callW = Math.max(s.t0 + 0.8, K(s, 'calling', 0.35)); C.diaryW = Math.max(C.callW + 1.5, K(s, 'diary', 0.85, C.callW)); return [['tick', C.callW], ['land', C.diaryW]]; }),
   fix: S(6, s => { C.cacheW = Math.max(s.t0 + 0.4, K(s, 'cache', 0.15)); C.readW = Math.max(C.cacheW + 0.6, K(s, 'read', 0.3, C.cacheW)); C.notW = Math.max(C.readW + 0.8, K(s, 'not', 0.5, C.readW)); C.insW = Math.max(C.notW + 0.8, K(s, 'insert', 0.7, C.notW)); C.fortyW = Math.max(C.insW + 0.6, K(s, 'forty', 0.85, C.insW));
     return [['tick', C.readW], ['tick', C.notW], ['tick', C.insW], ['land', C.fortyW]]; }),
   trap: S(7, s => { C.hashW = Math.max(s.t0 + 0.6, K(s, 'hashed', 0.25)); C.scanW = Math.max(C.hashW + 1.2, K(s, 'scans', 0.65, C.hashW)); return [['error', s.t0 + 0.3], ['tick', C.hashW], ['error', C.scanW]]; }),
