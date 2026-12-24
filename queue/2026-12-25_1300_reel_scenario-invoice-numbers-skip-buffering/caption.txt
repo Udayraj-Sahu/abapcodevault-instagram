@@ -1,0 +1,15 @@
+Client says: our invoice numbers skip (SAP number range buffering, gaps in billing document numbers)
+
+The auditor sees 1043, then 1051. Nothing was deleted or cancelled. In India, GST wants a consecutive serial number on invoices.
+
+Think of bus conductors: each takes a booklet of 10 tickets from the depot safe, so nobody queues at the safe. A bus breaks down, its unused tickets go in the bin.
+
+1. Number range buffering: each application server takes a block of numbers into memory. A restart loses the unused rest; a save that fails after taking a number loses it too.
+2. Check it in SNRO (billing: RV_BELEG), Edit > Set Buffering.
+3. Where the law wants no gaps: No buffering, or Parallel buffering (unused numbers are kept in NRIV_RESTE).
+4. No buffering = every save waits for one row in table NRIV, so use it only where it is required.
+5. With buffering, number order is not time order across servers.
+
+Which table holds the current number? Comment it, and send this to the dev who owns billing.
+
+#sapabap #sapsd #s4hana #abapdeveloper #sapfresher

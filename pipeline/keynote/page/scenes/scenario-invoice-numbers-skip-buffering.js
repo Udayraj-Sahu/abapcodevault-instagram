@@ -101,7 +101,7 @@ function ticketHead(g, lines, y0, size, t, t0, hot = []) {   // each line slides
 }
 function arrow(g, x, y, k) { if (k <= 0) return; g.save(); g.globalAlpha = 0.95; g.fillStyle = LANE; const L = 90 * eo(clamp(k * 1.5)); g.fillRect(x - L - 30, y - 9, L, 18); if (k > 0.5) { g.beginPath(); g.moveTo(x - 30, y - 26); g.lineTo(x, y); g.lineTo(x - 30, y + 26); g.fill(); } g.restore(); }
 function flap(g, x, y, s, k, col = INK, px = 40) {   // split-flap digits flipping to the value
-  g.save(); g.font = `800 ${px}px JBMono`; const cw = px * 0.68; [...s].forEach((ch, i) => { const kk = clamp(k * 1.8 - i * 0.12), cx = x + i * (cw + 8);
+  g.save(); g.font = `800 ${px}px JBMono`; const cw = px * 0.68; [...s].forEach((ch, i) => { const kk = clamp((k - i * 0.05) * 2), cx = x + i * (cw + 8);
     g.fillStyle = '#16191D'; rr(g, cx, y - px * 0.7, cw, px * 1.4, 5); g.fill(); g.fillStyle = 'rgba(255,255,255,0.12)'; g.fillRect(cx, y - 1, cw, 2);
     const shown = kk >= 1 ? ch : (ch >= '0' && ch <= '9' ? String((+ch + Math.floor(kk * 17)) % 10) : ch); g.save(); g.translate(cx + cw / 2, y); g.scale(1, kk >= 1 ? 1 : Math.abs(Math.cos(kk * Math.PI * 3))); txt(g, shown, 0, 2, px, { color: col === INK ? '#FBF3E0' : col, align: 'center', wt: 800, fam: 'JBMono' }); g.restore(); });
   g.restore();
@@ -109,7 +109,7 @@ function flap(g, x, y, s, k, col = INK, px = 40) {   // split-flap digits flippi
 function ledger(g, y, t, a) {   // the invoice ledger: 1041, 1042, 1043, then 1051
   if (a <= 0) return; g.save(); g.globalAlpha = clamp(a * 2); const w = 860, x0 = CX - w / 2; lift(g, 16, 0.4); g.fillStyle = CREAM; rr(g, x0, y, w, 400, 10); g.fill(); flat(g);
   g.fillStyle = INK; rr(g, x0, y, w, 56, { upperLeft: 10, upperRight: 10 }); g.fill(); txt(g, 'BILLING DOCUMENTS  ·  VF03', x0 + 26, y + 29, 24, { color: CREAM, wt: 900, ls: 2 });
-  ['1041', '1042', '1043', '1051'].forEach((n, i) => { const yy = y + 104 + i * 70 + (i === 3 ? 50 : 0); flap(g, x0 + 40, yy, '0090' + n, clamp(a * 1.2 - i * 0.15), INK, 34);
+  ['1041', '1042', '1043', '1051'].forEach((n, i) => { const yy = y + 104 + i * 70 + (i === 3 ? 50 : 0); flap(g, x0 + 40, yy, '0090' + n, at(i * 0.12, 0.7)(t), INK, 34);
     txt(g, ['₹ 12,400', '₹ 8,950', '₹ 31,200', '₹ 6,780'][i], x0 + w - 40, yy, 30, { color: INK, align: 'right', wt: 800, fam: 'JBMono' }); });
   const gp = at(C.gapW ?? 0.6)(t); if (gp > 0) { g.globalAlpha = clamp(gp * 2); g.strokeStyle = RED; g.lineWidth = 4; g.setLineDash([10, 8]); rr(g, x0 + 30, y + 296, w - 60, 44, 8); g.stroke(); g.setLineDash([]); txt(g, '1044 - 1050 ?  missing', CX, y + 318, 30, { color: RED, align: 'center', wt: 900 }); }
   g.restore();

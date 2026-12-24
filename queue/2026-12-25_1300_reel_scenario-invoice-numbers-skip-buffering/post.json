@@ -1,0 +1,126 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-25",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "The bus depot ticket booklets",
+    "metaphor": "number range buffering is a conductor taking a booklet of ten tickets from the depot safe so nobody queues; a bus that breaks down bins its unused tickets, which leaves gaps in the ticket numbers",
+    "art": "one asphalt isometric board on deep teal with dashed yellow lane lines and zebra crossings linking six dioramas: auditor office with a ledger, junior desk with an empty bin, steel depot safe handing out booklets, a bus lane with a red bus breaking down and a blue bus driving, an SNRO control cabin with a three-position lever, one NRIV ticket window with a growing queue; solid shaded blocks, no glow",
+    "palette": [
+      "#0F3438",
+      "#555B61",
+      "#F2C230",
+      "#D6453A",
+      "#FBF3E0"
+    ],
+    "hook_type": "client says: the billing ledger jumps from 1043 to 1051 with a red dashed gap",
+    "first_frame": "cream ticket headline 'Client says: invoice numbers skip' coming out of a ticket-machine slot, a billing ledger card with split-flap numbers 1041 1042 1043 1051, the auditor at her desk on the asphalt board behind",
+    "asker": "the client's auditor at her desk pointing at the ledger: where did 7 invoices go?",
+    "breaks": [
+      "the ledger jumps from 1043 to 1051 and nothing was deleted (junior's wrong guess torn up)",
+      "app server memory 1041-1050: three used, a restart crosses out 1044-1050"
+    ],
+    "camera": [
+      "slow push-in on the auditor's office",
+      "glide right along the lane to the junior desk",
+      "glide down to the depot safe with a counter-roll",
+      "glide right to the bus lane",
+      "glide down to the SNRO cabin",
+      "glide left to the NRIV window queue",
+      "crane-up pull-back over the depot"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the auditor's office",
+        "from": "office dolly -0.07 roll 0.6 deg",
+        "to": "office dolly 0.0",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "creep in on the ledger desk while the auditor asks",
+        "from": "office dolly 0.0",
+        "to": "office dolly 0.02",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "junior",
+        "move": "glide right along the yellow lane to the junior desk",
+        "from": "office",
+        "to": "junior dolly -0.06 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "cause",
+        "move": "glide down to the depot safe, pull back a little",
+        "from": "junior",
+        "to": "safe dolly -0.12 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "glide right to the bus lane",
+        "from": "safe",
+        "to": "bus dolly -0.1 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "glide down to the SNRO cabin and push in",
+        "from": "bus",
+        "to": "snro dolly 0.02",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "insider",
+        "move": "glide left to the one-window queue, slight pull-back",
+        "from": "snro",
+        "to": "queue dolly -0.12 roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "crane-up pull-back over the whole depot",
+        "from": "queue",
+        "to": "board centre dolly -1.42",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera drives along the yellow lane from diorama to diorama, earlier ones soft-blurred",
+      "booklets slide out of the safe and become the app servers' number blocks",
+      "the broken bus's tickets fly into the bin and become the crossed-out memory cells"
+    ],
+    "typography": "heavy grotesk headlines on cream paper tickets with side notches and a perforation line, red key words; black destination blinds with amber mono letters for labels; split-flap mono digits for numbers",
+    "animations": {
+      "headline_reveal": "each headline line slides down out of a ticket-machine slot like a printed ticket",
+      "wrong_answer": "the junior's 'someone deleted them' ticket is clipped by a conductor's punch and torn in two along the middle, both halves falling away",
+      "object_entrance": "booklets and buses drive in along the painted lanes",
+      "emphasis": "a yellow road-marking arrow paints itself towards the chosen option",
+      "labels": "black destination roller blinds with amber letters on two poles",
+      "numbers": "split-flap digits flip through values to the invoice number"
+    },
+    "scenes": [
+      "hook: client says invoice numbers skip, ledger 1043 to 1051",
+      "ask: auditor asks where 7 invoices went, GST consecutive serial number",
+      "junior: nothing deleted, wrong guess torn up",
+      "cause: bus conductors take booklets of ten, a broken bus bins its tickets",
+      "term: number range buffering, app server memory block, restart and failed save lose numbers",
+      "fix: SNRO RV_BELEG Edit Set Buffering, no buffering or parallel",
+      "insider: one NRIV row means one queue, only where the law needs it, order is not time order",
+      "recap: comment question and send prompt"
+    ]
+  },
+  "yt_title": "SAP Invoice Numbers Skip: Number Range Buffering"
+}

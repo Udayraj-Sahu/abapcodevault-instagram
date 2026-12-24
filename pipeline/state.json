@@ -222,7 +222,8 @@
   "Scenario: two users edit the same Z-record, one change vanishes (lost update, lock object EZ_ in SE11, ENQUEUE/DEQUEUE, FOREIGN_LOCK sy-msgv1, SM12, locks are logical, lock then read)",
   "Decode EP3: 10 field names (letterpress type case, NR = Nummer: MATNR KUNNR LIFNR BELNR, DAT = Datum: BUDAT BLDAT ERDAT AEDAT, BUKRS Buchungskreis, MANDT Mandant, BLDAT vs BUDAT period, quiz ERNAM)",
   "Interview: field symbol vs work area (shop register, photocopy vs finger, LOOP INTO + MODIFY vs LOOP ASSIGNING, READ TABLE unassigned dump, IS ASSIGNED)",
-  "cds-rap-day13-annotations"
+  "CDS Day 13: annotations you must know (post office parcel labels: authorizationCheck #CHECK, EndUserText.label, Semantics.amount.currencyCode, ObjectModel.text.element, Metadata.allowExtensions, UI.lineItem/selectionField, same SQL CREATE)",
+  "Scenario: invoice numbers skip (number range buffering, app server blocks lost on restart / failed save, GST consecutive serial number, SNRO RV_BELEG Edit > Set Buffering, no buffering vs parallel NRIV_RESTE, NRIV queue, order not time order)"
  ],
  "recent_formats": {
   "reel": [
@@ -2050,7 +2051,14 @@
    "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
   },
   "scenario": {
-   "next": 11
+   "next": 13,
+   "skipped": [
+    {
+     "item": 11,
+     "date": "2026-12-25",
+     "why": "lock stays in SM12 after a dump: when SAP locks are kept or released after a short dump depends on _SCOPE and the update task; could not state the cause accurately tonight, so item 12 (number range buffering) was made instead. Item 11 needs a verified cause before use."
+    }
+   ]
   },
   "debug": {
    "next": 9
