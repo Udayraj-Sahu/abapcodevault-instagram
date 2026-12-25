@@ -1,0 +1,116 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-26",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "The model-railway goods yard: DEV, QA and PRD stations",
+    "metaphor": "a transport request is a goods train: it carries only the wagons that were loaded; the SO10 text is a crate nobody loaded, still waiting on the DEV platform",
+    "art": "one cork-ballast model-railway baseboard with green flock grass on dark olive, a single track running through three small stations (DEV, QA, PRD) with platforms and signal posts, a red goods train of box wagons, one orange crate left alone on the DEV platform; solid shaded blocks, crisp edges, no glow",
+    "palette": [
+      "#24261C",
+      "#B9A37A",
+      "#6E7C4B",
+      "#C1472F",
+      "#E8962E"
+    ],
+    "hook_type": "client says: an invoice footer showing the old line, a train arriving at PRD with one wagon missing a crate",
+    "first_frame": "a split-flap departure board headline '1 text never reached production', the PRD platform with the arriving train, an invoice sheet with the old footer line",
+    "asker": "the project lead in a blazer on the PRD platform: 'Why?', answered by a senior developer in a station-master cap",
+    "breaks": [
+      "the junior re-imports the same request: STMS green, the same old footer line",
+      "the crate (SO10 text) still sits on the DEV platform after the train left"
+    ],
+    "camera": [
+      "push-in on the PRD platform",
+      "low track along the rails to STMS signal box",
+      "long glide back along the track to the DEV platform",
+      "orbit drift around the loading crane",
+      "glide to the SE09 freight office",
+      "pull-back to see the whole line"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "push-in on the PRD platform and the invoice",
+        "from": "prd dolly -0.14 roll -0.4 deg",
+        "to": "prd dolly -0.03",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "ask",
+        "move": "slow drift sideways along the PRD platform",
+        "from": "prd dolly -0.03",
+        "to": "prd dolly 0.0 x-40",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "break",
+        "move": "low track along the rails to the STMS signal box",
+        "from": "prd",
+        "to": "signal dolly 0.04 roll 0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "cause",
+        "move": "long glide back along the track to the DEV platform",
+        "from": "signal",
+        "to": "dev dolly -0.1 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "fix",
+        "move": "drift around the loading crane and push in",
+        "from": "dev",
+        "to": "crane dolly 0.03 roll 0.4 deg",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "senior",
+        "move": "glide to the SE09 freight office",
+        "from": "crane",
+        "to": "office dolly -0.06",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "recap",
+        "move": "pull-back over the whole railway line",
+        "from": "office",
+        "to": "line centre dolly -1.3",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera rides the track between stations, earlier stations soft-blurred",
+      "the crate is lifted by the crane into an empty wagon, which becomes the transport request",
+      "the train itself carries the viewer from DEV to PRD in the fix"
+    ],
+    "typography": "split-flap departure board headlines, white letters on black flaps with a hairline split, key words on amber flaps; freight-waybill cards in mono for SAP objects; green enamel station name boards for labels",
+    "animations": {
+      "headline_reveal": "split-flap board: every letter flips through a few random letters before it lands",
+      "wrong_answer": "the junior's 'import it again' note lies on the track and the train runs it over, it falls flat and slides away",
+      "object_entrance": "wagons roll in on the rails and couple with a small jolt",
+      "emphasis": "a railway semaphore arm drops to point at the key item",
+      "labels": "green enamel station boards on two posts",
+      "numbers": "a platform clock jumps to the import time"
+    },
+    "scenes": [
+      "hook: client says 1 text never reached production",
+      "ask: lead asks why, invoice footer differs, goods train analogy",
+      "break: STMS green, re-import, same old line",
+      "cause: SO10 standard text is saved without a transport request, crate left on DEV",
+      "fix: RSTXTRAN adds the text to a request, crate loaded, release and import",
+      "senior: read the object list in SE09 before release",
+      "recap: only what is loaded travels, comment question"
+    ]
+  },
+  "yt_title": "SAP Transport Imported but SO10 Text Missing"
+}

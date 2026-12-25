@@ -1,0 +1,11 @@
+Client says: 1 text never reached production (SAP transport imported, SO10 text missing)
+
+The SmartForm reached production, the new footer didn't. Standard texts made in SO10 are saved without asking for a transport request, so they never travel with the form.
+
+Fix: program RSTXTRAN puts the standard text on a transport request. Release it and import it like any other request.
+
+Senior habit: before you release, open the request in SE09 and read the object list. Not listed = not going.
+
+Which program puts an SO10 text on a transport? Comment it, and send this to the person who imports your transports.
+
+#sapabap #sapbasis #saptransport #abapdeveloper #s4hana
