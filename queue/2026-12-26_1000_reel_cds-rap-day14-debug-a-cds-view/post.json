@@ -1,0 +1,136 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-26",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "stop_doing_x",
+  "creative": {
+    "concept": "The water treatment plant with five sample taps",
+    "metaphor": "a CDS view is water running inside a sealed pipe in the database: you can't stop it with a breakpoint, but you can open sample taps along the pipe and test what flows at each point",
+    "art": "one galvanised riveted steel-plate isometric board on slate teal, a thick blue pipeline snakes between five brass sample taps on small concrete pads, a big source tank at the start, a lab bench with test tubes for each tap; solid shaded blocks, crisp edge lines, no glow",
+    "palette": [
+      "#24343A",
+      "#9FAEB3",
+      "#2F7FC1",
+      "#D9A441",
+      "#E0503A"
+    ],
+    "hook_type": "stop doing x: a red breakpoint flag stuck on the outside of a sealed blue pipe, the water rushing past it",
+    "first_frame": "a cream enamel sign headline 'Stop debugging CDS views in your report', the sealed pipe with the useless red breakpoint flag, five numbered brass taps still closed",
+    "asker": "a curious fresher with a clipboard at the source tank: 'My view shows double rows. How do I debug it?', answered by a plant engineer in a hard hat",
+    "breaks": [
+      "the report breakpoint stops at SELECT and jumps to a 200-row result with nothing in between",
+      "every order arrives twice through the to-many path until the item field is removed in the SQL Console"
+    ],
+    "camera": [
+      "slow push-in on the sealed pipe",
+      "track along the pipe to tap 1",
+      "glide up to tap 2 with a slight roll",
+      "glide to tap 3 lab bench",
+      "glide down to tap 4 blueprint",
+      "glide to tap 5 pipe tree",
+      "crane-up pull-back over the plant"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the sealed pipe and the red flag",
+        "from": "tank dolly -0.12 roll 0.5 deg",
+        "to": "tank dolly -0.02",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "hold with a gentle sideways drift while the fresher asks",
+        "from": "tank dolly -0.02",
+        "to": "tank dolly 0.0 x+30",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "break",
+        "move": "small push-in on the report stopwatch as it jumps to the result",
+        "from": "tank dolly 0.0",
+        "to": "tank dolly 0.05",
+        "easing": "ease-in",
+        "speed": "slow"
+      },
+      {
+        "shot": "preview",
+        "move": "track along the pipe to tap 1",
+        "from": "tank",
+        "to": "tap1 dolly -0.08 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "assoc",
+        "move": "glide up-right to tap 2 with a slight counter-roll",
+        "from": "tap1",
+        "to": "tap2 dolly -0.1 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "console",
+        "move": "glide to the tap 3 lab bench and push in",
+        "from": "tap2",
+        "to": "tap3 dolly 0.02",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "create",
+        "move": "glide down to the tap 4 blueprint table, slight pull-back",
+        "from": "tap3",
+        "to": "tap4 dolly -0.12 roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "deps",
+        "move": "glide to tap 5 and rise to see the pipe tree",
+        "from": "tap4",
+        "to": "tap5 dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "crane-up pull-back over the whole plant",
+        "from": "tap5",
+        "to": "plant centre dolly -1.4",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: a water droplet runs along the pipe from tap to tap and the camera glides after it, earlier taps soft-blurred",
+      "each opened tap fills a test tube with a sample",
+      "the useless breakpoint flag is washed off the pipe by a jet of water"
+    ],
+    "typography": "condensed heavy grotesk headlines on cream enamel signs with a steel rim and four rivets, key words in tap red; code on white lab-report cards in mono with blue keywords; brass valve tags for labels",
+    "animations": {
+      "headline_reveal": "each headline line rises up from the bottom of its sign like water filling a glass gauge tube",
+      "wrong_answer": "the red breakpoint flag is hit by a water jet from a tap and washed off the pipe, tumbling away",
+      "object_entrance": "taps and tanks are bolted up out of the floor plate with a quick wrench turn and settle",
+      "emphasis": "a brass pipe clamp closes around the key token",
+      "labels": "round brass valve tags hanging from a short chain",
+      "numbers": "a flow-meter dial needle swings to the row count"
+    },
+    "scenes": [
+      "hook: stop debugging in your report, a breakpoint flag on a sealed pipe",
+      "ask: fresher asks how to debug double rows, sealed pipe and sample taps analogy",
+      "break: report breakpoint stops at SELECT, jumps to 200 rows, nothing in between",
+      "preview: tap 1 F8 Data Preview shows 200 rows at the source",
+      "assoc: tap 2 Follow Association shows 2 items per order, the to-many path doubles rows",
+      "console: tap 3 SQL Console, edit the query, 100 rows",
+      "create: tap 4 Show SQL CREATE Statement reveals the extra LEFT OUTER JOIN",
+      "deps: tap 5 Dependency Analyzer tree of views and tables",
+      "recap: comment question, Day 15 teaser"
+    ]
+  },
+  "series_day": 14,
+  "yt_title": "How to Debug a CDS View in SAP ABAP (ADT)"
+}

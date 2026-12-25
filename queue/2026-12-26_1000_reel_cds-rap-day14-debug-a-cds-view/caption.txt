@@ -1,0 +1,19 @@
+Stop debugging CDS views in reports: how to debug a CDS view in SAP ABAP (5 tools in ADT)
+
+Day 14 of CDS & RAP Mastery.
+
+A CDS view runs inside the database, so a breakpoint in your report stops at the SELECT and jumps straight to the result. Debug the view itself instead, like opening sample taps on a sealed pipe:
+
+1. F8 = Data Preview (the view's own rows, no report)
+2. Right-click a row > Follow Association (see the rows behind the path)
+3. SQL Console (the query behind the preview, edit it and run again)
+4. Show SQL CREATE Statement (what the database really runs)
+5. Open with > Dependency Analyzer (every view and table underneath)
+
+The classic double-rows bug: a field read through a to-many association path adds a LEFT OUTER JOIN and repeats each order once per item.
+
+Which tap shows the real joins? Comment it, and send this to a friend who is learning CDS.
+
+Day 15 tomorrow at 10 AM: the VDM layers.
+
+#sapabap #cdsviews #s4hana #abapdeveloper #sapdeveloper

@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-12-25",
+ "last_queued_date": "2026-12-26",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -225,7 +225,8 @@
   "CDS Day 13: annotations you must know (post office parcel labels: authorizationCheck #CHECK, EndUserText.label, Semantics.amount.currencyCode, ObjectModel.text.element, Metadata.allowExtensions, UI.lineItem/selectionField, same SQL CREATE)",
   "Scenario: invoice numbers skip (number range buffering, app server blocks lost on restart / failed save, GST consecutive serial number, SNRO RV_BELEG Edit > Set Buffering, no buffering vs parallel NRIV_RESTE, NRIV queue, order not time order)",
   "Interview: types of views in SE11 (four windows into one godown: database view inner join read only over 2+ tables, projection view one table no conditions, maintenance view foreign keys SM30, help view search help selection method, CDS in S/4HANA)",
-  "Debug: ST05 shows the same SELECT 10,000 times (directory enquiry vs pocket diary: Structure-Identical Statements, Executions + Identical 99%, SELECT SINGLE KNA1 in a loop, hashed table cache READ TABLE WITH TABLE KEY / SELECT once / INSERT, HASHED UNIQUE KEY trap)"
+  "Debug: ST05 shows the same SELECT 10,000 times (directory enquiry vs pocket diary: Structure-Identical Statements, Executions + Identical 99%, SELECT SINGLE KNA1 in a loop, hashed table cache READ TABLE WITH TABLE KEY / SELECT once / INSERT, HASHED UNIQUE KEY trap)",
+  "CDS & RAP Day 14: debug a CDS view (F8 Data Preview, Follow Association, SQL Console, Show SQL CREATE Statement, Dependency Analyzer)"
  ],
  "recent_formats": {
   "reel": [
@@ -2040,6 +2041,86 @@
      ],
      "cast_seed": "d49cb062"
     }
+   },
+   {
+    "slug": "cds-rap-day14-debug-a-cds-view",
+    "style": {
+     "accent": "#FF4D4D",
+     "bg": "plum",
+     "captions": "word",
+     "motion": "horizontal",
+     "sfx": "punchy",
+     "voice": "am_fenrir",
+     "pace": "snappy",
+     "grid": true,
+     "cuts": [
+      "flash",
+      "wipe",
+      "slice",
+      "spin"
+     ],
+     "cast_seed": "3aaa716c"
+    }
+   },
+   {
+    "slug": "scenario-transport-imported-text-missing",
+    "style": {
+     "accent": "#7CB8FF",
+     "bg": "midnight",
+     "captions": "lower",
+     "motion": "vertical",
+     "sfx": "standard",
+     "voice": "am_eric",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "glitch",
+      "stamp",
+      "iris",
+      "whip"
+     ],
+     "cast_seed": "fd538bfd"
+    }
+   },
+   {
+    "slug": "decode-ep04-partner-functions",
+    "style": {
+     "accent": "#FFD23F",
+     "bg": "navy",
+     "captions": "boxed",
+     "motion": "tilt",
+     "sfx": "soft",
+     "voice": "am_fenrir",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [
+      "spin",
+      "slice",
+      "flash",
+      "zoomthrough"
+     ],
+     "cast_seed": "f878cc5d"
+    }
+   },
+   {
+    "slug": "interview-insert-update-modify-25d",
+    "style": {
+     "accent": "#2EE6A6",
+     "bg": "forest",
+     "captions": "lower",
+     "motion": "horizontal",
+     "sfx": "punchy",
+     "voice": "bf_isabella",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "iris",
+      "stamp",
+      "whip",
+      "glitch"
+     ],
+     "cast_seed": "7b4cd791"
+    }
    }
   ],
   "locked_style": null,
@@ -2047,7 +2128,7 @@
   "lock_views": 20000,
   "char_upgrade_step": 3,
   "cds_rap": {
-   "next_day": 14,
+   "next_day": 15,
    "started": "2026-12-10",
    "slot": "10:00"
   },
