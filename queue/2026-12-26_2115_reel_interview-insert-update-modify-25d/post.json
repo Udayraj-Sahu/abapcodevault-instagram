@@ -1,0 +1,128 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-26",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The old library card register",
+    "metaphor": "a database table is a library register with one line per card number; INSERT writes a new card, UPDATE corrects an existing card, MODIFY looks first and does whichever fits",
+    "art": "one linen-bookcloth isometric board on deep forest green, three reading-room desks in a row (INSERT, UPDATE, MODIFY), a wooden card-catalogue cabinet with drawers, a big open register book on a lectern, a librarian's date stamp; solid shaded blocks, crisp edges, no glow",
+    "palette": [
+      "#1B2A22",
+      "#E6DCC6",
+      "#8C2F39",
+      "#D8A93B",
+      "#7FA08A"
+    ],
+    "hook_type": "interviewer asks: three index cards INSERT, UPDATE, MODIFY face down on the register, waiting to be turned",
+    "first_frame": "an index-card headline 'INSERT, UPDATE, MODIFY: the difference?', the interviewer at the lectern, three face-down cards on the board",
+    "asker": "an interviewer in a cardigan at the library lectern: 'Insert, update, modify. The difference?', the fresher across the desk",
+    "breaks": [
+      "INSERT of an existing card number refused with SY-SUBRC 4",
+      "UPDATE of a missing card number changes nothing",
+      "MODIFY on an internal table that the fresher expects to add a line"
+    ],
+    "camera": [
+      "push-in on the lectern",
+      "drift to the fresher",
+      "glide to the catalogue cabinet",
+      "track to the INSERT desk",
+      "track to the UPDATE desk",
+      "track to the MODIFY desk",
+      "orbit drift to the internal table tray",
+      "rise and pull back over the reading room"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "push-in on the interviewer at the lectern",
+        "from": "lectern dolly -0.12 roll -0.5 deg",
+        "to": "lectern dolly -0.02",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "wrong",
+        "move": "drift right to the fresher and the answer card",
+        "from": "lectern",
+        "to": "fresher dolly 0.02",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "term",
+        "move": "glide to the register book and the card cabinet",
+        "from": "fresher",
+        "to": "register dolly -0.08 roll 0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "insert",
+        "move": "track along the row to the INSERT desk",
+        "from": "register",
+        "to": "insert dolly -0.04",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "update",
+        "move": "track on to the UPDATE desk with a slight roll",
+        "from": "insert",
+        "to": "update dolly -0.04 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "modify",
+        "move": "track on to the MODIFY desk and push in",
+        "from": "update",
+        "to": "modify dolly 0.04",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "twist",
+        "move": "drift around to the internal table tray behind the desks",
+        "from": "modify",
+        "to": "tray dolly -0.06 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "hired",
+        "move": "rise and pull back over the whole reading room",
+        "from": "tray",
+        "to": "room centre dolly -1.3",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one index card slides along the desks and the camera follows it, earlier desks soft-blurred",
+      "the register line becomes the database row card that each desk works on",
+      "the stamp on each desk prints the SY-SUBRC result"
+    ],
+    "typography": "headlines typed on cream index cards with a red top rule, words appearing as if inked by a rubber date stamp roller; register lines in a mono font; gold-leaf underlines",
+    "animations": {
+      "headline_reveal": "the headline index card is pulled up out of a catalogue drawer and each word inks in from left to right",
+      "wrong_answer": "the fresher's answer card is stamped OVERDUE in red and pushed into the book-return slot",
+      "object_entrance": "catalogue drawers slide out and cards rise out of them",
+      "emphasis": "a gold-leaf underline is drawn under the key token",
+      "labels": "small index tabs sticking out of the cards",
+      "numbers": "a librarian's rotating date stamp turns its wheel to the SY-SUBRC value"
+    },
+    "scenes": [
+      "hook: interviewer asks insert, update, modify",
+      "wrong: they all save data, stamped overdue",
+      "term: library register, card number = key",
+      "insert: adds, existing key refused subrc 4, duplicate from itab dumps",
+      "update: changes existing, missing key subrc 4",
+      "modify: upsert",
+      "twist: MODIFY on an internal table never adds a line",
+      "hired: hire line, comment question, send prompt"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: INSERT vs UPDATE vs MODIFY"
+}
