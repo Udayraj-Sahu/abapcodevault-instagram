@@ -7583,5 +7583,538 @@
    "learns_something": true,
    "notes": "fresher: a view stores no data, it is a saved way to look at one or more tables; the four SE11 view types each with one plain job / experienced: database views use an inner join and are read only over more than one table; projection views allow no selection conditions; maintenance views link tables by foreign keys and get SM30 through the table maintenance generator; help views are only the selection method of a search help and cannot be read with SELECT; in S/4HANA new reads go through CDS view entities"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "cds-rap-day14-debug-a-cds-view",
+  "topic": "Stop debugging CDS views in reports: how to debug a CDS view in SAP ABAP (5 tools in ADT)",
+  "creative": {
+   "concept": "The water treatment plant with five sample taps",
+   "metaphor": "a CDS view is water running inside a sealed pipe in the database: you can't stop it with a breakpoint, but you can open sample taps along the pipe and test what flows at each point",
+   "art": "one galvanised riveted steel-plate isometric board on slate teal, a thick blue pipeline snakes between five brass sample taps on small concrete pads, a big source tank at the start, a lab bench with test tubes for each tap; solid shaded blocks, crisp edge lines, no glow",
+   "palette": [
+    "#24343A",
+    "#9FAEB3",
+    "#2F7FC1",
+    "#D9A441",
+    "#E0503A"
+   ],
+   "hook_type": "stop doing x: a red breakpoint flag stuck on the outside of a sealed blue pipe, the water rushing past it",
+   "first_frame": "a cream enamel sign headline 'Stop debugging CDS views in your report', the sealed pipe with the useless red breakpoint flag, five numbered brass taps still closed",
+   "asker": "a curious fresher with a clipboard at the source tank: 'My view shows double rows. How do I debug it?', answered by a plant engineer in a hard hat",
+   "breaks": [
+    "the report breakpoint stops at SELECT and jumps to a 200-row result with nothing in between",
+    "every order arrives twice through the to-many path until the item field is removed in the SQL Console"
+   ],
+   "camera": [
+    "slow push-in on the sealed pipe",
+    "track along the pipe to tap 1",
+    "glide up to tap 2 with a slight roll",
+    "glide to tap 3 lab bench",
+    "glide down to tap 4 blueprint",
+    "glide to tap 5 pipe tree",
+    "crane-up pull-back over the plant"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-in on the sealed pipe and the red flag",
+     "from": "tank dolly -0.12 roll 0.5 deg",
+     "to": "tank dolly -0.02",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "hold with a gentle sideways drift while the fresher asks",
+     "from": "tank dolly -0.02",
+     "to": "tank dolly 0.0 x+30",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "break",
+     "move": "small push-in on the report stopwatch as it jumps to the result",
+     "from": "tank dolly 0.0",
+     "to": "tank dolly 0.05",
+     "easing": "ease-in",
+     "speed": "slow"
+    },
+    {
+     "shot": "preview",
+     "move": "track along the pipe to tap 1",
+     "from": "tank",
+     "to": "tap1 dolly -0.08 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "assoc",
+     "move": "glide up-right to tap 2 with a slight counter-roll",
+     "from": "tap1",
+     "to": "tap2 dolly -0.1 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "console",
+     "move": "glide to the tap 3 lab bench and push in",
+     "from": "tap2",
+     "to": "tap3 dolly 0.02",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "create",
+     "move": "glide down to the tap 4 blueprint table, slight pull-back",
+     "from": "tap3",
+     "to": "tap4 dolly -0.12 roll -0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "deps",
+     "move": "glide to tap 5 and rise to see the pipe tree",
+     "from": "tap4",
+     "to": "tap5 dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "crane-up pull-back over the whole plant",
+     "from": "tap5",
+     "to": "plant centre dolly -1.4",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: a water droplet runs along the pipe from tap to tap and the camera glides after it, earlier taps soft-blurred",
+    "each opened tap fills a test tube with a sample",
+    "the useless breakpoint flag is washed off the pipe by a jet of water"
+   ],
+   "typography": "condensed heavy grotesk headlines on cream enamel signs with a steel rim and four rivets, key words in tap red; code on white lab-report cards in mono with blue keywords; brass valve tags for labels",
+   "animations": {
+    "headline_reveal": "each headline line rises up from the bottom of its sign like water filling a glass gauge tube",
+    "wrong_answer": "the red breakpoint flag is hit by a water jet from a tap and washed off the pipe, tumbling away",
+    "object_entrance": "taps and tanks are bolted up out of the floor plate with a quick wrench turn and settle",
+    "emphasis": "a brass pipe clamp closes around the key token",
+    "labels": "round brass valve tags hanging from a short chain",
+    "numbers": "a flow-meter dial needle swings to the row count"
+   },
+   "scenes": [
+    "hook: stop debugging in your report, a breakpoint flag on a sealed pipe",
+    "ask: fresher asks how to debug double rows, sealed pipe and sample taps analogy",
+    "break: report breakpoint stops at SELECT, jumps to 200 rows, nothing in between",
+    "preview: tap 1 F8 Data Preview shows 200 rows at the source",
+    "assoc: tap 2 Follow Association shows 2 items per order, the to-many path doubles rows",
+    "console: tap 3 SQL Console, edit the query, 100 rows",
+    "create: tap 4 Show SQL CREATE Statement reveals the extra LEFT OUTER JOIN",
+    "deps: tap 5 Dependency Analyzer tree of views and tables",
+    "recap: comment question, Day 15 teaser"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: why a report breakpoint can't show what happens inside a CDS view (it runs in the database), then five ADT tools explained as five sample taps, each with one plain job, on one concrete bug (200 rows instead of 100) / experienced: a field read through a to-many association path in the select list becomes a LEFT OUTER JOIN and repeats the header row once per item; Show SQL CREATE Statement proves it"
+  }
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "scenario-transport-imported-text-missing",
+  "topic": "Client says: 1 text never reached production (SAP transport imported, SO10 text missing)",
+  "creative": {
+   "concept": "The model-railway goods yard: DEV, QA and PRD stations",
+   "metaphor": "a transport request is a goods train: it carries only the wagons that were loaded; the SO10 text is a crate nobody loaded, still waiting on the DEV platform",
+   "art": "one cork-ballast model-railway baseboard with green flock grass on dark olive, a single track running through three small stations (DEV, QA, PRD) with platforms and signal posts, a red goods train of box wagons, one orange crate left alone on the DEV platform; solid shaded blocks, crisp edges, no glow",
+   "palette": [
+    "#24261C",
+    "#B9A37A",
+    "#6E7C4B",
+    "#C1472F",
+    "#E8962E"
+   ],
+   "hook_type": "client says: an invoice footer showing the old line, a train arriving at PRD with one wagon missing a crate",
+   "first_frame": "a split-flap departure board headline '1 text never reached production', the PRD platform with the arriving train, an invoice sheet with the old footer line",
+   "asker": "the project lead in a blazer on the PRD platform: 'Why?', answered by a senior developer in a station-master cap",
+   "breaks": [
+    "the junior re-imports the same request: STMS green, the same old footer line",
+    "the crate (SO10 text) still sits on the DEV platform after the train left"
+   ],
+   "camera": [
+    "push-in on the PRD platform",
+    "low track along the rails to STMS signal box",
+    "long glide back along the track to the DEV platform",
+    "orbit drift around the loading crane",
+    "glide to the SE09 freight office",
+    "pull-back to see the whole line"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "push-in on the PRD platform and the invoice",
+     "from": "prd dolly -0.14 roll -0.4 deg",
+     "to": "prd dolly -0.03",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "ask",
+     "move": "slow drift sideways along the PRD platform",
+     "from": "prd dolly -0.03",
+     "to": "prd dolly 0.0 x-40",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "break",
+     "move": "low track along the rails to the STMS signal box",
+     "from": "prd",
+     "to": "signal dolly 0.04 roll 0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "cause",
+     "move": "long glide back along the track to the DEV platform",
+     "from": "signal",
+     "to": "dev dolly -0.1 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "fix",
+     "move": "drift around the loading crane and push in",
+     "from": "dev",
+     "to": "crane dolly 0.03 roll 0.4 deg",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "senior",
+     "move": "glide to the SE09 freight office",
+     "from": "crane",
+     "to": "office dolly -0.06",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "recap",
+     "move": "pull-back over the whole railway line",
+     "from": "office",
+     "to": "line centre dolly -1.3",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera rides the track between stations, earlier stations soft-blurred",
+    "the crate is lifted by the crane into an empty wagon, which becomes the transport request",
+    "the train itself carries the viewer from DEV to PRD in the fix"
+   ],
+   "typography": "split-flap departure board headlines, white letters on black flaps with a hairline split, key words on amber flaps; freight-waybill cards in mono for SAP objects; green enamel station name boards for labels",
+   "animations": {
+    "headline_reveal": "split-flap board: every letter flips through a few random letters before it lands",
+    "wrong_answer": "the junior's 'import it again' note lies on the track and the train runs it over, it falls flat and slides away",
+    "object_entrance": "wagons roll in on the rails and couple with a small jolt",
+    "emphasis": "a railway semaphore arm drops to point at the key item",
+    "labels": "green enamel station boards on two posts",
+    "numbers": "a platform clock jumps to the import time"
+   },
+   "scenes": [
+    "hook: client says 1 text never reached production",
+    "ask: lead asks why, invoice footer differs, goods train analogy",
+    "break: STMS green, re-import, same old line",
+    "cause: SO10 standard text is saved without a transport request, crate left on DEV",
+    "fix: RSTXTRAN adds the text to a request, crate loaded, release and import",
+    "senior: read the object list in SE09 before release",
+    "recap: only what is loaded travels, comment question"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: a transport request carries only what is recorded in it (train and wagons); SO10 standard texts are saved without a transport prompt, so a form can reach production while its text does not; fix with program RSTXTRAN / experienced: read the request's object list in SE09 before release, and re-importing the same request can never fix a missing object"
+  }
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "decode-ep04-partner-functions",
+  "topic": "Stop memorising SP and SH: SAP partner functions are German",
+  "creative": {
+   "concept": "The gift order lane: four houses, four roles",
+   "metaphor": "one gift order with four people on one street: the one who orders, the one who receives the parcel, the one who gets the bill, the one who pays; each house's German nameplate is the code SAP stores",
+   "art": "one terracotta clay-tile isometric board on deep plum, a sand-coloured lane with four small pop-up houses (flat roofs, a door, a window, a courtyard plant), a gift box with a ribbon travelling down the lane, brass nameplates on the doors; solid shaded blocks, crisp edges, no glow",
+   "palette": [
+    "#2A1730",
+    "#C86B4A",
+    "#E9D3B0",
+    "#1F8A85",
+    "#E8B33A"
+   ],
+   "hook_type": "decode: four dark brass nameplates AG WE RE RG on four closed doors, the English codes SP SH crossed by a question mark",
+   "first_frame": "a painted headline 'Stop memorising SP and SH', the lane with four houses and dark nameplates AG WE RE RG, a VBPA strip showing PARVW = AG",
+   "asker": "a curious fresher with a laptop at the head of the lane: 'Where are SP and SH?', answered by a senior SD consultant",
+   "breaks": [
+    "the memorised list SP SH BP PY on a chalk slate, and a SELECT on VBPA with 'SP' returning 0 rows",
+    "the screen shows SP while the table holds AG"
+   ],
+   "camera": [
+    "slow push-in on the four doors",
+    "hold on the fresher",
+    "dolly along the lane to house 1",
+    "glide to house 2",
+    "glide to house 3 then 4",
+    "push-in on the VBPA table strip",
+    "pull-back over the lane"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-in on the four closed doors",
+     "from": "lane dolly -0.16 roll 0.4 deg",
+     "to": "lane dolly -0.05",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "drift left to the fresher at the head of the lane",
+     "from": "lane dolly -0.05",
+     "to": "start dolly 0.0",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "rote",
+     "move": "small push-in on the chalk slate",
+     "from": "start dolly 0.0",
+     "to": "start dolly 0.06",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ag",
+     "move": "dolly along the lane to house 1",
+     "from": "start",
+     "to": "house1 dolly -0.04 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "we",
+     "move": "glide to house 2 following the gift box",
+     "from": "house1",
+     "to": "house2 dolly -0.04 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "rerg",
+     "move": "glide to house 3, then on to house 4",
+     "from": "house2",
+     "to": "house4 dolly -0.08",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "senior",
+     "move": "rise and push in on the VBPA table strip at the end of the lane",
+     "from": "house4",
+     "to": "table dolly 0.04",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "cta",
+     "move": "pull-back over the whole lane",
+     "from": "table",
+     "to": "lane centre dolly -1.2",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the gift box slides down the lane from house to house and the camera follows, earlier houses soft-blurred",
+    "each decoded nameplate turns from dark brass to bright brass and its door opens",
+    "the gift box becomes the bill envelope at house 3"
+   ],
+   "typography": "brush-painted headlines, each letter appears with a paint-stroke reveal on a sand plaster panel; brass nameplates with the German code big and the word under it; the decoded letters bold in teal",
+   "animations": {
+    "headline_reveal": "each line is revealed by a broad paint brush stroke moving left to right",
+    "wrong_answer": "the memorised list on a chalk slate is wiped away by a felt duster in two passes",
+    "object_entrance": "houses pop up from flat like a pop-up book page",
+    "emphasis": "the house door swings open on its hinge",
+    "labels": "engraved brass door nameplates",
+    "numbers": "a 'decoded 1/4' meter as four tiles that turn teal one by one"
+   },
+   "scenes": [
+    "hook: stop memorising SP and SH, they're German",
+    "ask: fresher asks where SP and SH are in VBPA, gift order analogy",
+    "rote: memorised list, SELECT with SP finds nothing",
+    "ag: AG Auftraggeber = sold-to SP",
+    "we: WE Warenempfänger = ship-to SH",
+    "rerg: RE Rechnungsempfänger = bill-to, RG Regulierer = payer",
+    "senior: conversion exit PARVW shows SP, table keeps AG",
+    "cta: decode AP alone, comment DECODE"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the four partner functions of a sales order as four people of one gift order, each German word gives the stored key (AG, WE, RE, RG) and its English code (SP, SH, BP, PY) / experienced: VBPA-PARVW stores the internal German key and the conversion exit PARVW turns it into SP / SH on screen, so a SELECT must use AG, not SP"
+  }
+ },
+ {
+  "date": "2026-12-26",
+  "slug": "interview-insert-update-modify-25d",
+  "topic": "Interviewer asks: INSERT, UPDATE, MODIFY. The difference? Most freshers say they all save data (SAP ABAP interview)",
+  "creative": {
+   "concept": "The old library card register",
+   "metaphor": "a database table is a library register with one line per card number; INSERT writes a new card, UPDATE corrects an existing card, MODIFY looks first and does whichever fits",
+   "art": "one linen-bookcloth isometric board on deep forest green, three reading-room desks in a row (INSERT, UPDATE, MODIFY), a wooden card-catalogue cabinet with drawers, a big open register book on a lectern, a librarian's date stamp; solid shaded blocks, crisp edges, no glow",
+   "palette": [
+    "#1B2A22",
+    "#E6DCC6",
+    "#8C2F39",
+    "#D8A93B",
+    "#7FA08A"
+   ],
+   "hook_type": "interviewer asks: three index cards INSERT, UPDATE, MODIFY face down on the register, waiting to be turned",
+   "first_frame": "an index-card headline 'INSERT, UPDATE, MODIFY: the difference?', the interviewer at the lectern, three face-down cards on the board",
+   "asker": "an interviewer in a cardigan at the library lectern: 'Insert, update, modify. The difference?', the fresher across the desk",
+   "breaks": [
+    "INSERT of an existing card number refused with SY-SUBRC 4",
+    "UPDATE of a missing card number changes nothing",
+    "MODIFY on an internal table that the fresher expects to add a line"
+   ],
+   "camera": [
+    "push-in on the lectern",
+    "drift to the fresher",
+    "glide to the catalogue cabinet",
+    "track to the INSERT desk",
+    "track to the UPDATE desk",
+    "track to the MODIFY desk",
+    "orbit drift to the internal table tray",
+    "rise and pull back over the reading room"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "push-in on the interviewer at the lectern",
+     "from": "lectern dolly -0.12 roll -0.5 deg",
+     "to": "lectern dolly -0.02",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "wrong",
+     "move": "drift right to the fresher and the answer card",
+     "from": "lectern",
+     "to": "fresher dolly 0.02",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "term",
+     "move": "glide to the register book and the card cabinet",
+     "from": "fresher",
+     "to": "register dolly -0.08 roll 0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "insert",
+     "move": "track along the row to the INSERT desk",
+     "from": "register",
+     "to": "insert dolly -0.04",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "update",
+     "move": "track on to the UPDATE desk with a slight roll",
+     "from": "insert",
+     "to": "update dolly -0.04 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "modify",
+     "move": "track on to the MODIFY desk and push in",
+     "from": "update",
+     "to": "modify dolly 0.04",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "twist",
+     "move": "drift around to the internal table tray behind the desks",
+     "from": "modify",
+     "to": "tray dolly -0.06 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "hired",
+     "move": "rise and pull back over the whole reading room",
+     "from": "tray",
+     "to": "room centre dolly -1.3",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one index card slides along the desks and the camera follows it, earlier desks soft-blurred",
+    "the register line becomes the database row card that each desk works on",
+    "the stamp on each desk prints the SY-SUBRC result"
+   ],
+   "typography": "headlines typed on cream index cards with a red top rule, words appearing as if inked by a rubber date stamp roller; register lines in a mono font; gold-leaf underlines",
+   "animations": {
+    "headline_reveal": "the headline index card is pulled up out of a catalogue drawer and each word inks in from left to right",
+    "wrong_answer": "the fresher's answer card is stamped OVERDUE in red and pushed into the book-return slot",
+    "object_entrance": "catalogue drawers slide out and cards rise out of them",
+    "emphasis": "a gold-leaf underline is drawn under the key token",
+    "labels": "small index tabs sticking out of the cards",
+    "numbers": "a librarian's rotating date stamp turns its wheel to the SY-SUBRC value"
+   },
+   "scenes": [
+    "hook: interviewer asks insert, update, modify",
+    "wrong: they all save data, stamped overdue",
+    "term: library register, card number = key",
+    "insert: adds, existing key refused subrc 4, duplicate from itab dumps",
+    "update: changes existing, missing key subrc 4",
+    "modify: upsert",
+    "twist: MODIFY on an internal table never adds a line",
+    "hired: hire line, comment question, send prompt"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the key decides everything; INSERT adds and refuses an existing key (SY-SUBRC 4), UPDATE changes and does nothing for a missing key (SY-SUBRC 4), MODIFY on the database does whichever fits / experienced: INSERT from an internal table with a duplicate key raises a runtime error unless ACCEPTING DUPLICATE KEYS, and MODIFY on an internal table only changes lines, it never appends"
+  }
  }
 ]
