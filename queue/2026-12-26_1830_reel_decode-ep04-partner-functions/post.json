@@ -1,0 +1,127 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-26",
+  "publish_time": "18:30",
+  "pillar": "decode",
+  "hook_formula": "decode",
+  "creative": {
+    "concept": "The gift order lane: four houses, four roles",
+    "metaphor": "one gift order with four people on one street: the one who orders, the one who receives the parcel, the one who gets the bill, the one who pays; each house's German nameplate is the code SAP stores",
+    "art": "one terracotta clay-tile isometric board on deep plum, a sand-coloured lane with four small pop-up houses (flat roofs, a door, a window, a courtyard plant), a gift box with a ribbon travelling down the lane, brass nameplates on the doors; solid shaded blocks, crisp edges, no glow",
+    "palette": [
+      "#2A1730",
+      "#C86B4A",
+      "#E9D3B0",
+      "#1F8A85",
+      "#E8B33A"
+    ],
+    "hook_type": "decode: four dark brass nameplates AG WE RE RG on four closed doors, the English codes SP SH crossed by a question mark",
+    "first_frame": "a painted headline 'Stop memorising SP and SH', the lane with four houses and dark nameplates AG WE RE RG, a VBPA strip showing PARVW = AG",
+    "asker": "a curious fresher with a laptop at the head of the lane: 'Where are SP and SH?', answered by a senior SD consultant",
+    "breaks": [
+      "the memorised list SP SH BP PY on a chalk slate, and a SELECT on VBPA with 'SP' returning 0 rows",
+      "the screen shows SP while the table holds AG"
+    ],
+    "camera": [
+      "slow push-in on the four doors",
+      "hold on the fresher",
+      "dolly along the lane to house 1",
+      "glide to house 2",
+      "glide to house 3 then 4",
+      "push-in on the VBPA table strip",
+      "pull-back over the lane"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-in on the four closed doors",
+        "from": "lane dolly -0.16 roll 0.4 deg",
+        "to": "lane dolly -0.05",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "drift left to the fresher at the head of the lane",
+        "from": "lane dolly -0.05",
+        "to": "start dolly 0.0",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "rote",
+        "move": "small push-in on the chalk slate",
+        "from": "start dolly 0.0",
+        "to": "start dolly 0.06",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ag",
+        "move": "dolly along the lane to house 1",
+        "from": "start",
+        "to": "house1 dolly -0.04 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "we",
+        "move": "glide to house 2 following the gift box",
+        "from": "house1",
+        "to": "house2 dolly -0.04 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "rerg",
+        "move": "glide to house 3, then on to house 4",
+        "from": "house2",
+        "to": "house4 dolly -0.08",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "senior",
+        "move": "rise and push in on the VBPA table strip at the end of the lane",
+        "from": "house4",
+        "to": "table dolly 0.04",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "cta",
+        "move": "pull-back over the whole lane",
+        "from": "table",
+        "to": "lane centre dolly -1.2",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the gift box slides down the lane from house to house and the camera follows, earlier houses soft-blurred",
+      "each decoded nameplate turns from dark brass to bright brass and its door opens",
+      "the gift box becomes the bill envelope at house 3"
+    ],
+    "typography": "brush-painted headlines, each letter appears with a paint-stroke reveal on a sand plaster panel; brass nameplates with the German code big and the word under it; the decoded letters bold in teal",
+    "animations": {
+      "headline_reveal": "each line is revealed by a broad paint brush stroke moving left to right",
+      "wrong_answer": "the memorised list on a chalk slate is wiped away by a felt duster in two passes",
+      "object_entrance": "houses pop up from flat like a pop-up book page",
+      "emphasis": "the house door swings open on its hinge",
+      "labels": "engraved brass door nameplates",
+      "numbers": "a 'decoded 1/4' meter as four tiles that turn teal one by one"
+    },
+    "scenes": [
+      "hook: stop memorising SP and SH, they're German",
+      "ask: fresher asks where SP and SH are in VBPA, gift order analogy",
+      "rote: memorised list, SELECT with SP finds nothing",
+      "ag: AG Auftraggeber = sold-to SP",
+      "we: WE Warenempf\u00e4nger = ship-to SH",
+      "rerg: RE Rechnungsempf\u00e4nger = bill-to, RG Regulierer = payer",
+      "senior: conversion exit PARVW shows SP, table keeps AG",
+      "cta: decode AP alone, comment DECODE"
+    ]
+  },
+  "series_day": 4,
+  "yt_title": "SAP Partner Functions Decoded: AG, WE, RE, RG"
+}

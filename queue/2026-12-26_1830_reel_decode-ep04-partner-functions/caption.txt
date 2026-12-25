@@ -1,0 +1,16 @@
+Stop memorising SP and SH: SAP partner functions are German
+
+SAP Name Decoder, episode 4: the 4 partners of a sales order.
+
+AG = Auftraggeber (the one who gives the order) = SP sold-to
+WE = Warenempfänger (goods receiver) = SH ship-to
+RE = Rechnungsempfänger (bill receiver) = BP bill-to
+RG = Regulierer (the one who settles) = PY payer
+
+Senior tip: VBPA-PARVW stores the German key. The screen shows SP because of the conversion exit PARVW, so a SELECT with 'SP' finds nothing.
+
+Your turn: in the table it's AP. What does it mean? Comment it.
+
+Comment DECODE and I'll send you the free cheat sheet. Send this to a friend who still memorises partner functions.
+
+#sapabap #sapsd #sapinterview #abapdeveloper #s4hana

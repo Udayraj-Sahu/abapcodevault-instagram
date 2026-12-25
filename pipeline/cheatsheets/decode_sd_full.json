@@ -223,8 +223,8 @@
    ]
   },
   {
-   "heading": "8 · BONUS: PARTNER FUNCTIONS ARE GERMAN TOO",
-   "note": "The screen shows English, the database (VBPA-PARVW) stores German.",
+   "heading": "8 · PARTNER FUNCTIONS ARE GERMAN TOO (EP 4)",
+   "note": "Screen: English (conversion exit PARVW). VBPA-PARVW: German. SELECT with AG, not SP.",
    "rows": [
     [
      "AG = SP",
@@ -245,6 +245,11 @@
      "RG = PY",
      "**R**e**g**ulierer",
      "Payer"
+    ],
+    [
+     "AP = CP",
+     "**A**nsprech**p**artner",
+     "Contact person"
     ]
    ]
   },
