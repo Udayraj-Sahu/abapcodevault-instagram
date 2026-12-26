@@ -1,0 +1,13 @@
+Interviewer asks: elementary vs collective search help? The SAP ABAP interview answer
+
+Most freshers say "it's just the F4 dropdown". True, but not the answer. A search help is the helper behind F4: it decides where the values come from and what the user sees. Like mall help desks: one kiosk, or the main desk with many windows.
+
+1. Elementary search help (SE11): ONE selection method (a table or view, e.g. KNA1); IMPORT fields go in, EXPORT fields come back to the screen
+2. Collective search help: several elementary ones bundled, each a tab in the F4 popup (SAP's own example: DEBI for customers)
+3. Attach it to a data element, a table field or the screen field; in a report: PARAMETERS p_kunnr TYPE kunnr MATCHCODE OBJECT zh_customer.
+
+The line that gets you hired: to add your own tab to a standard collective search help, use an append search help.
+
+Which T-code creates both? Comment it, and send this to someone with an SAP interview this week.
+
+#sapabap #abapinterview #abapdeveloper #sapinterview #sapdeveloper

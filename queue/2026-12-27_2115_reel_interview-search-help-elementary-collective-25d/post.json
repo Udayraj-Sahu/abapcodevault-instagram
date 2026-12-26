@@ -1,0 +1,128 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-27",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The mall help desks: one kiosk or the main desk with many windows",
+    "metaphor": "an elementary search help is one information kiosk that answers from one register; a collective search help is the mall's main help desk that bundles several kiosks as windows (tabs) you choose from",
+    "art": "one glossy pale-grey mall floor isometric board with darker tiles and a teal inlay walkway on deep petrol: an interview booth, a report entry terminal, a teal information kiosk rising from the floor, a coral main help desk with three screens, a wiring wall with three yellow plugs, a yellow hire stage; solid shaded blocks, crisp edges, no glow",
+    "palette": [
+      "#0F2A2E",
+      "#D7DCDD",
+      "#1F9AA5",
+      "#F26B4F",
+      "#F6C445",
+      "#14181C"
+    ],
+    "hook_type": "interviewer asks: the question rides up an escalator in three alternating white and black bars over a big red F4 key on a token display",
+    "first_frame": "alternating white and black escalator bars 'Interviewer asks: elementary vs collective search help?' with a red F4 token display, the interview booth below",
+    "asker": "a senior interviewer in a blazer at the booth asks; a fresher with a tablet shrugs 'It's just the F4 dropdown, sir'",
+    "breaks": [
+      "without a search help the accountant guesses a customer number: wrong customer, wrong invoice",
+      "elementary popup with one list vs collective popup with tabs by name, by city, by sales area plus a Z append tab"
+    ],
+    "camera": [
+      "isometric map glide",
+      "high pull-in on the interview booth",
+      "glide right to the entry terminal",
+      "glide to the kiosk",
+      "glide down to the main help desk",
+      "glide left to the wiring wall",
+      "glide to the hire stage",
+      "crane pull-back over the mall floor"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "high pull-in on the interview booth with a slight counter-roll",
+        "from": "booth dolly -0.28 roll -0.5 deg",
+        "to": "booth dolly -0.1",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "ask",
+        "move": "slow creep toward the fresher",
+        "from": "booth dolly -0.1",
+        "to": "booth dolly -0.03 x+30",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "guess",
+        "move": "glide right along the teal walkway to the entry terminal",
+        "from": "booth",
+        "to": "entry dolly -0.12 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "elem",
+        "move": "glide on to the rising kiosk",
+        "from": "entry",
+        "to": "kiosk dolly -0.14 roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "coll",
+        "move": "glide down to the main help desk",
+        "from": "kiosk",
+        "to": "desk dolly -0.1 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "attach",
+        "move": "glide left to the wiring wall",
+        "from": "desk",
+        "to": "wall dolly -0.12",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "hire",
+        "move": "glide to the hire stage and creep in",
+        "from": "wall",
+        "to": "hire dolly 0.0 roll -0.3 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "crane pull-back over the whole mall floor",
+        "from": "hire",
+        "to": "floor centre dolly -1.3",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera follows the teal walkway from desk to desk, earlier stations soft-blurred",
+      "kiosks and desks rise out of the floor like lifts",
+      "the on-screen F4 popup starts with one list and gains tabs"
+    ],
+    "typography": "heavy grotesk on alternating white and black escalator bars with a teal step edge, key words in coral or yellow; mono code on white cards with teal headers and coral IMPORT / EXPORT; hanging mall direction signs with a yellow arrow",
+    "animations": {
+      "headline_reveal": "each line rides up a diagonal escalator from the bottom left into place",
+      "wrong_answer": "the fresher's yellow 'It's just the F4 dropdown' card shrinks into a lost-and-found box and the lid slams shut",
+      "object_entrance": "kiosks and desks rise out of the floor like a lift",
+      "emphasis": "a coral underline is drawn under the key token",
+      "labels": "hanging mall direction signs with a yellow arrow",
+      "numbers": "a red digit queue token display"
+    },
+    "scenes": [
+      "hook: interviewer asks elementary vs collective search help, F4 token",
+      "ask: fresher says it's the F4 dropdown; search help is the helper behind F4; mall help desks",
+      "guess: without one the user guesses, wrong customer wrong invoice",
+      "elem: elementary in SE11, one selection method KNA1, IMPORT/EXPORT",
+      "coll: collective bundles several elementary ones as tabs, DEBI",
+      "attach: data element, table field, screen field, MATCHCODE OBJECT",
+      "hire: hire line incl. append search help",
+      "recap: one kiosk or many windows, comment question, send prompt"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: Elementary vs Collective Search Help"
+}

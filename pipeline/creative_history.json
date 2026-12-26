@@ -8116,5 +8116,553 @@
    "learns_something": true,
    "notes": "fresher: the key decides everything; INSERT adds and refuses an existing key (SY-SUBRC 4), UPDATE changes and does nothing for a missing key (SY-SUBRC 4), MODIFY on the database does whichever fits / experienced: INSERT from an internal table with a duplicate key raises a runtime error unless ACCEPTING DUPLICATE KEYS, and MODIFY on an internal table only changes lines, it never appends"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "cds-rap-day15-vdm-layers",
+  "topic": "Four prefixes decide where your view lives: the VDM layers in SAP CDS (I_, C_, R_, A_)",
+  "creative": {
+   "concept": "The terraced mithai factory: tables in the godown, views on the floors above",
+   "metaphor": "the VDM is a sweet factory built in floors: raw sugar (tables) stays in the godown and only the basic kitchen handles it, trays are assembled from kitchen sweets, and the counter, the sealed tins and the delivery window only take finished sweets",
+   "art": "one polished rosewood isometric board on deep indigo with terraces that climb up and to the right: a godown with labelled jute sacks VBAK KNA1 VBAP MARA, a basic kitchen with three pots, a tray room with a silver tray, and a top terrace with three windows (glass sweet counter, red-lidded steel tins, a delivery hatch with a teal scooter); solid shaded blocks, crisp edges, no glow",
+   "palette": [
+    "#1E1B3A",
+    "#7A4B2A",
+    "#F2A541",
+    "#8FBF6A",
+    "#E98FA6",
+    "#D2453B"
+   ],
+   "hook_type": "number: four prefix tiles I_ R_ C_ A_ drop onto the board under the headline",
+   "first_frame": "a cream icing-bordered sign 'Four prefixes decide where your view lives' over four big prefix tiles I_ R_ C_ A_, the godown with raw sacks below",
+   "asker": "a curious fresher in the godown: 'Why do standard views start with I or C?', answered by the sweet-shop owner in an apron",
+   "breaks": [
+    "her report view reads VBAK and KNA1 directly; three more views copy the same joins: one change, four places to fix",
+    "without VDM every view reads tables (red, four copies) vs with VDM only the basic I_ floor reads them (green, one place)"
+   ],
+   "camera": [
+    "isometric map glide",
+    "wide pull-in on the godown",
+    "climb up-right to floor 1",
+    "climb to floor 2 with a counter-roll",
+    "climb to the top terrace",
+    "slide along the terrace to R_ and A_",
+    "push-in on the API window",
+    "crane pull-back over the whole factory"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "wide pull-in on the godown from far above",
+     "from": "godown dolly -0.55 roll 0.5 deg",
+     "to": "godown dolly -0.2",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "ask",
+     "move": "slow drift in while the fresher asks",
+     "from": "godown dolly -0.2",
+     "to": "godown dolly -0.1 x+40",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "break",
+     "move": "hold and creep in on the copied recipe sheets",
+     "from": "godown dolly -0.1",
+     "to": "godown dolly -0.05",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "basic",
+     "move": "climb up-right to the floor 1 kitchen",
+     "from": "godown",
+     "to": "basic dolly -0.12 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "comp",
+     "move": "climb to the floor 2 tray room with a counter-roll",
+     "from": "basic",
+     "to": "comp dolly -0.15 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "cons",
+     "move": "climb to the top terrace sweet counter",
+     "from": "comp",
+     "to": "cons dolly -0.1 roll 0.3 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "ra",
+     "move": "slide sideways along the terrace: tins, then the delivery hatch",
+     "from": "cons",
+     "to": "api dolly -0.12 roll -0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "api",
+     "move": "push-in on the delivery window",
+     "from": "api dolly -0.08",
+     "to": "api dolly 0.08",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "crane pull-back over the whole terraced factory",
+     "from": "api",
+     "to": "factory centre dolly -1.5",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera climbs the terraces like stairs, lower floors soft-blurred below",
+    "each floor drops onto its terrace like a tiffin tier",
+    "the on-screen floor plan gains one tier per floor"
+   ],
+   "typography": "heavy rounded grotesk on cream icing-bordered signs with pink dotted piping, key words in chilli red; code on off-white recipe cards in mono with purple keywords and saffron prefixes; sweet-box labels on strings",
+   "animations": {
+    "headline_reveal": "icing piped on: a piping-bag tip moves left to right and the words appear behind it",
+    "wrong_answer": "the four copied-join recipe sheets are rolled flat by a wooden rolling pin and vanish",
+    "object_entrance": "terraces and floor-plan tiers drop down from above and settle with a bounce like tiffin tiers",
+    "emphasis": "a silver vark foil sheet is laid over the key word",
+    "labels": "sweet-box labels tied with a pink string bow",
+    "numbers": "a kitchen scale needle swings to the count"
+   },
+   "scenes": [
+    "hook: four prefixes I_ R_ C_ A_ decide where a view lives",
+    "ask: fresher asks why views start with I or C; sweet factory, no raw sugar at the counter",
+    "break: report view reads VBAK/KNA1 directly, three copies, one change four places",
+    "basic: VDM named, floor 1 basic I_ views, only they read tables, clean names",
+    "comp: floor 2 composite I_ views built on I_ views",
+    "cons: top floor C_ consumption views for one app",
+    "ra: R_ restricted reuse for RAP objects, A_ remote API views",
+    "api: Properties API State tab, released views first",
+    "recap: tables only in basic views, comment question, Day 16 teaser"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the problem first (every view joining tables itself, one change in four places), then VDM named in plain words and each prefix explained as one floor of a sweet factory, with a stacked floor plan that grows one tier at a time / experienced: only basic I_ views should read tables, R_ is restricted reuse (the base of RAP business objects) and A_ is for remote APIs; check the API State tab in ADT and build on released views first"
+  }
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "scenario-form-prints-wrong-language",
+  "topic": "Client says: your form prints wrong German invoices. Why an SAP invoice prints in the wrong language for one customer",
+  "creative": {
+   "concept": "The hotel where the welcome note speaks the guest's language",
+   "metaphor": "the output language is like the welcome note in a hotel room: it is printed in the guest's language from the guest register (customer master), not in the language the receptionist (the logged-on user) speaks",
+   "art": "one mint diamond-pattern hotel carpet isometric board on deep burgundy with a brass corridor line linking five pop-up dioramas: reception desk, a guest register on a lectern, a room door with a welcome note on the bed, a manager's office with a monitor, and a fix desk with a small printer; solid shaded blocks, crisp edges, no glow",
+   "palette": [
+    "#3A1424",
+    "#4E8C7A",
+    "#C9A45C",
+    "#F7F0E3",
+    "#D64535",
+    "#2F5D9C"
+   ],
+   "hook_type": "client says: a red invoice header 'Rechnung' for one customer under a dark brass-framed sign 'Your form prints German. Wrong.'",
+   "first_frame": "a dark key-card style sign with brass frame 'Your form prints German. Wrong.' over a German invoice card for Berger Motors, the hotel reception desk below",
+   "asker": "the client's sales lead standing at the reception desk, pointing: 'Only Berger Motors gets German, and our login is English!'",
+   "breaks": [
+    "the junior checks his own SY-LANGU (EN) and the form's English texts, then blames the form",
+    "without knowing the chain the logon language is checked (red, crossed off) vs with it customer KNA1-SPRAS -> NAST-SPRAS -> form (the real path)"
+   ],
+   "camera": [
+    "isometric map glide",
+    "pull-in on the reception desk",
+    "glide right to the guest register",
+    "glide to the room door",
+    "glide down to the manager's office",
+    "glide left to the fix desk",
+    "crane pull-back over the hotel floor"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "pull-in on the reception desk from a high angle",
+     "from": "desk dolly -0.3 roll -0.6 deg",
+     "to": "desk dolly -0.12",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "ask",
+     "move": "slow sideways drift while the sales lead complains",
+     "from": "desk dolly -0.12",
+     "to": "desk dolly -0.06 x-30",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "junior",
+     "move": "creep in on the junior at the debugger",
+     "from": "desk dolly -0.06",
+     "to": "desk dolly 0.04",
+     "easing": "ease-in",
+     "speed": "slow"
+    },
+    {
+     "shot": "master",
+     "move": "glide right along the brass line to the guest register",
+     "from": "desk",
+     "to": "register dolly -0.1 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "output",
+     "move": "glide on to the room door and the welcome note",
+     "from": "register",
+     "to": "room dolly -0.14 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "senior",
+     "move": "glide down the corridor to the manager's office",
+     "from": "room",
+     "to": "office dolly -0.08",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "glide left to the fix desk, slight push",
+     "from": "office",
+     "to": "fix dolly -0.05",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "crane pull-back over the whole hotel floor",
+     "from": "fix",
+     "to": "floor centre dolly -1.3",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera follows the brass corridor line from desk to desk, earlier rooms soft-blurred",
+    "each diorama pops up from the carpet like a pop-up book page",
+    "the on-screen chain gains one card per station"
+   ],
+   "typography": "heavy grotesk in cream on a dark key-card sign with a brass inner frame and a status light, key words in brass; mono code on cream cards with blue headers, DE in red and EN in green; brass room-number plaques",
+   "animations": {
+    "headline_reveal": "each line slides in from the right through a key-card slot and the slot light turns from red to green",
+    "wrong_answer": "the junior's yellow 'The form is broken' note folds into a paper plane and flies out of frame",
+    "object_entrance": "furniture pops up from the carpet like a pop-up book page",
+    "emphasis": "a red circle is hand-drawn around the key value",
+    "labels": "brass room-number plaques with two screws",
+    "numbers": "values appear on plaques, no counters"
+   },
+   "scenes": [
+    "hook: client says your form prints German invoices, wrong",
+    "ask: sales lead: only Berger gets German, login is English; hotel welcome note analogy",
+    "junior: checks SY-LANGU = EN and the form texts, blames the form",
+    "master: the language is the customer's, KNA1-SPRAS = DE",
+    "output: output determination copies it to NAST-SPRAS, print program passes it to the form",
+    "senior: SE16N on NAST, language column DE",
+    "fix: correct customer master, new output, old record keeps DE, pass NAST-SPRAS in code",
+    "recap: language travels with the guest, comment question, send prompt"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the junior's first check (own logon language) goes wrong first, then the idea that the language belongs to the customer, then the chain customer master -> output record -> form, each named as it appears / experienced: the output record NAST stores its own copy of the language (SPRAS), so fixing KNA1 does not change an existing output; create a new output, and custom print programs must pass NAST-SPRAS, not SY-LANGU"
+  }
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "debug-loop-where-secondary-key",
+  "topic": "Stop your loop checking a billion rows: fix a slow nested LOOP AT ... WHERE in SAP ABAP with a secondary key",
+  "creative": {
+   "concept": "The wedding hall usher and the seating index",
+   "metaphor": "a LOOP AT ... WHERE on a standard table is a wedding usher who walks past every chair for every family; a secondary sorted key is the seating index sorted by family, and USING KEY is the usher actually reading it",
+   "art": "one white-marble wedding hall floor isometric board with grey veins and marigold garland borders on deep navy: an entrance arch with an on-call laptop, a banquet hall with four round tables drawn as outlines that fill, a dark wooden seating index board with lettered cards, a two-table corner the usher jumps to, a trap corner with two red flags, a SAT stopwatch stage; solid shaded blocks, crisp edges, no glow",
+   "palette": [
+    "#14213D",
+    "#E9E4DA",
+    "#F4A11A",
+    "#C2185B",
+    "#2A9D8F",
+    "#D63A2F"
+   ],
+   "hook_type": "situation: three falling headline lines 'Stop your loop checking a billion rows' over the real nested LOOP ... WHERE code with WHERE highlighted",
+   "first_frame": "cream words landed on navy 'Stop your loop checking a billion rows.' above a code card with the nested LOOP AT lt_items WHERE, the wedding gate below",
+   "asker": "an on-call teammate at 2 AM in panic at the wedding gate: 'It's 2 AM and the billing report is still running!'",
+   "breaks": [
+    "the usher walks round every table for every family: a rolling counter climbs to 1,000,000,000 row checks",
+    "without the key a red arrow scans every item row vs with USING KEY a teal jump lands straight on order 4703's block"
+   ],
+   "camera": [
+    "isometric map glide",
+    "pull-in on the wedding gate",
+    "glide to the banquet hall",
+    "glide down to the seating index",
+    "glide right to the usher's jump",
+    "glide up to the trap corner",
+    "long glide across the hall to the SAT stage",
+    "crane pull-back over the hall"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "pull-in on the wedding gate with a slight roll",
+     "from": "gate dolly -0.25 roll 0.6 deg",
+     "to": "gate dolly -0.1",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "ask",
+     "move": "slow creep while the teammate panics",
+     "from": "gate dolly -0.1",
+     "to": "gate dolly -0.04 x+30",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "scan",
+     "move": "glide right into the banquet hall",
+     "from": "gate",
+     "to": "hall dolly -0.12 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "key",
+     "move": "glide down to the seating index board with a counter-roll",
+     "from": "hall",
+     "to": "index dolly -0.1 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "using",
+     "move": "glide right to the table the usher jumps to",
+     "from": "index",
+     "to": "jump dolly -0.14",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "traps",
+     "move": "glide up to the trap corner flags",
+     "from": "jump",
+     "to": "trap dolly -0.1 roll -0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "lazy",
+     "move": "long glide across the hall to the SAT stopwatch stage",
+     "from": "trap",
+     "to": "sat dolly -0.12 roll 0.3 deg",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "crane pull-back over the whole wedding hall",
+     "from": "sat",
+     "to": "hall centre dolly -1.3",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera glides over the marble floor from station to station, earlier stations soft-blurred",
+    "the item rows on screen shuffle into sorted order when the key is named",
+    "the usher figure walks the scan, then jumps once"
+   ],
+   "typography": "heavy grotesk words in cream with a navy outline falling onto the frame, key words in marigold; mono code on cream cards with royal-blue keywords and rose key names; folded tent place cards for labels",
+   "animations": {
+    "headline_reveal": "each word falls in from above, turning, and lands in place one after another",
+    "wrong_answer": "the yellow 'Just buy a bigger server' note is crumpled into a ball and tossed into a bin",
+    "object_entrance": "round tables are drawn as outlines first, then fill with colour",
+    "emphasis": "a marigold highlighter sweep behind the key token",
+    "labels": "folded tent place cards with a gold border",
+    "numbers": "a rolling odometer counter climbs to one billion"
+   },
+   "scenes": [
+    "hook: stop your loop checking a billion rows, nested LOOP WHERE code",
+    "ask: on-call teammate at 2 AM, wedding usher walks every chair",
+    "scan: standard table inner loop reads all items, 10,000 x 100,000 = a billion checks, bigger server note crumpled",
+    "key: seating index = secondary sorted key, table type code",
+    "using: USING KEY by_order, binary search straight to the order's items",
+    "traps: no USING KEY = still a full scan with no error; WHERE with = on key fields",
+    "lazy: non-unique key index built lazily on first use, measure in SAT",
+    "recap: sorted key then USING KEY, comment question, send prompt"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the slow nested loop shown first with real numbers (10,000 x 100,000 = a billion checks), then the idea of a seating index, then the term secondary key and the two lines of code / experienced: a secondary key is only used when the LOOP says USING KEY (otherwise still a full scan, no error), the WHERE must use = on the key components, and a non-unique secondary key's index is built lazily on first use"
+  }
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "interview-search-help-elementary-collective-25d",
+  "topic": "Interviewer asks: elementary vs collective search help? The SAP ABAP interview answer",
+  "creative": {
+   "concept": "The mall help desks: one kiosk or the main desk with many windows",
+   "metaphor": "an elementary search help is one information kiosk that answers from one register; a collective search help is the mall's main help desk that bundles several kiosks as windows (tabs) you choose from",
+   "art": "one glossy pale-grey mall floor isometric board with darker tiles and a teal inlay walkway on deep petrol: an interview booth, a report entry terminal, a teal information kiosk rising from the floor, a coral main help desk with three screens, a wiring wall with three yellow plugs, a yellow hire stage; solid shaded blocks, crisp edges, no glow",
+   "palette": [
+    "#0F2A2E",
+    "#D7DCDD",
+    "#1F9AA5",
+    "#F26B4F",
+    "#F6C445",
+    "#14181C"
+   ],
+   "hook_type": "interviewer asks: the question rides up an escalator in three alternating white and black bars over a big red F4 key on a token display",
+   "first_frame": "alternating white and black escalator bars 'Interviewer asks: elementary vs collective search help?' with a red F4 token display, the interview booth below",
+   "asker": "a senior interviewer in a blazer at the booth asks; a fresher with a tablet shrugs 'It's just the F4 dropdown, sir'",
+   "breaks": [
+    "without a search help the accountant guesses a customer number: wrong customer, wrong invoice",
+    "elementary popup with one list vs collective popup with tabs by name, by city, by sales area plus a Z append tab"
+   ],
+   "camera": [
+    "isometric map glide",
+    "high pull-in on the interview booth",
+    "glide right to the entry terminal",
+    "glide to the kiosk",
+    "glide down to the main help desk",
+    "glide left to the wiring wall",
+    "glide to the hire stage",
+    "crane pull-back over the mall floor"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "high pull-in on the interview booth with a slight counter-roll",
+     "from": "booth dolly -0.28 roll -0.5 deg",
+     "to": "booth dolly -0.1",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "ask",
+     "move": "slow creep toward the fresher",
+     "from": "booth dolly -0.1",
+     "to": "booth dolly -0.03 x+30",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "guess",
+     "move": "glide right along the teal walkway to the entry terminal",
+     "from": "booth",
+     "to": "entry dolly -0.12 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "elem",
+     "move": "glide on to the rising kiosk",
+     "from": "entry",
+     "to": "kiosk dolly -0.14 roll -0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "coll",
+     "move": "glide down to the main help desk",
+     "from": "kiosk",
+     "to": "desk dolly -0.1 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "attach",
+     "move": "glide left to the wiring wall",
+     "from": "desk",
+     "to": "wall dolly -0.12",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "hire",
+     "move": "glide to the hire stage and creep in",
+     "from": "wall",
+     "to": "hire dolly 0.0 roll -0.3 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "crane pull-back over the whole mall floor",
+     "from": "hire",
+     "to": "floor centre dolly -1.3",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: the camera follows the teal walkway from desk to desk, earlier stations soft-blurred",
+    "kiosks and desks rise out of the floor like lifts",
+    "the on-screen F4 popup starts with one list and gains tabs"
+   ],
+   "typography": "heavy grotesk on alternating white and black escalator bars with a teal step edge, key words in coral or yellow; mono code on white cards with teal headers and coral IMPORT / EXPORT; hanging mall direction signs with a yellow arrow",
+   "animations": {
+    "headline_reveal": "each line rides up a diagonal escalator from the bottom left into place",
+    "wrong_answer": "the fresher's yellow 'It's just the F4 dropdown' card shrinks into a lost-and-found box and the lid slams shut",
+    "object_entrance": "kiosks and desks rise out of the floor like a lift",
+    "emphasis": "a coral underline is drawn under the key token",
+    "labels": "hanging mall direction signs with a yellow arrow",
+    "numbers": "a red digit queue token display"
+   },
+   "scenes": [
+    "hook: interviewer asks elementary vs collective search help, F4 token",
+    "ask: fresher says it's the F4 dropdown; search help is the helper behind F4; mall help desks",
+    "guess: without one the user guesses, wrong customer wrong invoice",
+    "elem: elementary in SE11, one selection method KNA1, IMPORT/EXPORT",
+    "coll: collective bundles several elementary ones as tabs, DEBI",
+    "attach: data element, table field, screen field, MATCHCODE OBJECT",
+    "hire: hire line incl. append search help",
+    "recap: one kiosk or many windows, comment question, send prompt"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: what a search help is (the helper behind F4) before the two types, the problem first (a user guessing a customer number), then elementary and collective with a popup that grows from one list to tabs / experienced: IMPORT/EXPORT parameters decide what flows in and back, three places to attach (data element, table field, screen field / MATCHCODE OBJECT), and an append search help adds your own tab to a standard collective one such as DEBI"
+  }
  }
 ]
