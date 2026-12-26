@@ -598,5 +598,9 @@
   "2026-12-26_1000_reel_cds-rap-day14-debug-a-cds-view": {
     "media_id": "18120316862185448",
     "published_at": "2026-12-26T10:06:34+05:30"
+  },
+  "2026-12-26_1300_reel_scenario-transport-imported-text-missing": {
+    "media_id": "17971408359212391",
+    "published_at": "2026-12-26T13:06:33+05:30"
   }
 }
