@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-12-26",
+ "last_queued_date": "2026-12-27",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -229,7 +229,8 @@
   "CDS & RAP Day 14: debug a CDS view (F8 Data Preview, Follow Association, SQL Console, Show SQL CREATE Statement, Dependency Analyzer)",
   "Scenario: transport imported, SO10 text never reached production (goods train: SO10 standard text saved without a transport prompt, RSTXTRAN puts it on a request, read the object list in SE09 before release)",
   "Interview: INSERT vs UPDATE vs MODIFY (library card register: INSERT adds, existing key SY-SUBRC 4, duplicate from itab dumps unless ACCEPTING DUPLICATE KEYS; UPDATE changes, missing key SY-SUBRC 4; MODIFY upsert; trap: MODIFY on an internal table never adds a line)",
-  "Decode EP4: partner functions (gift order lane: AG Auftraggeber = SP sold-to, WE Warenempfänger = SH ship-to, RE Rechnungsempfänger = BP bill-to, RG Regulierer = PY payer; conversion exit PARVW, SELECT with AG; quiz AP)"
+  "Decode EP4: partner functions (gift order lane: AG Auftraggeber = SP sold-to, WE Warenempfänger = SH ship-to, RE Rechnungsempfänger = BP bill-to, RG Regulierer = PY payer; conversion exit PARVW, SELECT with AG; quiz AP)",
+  "CDS & RAP Day 15: the VDM layers (terraced mithai factory: tables only in basic I_ views, composite I_ on I_, C_ consumption for one app, R_ restricted reuse for RAP BOs, A_ remote API; API State tab, released views first)"
  ],
  "recent_formats": {
   "reel": [
@@ -838,6 +839,10 @@
    {
     "date": "2026-12-26",
     "note": "Main run 02:07. Insights 26 Dec 02:15: decode EP3 (field names) is the week's best at 5,617 views / 56% skip / 14.1 s watch / 53 sends / 123 saves / 7 comments, ahead of every other pillar; 25 Dec reels after ~16 h: CDS day13 2,076 views / 44 saves best, interview SE11 1,847, scenario number ranges 1,603, debug ST05 1,676 / 77% skip weakest. Decision: keep the four slots as the user set them; tell the user decode keeps winning (a second decode slot is the obvious test if they want one). Today: CDS Day 14 debug a CDS view (water plant sample taps), scenario SO10 text not transported (goods train, RSTXTRAN), 18:30 decode EP4 partner functions (slot1830 = decode, next = debug), interview INSERT vs UPDATE vs MODIFY (library register)."
+   },
+   {
+    "date": "2026-12-27",
+    "note": "Main run 02:07. Insights 27 Dec 01:12: 26 Dec reels after ~13 h: CDS day14 debug a CDS view best at 1,655 views / 16.2 s watch / 59% skip / 43 saves / 16 sends; interview INSERT/UPDATE/MODIFY 1,537 views but 75% skip; decode EP4 807 (2.5 h less live); scenario SO10 transport 541 / 5.6 s weakest; decode EP3 now 6,061 views / 132 saves. Decision: keep the four slots as the user set them (scenario keeps trailing; no rotation change without the user). Today: CDS Day 15 VDM layers (terraced mithai factory), scenario invoice prints German for one customer (hotel welcome note, KNA1-SPRAS -> NAST-SPRAS), 18:30 debug LOOP AT WHERE secondary key (wedding usher; slot1830 = debug, next = decode), interview elementary vs collective search help (mall help desks)."
    }
   ],
   "story": {
@@ -2128,6 +2133,86 @@
      ],
      "cast_seed": "7b4cd791"
     }
+   },
+   {
+    "slug": "cds-rap-day15-vdm-layers",
+    "style": {
+     "accent": "#A78BFA",
+     "bg": "wine",
+     "captions": "word",
+     "motion": "zoom",
+     "sfx": "standard",
+     "voice": "am_michael",
+     "pace": "snappy",
+     "grid": true,
+     "cuts": [
+      "slice",
+      "zoomthrough",
+      "flash",
+      "spin"
+     ],
+     "cast_seed": "4090fcde"
+    }
+   },
+   {
+    "slug": "scenario-form-prints-wrong-language",
+    "style": {
+     "accent": "#FF8A3D",
+     "bg": "plum",
+     "captions": "lower",
+     "motion": "vertical",
+     "sfx": "punchy",
+     "voice": "bm_daniel",
+     "pace": "fast",
+     "grid": false,
+     "cuts": [
+      "glitch",
+      "whip",
+      "iris",
+      "wipe"
+     ],
+     "cast_seed": "68c95365"
+    }
+   },
+   {
+    "slug": "debug-loop-where-secondary-key",
+    "style": {
+     "accent": "#7CB8FF",
+     "bg": "ember",
+     "captions": "boxed",
+     "motion": "drift",
+     "sfx": "minimal",
+     "voice": "af_heart",
+     "pace": "calm",
+     "grid": true,
+     "cuts": [
+      "slice",
+      "flash",
+      "zoomthrough",
+      "stamp"
+     ],
+     "cast_seed": "45278d58"
+    }
+   },
+   {
+    "slug": "interview-search-help-elementary-collective-25d",
+    "style": {
+     "accent": "#FF4D4D",
+     "bg": "midnight",
+     "captions": "kinetic",
+     "motion": "horizontal",
+     "sfx": "soft",
+     "voice": "am_echo",
+     "pace": "fast",
+     "grid": false,
+     "cuts": [
+      "spin",
+      "iris",
+      "whip",
+      "glitch"
+     ],
+     "cast_seed": "f44d633f"
+    }
    }
   ],
   "locked_style": null,
@@ -2135,7 +2220,7 @@
   "lock_views": 20000,
   "char_upgrade_step": 3,
   "cds_rap": {
-   "next_day": 15,
+   "next_day": 16,
    "started": "2026-12-10",
    "slot": "10:00"
   },

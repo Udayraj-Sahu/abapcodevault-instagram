@@ -1,0 +1,20 @@
+Four prefixes decide where your view lives: the VDM layers in SAP CDS (I_, C_, R_, A_)
+
+Day 15 of CDS & RAP Mastery.
+
+SAP builds its CDS views in floors, the virtual data model (VDM). Like a sweet factory: raw sugar stays in the godown, nobody sells it at the counter.
+
+1. Tables (VBAK, KNA1): the raw ingredients
+2. I_ basic interface views: the only floor that reads tables, clean field names
+3. I_ composite interface views: built on other I_ views, reused by everyone
+4. C_ consumption views: made for one app
+5. R_ restricted reuse views: RAP business objects are built on them
+6. A_ views: remote APIs for other systems (e.g. A_SalesOrder)
+
+Before you build on a standard view, check Properties > API State in ADT and pick released views first.
+
+Which letter does your Fiori app read? Comment it, and send this to a friend who is learning CDS.
+
+Day 16 tomorrow at 10 AM: ID + description in Fiori.
+
+#sapabap #cdsviews #s4hana #abapdeveloper #sapfiori

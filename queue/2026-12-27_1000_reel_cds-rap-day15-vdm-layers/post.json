@@ -1,0 +1,138 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-27",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "number",
+  "creative": {
+    "concept": "The terraced mithai factory: tables in the godown, views on the floors above",
+    "metaphor": "the VDM is a sweet factory built in floors: raw sugar (tables) stays in the godown and only the basic kitchen handles it, trays are assembled from kitchen sweets, and the counter, the sealed tins and the delivery window only take finished sweets",
+    "art": "one polished rosewood isometric board on deep indigo with terraces that climb up and to the right: a godown with labelled jute sacks VBAK KNA1 VBAP MARA, a basic kitchen with three pots, a tray room with a silver tray, and a top terrace with three windows (glass sweet counter, red-lidded steel tins, a delivery hatch with a teal scooter); solid shaded blocks, crisp edges, no glow",
+    "palette": [
+      "#1E1B3A",
+      "#7A4B2A",
+      "#F2A541",
+      "#8FBF6A",
+      "#E98FA6",
+      "#D2453B"
+    ],
+    "hook_type": "number: four prefix tiles I_ R_ C_ A_ drop onto the board under the headline",
+    "first_frame": "a cream icing-bordered sign 'Four prefixes decide where your view lives' over four big prefix tiles I_ R_ C_ A_, the godown with raw sacks below",
+    "asker": "a curious fresher in the godown: 'Why do standard views start with I or C?', answered by the sweet-shop owner in an apron",
+    "breaks": [
+      "her report view reads VBAK and KNA1 directly; three more views copy the same joins: one change, four places to fix",
+      "without VDM every view reads tables (red, four copies) vs with VDM only the basic I_ floor reads them (green, one place)"
+    ],
+    "camera": [
+      "isometric map glide",
+      "wide pull-in on the godown",
+      "climb up-right to floor 1",
+      "climb to floor 2 with a counter-roll",
+      "climb to the top terrace",
+      "slide along the terrace to R_ and A_",
+      "push-in on the API window",
+      "crane pull-back over the whole factory"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "wide pull-in on the godown from far above",
+        "from": "godown dolly -0.55 roll 0.5 deg",
+        "to": "godown dolly -0.2",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "ask",
+        "move": "slow drift in while the fresher asks",
+        "from": "godown dolly -0.2",
+        "to": "godown dolly -0.1 x+40",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "break",
+        "move": "hold and creep in on the copied recipe sheets",
+        "from": "godown dolly -0.1",
+        "to": "godown dolly -0.05",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "basic",
+        "move": "climb up-right to the floor 1 kitchen",
+        "from": "godown",
+        "to": "basic dolly -0.12 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "comp",
+        "move": "climb to the floor 2 tray room with a counter-roll",
+        "from": "basic",
+        "to": "comp dolly -0.15 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "cons",
+        "move": "climb to the top terrace sweet counter",
+        "from": "comp",
+        "to": "cons dolly -0.1 roll 0.3 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "ra",
+        "move": "slide sideways along the terrace: tins, then the delivery hatch",
+        "from": "cons",
+        "to": "api dolly -0.12 roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "api",
+        "move": "push-in on the delivery window",
+        "from": "api dolly -0.08",
+        "to": "api dolly 0.08",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "crane pull-back over the whole terraced factory",
+        "from": "api",
+        "to": "factory centre dolly -1.5",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera climbs the terraces like stairs, lower floors soft-blurred below",
+      "each floor drops onto its terrace like a tiffin tier",
+      "the on-screen floor plan gains one tier per floor"
+    ],
+    "typography": "heavy rounded grotesk on cream icing-bordered signs with pink dotted piping, key words in chilli red; code on off-white recipe cards in mono with purple keywords and saffron prefixes; sweet-box labels on strings",
+    "animations": {
+      "headline_reveal": "icing piped on: a piping-bag tip moves left to right and the words appear behind it",
+      "wrong_answer": "the four copied-join recipe sheets are rolled flat by a wooden rolling pin and vanish",
+      "object_entrance": "terraces and floor-plan tiers drop down from above and settle with a bounce like tiffin tiers",
+      "emphasis": "a silver vark foil sheet is laid over the key word",
+      "labels": "sweet-box labels tied with a pink string bow",
+      "numbers": "a kitchen scale needle swings to the count"
+    },
+    "scenes": [
+      "hook: four prefixes I_ R_ C_ A_ decide where a view lives",
+      "ask: fresher asks why views start with I or C; sweet factory, no raw sugar at the counter",
+      "break: report view reads VBAK/KNA1 directly, three copies, one change four places",
+      "basic: VDM named, floor 1 basic I_ views, only they read tables, clean names",
+      "comp: floor 2 composite I_ views built on I_ views",
+      "cons: top floor C_ consumption views for one app",
+      "ra: R_ restricted reuse for RAP objects, A_ remote API views",
+      "api: Properties API State tab, released views first",
+      "recap: tables only in basic views, comment question, Day 16 teaser"
+    ]
+  },
+  "series_day": 15,
+  "yt_title": "SAP CDS VDM Layers Explained: I_, C_, R_, A_ Views"
+}
