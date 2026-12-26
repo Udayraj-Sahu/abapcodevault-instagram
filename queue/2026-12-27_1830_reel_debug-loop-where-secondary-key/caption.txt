@@ -1,0 +1,16 @@
+Stop your loop checking a billion rows: fix a slow nested LOOP AT ... WHERE in SAP ABAP with a secondary key
+
+10,000 orders x 100,000 items: on a STANDARD table, every inner LOOP AT ... WHERE reads all items. That's a billion checks, and a bigger server won't fix it. Like a wedding usher who walks past every chair for every family.
+
+The seating index = a secondary sorted key:
+DATA lt_items TYPE STANDARD TABLE OF vbap WITH EMPTY KEY
+  WITH NON-UNIQUE SORTED KEY by_order COMPONENTS vbeln.
+
+LOOP AT lt_items INTO DATA(i) USING KEY by_order WHERE vbeln = h-vbeln.
+
+2 traps: forget USING KEY and it still scans everything (no error); the WHERE must compare the key fields with =.
+Insider: a non-unique secondary key's index is built lazily, on first use. Measure before and after in SAT.
+
+Which T-code proves the speed-up? Comment it, and send this to whoever is on call tonight.
+
+#sapabap #abapperformance #abapdeveloper #s4hana #sapdeveloper

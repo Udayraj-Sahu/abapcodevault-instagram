@@ -231,7 +231,8 @@
   "Interview: INSERT vs UPDATE vs MODIFY (library card register: INSERT adds, existing key SY-SUBRC 4, duplicate from itab dumps unless ACCEPTING DUPLICATE KEYS; UPDATE changes, missing key SY-SUBRC 4; MODIFY upsert; trap: MODIFY on an internal table never adds a line)",
   "Decode EP4: partner functions (gift order lane: AG Auftraggeber = SP sold-to, WE Warenempfänger = SH ship-to, RE Rechnungsempfänger = BP bill-to, RG Regulierer = PY payer; conversion exit PARVW, SELECT with AG; quiz AP)",
   "CDS & RAP Day 15: the VDM layers (terraced mithai factory: tables only in basic I_ views, composite I_ on I_, C_ consumption for one app, R_ restricted reuse for RAP BOs, A_ remote API; API State tab, released views first)",
-  "Scenario: invoice prints in German for one customer (hotel welcome note: the language is the customer's KNA1-SPRAS, output determination copies it to NAST-SPRAS, the print program passes it to the form; senior checks NAST in SE16N; fix the master then a NEW output, the old record keeps DE; pass NAST-SPRAS not SY-LANGU)"
+  "Scenario: invoice prints in German for one customer (hotel welcome note: the language is the customer's KNA1-SPRAS, output determination copies it to NAST-SPRAS, the print program passes it to the form; senior checks NAST in SE16N; fix the master then a NEW output, the old record keeps DE; pass NAST-SPRAS not SY-LANGU)",
+  "Debug: LOOP AT ... WHERE inside a LOOP on a standard table = n x m (wedding usher checks every chair: 10,000 x 100,000 = a billion checks); fix = NON-UNIQUE SORTED secondary key + LOOP ... USING KEY (binary search); traps: no USING KEY = still a full scan with no error, WHERE needs = on key fields; non-unique key index built lazily; measure in SAT"
  ],
  "recent_formats": {
   "reel": [
@@ -2241,9 +2242,9 @@
    ]
   },
   "debug": {
-   "next": 10
+   "next": 11
   },
-  "slot1830": "debug",
+  "slot1830": "decode",
   "decode": {
    "next": 5
   }
