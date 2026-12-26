@@ -1,0 +1,14 @@
+Client says: your form prints wrong German invoices. Why an SAP invoice prints in the wrong language for one customer
+
+The junior checks his own logon language (SY-LANGU = EN) and blames the form. But the language isn't yours, it's the customer's. Like a hotel: the welcome note is printed in the guest's language from the guest register, not the receptionist's.
+
+1. Customer master language: KNA1-SPRAS = DE
+2. Output determination copies it into the output record: NAST-SPRAS = DE
+3. The print program passes NAST-SPRAS to the form, so it prints German
+
+How a senior finds it in one minute: SE16N on NAST for the billing document (application V3), language column.
+Fix: correct the language in the customer master, then create a NEW output. The old output record keeps DE. In your own print program pass NAST-SPRAS, never SY-LANGU.
+
+Which table did the senior check? Comment it, and send this to the one who blamed the form.
+
+#sapabap #sapsd #smartforms #abapdeveloper #sapdeveloper

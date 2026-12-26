@@ -1,0 +1,127 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-27",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "client_says",
+  "creative": {
+    "concept": "The hotel where the welcome note speaks the guest's language",
+    "metaphor": "the output language is like the welcome note in a hotel room: it is printed in the guest's language from the guest register (customer master), not in the language the receptionist (the logged-on user) speaks",
+    "art": "one mint diamond-pattern hotel carpet isometric board on deep burgundy with a brass corridor line linking five pop-up dioramas: reception desk, a guest register on a lectern, a room door with a welcome note on the bed, a manager's office with a monitor, and a fix desk with a small printer; solid shaded blocks, crisp edges, no glow",
+    "palette": [
+      "#3A1424",
+      "#4E8C7A",
+      "#C9A45C",
+      "#F7F0E3",
+      "#D64535",
+      "#2F5D9C"
+    ],
+    "hook_type": "client says: a red invoice header 'Rechnung' for one customer under a dark brass-framed sign 'Your form prints German. Wrong.'",
+    "first_frame": "a dark key-card style sign with brass frame 'Your form prints German. Wrong.' over a German invoice card for Berger Motors, the hotel reception desk below",
+    "asker": "the client's sales lead standing at the reception desk, pointing: 'Only Berger Motors gets German, and our login is English!'",
+    "breaks": [
+      "the junior checks his own SY-LANGU (EN) and the form's English texts, then blames the form",
+      "without knowing the chain the logon language is checked (red, crossed off) vs with it customer KNA1-SPRAS -> NAST-SPRAS -> form (the real path)"
+    ],
+    "camera": [
+      "isometric map glide",
+      "pull-in on the reception desk",
+      "glide right to the guest register",
+      "glide to the room door",
+      "glide down to the manager's office",
+      "glide left to the fix desk",
+      "crane pull-back over the hotel floor"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "pull-in on the reception desk from a high angle",
+        "from": "desk dolly -0.3 roll -0.6 deg",
+        "to": "desk dolly -0.12",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "ask",
+        "move": "slow sideways drift while the sales lead complains",
+        "from": "desk dolly -0.12",
+        "to": "desk dolly -0.06 x-30",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "junior",
+        "move": "creep in on the junior at the debugger",
+        "from": "desk dolly -0.06",
+        "to": "desk dolly 0.04",
+        "easing": "ease-in",
+        "speed": "slow"
+      },
+      {
+        "shot": "master",
+        "move": "glide right along the brass line to the guest register",
+        "from": "desk",
+        "to": "register dolly -0.1 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "output",
+        "move": "glide on to the room door and the welcome note",
+        "from": "register",
+        "to": "room dolly -0.14 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "senior",
+        "move": "glide down the corridor to the manager's office",
+        "from": "room",
+        "to": "office dolly -0.08",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "glide left to the fix desk, slight push",
+        "from": "office",
+        "to": "fix dolly -0.05",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "crane pull-back over the whole hotel floor",
+        "from": "fix",
+        "to": "floor centre dolly -1.3",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: the camera follows the brass corridor line from desk to desk, earlier rooms soft-blurred",
+      "each diorama pops up from the carpet like a pop-up book page",
+      "the on-screen chain gains one card per station"
+    ],
+    "typography": "heavy grotesk in cream on a dark key-card sign with a brass inner frame and a status light, key words in brass; mono code on cream cards with blue headers, DE in red and EN in green; brass room-number plaques",
+    "animations": {
+      "headline_reveal": "each line slides in from the right through a key-card slot and the slot light turns from red to green",
+      "wrong_answer": "the junior's yellow 'The form is broken' note folds into a paper plane and flies out of frame",
+      "object_entrance": "furniture pops up from the carpet like a pop-up book page",
+      "emphasis": "a red circle is hand-drawn around the key value",
+      "labels": "brass room-number plaques with two screws",
+      "numbers": "values appear on plaques, no counters"
+    },
+    "scenes": [
+      "hook: client says your form prints German invoices, wrong",
+      "ask: sales lead: only Berger gets German, login is English; hotel welcome note analogy",
+      "junior: checks SY-LANGU = EN and the form texts, blames the form",
+      "master: the language is the customer's, KNA1-SPRAS = DE",
+      "output: output determination copies it to NAST-SPRAS, print program passes it to the form",
+      "senior: SE16N on NAST, language column DE",
+      "fix: correct customer master, new output, old record keeps DE, pass NAST-SPRAS in code",
+      "recap: language travels with the guest, comment question, send prompt"
+    ]
+  },
+  "yt_title": "SAP Invoice Prints in Wrong Language? NAST-SPRAS"
+}

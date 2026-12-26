@@ -284,8 +284,8 @@
     {
      "kind": "scene",
      "scene": "output",
-     "voiceover": "When the invoice is created, output determination copies it into the output record, table N A S T, field S P R A S. The print program passes it to the form, so the form prints German.",
-     "spoken": "When the invoice is created, output determination copies it into the output record, table NAST, field SPRAS. The print program passes it to the form, so the form prints German."
+     "voiceover": "When the invoice is created, output determination copies it into the output record. That's table N A S T, field S P R A S. The print program passes it to the form. So the form prints German.",
+     "spoken": "When the invoice is created, output determination copies it into the output record. That's table NAST, field SPRAS. The print program passes it to the form. So the form prints German."
     },
     {
      "kind": "scene",
@@ -296,8 +296,8 @@
     {
      "kind": "scene",
      "scene": "fix",
-     "voiceover": "Fix the language in the customer master, then create a new output. The old output record keeps D E. And in your own code, pass the N A S T language, never S Y L A N G U.",
-     "spoken": "Fix the language in the customer master, then create a new output. The old output record keeps DE. And in your own code, pass the NAST language, never SY-LANGU."
+     "voiceover": "Fix the language in the customer master, then create a new output. The old output record keeps D E. In your own code, pass the N A S T language. Never the logon language.",
+     "spoken": "Fix the language in the customer master, then create a new output. The old output record keeps DE. In your own code, pass the NAST language. Never the logon language."
     },
     {
      "kind": "scene",
@@ -490,8 +490,8 @@
     {
      "kind": "scene",
      "scene": "key",
-     "voiceover": "The usher needs a seating index, sorted by family. That's called a secondary key. Add it to the table type: a non unique sorted key on V B E L N.",
-     "spoken": "The usher needs a seating index, sorted by family. That's called a secondary key. Add it to the table type: a NON-UNIQUE SORTED KEY on VBELN."
+     "voiceover": "The usher needs a seating index, sorted by family. That's called a secondary key. Add it to the table type. A non unique sorted key on V B E L N.",
+     "spoken": "The usher needs a seating index, sorted by family. That's called a secondary key. Add it to the table type. A NON-UNIQUE SORTED KEY on VBELN."
     },
     {
      "kind": "scene",
@@ -508,8 +508,8 @@
     {
      "kind": "scene",
      "scene": "lazy",
-     "voiceover": "Insider detail: a non unique key's index is built lazily, the first time the loop uses it. Measure before and after in S A T.",
-     "spoken": "Insider detail: a non-unique key's index is built lazily, the first time the loop uses it. Measure before and after in SAT."
+     "voiceover": "Insider detail: a non unique key builds its index lazily, on first use. Measure before and after in S A T.",
+     "spoken": "Insider detail: a non-unique key builds its index lazily, on first use. Measure before and after in SAT."
     },
     {
      "kind": "scene",
@@ -691,8 +691,8 @@
     {
      "kind": "scene",
      "scene": "ask",
-     "voiceover": "Most freshers say, it's just the F four dropdown. True, but that's not the answer. A search help is the helper behind F four: it decides where the values come from and what you see. Think of mall help desks.",
-     "spoken": "Most freshers say, \"it's just the F4 dropdown.\" True, but that's not the answer. A search help is the helper behind F4: it decides where the values come from and what you see. Think of mall help desks."
+     "voiceover": "Most freshers say, it's just the F four dropdown. True, but that's not the answer. A search help is the helper behind F four. It decides where the values come from, and what you see. Think of mall help desks.",
+     "spoken": "Most freshers say, \"it's just the F4 dropdown.\" True, but that's not the answer. A search help is the helper behind F4. It decides where the values come from, and what you see. Think of mall help desks."
     },
     {
      "kind": "scene",
