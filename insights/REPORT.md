@@ -1,92 +1,96 @@
-# Reel insights (updated 2026-12-26 02:15 IST)
+# Reel insights (updated 2026-12-27 01:12 IST)
 
-Followers: 3442  ·  reels tracked: 145
+Followers: 3461  ·  reels tracked: 149
 
 | Reel | Views | Reach | Avg watch (s) | Skip rate | Likes | Comments | Shares (sends) | Saves |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-25_2115 interview-se11-view-types-25d | 1847 | 1514 | 9.2 | 70% | 33 | 0 | 4 | 36 |
-| 2026-12-25_1830 debug-st05-identical-selects | 1676 | 1362 | 7.2 | 77% | 18 | 0 | 5 | 22 |
-| 2026-12-25_1300 scenario-invoice-numbers-skip-buffering | 1603 | 1390 | 10.1 | 68% | 20 | 0 | 2 | 13 |
-| 2026-12-25_1000 cds-rap-day13-annotations | 2076 | 1716 | 8.3 | 73% | 46 | 0 | 18 | 44 |
-| 2026-12-24_2115 interview-field-symbol-vs-work-area-25d | 2203 | 1801 | 9.8 | 70% | 29 | 0 | 17 | 29 |
-| 2026-12-24_1830 decode-ep03-field-names | 5617 | 4764 | 14.1 | 56% | 117 | 7 | 53 | 123 |
-| 2026-12-24_1300 scenario-two-users-one-change-vanished | 599 | 483 | 6.8 | 69% | 5 | 0 |  | 5 |
-| 2026-12-24_1000 cds-rap-day12-case-and-cast | 785 | 609 | 10.7 | 65% | 9 | 0 | 3 | 6 |
-| 2026-12-22_2115 interview-bdc-call-transaction-vs-session-25d | 2369 | 1959 | 10.9 | 66% | 40 | 1 | 12 | 42 |
-| 2026-12-22_1830 debug-breakpoint-at-exception | 1648 | 1406 | 7.5 | 74% | 22 | 0 | 4 | 10 |
-| 2026-12-22_1300 scenario-utc-date-one-day-earlier | 1614 | 1333 | 9.2 | 70% | 20 | 0 | 7 | 11 |
-| 2026-12-22_1000 cds-rap-day11-cds-parameters | 1526 | 1355 | 5.6 | 74% | 12 | 0 | 3 | 11 |
-| 2026-12-21_2115 interview-sap-memory-vs-abap-memory-25d | 2979 | 2313 | 11.7 | 63% | 45 | 0 | 11 | 63 |
-| 2026-12-21_1830 decode-ep02-sd-tables | 1980 | 1666 | 7.5 | 75% | 27 | 1 | 9 | 22 |
-| 2026-12-21_1300 scenario-leading-zeros-excel-material | 1649 | 1382 | 7.7 | 78% | 20 | 0 | 2 | 15 |
-| 2026-12-21_1000 cds-rap-day10-cardinality-projection | 1592 | 1399 | 5.1 | 83% | 8 | 0 |  | 10 |
-| 2026-12-20_2115 interview-select-for-all-entries-vs-join-25d | 3568 | 2929 | 11.4 | 71% | 57 | 0 | 18 | 58 |
-| 2026-12-20_1830 debug-parallel-cursor | 2027 | 1612 | 9.0 | 74% | 25 | 0 | 9 | 25 |
-| 2026-12-20_1300 scenario-bapi-success-no-commit | 2140 | 1777 | 10.8 | 70% | 30 | 1 | 2 | 34 |
-| 2026-12-20_1000 cds-rap-day09-association-vs-join | 2439 | 1953 | 8.5 | 66% | 19 | 0 | 13 | 26 |
-| 2026-12-19_2115 interview-report-events-25d | 2822 | 2161 | 10.7 | 69% | 42 | 0 | 22 | 57 |
-| 2026-12-19_1830 decode-ep01-va01 | 4602 | 3660 | 10.8 | 69% | 107 | 16 | 37 | 97 |
-| 2026-12-19_1300 scenario-ztable-entry-vanishes-nightly | 1862 | 1565 | 10.4 | 70% | 19 | 0 | 6 | 16 |
-| 2026-12-19_1000 cds-rap-day08-anatomy-of-a-cds-view | 6984 | 5470 | 12.3 | 68% | 148 | 0 | 83 | 193 |
-| 2026-12-18_2115 interview-internal-table-types-25d | 4040 | 3063 | 13.7 | 64% | 66 | 0 | 30 | 64 |
-| 2026-12-18_1830 debug-debugger-scripting | 2050 | 1779 | 8.7 | 64% | 34 | 0 | 9 | 30 |
-| 2026-12-18_1300 scenario-fbl3n-total-mismatch | 1689 | 1436 | 7.7 | 74% | 10 | 0 | 1 | 18 |
-| 2026-12-18_1000 cds-rap-day07-what-is-a-cds-view | 2750 | 2172 | 10.1 | 74% | 32 | 0 | 13 | 26 |
-| 2026-12-17_2115 interview-smartform-vs-adobe-form-25d | 4544 | 3783 | 15.3 | 75% | 70 | 1 | 34 | 93 |
-| 2026-12-17_1830 debug-layer-aware-debugging | 3054 | 2637 | 11.1 | 64% | 48 | 0 | 18 | 74 |
-| 2026-12-17_1300 scenario-night-job-gui-download | 2816 | 2392 | 12.2 | 64% | 40 | 1 | 7 | 35 |
-| 2026-12-17_1000 cds-rap-day06-hana-performance-rules | 2955 | 2559 | 12.4 | 64% | 46 | 0 | 18 | 47 |
-| 2026-12-16_2115 interview-rfc-types-25d | 36352 | 30719 | 15.6 | 56% | 661 | 1 | 477 | 976 |
-| 2026-12-16_1830 debug-st22-active-calls | 4662 | 3578 | 16.6 | 48% | 123 | 1 | 30 | 100 |
-| 2026-12-16_1300 scenario-user-settings-decimal | 2247 | 1749 | 9.7 | 72% | 20 | 0 | 16 | 14 |
-| 2026-12-16_1000 cds-rap-day05-cte-with | 1080 | 835 | 7.0 | 74% | 3 | 0 | 1 | 3 |
-| 2026-12-13_2115 interview-lock-objects-25d | 2618 | 2113 | 11.6 | 65% | 46 | 1 | 8 | 36 |
-| 2026-12-13_1830 debug-watchpoint-field-change | 1970 | 1673 | 8.0 | 74% | 22 | 1 | 7 | 18 |
-| 2026-12-13_1300 scenario-tcode-check-bapi-orders | 1828 | 1497 | 7.0 | 74% | 11 | 0 | 4 | 19 |
-| 2026-12-13_1000 cds-rap-day04-group-by-having | 1293 | 816 | 8.3 | 75% | 15 | 1 | 3 | 12 |
-| 2026-12-12_2115 interview-luw-update-task-25d | 3262 | 2316 | 10.6 | 62% | 47 | 1 | 22 | 43 |
-| 2026-12-12_1830 debug-background-job-catch | 2886 | 2335 | 10.9 | 70% | 53 | 0 | 18 | 68 |
-| 2026-12-12_1300 scenario-fast-dev-slow-prod-index | 1591 | 1309 | 7.6 | 72% | 13 | 0 | 2 | 7 |
-| 2026-12-12_1000 cds-rap-day03-expressions-in-select | 829 | 640 | 7.7 | 73% | 6 | 0 | 1 | 8 |
-| 2026-12-11_2115 interview-user-exit-badi-enhancement-25d | 2623 | 1993 | 13.2 | 75% | 48 | 0 | 18 | 56 |
-| 2026-12-11_1830 debug-external-breakpoint-rfc | 829 | 619 | 11.6 | 73% | 6 | 0 |  | 7 |
-| 2026-12-11_1300 scenario-order-type-or-ta | 1942 | 1628 | 8.9 | 72% | 19 | 2 | 6 | 25 |
+| 2026-12-26_2115 interview-insert-update-modify-25d | 1537 | 1322 | 7.0 | 75% | 21 | 0 | 3 | 9 |
+| 2026-12-26_1830 decode-ep04-partner-functions | 807 | 620 | 7.4 | 66% | 14 | 1 | 3 | 10 |
+| 2026-12-26_1300 scenario-transport-imported-text-missing | 541 | 451 | 5.6 | 68% | 5 | 0 |  | 4 |
+| 2026-12-26_1000 cds-rap-day14-debug-a-cds-view | 1655 | 1161 | 16.2 | 59% | 40 | 0 | 16 | 43 |
+| 2026-12-25_2115 interview-se11-view-types-25d | 2415 | 1948 | 10.6 | 68% | 49 | 0 | 7 | 48 |
+| 2026-12-25_1830 debug-st05-identical-selects | 1817 | 1478 | 7.2 | 76% | 18 | 0 | 5 | 23 |
+| 2026-12-25_1300 scenario-invoice-numbers-skip-buffering | 1709 | 1487 | 10.3 | 68% | 24 | 0 | 2 | 13 |
+| 2026-12-25_1000 cds-rap-day13-annotations | 2185 | 1803 | 8.4 | 73% | 48 | 0 | 18 | 49 |
+| 2026-12-24_2115 interview-field-symbol-vs-work-area-25d | 2325 | 1895 | 10.2 | 69% | 31 | 0 | 17 | 32 |
+| 2026-12-24_1830 decode-ep03-field-names | 6061 | 5213 | 14.1 | 55% | 126 | 8 | 54 | 132 |
+| 2026-12-24_1300 scenario-two-users-one-change-vanished | 641 | 522 | 7.3 | 68% | 6 | 0 |  | 6 |
+| 2026-12-24_1000 cds-rap-day12-case-and-cast | 845 | 658 | 10.9 | 64% | 11 | 0 | 3 | 8 |
+| 2026-12-22_2115 interview-bdc-call-transaction-vs-session-25d | 2406 | 1988 | 11.0 | 66% | 41 | 1 | 12 | 44 |
+| 2026-12-22_1830 debug-breakpoint-at-exception | 1676 | 1438 | 7.5 | 74% | 22 | 0 | 4 | 10 |
+| 2026-12-22_1300 scenario-utc-date-one-day-earlier | 1631 | 1345 | 9.2 | 70% | 20 | 0 | 7 | 11 |
+| 2026-12-22_1000 cds-rap-day11-cds-parameters | 1537 | 1362 | 5.6 | 74% | 12 | 0 | 3 | 11 |
+| 2026-12-21_2115 interview-sap-memory-vs-abap-memory-25d | 3017 | 2347 | 11.7 | 63% | 45 | 0 | 11 | 64 |
+| 2026-12-21_1830 decode-ep02-sd-tables | 1997 | 1673 | 7.5 | 76% | 27 | 1 | 9 | 22 |
+| 2026-12-21_1300 scenario-leading-zeros-excel-material | 1673 | 1394 | 7.7 | 78% | 20 | 0 | 2 | 15 |
+| 2026-12-21_1000 cds-rap-day10-cardinality-projection | 1608 | 1406 | 5.3 | 83% | 8 | 0 |  | 11 |
+| 2026-12-20_2115 interview-select-for-all-entries-vs-join-25d | 3590 | 2946 | 11.3 | 71% | 57 | 0 | 18 | 58 |
+| 2026-12-20_1830 debug-parallel-cursor | 2056 | 1626 | 9.0 | 74% | 26 | 0 | 9 | 26 |
+| 2026-12-20_1300 scenario-bapi-success-no-commit | 2154 | 1801 | 10.8 | 70% | 30 | 1 | 2 | 34 |
+| 2026-12-20_1000 cds-rap-day09-association-vs-join | 2462 | 1967 | 8.5 | 66% | 19 | 0 | 13 | 27 |
+| 2026-12-19_2115 interview-report-events-25d | 2848 | 2178 | 10.8 | 69% | 42 | 0 | 22 | 58 |
+| 2026-12-19_1830 decode-ep01-va01 | 4619 | 3672 | 10.8 | 69% | 108 | 16 | 37 | 98 |
+| 2026-12-19_1300 scenario-ztable-entry-vanishes-nightly | 1872 | 1573 | 10.4 | 70% | 19 | 0 | 6 | 16 |
+| 2026-12-19_1000 cds-rap-day08-anatomy-of-a-cds-view | 7008 | 5474 | 12.2 | 68% | 148 | 0 | 83 | 193 |
+| 2026-12-18_2115 interview-internal-table-types-25d | 4056 | 3072 | 13.7 | 64% | 67 | 0 | 30 | 65 |
+| 2026-12-18_1830 debug-debugger-scripting | 2059 | 1784 | 8.7 | 64% | 34 | 0 | 9 | 31 |
+| 2026-12-18_1300 scenario-fbl3n-total-mismatch | 1695 | 1442 | 7.7 | 74% | 10 | 0 | 1 | 18 |
+| 2026-12-18_1000 cds-rap-day07-what-is-a-cds-view | 2754 | 2172 | 10.1 | 74% | 32 | 0 | 13 | 26 |
+| 2026-12-17_2115 interview-smartform-vs-adobe-form-25d | 4562 | 3789 | 15.3 | 75% | 70 | 1 | 34 | 93 |
+| 2026-12-17_1830 debug-layer-aware-debugging | 3072 | 2652 | 11.1 | 64% | 48 | 0 | 18 | 75 |
+| 2026-12-17_1300 scenario-night-job-gui-download | 2825 | 2395 | 12.2 | 64% | 40 | 1 | 7 | 35 |
+| 2026-12-17_1000 cds-rap-day06-hana-performance-rules | 2971 | 2573 | 12.4 | 64% | 46 | 0 | 18 | 47 |
+| 2026-12-16_2115 interview-rfc-types-25d | 36498 | 30846 | 15.6 | 56% | 663 | 1 | 480 | 976 |
+| 2026-12-16_1830 debug-st22-active-calls | 4690 | 3612 | 16.6 | 48% | 124 | 1 | 30 | 101 |
+| 2026-12-16_1300 scenario-user-settings-decimal | 2260 | 1765 | 9.7 | 72% | 20 | 0 | 16 | 14 |
+| 2026-12-16_1000 cds-rap-day05-cte-with | 1092 | 844 | 7.1 | 74% | 3 | 0 | 1 | 3 |
+| 2026-12-13_2115 interview-lock-objects-25d | 2626 | 2118 | 11.7 | 65% | 46 | 1 | 8 | 36 |
+| 2026-12-13_1830 debug-watchpoint-field-change | 1975 | 1679 | 8.1 | 74% | 22 | 1 | 7 | 18 |
+| 2026-12-13_1300 scenario-tcode-check-bapi-orders | 1832 | 1501 | 7.0 | 74% | 11 | 0 | 4 | 19 |
+| 2026-12-13_1000 cds-rap-day04-group-by-having | 1306 | 823 | 8.3 | 75% | 15 | 1 | 3 | 12 |
+| 2026-12-12_2115 interview-luw-update-task-25d | 3277 | 2322 | 10.6 | 62% | 47 | 1 | 22 | 43 |
+| 2026-12-12_1830 debug-background-job-catch | 2894 | 2338 | 10.9 | 70% | 53 | 0 | 18 | 68 |
+| 2026-12-12_1300 scenario-fast-dev-slow-prod-index | 1596 | 1312 | 7.7 | 72% | 13 | 0 | 2 | 7 |
+| 2026-12-12_1000 cds-rap-day03-expressions-in-select | 833 | 643 | 7.7 | 73% | 6 | 0 | 1 | 8 |
+| 2026-12-11_2115 interview-user-exit-badi-enhancement-25d | 2624 | 1993 | 13.2 | 75% | 48 | 0 | 18 | 56 |
+| 2026-12-11_1830 debug-external-breakpoint-rfc | 830 | 619 | 11.6 | 73% | 6 | 0 |  | 7 |
+| 2026-12-11_1300 scenario-order-type-or-ta | 1943 | 1628 | 8.9 | 72% | 19 | 2 | 6 | 25 |
 | 2026-12-11_1000 cds-rap-day02-new-open-sql | 1382 | 964 | 13.3 | 71% | 26 | 0 | 1 | 11 |
-| 2026-12-10_2115 interview-alv-report-25d | 2713 | 2167 | 9.1 | 73% | 48 | 0 | 9 | 34 |
-| 2026-12-10_1830 interview-bapi-vs-badi-25d | 5926 | 4391 | 15.3 | 66% | 172 | 3 | 135 | 214 |
-| 2026-12-10_1300 interview-asset-life-cycle-25d | 2889 | 2255 | 8.2 | 73% | 43 | 0 | 24 | 35 |
-| 2026-12-10_1000 cds-rap-day01-code-to-data | 2723 | 2127 | 10.6 | 71% | 35 | 0 | 8 | 39 |
+| 2026-12-10_2115 interview-alv-report-25d | 2714 | 2170 | 9.1 | 73% | 48 | 0 | 9 | 34 |
+| 2026-12-10_1830 interview-bapi-vs-badi-25d | 5943 | 4408 | 15.3 | 66% | 174 | 3 | 135 | 214 |
+| 2026-12-10_1300 interview-asset-life-cycle-25d | 2891 | 2255 | 8.2 | 73% | 43 | 0 | 24 | 35 |
+| 2026-12-10_1000 cds-rap-day01-code-to-data | 2724 | 2130 | 10.6 | 71% | 35 | 0 | 8 | 39 |
 | 2026-12-09_2115 interview-month-end-close-25d | 1969 | 1634 | 7.6 | 77% | 20 | 1 | 5 | 6 |
-| 2026-12-09_1830 interview-plan-to-produce-25d | 1910 | 1541 | 5.9 | 74% | 14 | 0 | 6 | 12 |
+| 2026-12-09_1830 interview-plan-to-produce-25d | 1911 | 1541 | 5.9 | 74% | 14 | 0 | 6 | 12 |
 | 2026-12-09_1300 interview-sales-order-save-25d | 1759 | 1485 | 6.4 | 80% | 10 | 0 | 2 | 16 |
 | 2026-12-09_1300 interview-sales-order-save | 2763 | 2213 | 11.0 | 60% | 42 | 1 | 7 | 57 |
-| 2026-12-08_2115 interview-idoc-outbound-25d | 5273 | 3996 | 13.1 | 73% | 90 | 2 | 63 | 123 |
-| 2026-12-08_1830 interview-hire-to-retire-25d | 2084 | 1714 | 6.0 | 77% | 22 | 0 | 5 | 11 |
+| 2026-12-08_2115 interview-idoc-outbound-25d | 5285 | 4003 | 13.1 | 73% | 90 | 2 | 63 | 123 |
+| 2026-12-08_1830 interview-hire-to-retire-25d | 2086 | 1716 | 6.0 | 77% | 22 | 0 | 5 | 11 |
 | 2026-12-08_1300 interview-record-to-report | 3282 | 2715 | 11.4 | 58% | 52 | 0 | 23 | 91 |
-| 2026-12-07_2115 interview-idoc-inbound | 71081 | 59279 | 13.1 | 62% | 1340 | 8 | 1055 | 2246 |
-| 2026-12-07_1830 interview-three-way-match | 3721 | 3064 | 11.4 | 61% | 66 | 0 | 28 | 87 |
-| 2026-12-07_1300 interview-procure-to-pay | 12661 | 10456 | 13.4 | 61% | 301 | 0 | 176 | 492 |
+| 2026-12-07_2115 interview-idoc-inbound | 71378 | 59528 | 13.1 | 62% | 1347 | 8 | 1056 | 2253 |
+| 2026-12-07_1830 interview-three-way-match | 3722 | 3065 | 11.4 | 61% | 66 | 0 | 28 | 87 |
+| 2026-12-07_1300 interview-procure-to-pay | 12670 | 10456 | 13.4 | 61% | 301 | 0 | 176 | 493 |
 | 2026-12-06_2115 p2p-purchase-order | 731 | 579 | 9.3 | 68% | 4 | 1 | 2 | 1 |
 | 2026-12-05_2115 p2p-purchase-requisition | 999 | 721 | 7.1 | 77% | 3 | 1 | 2 | 3 |
-| 2026-12-05_1830 o2c-recap-interview | 2373 | 1673 | 14.8 | 57% | 56 | 1 | 31 | 71 |
+| 2026-12-05_1830 o2c-recap-interview | 2381 | 1677 | 14.8 | 56% | 57 | 1 | 32 | 71 |
 | 2026-12-05_1300 o2c-customer-payment | 775 | 611 | 7.6 | 74% | 2 | 0 |  | 1 |
 | 2026-12-04_2115 o2c-invoice-form | 541 | 436 | 10.4 | 67% | 7 | 0 | 1 | 8 |
 | 2026-12-04_1830 o2c-billing | 446 | 371 | 6.8 | 71% | 2 | 0 | 1 | 1 |
 | 2026-12-04_1300 o2c-goods-issue | 317 | 244 | 7.4 | 79% | 2 | 0 |  | 3 |
-| 2026-12-03_2130 o2c-delivery | 307 | 241 | 6.6 | 76% | 1 | 0 | 1 | 4 |
+| 2026-12-03_2130 o2c-delivery | 312 | 242 | 6.9 | 76% | 1 | 0 | 1 | 4 |
 | 2026-12-03_1700 o2c-edi-idoc | 352 | 258 | 8.0 | 70% | 3 | 0 | 1 | 2 |
 | 2026-12-03_1300 o2c-sales-order | 336 | 256 | 7.4 | 74% | 4 | 0 |  | 4 |
 | 2026-12-02_2115 dev-qa-prd-meme |  |  |  |  | 0 | 0 |  |  |
 | 2026-12-02_1830 ecc-2027-what-it-means | 1165 | 772 | 13.0 | 58% | 24 | 0 | 2 | 7 |
-| 2026-12-02_1300 tcodes-seniors-use | 1995 | 1254 | 11.1 | 60% | 45 | 0 | 20 | 65 |
-| 2026-12-01_1930 structure-nested | 265 | 190 | 7.8 | 73% | 2 | 0 |  | 2 |
+| 2026-12-02_1300 tcodes-seniors-use | 1996 | 1254 | 11.2 | 60% | 45 | 0 | 20 | 65 |
+| 2026-12-01_1930 structure-nested | 266 | 191 | 7.7 | 74% | 2 | 0 |  | 2 |
 | 2026-12-01_1700 structure-flat | 205 | 151 | 4.3 | 78% | 0 | 0 |  | 1 |
 | 2026-12-01_1300 modif-id-toggle | 580 | 469 | 4.2 | 87% | 1 | 0 |  | 2 |
 | 2026-12-01_0900 structure-code | 215 | 166 | 6.2 | 82% | 2 | 0 |  | 2 |
 | 2026-11-30_1930 structure-enhancement-category | 167 | 121 | 5.2 | 84% | 0 | 0 |  | 1 |
 | 2026-11-30_1700 structure-components-tab | 197 | 153 | 3.0 | 86% | 1 | 0 |  |  |
 | 2026-11-30_1300 gui-upload-background | 770 | 599 | 5.3 | 79% | 0 | 0 | 1 | 3 |
-| 2026-11-30_0900 structure-create | 201 | 169 | 4.2 | 84% | 0 | 0 |  | 2 |
+| 2026-11-30_0900 structure-create | 202 | 170 | 4.2 | 84% | 0 | 0 |  | 2 |
 | 2026-11-29_1930 structure-where-used | 122 | 100 | 5.4 | 79% | 1 | 0 |  |  |
 | 2026-11-29_1700 structure-what-why | 238 | 142 | 3.4 | 86% | 0 | 0 |  |  |
 | 2026-11-29_1300 faq-classic-or-rap | 347 | 250 | 8.3 | 73% | 6 | 0 | 1 | 2 |
@@ -146,25 +150,25 @@ Followers: 3442  ·  reels tracked: 145
 | 2026-11-13_1930 domain-definition-tab | 176 | 143 | 8.3 | 65% | 0 | 0 |  | 1 |
 | 2026-11-13_1300 salv-alv-5-lines | 211 | 155 | 8.8 | 66% | 0 | 0 | 2 | 1 |
 | 2026-11-13_0900 ddic-basics | 253 | 164 | 11.1 | 67% | 1 | 0 |  |  |
-| 2026-11-12_1930 course-roadmap | 238 | 168 | 10.5 | 65% | 2 | 0 |  | 2 |
+| 2026-11-12_1930 course-roadmap | 239 | 169 | 10.5 | 64% | 2 | 0 |  | 2 |
 | 2026-11-12_1300 course-announcement | 327 | 185 | 6.6 | 74% | 5 | 0 | 1 |  |
 | 2026-11-11_2100 find-error-message-source | 326 | 232 | 7.0 | 69% | 4 | 0 |  | 2 |
 
 ## Averages
-- Views per reel: 2026
-- Average watch time: 8.2 s
-- Shares (sends) per reel: 18.74 · saves per reel: 44.77
+- Views per reel: 2020
+- Average watch time: 8.3 s
+- Shares (sends) per reel: 18.45 · saves per reel: 44.36
 
 ## By pillar (medians)
 
 | pillar | Reels | Views | Skip rate | Avg watch (s) | Sends/1k reach | Saves/1k reach |
 |---|---|---|---|---|---|---|
-| decode | 3 | 4602 | 69% | 10.8 | 10.1 | 25.8 |
-| interview | 24 | 2979 | 70% | 11.4 | 9.0 | 23.8 |
-| debug_perf | 9 | 2027 | 73% | 9.0 | 5.1 | 16.2 |
-| cheat_sheet | 1 | 1995 | 60% | 11.1 | 15.9 | 51.8 |
-| scenario | 12 | 1828 | 72% | 9.2 | 2.7 | 10.9 |
-| cds_rap | 13 | 1592 | 73% | 8.5 | 3.8 | 12.5 |
+| decode | 4 | 4619 | 69% | 10.8 | 10.1 | 25.3 |
+| interview | 25 | 2891 | 69% | 11.3 | 9.0 | 22.1 |
+| debug_perf | 9 | 2056 | 73% | 9.0 | 5.0 | 16.0 |
+| cheat_sheet | 1 | 1996 | 60% | 11.2 | 15.9 | 51.8 |
+| scenario | 13 | 1709 | 70% | 8.9 | 1.5 | 10.8 |
+| cds_rap | 14 | 1655 | 73% | 10.1 | 4.6 | 13.7 |
 | career | 1 | 1165 | 58% | 13.0 | 2.6 | 9.1 |
 | sap_story | 10 | 541 | 74% | 7.6 | 2.8 | 12.3 |
 | meme | 1 |  |  |  |  |  |
@@ -173,18 +177,18 @@ Followers: 3442  ·  reels tracked: 145
 
 | hook formula | Reels | Views | Skip rate | Avg watch (s) | Sends/1k reach | Saves/1k reach |
 |---|---|---|---|---|---|---|
-| decode | 3 | 4602 | 69% | 10.8 | 10.1 | 25.8 |
-| interviewer | 25 | 2889 | 69% | 11.4 | 9.0 | 23.8 |
-| hidden_cost | 2 | 2750 | 83% | 10.1 | 6.0 | 12.0 |
-| stop | 1 | 2439 | 66% | 8.5 | 6.7 | 13.3 |
-| number | 5 | 2076 | 73% | 8.3 | 7.0 | 18.4 |
-| situation | 9 | 2027 | 73% | 9.0 | 5.1 | 16.2 |
-| numbered | 1 | 1995 | 60% | 11.1 | 15.9 | 51.8 |
-| client_says | 12 | 1828 | 72% | 9.2 | 2.7 | 10.9 |
+| decode | 4 | 4619 | 69% | 10.8 | 10.1 | 25.3 |
+| interviewer | 26 | 2891 | 69% | 11.4 | 9.0 | 24.5 |
+| hidden_cost | 2 | 2754 | 83% | 10.1 | 6.0 | 12.0 |
+| stop | 1 | 2462 | 66% | 8.5 | 6.6 | 13.7 |
+| number | 5 | 2185 | 73% | 8.4 | 7.0 | 18.3 |
+| situation | 9 | 2056 | 73% | 9.0 | 5.0 | 16.0 |
+| numbered | 1 | 1996 | 60% | 11.2 | 15.9 | 51.8 |
+| client_says | 13 | 1709 | 70% | 8.9 | 1.5 | 10.8 |
+| stop_doing_x | 4 | 1655 | 71% | 10.9 | 4.6 | 18.3 |
 | old_vs_new | 1 | 1382 | 71% | 13.3 | 1.0 | 11.4 |
 | deadline | 1 | 1165 | 58% | 13.0 | 2.6 | 9.1 |
-| stop_doing_x | 3 | 1080 | 71% | 10.6 | 3.8 | 9.9 |
-| stop_doing | 1 | 829 | 73% | 7.7 | 1.6 | 12.5 |
+| stop_doing | 1 | 833 | 73% | 7.7 | 1.6 | 12.4 |
 | what_happens | 9 | 446 | 74% | 7.4 | 2.7 | 7.8 |
 | expect_reality | 1 |  |  |  |  |  |
 
