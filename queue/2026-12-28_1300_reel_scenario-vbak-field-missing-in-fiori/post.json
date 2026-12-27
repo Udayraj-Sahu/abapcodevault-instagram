@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-28",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The chai stall menu board: a new dish in the kitchen is invisible until it is written on the board, carried by the waiter and placed on the table card",
+    "metaphor": "VBAK is the kitchen, the CDS view is the chalk menu board, the OData service is the waiter's tray, the Fiori app is the customer's table; the new field ZZPRIORITY must climb every layer",
+    "art": "a lively street chai stall on deep teal: painted wall stripes, yellow bunting, a steaming kitchen with tin pots labelled VBELN ERDAT AUART KUNNR, a wooden-framed chalk menu board, a waiter with a steel tray of paper chits, a customer's phone showing a Fiori object page; tea glasses blurred in the foreground, string lights far behind",
+    "palette": [
+      "#0D3B3E",
+      "#145257",
+      "#1F2B26",
+      "#EDEFE6",
+      "#FFB547",
+      "#2EE6A6"
+    ],
+    "hook_type": "interviewer: split-flap headline 'Added a field to VBAK. Fiori doesn't show it.' over the phone showing an object page without the field",
+    "first_frame": "split-flap headline over a phone on a wooden table showing Sales Order 4711 with no Priority field, the interviewer pointing",
+    "asker": "an interviewer at the customer's table asks the candidate; the candidate's wrong answer 'refresh the app' gets dunked in a tea glass",
+    "breaks": [
+      "the candidate says 'refresh the app': the chit is dunked in chai and dissolves",
+      "the menu board (CDS view) lists four fields; ZZPRIORITY has a red dashed empty slot, the phone shows no Priority",
+      "ladder TABLE (ok) > VIEW / SERVICE / SCREEN (red) turns green rung by rung after the fix"
+    ],
+    "camera": [
+      "pull-in on the phone at the table",
+      "fly left to the steaming kitchen",
+      "glide to the menu board",
+      "tilt down on the missing slot",
+      "track right with the waiter",
+      "settle on the phone",
+      "hold under the bonus card",
+      "wide pull-back over the stall"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "pull-in on the phone at the customer's table",
+        "from": "table dolly -0.4 roll -0.6 deg",
+        "to": "table dolly -0.24",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "slow creep",
+        "from": "table dolly -0.24",
+        "to": "table dolly -0.2",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "long fly left across the stall to the steaming kitchen with a slight roll",
+        "from": "table",
+        "to": "kitchen dolly -0.36 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "break",
+        "move": "glide right to the chalk menu board and push in",
+        "from": "kitchen",
+        "to": "board dolly -0.16",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "tilt down to the missing slot with a counter-roll",
+        "from": "board dolly -0.16",
+        "to": "board y+80 dolly -0.3 roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "ui",
+        "move": "track right with the waiter, then land on the phone",
+        "from": "board",
+        "to": "waiter then table dolly -0.22",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "bonus",
+        "move": "locked hold under the bonus card",
+        "from": "table dolly -0.22",
+        "to": "table dolly -0.18",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back drifting left over the whole stall",
+        "from": "table",
+        "to": "stall centre dolly -1.1",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one street stall, the camera follows the field from kitchen to board to waiter to table",
+      "the wrong-answer chit sinks into a tea glass",
+      "the missing board slot is chalked in and the new chit lands on the waiter's tray",
+      "the locked pill opens into the bonus chalkboard"
+    ],
+    "typography": "split-flap headline tiles in chalk white with mint key words on dark teal; chalk mono on the menu board; torn paper chits with a wooden clothes-peg; saffron section labels with wide letter spacing",
+    "animations": {
+      "headline_reveal": "split-flap: each word flips down from its top half, one after another",
+      "wrong_answer": "the 'Refresh the app' chit is dunked into a glass of chai and dissolves",
+      "object_entrance": "items slide onto the waiter's steel tray; the new field is chalked onto the board left to right",
+      "emphasis": "a steam swirl draws a loop around the key word",
+      "labels": "torn paper chits held by a wooden clothes-peg",
+      "numbers": "chalk tally marks count the fields on the board, the fifth stroke crosses them"
+    },
+    "scenes": [
+      "hook: interviewer asks why the VBAK field is missing in Fiori",
+      "tease: locked S/4HANA bonus pill",
+      "ask: wrong answer refresh the app; chai stall, customers order from the menu board",
+      "break: append only in the table; app reads CDS view via OData; field not on the view's list",
+      "term: extend the view (view extension)",
+      "ui: UI annotation places it, service carries it, app shows it",
+      "bonus: Custom Fields app adds every layer at once; clear metadata cache",
+      "recap: table view service screen; comment question; question 27 follow line"
+    ]
+  },
+  "yt_title": "SAP Interview: Field Added to VBAK Not in Fiori App",
+  "bonus_tease": "Stay for the bonus: the follow-up answer that sounds senior.",
+  "bonus": "In S/4HANA use the Custom Fields app instead of a plain SE11 append: it adds the field to the table, the CDS views, the OData service and the UI in one go; then clear the metadata cache (/IWFND/CACHE_CLEANUP)."
+}
