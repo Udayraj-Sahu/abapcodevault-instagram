@@ -99,7 +99,7 @@ function draw(g, t) {
     [C.s4 + 0.9, { x: CNT, y: -420, dolly: -0.1, rot: 0 }, 'io'], [C.s5 - 0.2, { x: CNT, y: -420, dolly: -0.04 }, 'lin'],
     [C.s5 + 0.6, { x: CNT + 40, y: -400, dolly: -0.12, rot: -0.008 }, 'o'], [C.s6 - 0.2, { x: CNT + 40, y: -420, dolly: -0.06, rot: -0.008 }, 'lin'],
     [C.s6 + 1.1, { x: LOOP, y: -460, dolly: -0.12, rot: 0 }, 'io'], [C.s7 - 0.2, { x: LOOP, y: -460, dolly: -0.04 }, 'lin'],
-    [C.s8 + 0.2, { x: LOOP - 300, y: -440, dolly: -0.3 }, 'io'], [C.end, { x: LOOP - 800, y: -420, dolly: -0.95, rot: 0.01 }, 'io']];
+    [C.s8 + 0.2, { x: LOOP, y: -470, dolly: -0.12 }, 'io'], [C.cmW, { x: LOOP, y: -470, dolly: -0.6 }, 'io'], [C.end, { x: LOOP - 250, y: -460, dolly: -0.8, rot: 0.01 }, 'lin']];
   const cam = camAt(keys, t);
   g.fillStyle = NAVY; g.fillRect(0, 0, W, H); keyLight(g, { x: 230, y: 250, r: 1500, warm: 'rgba(255,220,170,0.12)' });
   layer(g, cam, 1.9, g2 => { g2.fillStyle = '#0A1428'; g2.fillRect(-5000, -3400, 12000, 4200); g2.strokeStyle = 'rgba(201,162,75,0.10)'; g2.lineWidth = 10; for (let x = -5000; x < 7000; x += 800) { g2.beginPath(); g2.arc(x, -800, 300, Math.PI, 0); g2.stroke(); } }, { dof: 0.4 });   // far arches
@@ -122,13 +122,13 @@ function draw(g, t) {
   if (t < C.s2) emboss(g, ['Interviewer asks:', 'explain PBO and PAI'], 320, 72, t, -0.6, ['pbo', 'pai']);
   else if (t < C.s3) emboss(g, ['The bonus at the end:', 'what they love to hear'], 320, 62, t, C.s2, ['bonus']);
   else if (t < C.s4) { emboss(g, ['"Two report events"?', 'No. Screens.'], 320, 70, t, C.s3, ['screens']); bubble(g, CX, 1250, 'Form out, then form back in', at(C.bankW)(t), 760); }
-  else if (t < C.s5) { emboss(g, ['Before the screen', 'appears'], 320, 76, t, C.s4, ['before']); slip(g, CX, 1290, 'Prepare the screen', 'PROCESS BEFORE OUTPUT', at(C.pboW - 0.1)(t)); }
-  else if (t < C.s6) { emboss(g, ['After the user', 'presses Enter'], 320, 74, t, C.s5, ['after']); slip(g, CX, 1290, 'Read + check + react', 'PROCESS AFTER INPUT · ok_code', at(C.paiW - 0.1)(t), '#E8FFF2'); }
+  else if (t < C.s5) { emboss(g, ['Before the screen', 'appears'], 320, 76, t, C.s4, ['before']); slip(g, CX, 1350, 'Prepare the screen', 'PROCESS BEFORE OUTPUT', at(C.pboW - 0.1)(t)); }
+  else if (t < C.s6) { emboss(g, ['After the user', 'presses Enter'], 320, 74, t, C.s5, ['after']); slip(g, CX, 1350, 'Read + check + react', 'PROCESS AFTER INPUT · ok_code', at(C.paiW - 0.1)(t), '#E8FFF2'); }
   else if (t < C.s7) emboss(g, ['Every Enter =', 'one full circle'], 320, 76, t, C.s6, ['circle']);
   else if (t < C.s8) bonusCard(g, t);
   else { emboss(g, ['Before output, after', 'input, in a loop'], 320, 66, t, C.s8, ['before', 'after']);
-    slip(g, CX, 1010, 'Which field reads the button?', 'comment it', at(C.cmW - 0.1)(t));
-    followChip(g, 1200, 'Question 28 of 100 · follow for #29', at(C.flW - 0.1)(t), { bg: ORANGE, fg: INK, icon: INK, px: 30 }); }
+    slip(g, CX, 1270, 'Which field holds the button?', 'comment it', at(C.cmW - 0.1)(t));
+    followChip(g, 1395, 'Question 28 of 100 · follow for #29', at(C.flW - 0.1)(t), { bg: ORANGE, fg: INK, icon: INK, px: 30 }); }
   seriesTag(g, 'SAP INTERVIEW QUESTIONS · #28', { bg: 'rgba(10,20,38,0.88)', fg: MARBLE, dot: ORANGE });
   bonusPill(g, t, C.s2, C.s7, 'INTERVIEW BONUS', { bg: BRASS, fg: INK, lock: INK });
   vignette(g, 0.5); grain(g, t, 0.045); g.restore();

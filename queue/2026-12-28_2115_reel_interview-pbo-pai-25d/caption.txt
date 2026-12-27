@@ -1,0 +1,17 @@
+Interviewer asks: explain PBO and PAI. (SAP ABAP interview question, module pool screens)
+
+SAP interview questions, number 28.
+
+"Two events of a report" is the wrong answer. PBO and PAI belong to screens. Like a bank counter: the teller slides the form out, you fill it, you push it back.
+
+1. PBO (process before output): runs before the screen appears; default values, title, hide fields for this user
+2. PAI (process after input): runs after Enter or a button; read what was typed, check it, react to the OK code
+3. Then PBO runs again: every Enter is one full circle, PAI then PBO
+
+Interview bonus: with FIELD statements a value reaches your program only when its FIELD line runs. An error in FIELD ... MODULE keeps just that field open; CHAIN ... ENDCHAIN keeps the whole group open.
+
+Which field holds the button you pressed? Comment it, and send this to a friend preparing for an ABAP interview.
+
+Question 28 of 100 SAP interview questions. Follow so you don't miss #29.
+
+#sapabap #abapinterview #modulepool #abapdeveloper #sapinterview

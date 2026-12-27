@@ -1,0 +1,131 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-28",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The bank counter: the teller slides the form out (PBO), you fill it and push it back (PAI), every Enter is one full turn",
+    "metaphor": "screen 0100 is the bank form; PBO is the teller preparing and sliding it out under the glass, PAI is the teller reading and checking it after you push it back; the OK code is which button you pressed",
+    "art": "a vintage navy-and-brass banking hall: marble counter, brass grille and glass window with a slide tray, a teller behind the glass, arched wall panels, queue rope posts blurred in the foreground; an embossed cream headline plate; a red LED token display counting Enters; a brass loop diagram PBO > SCREEN > USER > PAI",
+    "palette": [
+      "#0E1A33",
+      "#172748",
+      "#E9E4DA",
+      "#C9A24B",
+      "#FF8A3D",
+      "#3FD28A"
+    ],
+    "hook_type": "interviewer: an embossed brass-framed plate 'Interviewer asks: explain PBO and PAI' over the bank counter with an empty form",
+    "first_frame": "embossed headline plate over a brass bank grille with an empty screen-0100 form waiting in the slide tray, the interviewer pointing",
+    "asker": "an interviewer in the banking hall asks the candidate; the teller behind the glass acts out PBO and PAI",
+    "breaks": [
+      "the candidate says 'two events of a report': the slip is shredded",
+      "the form is pushed back with a wrong customer number: PAI's check marks the field red",
+      "without the loop idea the screen 'just appears'; with it every Enter runs PAI then PBO (token counter 1 -> 2)"
+    ],
+    "camera": [
+      "slow push-out from the counter window",
+      "drift left to the interviewer and candidate",
+      "push into the counter for PBO",
+      "creep with a counter-roll for PAI",
+      "glide right to the loop diagram",
+      "hold under the bonus plate",
+      "wide pull-back over the hall"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow push-out from the counter window",
+        "from": "counter x+120 dolly -0.05 roll -0.7 deg",
+        "to": "counter dolly -0.16",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny creep out",
+        "from": "counter dolly -0.16",
+        "to": "counter dolly -0.2",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "drift down-left to the interviewer and the candidate with a roll",
+        "from": "counter",
+        "to": "hall x-700 dolly -0.34 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "pbo",
+        "move": "push back into the counter window as the form slides out",
+        "from": "hall",
+        "to": "counter dolly -0.04",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "pai",
+        "move": "small step back with a counter-roll while the form is checked",
+        "from": "counter dolly -0.04",
+        "to": "counter dolly -0.06 roll -0.5 deg",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "loop",
+        "move": "glide right along the wall to the brass loop diagram",
+        "from": "counter",
+        "to": "loop dolly -0.04",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "bonus",
+        "move": "locked hold under the bonus plate",
+        "from": "loop dolly -0.04",
+        "to": "loop dolly -0.04",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back drifting left over the banking hall",
+        "from": "loop",
+        "to": "hall dolly -0.95 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one banking hall, the camera moves counter -> people -> counter -> loop wall",
+      "the form itself slides out and back under the glass (PBO / PAI)",
+      "the token display ticks to the next Enter as the loop closes",
+      "the locked pill opens into the brass bonus plate"
+    ],
+    "typography": "heavy grotesk embossed on cream marble plates with a brass inner frame, key words in burnt orange; screen form in a clean UI sans with mono values; deposit-slip labels with an orange counterfoil; red LED mono digits",
+    "animations": {
+      "headline_reveal": "embossed: letters press up from the marble plate with a shadow and highlight, then a light sweep passes across",
+      "wrong_answer": "the wrong-answer slip is fed into a shredder and falls out as strips",
+      "object_entrance": "the form slides out and back through the slide tray under the glass",
+      "emphasis": "a brass bell ring pulses outward around the key statement",
+      "labels": "deposit slips with a perforated orange counterfoil",
+      "numbers": "a red LED token display counts each Enter"
+    },
+    "scenes": [
+      "hook: interviewer asks to explain PBO and PAI",
+      "tease: locked interview bonus pill",
+      "ask: wrong answer 'two report events' shredded; bank counter analogy",
+      "pbo: process before output: defaults, title, hide fields",
+      "pai: Enter / button, process after input reads, checks, OK code",
+      "loop: PBO again, every Enter is one circle PAI then PBO",
+      "bonus: FIELD statement transport, error keeps one field open, CHAIN keeps the group open",
+      "recap: before output, after input, in a loop; comment question; question 28 follow line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: PBO and PAI Explained",
+  "bonus_tease": "The bonus at the end is what interviewers love to hear.",
+  "bonus": "Screen values reach the program in PAI: with a FIELD statement, a field is transported only when its FIELD statement is reached. An error message in a FIELD ... MODULE keeps only that field open for input; CHAIN ... ENDCHAIN keeps all its fields open together."
+}

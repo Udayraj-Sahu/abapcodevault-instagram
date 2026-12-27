@@ -8664,5 +8664,552 @@
    "learns_something": true,
    "notes": "fresher: what a search help is (the helper behind F4) before the two types, the problem first (a user guessing a customer number), then elementary and collective with a popup that grows from one list to tabs / experienced: IMPORT/EXPORT parameters decide what flows in and back, three places to attach (data element, table field, screen field / MATCHCODE OBJECT), and an append search help adds your own tab to a standard collective one such as DEBI"
   }
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "cds-rap-day16-text-view-fiori",
+  "topic": "Stop showing users bare material numbers: a CDS text view shows ID + name in SAP Fiori (MARA + MAKT)",
+  "creative": {
+   "concept": "The single-screen cinema: one film, a subtitle reel for every language, the projector picks yours",
+   "metaphor": "the material (MARA) is the film, MAKT is the shelf of subtitle reels (one per material and language), the text association is the projector picking the reel in the viewer's language",
+   "art": "an old art-deco single-screen cinema in deep velvet maroon and gold: a glowing screen showing a Fiori list between velvet curtains, a steel film-can shelf on the wall, a projector booth with spinning reels and a soft beam; marquee boards with bulbs, ticket stubs; dark seats in a blurred foreground",
+   "palette": [
+    "#14100F",
+    "#5A0F1E",
+    "#E8B44A",
+    "#FFE7A3",
+    "#F5ECD9",
+    "#FF5FA2"
+   ],
+   "hook_type": "stop: a marquee board 'Stop showing users bare material numbers' over a cinema screen listing only material numbers",
+   "first_frame": "gold-bulb marquee headline over a glowing cinema screen with a Fiori list of bare numbers 100234 / 100235 / 100236 and empty description cells",
+   "asker": "a curious fresher in the front row: 'Why does my app show only numbers, not names?', answered by the projectionist",
+   "breaks": [
+    "the view reads only MARA: the description column is empty",
+    "joining MAKT without a language filter: every material appears three times (EN, DE, FR), the counter rolls to 9 rows for 3 materials",
+    "without the text view (red: 3 rows, all languages) vs with the text association (green: ID + name in your language)"
+   ],
+   "camera": [
+    "slow pull-in to the screen",
+    "drift left to the front row",
+    "swing back and push on the screen",
+    "crane up-right to the reel shelf",
+    "slide right into the projector booth",
+    "fast pan back to the screen",
+    "settle on the bonus card",
+    "wide pull-back over the hall"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow pull-in to the glowing screen",
+     "from": "screen dolly -0.5 roll 0.6 deg",
+     "to": "screen dolly -0.3",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "hold with a tiny creep",
+     "from": "screen dolly -0.3",
+     "to": "screen dolly -0.26 x+30",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "drift down-left to the front row with a counter-roll",
+     "from": "screen",
+     "to": "front row x-620 dolly -0.36 roll -0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "swing back and push in on the duplicate rows",
+     "from": "front row",
+     "to": "screen dolly -0.12",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "crane up and right to the film-can shelf",
+     "from": "screen",
+     "to": "shelf y-560 dolly -0.34 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "assoc",
+     "move": "slide right into the projector booth, then a fast pan back to the screen",
+     "from": "shelf",
+     "to": "booth then screen dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "bonus",
+     "move": "locked-off hold under the bonus card",
+     "from": "screen dolly -0.2",
+     "to": "screen dolly -0.14",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back drifting right over the hall",
+     "from": "screen dolly -0.3",
+     "to": "hall x+700 dolly -0.85",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one cinema hall, the camera travels screen -> shelf -> booth -> screen",
+    "the duplicate rows burn away like a film frame melting",
+    "the projector beam links the film to the reel shelf (the association)",
+    "the locked pill grows into the bonus poster"
+   ],
+   "typography": "heavy grotesk on gold-bulb marquee boards, key words in neon pink; code on gold-framed lobby posters in mono with pink annotations and blue keywords; cream ticket stubs with a perforated edge",
+   "animations": {
+    "headline_reveal": "marquee bulbs switch on left to right and the words appear behind the lit bulbs",
+    "wrong_answer": "the duplicate rows burn away: a brown-orange burn hole spreads from the centre like a melting film frame",
+    "object_entrance": "film cans roll in on their edge from the right and settle on the shelf",
+    "emphasis": "a soft follow-spot ellipse swings onto the key annotation",
+    "labels": "cream ticket stubs with a pink edge and perforations",
+    "numbers": "a mechanical reel counter rolls its digits to the row count"
+   },
+   "scenes": [
+    "hook: Fiori list with bare material numbers",
+    "tease: locked senior bonus pill",
+    "ask: fresher asks why only numbers; cinema, one film many subtitles",
+    "break: MARA has no names; join MAKT -> 3 rows per material",
+    "term: text view on MAKT, dataCategory #TEXT, semantics language + text",
+    "assoc: association _Text + @ObjectModel.text.association; Fiori shows ID + name",
+    "bonus: filtered path _Text[1: Language = $session.system_language]",
+    "recap: names live in a text view; comment MAKT; Day 17 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the empty description column and the 3x duplicate join come first, then the text view is named in plain words (one row per material + language) and linked with one annotation / experienced: the filtered path _Text[1: Language = $session.system_language] returns exactly one row for use inside your own view; annotations checked against SAP's text-view pattern (@ObjectModel.dataCategory #TEXT, @Semantics.language, @Semantics.text, @ObjectModel.text.association)"
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "scenario-vbak-field-missing-in-fiori",
+  "topic": "Interviewer asks: you added a field to VBAK. Fiori doesn't show it. Why? (SAP S/4HANA interview question)",
+  "creative": {
+   "concept": "The chai stall menu board: a new dish in the kitchen is invisible until it is written on the board, carried by the waiter and placed on the table card",
+   "metaphor": "VBAK is the kitchen, the CDS view is the chalk menu board, the OData service is the waiter's tray, the Fiori app is the customer's table; the new field ZZPRIORITY must climb every layer",
+   "art": "a lively street chai stall on deep teal: painted wall stripes, yellow bunting, a steaming kitchen with tin pots labelled VBELN ERDAT AUART KUNNR, a wooden-framed chalk menu board, a waiter with a steel tray of paper chits, a customer's phone showing a Fiori object page; tea glasses blurred in the foreground, string lights far behind",
+   "palette": [
+    "#0D3B3E",
+    "#145257",
+    "#1F2B26",
+    "#EDEFE6",
+    "#FFB547",
+    "#2EE6A6"
+   ],
+   "hook_type": "interviewer: split-flap headline 'Added a field to VBAK. Fiori doesn't show it.' over the phone showing an object page without the field",
+   "first_frame": "split-flap headline over a phone on a wooden table showing Sales Order 4711 with no Priority field, the interviewer pointing",
+   "asker": "an interviewer at the customer's table asks the candidate; the candidate's wrong answer 'refresh the app' gets dunked in a tea glass",
+   "breaks": [
+    "the candidate says 'refresh the app': the chit is dunked in chai and dissolves",
+    "the menu board (CDS view) lists four fields; ZZPRIORITY has a red dashed empty slot, the phone shows no Priority",
+    "ladder TABLE (ok) > VIEW / SERVICE / SCREEN (red) turns green rung by rung after the fix"
+   ],
+   "camera": [
+    "pull-in on the phone at the table",
+    "fly left to the steaming kitchen",
+    "glide to the menu board",
+    "tilt down on the missing slot",
+    "track right with the waiter",
+    "settle on the phone",
+    "hold under the bonus card",
+    "wide pull-back over the stall"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "pull-in on the phone at the customer's table",
+     "from": "table dolly -0.4 roll -0.6 deg",
+     "to": "table dolly -0.24",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "slow creep",
+     "from": "table dolly -0.24",
+     "to": "table dolly -0.2",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "long fly left across the stall to the steaming kitchen with a slight roll",
+     "from": "table",
+     "to": "kitchen dolly -0.36 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "break",
+     "move": "glide right to the chalk menu board and push in",
+     "from": "kitchen",
+     "to": "board dolly -0.16",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "tilt down to the missing slot with a counter-roll",
+     "from": "board dolly -0.16",
+     "to": "board y+80 dolly -0.3 roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "ui",
+     "move": "track right with the waiter, then land on the phone",
+     "from": "board",
+     "to": "waiter then table dolly -0.22",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "bonus",
+     "move": "locked hold under the bonus card",
+     "from": "table dolly -0.22",
+     "to": "table dolly -0.18",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back drifting left over the whole stall",
+     "from": "table",
+     "to": "stall centre dolly -1.1",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one street stall, the camera follows the field from kitchen to board to waiter to table",
+    "the wrong-answer chit sinks into a tea glass",
+    "the missing board slot is chalked in and the new chit lands on the waiter's tray",
+    "the locked pill opens into the bonus chalkboard"
+   ],
+   "typography": "split-flap headline tiles in chalk white with mint key words on dark teal; chalk mono on the menu board; torn paper chits with a wooden clothes-peg; saffron section labels with wide letter spacing",
+   "animations": {
+    "headline_reveal": "split-flap: each word flips down from its top half, one after another",
+    "wrong_answer": "the 'Refresh the app' chit is dunked into a glass of chai and dissolves",
+    "object_entrance": "items slide onto the waiter's steel tray; the new field is chalked onto the board left to right",
+    "emphasis": "a steam swirl draws a loop around the key word",
+    "labels": "torn paper chits held by a wooden clothes-peg",
+    "numbers": "chalk tally marks count the fields on the board, the fifth stroke crosses them"
+   },
+   "scenes": [
+    "hook: interviewer asks why the VBAK field is missing in Fiori",
+    "tease: locked S/4HANA bonus pill",
+    "ask: wrong answer refresh the app; chai stall, customers order from the menu board",
+    "break: append only in the table; app reads CDS view via OData; field not on the view's list",
+    "term: extend the view (view extension)",
+    "ui: UI annotation places it, service carries it, app shows it",
+    "bonus: Custom Fields app adds every layer at once; clear metadata cache",
+    "recap: table view service screen; comment question; question 27 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the wrong answer first, then the four layers in plain words (table, view, service, screen) with the chai stall analogy and a ladder that turns green rung by rung / experienced: the Custom Fields app adds a field to all layers (table, CDS, OData, UI) at once, a plain SE11 append only reaches the table, and the Gateway metadata cache (/IWFND/CACHE_CLEANUP) can keep the old field list"
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "decode-ep05-order-types",
+  "topic": "Your order type is OR? The database says TA: SAP sales document types decoded from German",
+  "creative": {
+   "concept": "The railway station: the board shows the English name, the ticket prints the code; the screen shows OR, the database stores TA",
+   "metaphor": "the departures board (New Delhi) is the order screen (OR), the printed ticket (NDLS) is the database value in VBAK-AUART (TA); every German code is printed as a ticket at the counter and split into its words",
+   "art": "an old Indian railway platform at night in wine and brick: iron pillars and arches, a black LED dot-matrix departures board in amber, a ticket counter with a printer slot, cream card tickets, lavender luggage tags on string, a round platform-clock meter 'decoded n/5', a yellow platform edge",
+   "palette": [
+    "#2A0E1A",
+    "#3D1426",
+    "#FFB02E",
+    "#F3E6C4",
+    "#A78BFA",
+    "#4ED69A"
+   ],
+   "hook_type": "decode: amber dot-matrix board 'Order type OR? Database says TA.' over the ticket counter",
+   "first_frame": "amber LED dot-matrix headline 'Order type OR? Database says TA.' over a ticket counter with the decoded 0/5 platform clock",
+   "asker": "a curious fresher on the platform: 'Why TA and not OR?', answered by the station master",
+   "breaks": [
+    "the board shows New Delhi but the ticket prints NDLS; the order screen shows OR but VBAK stores TA",
+    "the memorised list OR=TA, QT=AG... gets punched full of holes and falls (rote learning fails in the interview)",
+    "bonus: the same letters AG mean quotation in VBAK-AUART and sold-to party in VBPA-PARVW"
+   ],
+   "camera": [
+    "tilted push-out from the ticket counter",
+    "creep",
+    "swing left to the departures board",
+    "tilt down to the punched list",
+    "glide back and push into the printed ticket",
+    "small re-frames per ticket",
+    "hold under the bonus card",
+    "pan right to the quiz window and pull back"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "tilted push-out from the ticket counter",
+     "from": "counter dolly -0.1 roll 0.7 deg",
+     "to": "counter dolly -0.2",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "creep out",
+     "from": "counter dolly -0.2",
+     "to": "counter dolly -0.24",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "swing left and up to the LED departures board",
+     "from": "counter",
+     "to": "board y-420 dolly -0.28 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "break",
+     "move": "tilt down under the board to the punched list",
+     "from": "board",
+     "to": "board y+120 dolly -0.3 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "ta",
+     "move": "glide right and push in on the printed ticket",
+     "from": "board",
+     "to": "counter dolly 0.02",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "list",
+     "move": "breathe out and back in on each new ticket",
+     "from": "counter dolly 0.02",
+     "to": "counter dolly -0.04 roll 0.5 deg",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "bonus",
+     "move": "locked hold under the bonus card",
+     "from": "counter dolly -0.04",
+     "to": "counter dolly -0.04",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "pan right to the quiz window, then a wide pull-back over the platform",
+     "from": "counter",
+     "to": "quiz then platform dolly -0.9",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one platform, board -> counter -> quiz window",
+    "each German code prints out of the counter slot as a new ticket",
+    "a luggage tag with the screen code swings out from each ticket",
+    "the locked pill opens into the bonus board"
+   ],
+   "typography": "amber LED dot-matrix mono for headlines, cream card tickets with a big mono code and violet German words, lavender luggage tags, small wide-spaced cream labels",
+   "animations": {
+    "headline_reveal": "LED dot-matrix scan: the dots light column by column from left to right",
+    "wrong_answer": "the memorised list is punched full of holes by a ticket punch and drops off the screen",
+    "object_entrance": "tickets print out of the counter slot and slide down",
+    "emphasis": "a dashed conductor's punch ring circles each decoded letter",
+    "labels": "lavender luggage tags hanging on a string from each ticket",
+    "numbers": "a round platform-clock meter whose hand ticks to decoded n/5"
+   },
+   "scenes": [
+    "hook: OR on screen, TA in the database",
+    "tease: locked senior bonus pill",
+    "ask: fresher asks why TA; station board New Delhi vs ticket NDLS",
+    "break: memorised list punched and dropped",
+    "ta: Termin + Auftrag = standard order, screen OR",
+    "list: AG Angebot QT, AF Anfrage IN, G2 Gutschrift CR, L2 Lastschrift DR",
+    "bonus: AG = quotation in VBAK-AUART and sold-to in VBPA-PARVW; use TA in BAPI / SELECT",
+    "recap: quiz SO Sofortauftrag; comment DECODE; episode 5 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the display vs stored idea first with the station board vs ticket code, then each German code split into words with its English screen code, decoded meter / experienced: AG means quotation in VBAK-AUART but sold-to party (Auftraggeber) in VBPA-PARVW, and BAPIs and SELECTs on VBAK need the internal German code (TA, not OR) because the screen conversion is done by conversion exit AUART"
+  }
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "interview-pbo-pai-25d",
+  "topic": "Interviewer asks: explain PBO and PAI. (SAP ABAP interview question, module pool screens)",
+  "creative": {
+   "concept": "The bank counter: the teller slides the form out (PBO), you fill it and push it back (PAI), every Enter is one full turn",
+   "metaphor": "screen 0100 is the bank form; PBO is the teller preparing and sliding it out under the glass, PAI is the teller reading and checking it after you push it back; the OK code is which button you pressed",
+   "art": "a vintage navy-and-brass banking hall: marble counter, brass grille and glass window with a slide tray, a teller behind the glass, arched wall panels, queue rope posts blurred in the foreground; an embossed cream headline plate; a red LED token display counting Enters; a brass loop diagram PBO > SCREEN > USER > PAI",
+   "palette": [
+    "#0E1A33",
+    "#172748",
+    "#E9E4DA",
+    "#C9A24B",
+    "#FF8A3D",
+    "#3FD28A"
+   ],
+   "hook_type": "interviewer: an embossed brass-framed plate 'Interviewer asks: explain PBO and PAI' over the bank counter with an empty form",
+   "first_frame": "embossed headline plate over a brass bank grille with an empty screen-0100 form waiting in the slide tray, the interviewer pointing",
+   "asker": "an interviewer in the banking hall asks the candidate; the teller behind the glass acts out PBO and PAI",
+   "breaks": [
+    "the candidate says 'two events of a report': the slip is shredded",
+    "the form is pushed back with a wrong customer number: PAI's check marks the field red",
+    "without the loop idea the screen 'just appears'; with it every Enter runs PAI then PBO (token counter 1 -> 2)"
+   ],
+   "camera": [
+    "slow push-out from the counter window",
+    "drift left to the interviewer and candidate",
+    "push into the counter for PBO",
+    "creep with a counter-roll for PAI",
+    "glide right to the loop diagram",
+    "hold under the bonus plate",
+    "wide pull-back over the hall"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow push-out from the counter window",
+     "from": "counter x+120 dolly -0.05 roll -0.7 deg",
+     "to": "counter dolly -0.16",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny creep out",
+     "from": "counter dolly -0.16",
+     "to": "counter dolly -0.2",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "drift down-left to the interviewer and the candidate with a roll",
+     "from": "counter",
+     "to": "hall x-700 dolly -0.34 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "pbo",
+     "move": "push back into the counter window as the form slides out",
+     "from": "hall",
+     "to": "counter dolly -0.04",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "pai",
+     "move": "small step back with a counter-roll while the form is checked",
+     "from": "counter dolly -0.04",
+     "to": "counter dolly -0.06 roll -0.5 deg",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "loop",
+     "move": "glide right along the wall to the brass loop diagram",
+     "from": "counter",
+     "to": "loop dolly -0.04",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "bonus",
+     "move": "locked hold under the bonus plate",
+     "from": "loop dolly -0.04",
+     "to": "loop dolly -0.04",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back drifting left over the banking hall",
+     "from": "loop",
+     "to": "hall dolly -0.95 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one banking hall, the camera moves counter -> people -> counter -> loop wall",
+    "the form itself slides out and back under the glass (PBO / PAI)",
+    "the token display ticks to the next Enter as the loop closes",
+    "the locked pill opens into the brass bonus plate"
+   ],
+   "typography": "heavy grotesk embossed on cream marble plates with a brass inner frame, key words in burnt orange; screen form in a clean UI sans with mono values; deposit-slip labels with an orange counterfoil; red LED mono digits",
+   "animations": {
+    "headline_reveal": "embossed: letters press up from the marble plate with a shadow and highlight, then a light sweep passes across",
+    "wrong_answer": "the wrong-answer slip is fed into a shredder and falls out as strips",
+    "object_entrance": "the form slides out and back through the slide tray under the glass",
+    "emphasis": "a brass bell ring pulses outward around the key statement",
+    "labels": "deposit slips with a perforated orange counterfoil",
+    "numbers": "a red LED token display counts each Enter"
+   },
+   "scenes": [
+    "hook: interviewer asks to explain PBO and PAI",
+    "tease: locked interview bonus pill",
+    "ask: wrong answer 'two report events' shredded; bank counter analogy",
+    "pbo: process before output: defaults, title, hide fields",
+    "pai: Enter / button, process after input reads, checks, OK code",
+    "loop: PBO again, every Enter is one circle PAI then PBO",
+    "bonus: FIELD statement transport, error keeps one field open, CHAIN keeps the group open",
+    "recap: before output, after input, in a loop; comment question; question 28 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the wrong answer first, then PBO and PAI named only after the plain idea (before the screen appears / after the user presses Enter) with a bank counter analogy and a growing loop diagram / experienced: with FIELD statements a value is transported only when its FIELD line is reached, an error message in FIELD ... MODULE makes only that field input-ready, CHAIN ... ENDCHAIN keeps the whole group input-ready"
+  }
  }
 ]
