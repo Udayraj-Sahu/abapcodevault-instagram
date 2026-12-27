@@ -1,4 +1,4 @@
-SAP interview question: you appended a field to VBAK but the Fiori app doesn't show it. Why?
+Interviewer asks: you added a field to VBAK. Fiori doesn't show it. Why? (SAP S/4HANA interview question)
 
 SAP interview questions, number 27.
 
