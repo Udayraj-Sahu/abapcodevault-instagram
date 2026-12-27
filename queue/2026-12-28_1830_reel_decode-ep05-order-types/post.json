@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-28",
+  "publish_time": "18:30",
+  "pillar": "decode",
+  "hook_formula": "decode",
+  "creative": {
+    "concept": "The railway station: the board shows the English name, the ticket prints the code; the screen shows OR, the database stores TA",
+    "metaphor": "the departures board (New Delhi) is the order screen (OR), the printed ticket (NDLS) is the database value in VBAK-AUART (TA); every German code is printed as a ticket at the counter and split into its words",
+    "art": "an old Indian railway platform at night in wine and brick: iron pillars and arches, a black LED dot-matrix departures board in amber, a ticket counter with a printer slot, cream card tickets, lavender luggage tags on string, a round platform-clock meter 'decoded n/5', a yellow platform edge",
+    "palette": [
+      "#2A0E1A",
+      "#3D1426",
+      "#FFB02E",
+      "#F3E6C4",
+      "#A78BFA",
+      "#4ED69A"
+    ],
+    "hook_type": "decode: amber dot-matrix board 'Order type OR? Database says TA.' over the ticket counter",
+    "first_frame": "amber LED dot-matrix headline 'Order type OR? Database says TA.' over a ticket counter with the decoded 0/5 platform clock",
+    "asker": "a curious fresher on the platform: 'Why TA and not OR?', answered by the station master",
+    "breaks": [
+      "the board shows New Delhi but the ticket prints NDLS; the order screen shows OR but VBAK stores TA",
+      "the memorised list OR=TA, QT=AG... gets punched full of holes and falls (rote learning fails in the interview)",
+      "bonus: the same letters AG mean quotation in VBAK-AUART and sold-to party in VBPA-PARVW"
+    ],
+    "camera": [
+      "tilted push-out from the ticket counter",
+      "creep",
+      "swing left to the departures board",
+      "tilt down to the punched list",
+      "glide back and push into the printed ticket",
+      "small re-frames per ticket",
+      "hold under the bonus card",
+      "pan right to the quiz window and pull back"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "tilted push-out from the ticket counter",
+        "from": "counter dolly -0.1 roll 0.7 deg",
+        "to": "counter dolly -0.2",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "creep out",
+        "from": "counter dolly -0.2",
+        "to": "counter dolly -0.24",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "swing left and up to the LED departures board",
+        "from": "counter",
+        "to": "board y-420 dolly -0.28 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "break",
+        "move": "tilt down under the board to the punched list",
+        "from": "board",
+        "to": "board y+120 dolly -0.3 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "ta",
+        "move": "glide right and push in on the printed ticket",
+        "from": "board",
+        "to": "counter dolly 0.02",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "list",
+        "move": "breathe out and back in on each new ticket",
+        "from": "counter dolly 0.02",
+        "to": "counter dolly -0.04 roll 0.5 deg",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "bonus",
+        "move": "locked hold under the bonus card",
+        "from": "counter dolly -0.04",
+        "to": "counter dolly -0.04",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "pan right to the quiz window, then a wide pull-back over the platform",
+        "from": "counter",
+        "to": "quiz then platform dolly -0.9",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one platform, board -> counter -> quiz window",
+      "each German code prints out of the counter slot as a new ticket",
+      "a luggage tag with the screen code swings out from each ticket",
+      "the locked pill opens into the bonus board"
+    ],
+    "typography": "amber LED dot-matrix mono for headlines, cream card tickets with a big mono code and violet German words, lavender luggage tags, small wide-spaced cream labels",
+    "animations": {
+      "headline_reveal": "LED dot-matrix scan: the dots light column by column from left to right",
+      "wrong_answer": "the memorised list is punched full of holes by a ticket punch and drops off the screen",
+      "object_entrance": "tickets print out of the counter slot and slide down",
+      "emphasis": "a dashed conductor's punch ring circles each decoded letter",
+      "labels": "lavender luggage tags hanging on a string from each ticket",
+      "numbers": "a round platform-clock meter whose hand ticks to decoded n/5"
+    },
+    "scenes": [
+      "hook: OR on screen, TA in the database",
+      "tease: locked senior bonus pill",
+      "ask: fresher asks why TA; station board New Delhi vs ticket NDLS",
+      "break: memorised list punched and dropped",
+      "ta: Termin + Auftrag = standard order, screen OR",
+      "list: AG Angebot QT, AF Anfrage IN, G2 Gutschrift CR, L2 Lastschrift DR",
+      "bonus: AG = quotation in VBAK-AUART and sold-to in VBPA-PARVW; use TA in BAPI / SELECT",
+      "recap: quiz SO Sofortauftrag; comment DECODE; episode 5 follow line"
+    ]
+  },
+  "yt_title": "SAP Order Types Decoded: Why OR Is Stored as TA",
+  "bonus_tease": "The end has one code that means two different things.",
+  "bonus": "AG is a quotation in VBAK-AUART (Angebot) but the sold-to party in VBPA-PARVW (Auftraggeber). In a BAPI or a SELECT on VBAK use the German code: WHERE auart = 'TA', not 'OR'."
+}

@@ -518,7 +518,7 @@
      "spoken": "Your turn. SO is Sofortauftrag, sofort means immediately. What's its screen code? Comment it. Want the full cheat sheet? Comment DECODE. Episode 5. Follow for episode 6."
     }
    ],
-   "caption": "Your order type is OR? The database says TA: SAP sales document types decoded from German\n\nSAP Name Decoder, episode 5.\n\nLike a railway station: the board says New Delhi, the ticket prints NDLS. The order screen shows the English code, VBAK-AUART stores the German one (conversion exit AUART).\n\nTA = Terminauftrag (Termin = fixed date, Auftrag = order) = OR standard order\nAG = Angebot = QT quotation\nAF = Anfrage = IN inquiry\nG2 = Gutschrift(sanforderung) = CR credit memo request\nL2 = Lastschrift(sanforderung) = DR debit memo request\n\nSenior bonus: AG is a quotation in VBAK-AUART but the sold-to party (Auftraggeber) in VBPA-PARVW. In a BAPI or SELECT on VBAK use the German code: auart = 'TA'.\n\nYour turn: SO = Sofortauftrag (sofort = immediately). What's its screen code? Comment it.\n\nComment DECODE and I'll send you the free full cheat sheet.\n\nEpisode 5. Follow for episode 6.",
+   "caption": "Your order type is OR? The database says TA: SAP sales document types decoded from German\n\nSAP Name Decoder, episode 5.\n\nLike a railway station: the board says New Delhi, the ticket prints NDLS. The order screen shows the English code, VBAK-AUART stores the German one (conversion exit AUART).\n\nTA = Terminauftrag (Termin = fixed date, Auftrag = order) = OR standard order\nAG = Angebot = QT quotation\nAF = Anfrage = IN inquiry\nG2 = Gutschrift(sanforderung) = CR credit memo request\nL2 = Lastschrift(sanforderung) = DR debit memo request\n\nSenior bonus: AG is a quotation in VBAK-AUART but the sold-to party (Auftraggeber) in VBPA-PARVW. In a BAPI or SELECT on VBAK use the German code: auart = 'TA'.\n\nYour turn: SO = Sofortauftrag (sofort = immediately). What's its screen code? Comment it, and send this to a friend learning SAP SD.\n\nComment DECODE and I'll send you the free full cheat sheet.\n\nEpisode 5. Follow for episode 6.",
    "hashtags": [
     "#sapabap",
     "#sapsd",
@@ -703,8 +703,8 @@
     {
      "kind": "scene",
      "scene": "ask",
-     "voiceover": "Most freshers say: two events of a report. Wrong. They belong to screens. Think of a bank counter: the teller slides the form out, you fill it, you push it back.",
-     "spoken": "Most freshers say: two events of a report. Wrong. They belong to screens. Think of a bank counter: the teller slides the form out, you fill it, you push it back."
+     "voiceover": "Most freshers say: two events of a report. Wrong. They belong to screens. Think of a bank counter. The teller slides the form out. You fill it and push it back.",
+     "spoken": "Most freshers say: two events of a report. Wrong. They belong to screens. Think of a bank counter. The teller slides the form out. You fill it and push it back."
     },
     {
      "kind": "scene",
@@ -715,8 +715,8 @@
     {
      "kind": "scene",
      "scene": "pai",
-     "voiceover": "The user types and presses Enter or a button. Now process after input, P A I, runs. It reads what was typed, checks it, and reacts to the button in the O K code.",
-     "spoken": "The user types and presses Enter or a button. Now process after input, PAI, runs. It reads what was typed, checks it, and reacts to the button in the OK code."
+     "voiceover": "The user types and presses Enter or a button. Now process after input, P A I, runs. It reads and checks what was typed. Then it reacts to the button in the O K code.",
+     "spoken": "The user types and presses Enter or a button. Now process after input, PAI, runs. It reads and checks what was typed. Then it reacts to the button in the OK code."
     },
     {
      "kind": "scene",

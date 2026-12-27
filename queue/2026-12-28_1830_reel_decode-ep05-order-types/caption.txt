@@ -1,0 +1,21 @@
+Your order type is OR? The database says TA: SAP sales document types decoded from German
+
+SAP Name Decoder, episode 5.
+
+Like a railway station: the board says New Delhi, the ticket prints NDLS. The order screen shows the English code, VBAK-AUART stores the German one (conversion exit AUART).
+
+TA = Terminauftrag (Termin = fixed date, Auftrag = order) = OR standard order
+AG = Angebot = QT quotation
+AF = Anfrage = IN inquiry
+G2 = Gutschrift(sanforderung) = CR credit memo request
+L2 = Lastschrift(sanforderung) = DR debit memo request
+
+Senior bonus: AG is a quotation in VBAK-AUART but the sold-to party (Auftraggeber) in VBPA-PARVW. In a BAPI or SELECT on VBAK use the German code: auart = 'TA'.
+
+Your turn: SO = Sofortauftrag (sofort = immediately). What's its screen code? Comment it, and send this to a friend learning SAP SD.
+
+Comment DECODE and I'll send you the free full cheat sheet.
+
+Episode 5. Follow for episode 6.
+
+#sapabap #sapsd #sapdecoder #abapdeveloper #saptips

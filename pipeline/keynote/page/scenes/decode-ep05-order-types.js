@@ -32,12 +32,12 @@ function world(g) {
 }
 const DOTS = new Map();
 function dots(g, s, x, y, px, k, col = LED) {   // LED dot-matrix text: render text, then sample it into dots
-  g.save(); g.font = `900 ${px}px JBMono`; const w = g.measureText(s).width; const step = Math.max(5, px / 9);
+  g.save(); g.font = `900 ${px}px JBMono`; const w = g.measureText(s).width; const step = Math.max(3.2, px / 13);
   const key = s + '|' + px; let m = DOTS.get(key); if (!m) { const c = document.createElement('canvas'); c.width = Math.ceil(w) + 4; c.height = Math.ceil(px * 1.2); const o = c.getContext('2d'); o.font = `900 ${px}px JBMono`; o.fillStyle = '#fff'; o.textBaseline = 'middle'; o.fillText(s, 2, c.height / 2);
     m = { width: c.width, height: c.height, data: o.getImageData(0, 0, c.width, c.height).data }; DOTS.set(key, m); }
   const c = m, d = m.data, lim = x + w * clamp(k);
   for (let yy = 0; yy < c.height; yy += step) for (let xx = 0; xx < c.width; xx += step) { const on = d[(Math.floor(yy) * c.width + Math.floor(xx)) * 4 + 3] > 120;
-    g.fillStyle = on && x + xx < lim ? col : 'rgba(255,176,46,0.07)'; g.beginPath(); g.arc(x + xx, y - c.height / 2 + yy, step * 0.38, 0, TAU); g.fill(); }
+    g.fillStyle = on && x + xx < lim ? col : 'rgba(255,176,46,0.05)'; g.beginPath(); g.arc(x + xx, y - c.height / 2 + yy, step * 0.46, 0, TAU); g.fill(); }
   g.restore(); return w;
 }
 function ledHead(g, lines, y0, px, t, t0) {   // headline on an LED dot-matrix panel, scanned column by column
@@ -100,7 +100,7 @@ function draw(g, t) {
     [C.s4 + 0.6, { x: BOARD + 60, y: 120, dolly: -0.3, rot: 0.012 }, 'io'], [C.s5 - 0.2, { x: BOARD + 60, y: 140, dolly: -0.24 }, 'lin'],
     [C.s5 + 1.0, { x: DESK + 60, y: -60, dolly: -0.06, rot: 0 }, 'io'], [C.s6 - 0.2, { x: DESK + 60, y: -40, dolly: 0.02 }, 'lin'],
     [C.s6 + 0.6, { x: DESK + 60, y: -60, dolly: -0.1, rot: -0.008 }, 'io'], [C.s7 - 0.2, { x: DESK + 80, y: -60, dolly: -0.04, rot: 0.008 }, 'lin'],
-    [C.s8 + 0.3, { x: QUIZ, y: -300, dolly: -0.2, rot: 0 }, 'io'], [C.end, { x: QUIZ - 500, y: -320, dolly: -0.9 }, 'io']];
+    [C.s8 + 0.9, { x: QUIZ, y: -360, dolly: -0.06, rot: 0 }, 'io'], [C.end - 1.6, { x: QUIZ, y: -360, dolly: -0.1 }, 'lin'], [C.end, { x: QUIZ - 400, y: -340, dolly: -0.6 }, 'io']];
   const cam = camAt(keys, t);
   g.fillStyle = WINE; g.fillRect(0, 0, W, H); keyLight(g, { x: 220, y: 240, r: 1500, warm: 'rgba(255,190,120,0.12)' });
   layer(g, cam, 2.0, g2 => { g2.fillStyle = '#1C0912'; g2.fillRect(-5000, -3400, 12000, 4200); g2.fillStyle = 'rgba(255,176,46,0.10)'; for (let x = -5000; x < 7000; x += 700) { g2.beginPath(); g2.arc(x, -1300, 60, 0, TAU); g2.fill(); } }, { dof: 0.4 });   // far station lamps
@@ -108,8 +108,9 @@ function draw(g, t) {
     // which ticket is on the counter now
     let cur = 0; if (t >= C.s6) { cur = 1; C.codeW.forEach((w, i) => { if (t >= w) cur = i + 1; }); cur = Math.min(4, Math.max(1, cur)); }
     const [code, parts, , , scr] = CODES[cur], t0 = cur === 0 ? C.s5 : C.codeW[cur - 1];
+    if (t < C.s2) ticket(g2, DESK, -20, 'TA', [], 1, 0, 'OR', 1);
     if (t >= C.s5) ticket(g2, DESK, -20, code, parts, at(t0, 0.8)(t), at(t0 + (cur === 0 ? 1.0 : 0.6), cur === 0 ? 2.0 : 0.8)(t), scr, at(cur === 0 ? C.orW : t0 + 1.5, 0.5)(t));
-    const n = t < C.orW ? 0 : 1 + C.codeW.filter(w => t > w + 1.2).length; meter(g2, DESK + 560, -500, Math.min(5, n), 1);
+    const n = t < C.orW ? 0 : 1 + C.codeW.filter(w => t > w + 1.2).length; meter(g2, DESK + 400, -560, Math.min(5, n), 1);
     // quiz window: Sofortauftrag
     g2.fillStyle = '#4A1C2C'; rr(g2, QUIZ - 400, -760, 800, 760, 24); g2.fill(); txt(g2, 'YOUR TURN', QUIZ, -700, 30, { color: LED, align: 'center', wt: 900, ls: 4 });
     g2.fillStyle = TICKET; rr(g2, QUIZ - 300, -620, 600, 300, 10); g2.fill(); txt(g2, 'SO', QUIZ, -520, 120, { color: INK, align: 'center', wt: 900, fam: 'JBMono' });
@@ -122,7 +123,7 @@ function draw(g, t) {
   });
   layer(g, cam, 0.6, g2 => { g2.fillStyle = 'rgba(43,43,51,0.85)'; for (let x = -3400; x < 5200; x += 1300) g2.fillRect(x, 700, 40, 900); }, { dof: 0.9 });   // foreground pillars, blurred
   // ───── screen layer ─────
-  if (t < C.s2) { ledHead(g, ['Order type OR?', 'Database says TA.'], 320, 66, t, -0.6); }
+  if (t < C.s2) { ledHead(g, ['Order type OR?', 'Database says TA.'], 320, 66, t, -1.2); }
   else if (t < C.s3) ledHead(g, ['One code at the end', 'means two things'], 320, 60, t, C.s2);
   else if (t < C.s4) { ledHead(g, ['Board: New Delhi', 'Ticket: NDLS'], 320, 66, t, C.s3); bubble(g, CX, 1230, 'Why TA and not OR?', seg(t, C.s3 + 0.1, C.s3 + 0.5), 620); }
   else if (t < C.s5) ledHead(g, ['Don\u2019t memorise.', 'Decode.'], 320, 76, t, C.s4);
@@ -130,8 +131,8 @@ function draw(g, t) {
   else if (t < C.s7) { const cur = Math.max(1, Math.min(4, C.codeW.filter(w => t >= w).length)); const [c, , de, en, scr] = CODES[cur]; ledHead(g, [c + ' = ' + scr, en], 320, 70, t, C.codeW[cur - 1]); }
   else if (t < C.s8) bonusCard(g, t);
   else { ledHead(g, ['SO = Sofortauftrag.', 'Screen code?'], 320, 62, t, C.s8);
-    chipC(g, 1010, 'Comment DECODE for the full cheat sheet', at(C.decW - 0.1)(t), LAV, INK, 30);
-    followChip(g, 1200, 'Episode 5 · follow for episode 6', at(C.flW - 0.1)(t), { bg: LED, fg: INK, icon: INK, px: 30 }); }
+    chipC(g, 1340, 'Comment DECODE for the full cheat sheet', at(C.decW - 0.1)(t), LAV, INK, 30);
+    followChip(g, 1460, 'Episode 5 · follow for episode 6', at(C.flW - 0.1)(t), { bg: LED, fg: INK, icon: INK, px: 30 }); }
   seriesTag(g, 'SAP NAME DECODER · EP 5', { bg: 'rgba(18,10,12,0.88)', fg: LED, dot: LAV, fam: 'JBMono' });
   bonusPill(g, t, C.s2, C.s7, 'SENIOR BONUS', { bg: LAV, fg: INK, lock: INK });
   vignette(g, 0.55); grain(g, t, 0.05); g.restore();
