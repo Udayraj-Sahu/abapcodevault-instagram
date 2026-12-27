@@ -1,0 +1,133 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-28",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "stop_doing_x",
+  "creative": {
+    "concept": "The single-screen cinema: one film, a subtitle reel for every language, the projector picks yours",
+    "metaphor": "the material (MARA) is the film, MAKT is the shelf of subtitle reels (one per material and language), the text association is the projector picking the reel in the viewer's language",
+    "art": "an old art-deco single-screen cinema in deep velvet maroon and gold: a glowing screen showing a Fiori list between velvet curtains, a steel film-can shelf on the wall, a projector booth with spinning reels and a soft beam; marquee boards with bulbs, ticket stubs; dark seats in a blurred foreground",
+    "palette": [
+      "#14100F",
+      "#5A0F1E",
+      "#E8B44A",
+      "#FFE7A3",
+      "#F5ECD9",
+      "#FF5FA2"
+    ],
+    "hook_type": "stop: a marquee board 'Stop showing users bare material numbers' over a cinema screen listing only material numbers",
+    "first_frame": "gold-bulb marquee headline over a glowing cinema screen with a Fiori list of bare numbers 100234 / 100235 / 100236 and empty description cells",
+    "asker": "a curious fresher in the front row: 'Why does my app show only numbers, not names?', answered by the projectionist",
+    "breaks": [
+      "the view reads only MARA: the description column is empty",
+      "joining MAKT without a language filter: every material appears three times (EN, DE, FR), the counter rolls to 9 rows for 3 materials",
+      "without the text view (red: 3 rows, all languages) vs with the text association (green: ID + name in your language)"
+    ],
+    "camera": [
+      "slow pull-in to the screen",
+      "drift left to the front row",
+      "swing back and push on the screen",
+      "crane up-right to the reel shelf",
+      "slide right into the projector booth",
+      "fast pan back to the screen",
+      "settle on the bonus card",
+      "wide pull-back over the hall"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-in to the glowing screen",
+        "from": "screen dolly -0.5 roll 0.6 deg",
+        "to": "screen dolly -0.3",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "hold with a tiny creep",
+        "from": "screen dolly -0.3",
+        "to": "screen dolly -0.26 x+30",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "drift down-left to the front row with a counter-roll",
+        "from": "screen",
+        "to": "front row x-620 dolly -0.36 roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "swing back and push in on the duplicate rows",
+        "from": "front row",
+        "to": "screen dolly -0.12",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "crane up and right to the film-can shelf",
+        "from": "screen",
+        "to": "shelf y-560 dolly -0.34 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "assoc",
+        "move": "slide right into the projector booth, then a fast pan back to the screen",
+        "from": "shelf",
+        "to": "booth then screen dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "bonus",
+        "move": "locked-off hold under the bonus card",
+        "from": "screen dolly -0.2",
+        "to": "screen dolly -0.14",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back drifting right over the hall",
+        "from": "screen dolly -0.3",
+        "to": "hall x+700 dolly -0.85",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one cinema hall, the camera travels screen -> shelf -> booth -> screen",
+      "the duplicate rows burn away like a film frame melting",
+      "the projector beam links the film to the reel shelf (the association)",
+      "the locked pill grows into the bonus poster"
+    ],
+    "typography": "heavy grotesk on gold-bulb marquee boards, key words in neon pink; code on gold-framed lobby posters in mono with pink annotations and blue keywords; cream ticket stubs with a perforated edge",
+    "animations": {
+      "headline_reveal": "marquee bulbs switch on left to right and the words appear behind the lit bulbs",
+      "wrong_answer": "the duplicate rows burn away: a brown-orange burn hole spreads from the centre like a melting film frame",
+      "object_entrance": "film cans roll in on their edge from the right and settle on the shelf",
+      "emphasis": "a soft follow-spot ellipse swings onto the key annotation",
+      "labels": "cream ticket stubs with a pink edge and perforations",
+      "numbers": "a mechanical reel counter rolls its digits to the row count"
+    },
+    "scenes": [
+      "hook: Fiori list with bare material numbers",
+      "tease: locked senior bonus pill",
+      "ask: fresher asks why only numbers; cinema, one film many subtitles",
+      "break: MARA has no names; join MAKT -> 3 rows per material",
+      "term: text view on MAKT, dataCategory #TEXT, semantics language + text",
+      "assoc: association _Text + @ObjectModel.text.association; Fiori shows ID + name",
+      "bonus: filtered path _Text[1: Language = $session.system_language]",
+      "recap: names live in a text view; comment MAKT; Day 17 follow line"
+    ]
+  },
+  "series_day": 16,
+  "yt_title": "SAP CDS Text View: Show ID + Name in Fiori",
+  "bonus_tease": "The last ten seconds hold the one-line trick seniors use.",
+  "bonus": "Need the name inside your own view? Filtered path: _Text[1: Language = $session.system_language].MaterialName gives one row, in the user's language."
+}

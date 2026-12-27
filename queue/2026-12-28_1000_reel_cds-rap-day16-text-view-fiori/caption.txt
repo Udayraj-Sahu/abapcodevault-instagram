@@ -1,0 +1,18 @@
+Stop showing users bare material numbers: a CDS text view shows ID + name in SAP Fiori (MARA + MAKT)
+
+Day 16 of CDS & RAP Mastery.
+
+Your Fiori list shows 100234 but users want "Cement 50 kg". Joining MAKT directly gives every material once per language (EN, DE, FR...). Like a cinema: one film, a subtitle reel per language.
+
+1. Text view on MAKT: @ObjectModel.dataCategory: #TEXT, key Material + Language (@Semantics.language: true), MaterialName with @Semantics.text: true
+2. Material view on MARA: association [0..*] to the text view as _Text
+3. On the key field: @ObjectModel.text.association: '_Text' and expose _Text
+Fiori now shows ID + name in the user's language.
+
+Senior bonus: need the name inside your own view? _Text[1: Language = $session.system_language].MaterialName
+
+Which table holds material texts? Comment it, and send this to a friend learning CDS.
+
+Day 17 tomorrow at 10 AM: G/L balance from ACDOCA. Follow so you don't miss it.
+
+#sapabap #cdsviews #sapfiori #s4hana #abapdeveloper

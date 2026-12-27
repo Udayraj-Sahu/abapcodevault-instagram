@@ -278,6 +278,42 @@
      "Delivery header / delivery items"
     ]
    ]
+  },
+  {
+   "heading": "10 · ORDER TYPES ARE GERMAN TOO (EP 5)",
+   "note": "Screen: English code. VBAK-AUART: German code (conversion exit **AUART**). In a BAPI or SELECT on VBAK use the German code: auart = 'TA', not 'OR'. Careful: **AG** in VBAK-AUART = quotation, but **AG** in VBPA-PARVW = sold-to party (Auftraggeber).",
+   "rows": [
+    [
+     "TA = OR",
+     "**T**ermin**a**uftrag (Termin = fixed date, Auftrag = order)",
+     "Standard order"
+    ],
+    [
+     "AG = QT",
+     "**A**n**g**ebot",
+     "Quotation"
+    ],
+    [
+     "AF = IN",
+     "**A**n**f**rage",
+     "Inquiry"
+    ],
+    [
+     "G2 = CR",
+     "**G**utschriftsanforderung",
+     "Credit memo request"
+    ],
+    [
+     "L2 = DR",
+     "**L**astschriftsanforderung",
+     "Debit memo request"
+    ],
+    [
+     "SO = RO",
+     "**So**fortauftrag (sofort = immediately)",
+     "Rush order"
+    ]
+   ]
   }
  ],
  "pattern": "Read any SD code: **letters = area** (V + A / L / F / K / D), **digits = document + action** (1 create · 2 change · 3 display · 5 list), **N = newer version**.",

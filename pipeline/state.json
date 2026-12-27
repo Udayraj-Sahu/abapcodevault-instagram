@@ -1,7 +1,7 @@
 {
   "handle": "@abapcodevault",
   "mode": "reels_only",
-  "last_queued_date": "2026-12-27",
+  "last_queued_date": "2026-12-28",
   "history": [
     "4 ABAP 7.40 syntax tricks (old vs new)",
     "sy-subrc cheat sheet",
@@ -233,7 +233,8 @@
     "CDS & RAP Day 15: the VDM layers (terraced mithai factory: tables only in basic I_ views, composite I_ on I_, C_ consumption for one app, R_ restricted reuse for RAP BOs, A_ remote API; API State tab, released views first)",
     "Scenario: invoice prints in German for one customer (hotel welcome note: the language is the customer's KNA1-SPRAS, output determination copies it to NAST-SPRAS, the print program passes it to the form; senior checks NAST in SE16N; fix the master then a NEW output, the old record keeps DE; pass NAST-SPRAS not SY-LANGU)",
     "Debug: LOOP AT ... WHERE inside a LOOP on a standard table = n x m (wedding usher checks every chair: 10,000 x 100,000 = a billion checks); fix = NON-UNIQUE SORTED secondary key + LOOP ... USING KEY (binary search); traps: no USING KEY = still a full scan with no error, WHERE needs = on key fields; non-unique key index built lazily; measure in SAT",
-    "Interview: elementary vs collective search help (mall help desks: a search help is the helper behind F4; elementary = one selection method e.g. KNA1 with IMPORT/EXPORT parameters in SE11; collective = several elementary ones as tabs, e.g. DEBI; attach to data element, table field or screen field / MATCHCODE OBJECT; append search help adds a tab to a standard one)"
+    "Interview: elementary vs collective search help (mall help desks: a search help is the helper behind F4; elementary = one selection method e.g. KNA1 with IMPORT/EXPORT parameters in SE11; collective = several elementary ones as tabs, e.g. DEBI; attach to data element, table field or screen field / MATCHCODE OBJECT; append search help adds a tab to a standard one)",
+    "CDS & RAP Day 16: text view on MAKT + text association, ID + name in Fiori (cinema subtitles)"
   ],
   "recent_formats": {
     "reel": [
@@ -2216,6 +2217,86 @@
           ],
           "cast_seed": "f44d633f"
         }
+      },
+      {
+        "slug": "cds-rap-day16-text-view-fiori",
+        "style": {
+          "accent": "#FF5FA2",
+          "bg": "graphite",
+          "captions": "word",
+          "motion": "vertical",
+          "sfx": "punchy",
+          "voice": "am_fenrir",
+          "pace": "snappy",
+          "grid": true,
+          "cuts": [
+            "flash",
+            "stamp",
+            "slice",
+            "wipe"
+          ],
+          "cast_seed": "31b6fde9"
+        }
+      },
+      {
+        "slug": "scenario-vbak-field-missing-in-fiori",
+        "style": {
+          "accent": "#2EE6A6",
+          "bg": "teal",
+          "captions": "boxed",
+          "motion": "cut",
+          "sfx": "soft",
+          "voice": "bm_daniel",
+          "pace": "calm",
+          "grid": false,
+          "cuts": [
+            "zoomthrough",
+            "whip",
+            "iris",
+            "glitch"
+          ],
+          "cast_seed": "12babedf"
+        }
+      },
+      {
+        "slug": "decode-ep05-order-types",
+        "style": {
+          "accent": "#A78BFA",
+          "bg": "wine",
+          "captions": "lower",
+          "motion": "zoom",
+          "sfx": "minimal",
+          "voice": "am_echo",
+          "pace": "fast",
+          "grid": true,
+          "cuts": [
+            "spin",
+            "wipe",
+            "stamp",
+            "flash"
+          ],
+          "cast_seed": "1e29a549"
+        }
+      },
+      {
+        "slug": "interview-pbo-pai-25d",
+        "style": {
+          "accent": "#FF8A3D",
+          "bg": "navy",
+          "captions": "word",
+          "motion": "drift",
+          "sfx": "soft",
+          "voice": "bf_emma",
+          "pace": "snappy",
+          "grid": false,
+          "cuts": [
+            "glitch",
+            "slice",
+            "iris",
+            "zoomthrough"
+          ],
+          "cast_seed": "6eb8a0c8"
+        }
       }
     ],
     "locked_style": null,
@@ -2223,7 +2304,7 @@
     "lock_views": 20000,
     "char_upgrade_step": 3,
     "cds_rap": {
-      "next_day": 16,
+      "next_day": 17,
       "started": "2026-12-10",
       "slot": "10:00"
     },
