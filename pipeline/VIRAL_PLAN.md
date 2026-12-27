@@ -274,3 +274,6 @@ From 10 Dec a fourth daily reel at 10:00: the next day of the CDS & RAP Mastery 
 
 ## 13. Four topics a day (user decision 10 Dec 2026, from 11 Dec)
 10:00 CDS & RAP deep dive, 13:00 real project scenario, 18:30 debugging & performance, 21:15 interview question. Rules and topic lists: pipeline/TOPIC_PILLARS.md. Compare the four pillars after 14 days (24 Dec).
+
+## 14. Follow growth (user decision 27 Dec 2026)
+Numbered series endings with a follow reason, a Part 2 after every 10K+ reel, and the 13:00 slot as interview-style project questions. Details: NIGHTLY_RUN.md FOLLOW GROWTH.

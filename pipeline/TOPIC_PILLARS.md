@@ -7,7 +7,7 @@ a creative + quality block, the repetition check, under 90 s, no music, no whoos
 | Slot | Topic | pillar | hook_formula | Topic list |
 |---|---|---|---|---|
 | 10:00 | CDS & RAP deep dive | cds_rap | series formulas | CDS_RAP_SERIES.md (next day in state.json viral.cds_rap.next_day) |
-| 13:00 | Real project scenario | scenario | client_says | list A below (viral.scenario.next) |
+| 13:00 | Real project scenario, asked as an INTERVIEW question since 28 Dec ("Interviewer asks: <situation>?") | scenario | interviewer | list A below (viral.scenario.next) |
 | 18:30 | Debugging & performance, ALTERNATING day by day with SAP Name Decoder (user 18 Dec 2026) | debug_perf / decode | situation / decode | list B below (viral.debug.next) or DECODE_SERIES.md (viral.decode.next); state.json viral.slot1830 says which is next, flip after queueing |
 | 21:15 | Interview question | interview | interviewer | VIRAL_PLAN.md 11.1 order (best slot: the 52K IDoc reel went live at 21:15) |
 
@@ -72,3 +72,7 @@ Then: the lesser-known tool or trick, exactly where to click / what to type, wha
 16. Slow SELECT on BSEG in ECC vs ACDOCA in S/4: read the right table for the question
 17. ATC / Code Inspector performance checks that catch slow code before the transport
 18. SQLM in production: find the 3 slowest statements of the whole system without tracing anyone
+
+
+## Follow growth rules (27 Dec 2026)
+See NIGHTLY_RUN.md FOLLOW GROWTH: a numbered reason to follow at the end of every reel, a fast Part 2 at 21:15 after any reel with 10K+ views in the last 3 days, and 13:00 asked as an interview question.
