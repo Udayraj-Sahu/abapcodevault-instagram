@@ -10,7 +10,7 @@
 import * as E from './engine.js';
 const { TAU, rr } = E;
 const ACC = (globalThis.STYLE || {}).accent || '#B7F34A';
-const SKIN = ['#F1D3BC', '#E3B894', '#C98E66', '#A46A45', '#7B4A2E', '#5C3720'];
+const SKIN = ['#E6BE98', '#D9A77F', '#C68E64', '#AD7650', '#8E5B3B', '#6E4329'];   // char step 4 (29 Dec 2026): realistic Indian skin tones, wheatish to deep brown
 const HAIR = ['#1A1A1E', '#2E211B', '#4A3326', '#6B4A2B', '#8C8C8C', '#C9A15A', '#3B2A4A'];
 const CLOTH = ['#1F2D52', '#2E3646', '#7A2E3B', '#2F5D50', '#5B4B8A', '#8A5A2B', '#33415C', '#6E2C5E', '#25484F', '#4E5D2F', '#B54A3C', '#D9D3C7'];
 const PANTS = ['#1F2A44', '#B49E74', '#1C1D22', '#3D5A80', '#4A4E58'];   // navy, khaki, black, denim, charcoal (char step 3)
@@ -26,6 +26,8 @@ export function castLook(role = 'staff', seed = 'x') {
   base.hairStyle = fem ? P('hf', ['long', 'bun', 'ponytail', 'curly', 'long']) : P('hm', ['short', 'side', 'spiky', 'curly', 'bald', 'short']);
   base.moustache = !fem && (r % 7 === 2 || r % 7 === 4 || base.beard);   // char step 2: moustache option (common for Indian men)
   base.lashes = fem;
+  if (r % 9 !== 0) base.hair = P('hi', ['#141417', '#1A1A1E', '#22191A', '#2E211B', '#3A2A20']);   // char step 4: mostly black / dark-brown hair
+  base.lanyard = ['dev', 'intern', 'staff', 'boss', 'sales', 'accountant', 'buyer', 'auditor'].includes(role) && r % 3 !== 2;
   if (fem) { base.beard = false; base.earrings = r % 4 === 0; }
   if (['boss', 'ceo', 'auditor'].includes(role) && r % 3 !== 1) base.greyHair = true;   // salt-and-pepper for senior roles
   const R = {
@@ -44,7 +46,7 @@ export function castLook(role = 'staff', seed = 'x') {
     shopkeeper: { outfit: 'apron', prop: 'box' },
     staff:      { outfit: P('o', ['shirt', 'tee', 'sweater']), prop: 'none' },
   }[role] || {};
-  return { ...base, ...R };
+  const o = { ...base, ...R }; if (['vest', 'apron', 'uniform', 'kurta'].includes(o.outfit)) o.lanyard = false; return o;
 }
 
 const shade = (hex, k) => { const n = parseInt(hex.slice(1), 16), f = v => Math.max(0, Math.min(255, Math.round(v * k)));
@@ -146,6 +148,8 @@ export function character(g, x, y, s, t, L, o = {}) {
   if (['tee', 'hoodie', 'sweater'].includes(L.outfit)) { g.strokeStyle = shade(body, 0.7); g.lineWidth = 7; g.beginPath(); g.arc(0, -44, 18, 0.15 * Math.PI, 0.85 * Math.PI); g.stroke(); }   // ribbed neckline
   if (L.outfit === 'sweater') { g.strokeStyle = 'rgba(255,255,255,.14)'; g.lineWidth = 4; for (let k = 0; k < 3; k++) { g.beginPath(); g.moveTo(-50, -8 + k * 26); g.lineTo(50, -8 + k * 26); g.stroke(); } }
   if (L.outfit === 'saree-top') { g.fillStyle = L.color2; g.beginPath(); g.moveTo(-58, -30); g.lineTo(40, -40); g.lineTo(58, 70); g.lineTo(30, 80); g.closePath(); g.fill(); }
+  if (L.lanyard) { g.strokeStyle = L.color2 === body ? '#C8372D' : L.color2; g.lineWidth = 5; g.beginPath(); g.moveTo(-14, -42); g.lineTo(-4, 14); g.moveTo(14, -42); g.lineTo(4, 14); g.stroke();   // char step 4: office ID lanyard
+    g.fillStyle = '#F4F6F8'; g.beginPath(); g.roundRect(-15, 12, 30, 40, 5); g.fill(); g.strokeStyle = OUT; g.lineWidth = 1.5; g.stroke(); g.fillStyle = '#2F6FB2'; g.fillRect(-15, 12, 30, 9); g.fillStyle = '#B9C2CC'; g.fillRect(-9, 25, 10, 12); g.fillRect(3, 27, 8, 3); g.fillRect(3, 33, 8, 3); }
   const lit = g.createLinearGradient(-60, -42, 50, hem); lit.addColorStop(0, 'rgba(255,255,255,.13)'); lit.addColorStop(0.45, 'rgba(255,255,255,0)'); lit.addColorStop(1, 'rgba(0,0,0,.22)');
   g.fillStyle = lit; g.fillRect(-70, -50, 140, hem + 60);   // soft shading, light from top-left (char step 3)
   g.restore();
