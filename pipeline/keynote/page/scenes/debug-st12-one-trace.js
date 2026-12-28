@@ -88,6 +88,7 @@ function results(g, x, y, t) {
   if (t > C.fixW) { const b = seg(t, C.fixW, C.fixW + 0.8); g.save(); g.globalAlpha = 0.3 * b; g.fillStyle = 'rgba(255,240,190,1)'; g.beginPath(); g.moveTo(x - 500, y + 300); g.lineTo(x - 460, y - 2); g.lineTo(x + 460, y - 2); g.lineTo(x + 500, y + 300); g.closePath(); g.fill(); g.restore();
     txt(g, 'fix the SELECT in the loop, not the loop', x, y + 330, 30, { color: PLATE, align: 'center', wt: 900 }); }
   g.restore();
+  g.restore();
   // TRAP: run twice
   const tr = at(C.trW, 0.6)(t); if (tr > 0) { g.save(); g.globalAlpha = clamp(tr * 2); const yy = y + 620; g.fillStyle = 'rgba(12,20,20,0.95)'; rr(g, x - 500, yy - 110, 1000, 220, 16); g.fill(); g.strokeStyle = AMB; g.lineWidth = 4; g.stroke();
     txt(g, 'Run 1: cold buffers  \u2192  20 min', x, yy - 40, 34, { color: RED, align: 'center', wt: 900 }); g.globalAlpha = clamp(tr * 2) * at(C.tr2W, 0.4)(t); txt(g, 'Run 2: the real number  \u2192  measure this one', x, yy + 30, 32, { color: MINT, align: 'center', wt: 900 }); g.restore(); }
@@ -126,11 +127,11 @@ function draw(g, t) {
   layer(g, cam, 2.1, g2 => { g2.fillStyle = SKY; g2.fillRect(-6000, -3800, 15000, 4800); for (let i = 0; i < 70; i++) { g2.fillStyle = 'rgba(244,246,242,' + (0.15 + (i % 4) * 0.08) + ')'; g2.beginPath(); g2.arc(-6000 + (i * 547) % 15000, -2600 + (i * 331) % 1400, 3, 0, TAU); g2.fill(); }
     g2.fillStyle = 'rgba(244,246,242,0.7)'; g2.beginPath(); g2.arc(2400, -2300, 110, 0, TAU); g2.fill(); }, { dof: 0.4 });   // stars + moon
   layer(g, cam, 1, g2 => { world(g2, t);
-    truck(g2, HWY - 260, FL + 120, t); stopwatch(g2, HWY + 330, -430, t < C.s4 ? '20:00' : '20:00', seg(t, 0, 3));
+    truck(g2, HWY - 260, FL + 120, t); stopwatch(g2, HWY + 360, -250, '20:00', seg(t, 0, 3));
     [0, 1, 2].forEach(i => tollGate(g2, HWY + 650 + i * 360, FL + 40, at(C.tollW + i * 0.3, 0.6)(t), 'SELECT'));
     // CABIN: the 2 AM call
     g2.fillStyle = '#123E3A'; rr(g2, CABIN - 620, -420, 1240, 880, 30); g2.fill(); g2.fillStyle = '#0B2422'; rr(g2, CABIN - 560, -360, 1120, 520, 20); g2.fill();
-    txt(g2, '02:07', CABIN + 430, -300, 40, { color: AMB, align: 'right', wt: 900, fam: 'JBMono' });
+    txt(g2, '02:07', CABIN + 430, -300, 40, { color: AMB, align: 'right', wt: 900, fam: 'JBMono' }); txt(g2, 'ON-CALL  \u00B7  Z_SALES_REPORT', CABIN, -200, 40, { color: MINT, align: 'center', wt: 900, fam: 'JBMono' }); txt(g2, 'still running: 20 min', CABIN, -120, 36, { color: RED, align: 'center', wt: 800, fam: 'JBMono' });
     if (t < C.s5) { actor(g2, CABIN - 260, FL - 120, 1.2, t, 'dev', SEED(), { pose: t < C.s4 ? 'type' : 'point', mood: t < C.s4 ? 'neutral' : 'smug', look: 1, talk: t > C.s3 + 2.2 && t < C.s4 });
       actor(g2, CABIN + 260, FL - 120, 1.2, t, 'staff', SEED() + 'oncall', { pose: t < C.s3 + 2.2 ? 'panic' : 'shrug', mood: t < C.s3 + 2.2 ? 'sweat' : 'think', look: -1, talk: t > C.s3 && t < C.s3 + 2.2, alpha: seg(t, C.s3, C.s3 + 0.5) }); }
     st12(g2, GANTRY, -200, t); results(g2, BOARDX, -330, t);

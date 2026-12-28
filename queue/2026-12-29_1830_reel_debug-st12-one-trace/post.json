@@ -1,0 +1,141 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-29",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The night highway: a slow delivery truck, is it the driving or the toll gates? One dashcam records both",
+    "metaphor": "the report is a delivery truck; ABAP time is the driving, database time is the waiting at toll gates; ST12 is one dashcam recording engine and road in a single run instead of two separate trips",
+    "art": "a night highway in deep teal: dark hills, amber street lamps, a white delivery truck with a mint cab and headlight beam, red-white toll gates rising from the road, a roadside gantry holding the ST12 screen, a results board with two speedometers, reflector posts blurred in the foreground, stars and a moon far behind",
+    "palette": [
+      "#06201F",
+      "#0B3532",
+      "#1C2324",
+      "#2EE6A6",
+      "#FFB547",
+      "#F7D046"
+    ],
+    "hook_type": "situation: green motorway signs 'Report: 20 minutes. Code or database?' over a truck on a night highway and a 20:00 stopwatch",
+    "first_frame": "two reflective green road signs flipping up over a night highway with the Z_SALES_REPORT truck and a white stopwatch showing 20:00",
+    "asker": "the on-call teammate on a 2 AM video call: 'Where do I even start?', answered by the developer at the desk",
+    "breaks": [
+      "two separate tools: the SAT and ST05 printouts from two runs with different timings blow away",
+      "ST12 result: ABAP 12% vs database 88%, one SELECT 48,210 executions",
+      "first run with cold buffers (20 min, red) vs the second run (the real number, green)"
+    ],
+    "camera": [
+      "slow settle on the truck",
+      "drift left into the cabin call",
+      "swing back along the road",
+      "crane up to the gantry screen",
+      "rise right to the results board",
+      "tilt down to the trap card",
+      "hold on the bonus card",
+      "wide pull-back over the highway"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow settle onto the truck with a slight lateral drift",
+        "from": "highway x+120 dolly -0.16 roll 0.6 deg",
+        "to": "highway x-40 dolly -0.1",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny drift left",
+        "from": "highway dolly -0.1",
+        "to": "highway x-80 dolly -0.08",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "drift left into the cabin with a counter-roll",
+        "from": "highway",
+        "to": "cabin x-1350 dolly -0.26 roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "swing back right along the road",
+        "from": "cabin",
+        "to": "highway dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "crane up and right to the gantry screen, ending close",
+        "from": "highway",
+        "to": "gantry x+1600 y-260 dolly -0.08",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "read",
+        "move": "rise right to the results board",
+        "from": "gantry",
+        "to": "board x+3150 y-380 dolly -0.2",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "trap",
+        "move": "tilt down the board to the trap card",
+        "from": "board y-360",
+        "to": "board y+60 dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "bonus",
+        "move": "locked-off hold",
+        "from": "board dolly -0.2",
+        "to": "board dolly -0.16",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back drifting left over the highway",
+        "from": "board dolly -0.36",
+        "to": "highway x+900 dolly -1.0",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one road, the camera travels truck -> cabin -> truck -> gantry -> results board",
+      "the toll gates rising on the road become the database share on the speedometer",
+      "a headlight beam sweeps from the SQL row to the fix line",
+      "the locked pill grows into the mint bonus card"
+    ],
+    "typography": "heavy grotesk on green reflective motorway signs with a white border, key words in plate yellow; mono numbers on dark boards; yellow number-plate labels with screws",
+    "animations": {
+      "headline_reveal": "each headline line is a reflective road sign that flips up from flat and catches a sweeping headlight glint",
+      "wrong_answer": "the two separate printouts (SAT, ST05) are blown away by the wind of the passing truck and tumble off screen",
+      "object_entrance": "red-white toll gates rise out of the road with a springy overshoot",
+      "emphasis": "a headlight beam sweeps onto the slowest SQL row",
+      "labels": "yellow number-plate labels with four screws stretch open vertically",
+      "numbers": "speedometer needles swing to the ABAP and database percentages"
+    },
+    "scenes": [
+      "hook: truck on the night highway, report takes 20 minutes",
+      "tease: locked senior bonus pill",
+      "ask: 2 AM call, where do I start; truck driving vs toll gates",
+      "break: two tools, two runs, timings never line up",
+      "term: ST12 single transaction analysis, Current Mode, ABAP + SQL trace ticked",
+      "read: ABAP 12% vs DB 88%, SQL summary, fix the SELECT",
+      "trap: run twice, first run fills buffers",
+      "bonus: For a Schedule traces a background job; ST-A/PI add-on, ask Basis",
+      "recap: one run, both traces; comment ST12; trick 12 follow line"
+    ]
+  },
+  "yt_title": "SAP ABAP ST12: Trace ABAP and SQL in One Run",
+  "bonus_tease": "The last part has the trick for jobs that run at night.",
+  "bonus": "For a background job choose 'For a Schedule': ST12 waits for the job (by job name, user or program) and traces it. ST12 comes with the ST-A/PI add-on; if it is missing, ask Basis."
+}

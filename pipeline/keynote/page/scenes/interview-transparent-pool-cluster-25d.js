@@ -61,12 +61,12 @@ function dabba(g, x, y, t) {   // round masala dabba: seven small katoris inside
 function tiffin(g, x, y, t) {   // stacked tiffin carrier: one key, related tables packed into one box (cluster RFBLG)
   g.save(); const st = at(C.clW, 1.2)(t), comp = at(C.zipW, 0.6)(t);
   const tiers = [['BSEG', 'line items'], ['BSEC', 'one-time data'], ['BSED', 'bill of exchange']];
-  txt(g, 'RFBLG  ·  ONE BOX PER DOCUMENT', x, y - 820, 30, { color: HALDI, align: 'center', wt: 900, ls: 2 });
+  txt(g, 'RFBLG  ·  ONE BOX PER DOCUMENT', x, y - 990, 34, { color: HALDI, align: 'center', wt: 900, ls: 2 });
   g.strokeStyle = STEEL; g.lineWidth = 14; g.beginPath(); g.moveTo(x - 220, y - 40); g.lineTo(x - 220, y - 700); g.arc(x, y - 700, 220, Math.PI, 0); g.lineTo(x + 220, y - 40); g.stroke();
   tiers.forEach(([n, d], i) => { const a = clamp((st - i * 0.25) * 2.2); if (a <= 0) return; const yy = y - 120 - i * 190 - (1 - eo(a)) * 300 - comp * i * 30;
     g.save(); g.globalAlpha = clamp(a * 2); lift(g, 10, 0.4); g.fillStyle = STEEL; rr(g, x - 200, yy - 85, 400, 170, 24); g.fill(); flat(g); g.fillStyle = STEEL2; g.fillRect(x - 200, yy + 50, 400, 10);
     txt(g, n, x, yy - 20, 44, { color: INK, align: 'center', wt: 900, fam: 'JBMono' }); txt(g, d, x, yy + 26, 24, { color: '#3A3F48', align: 'center', wt: 800 }); g.restore(); });
-  if (st > 0.8) { g.save(); g.globalAlpha = clamp((st - 0.8) * 4); g.fillStyle = PINK; rr(g, x + 250, y - 470, 330, 90, 45); g.fill(); txt(g, 'key: BUKRS BELNR GJAHR', x + 415, y - 425, 20, { color: INK, align: 'center', wt: 900, fam: 'JBMono' }); g.restore(); }
+  if (st > 0.8) { g.save(); g.globalAlpha = clamp((st - 0.8) * 4); g.fillStyle = PINK; rr(g, x + 240, y - 520, 300, 190, 30); g.fill(); txt(g, 'ONE KEY', x + 390, y - 470, 30, { color: INK, align: 'center', wt: 900 }); txt(g, 'BUKRS BELNR', x + 390, y - 420, 30, { color: INK, align: 'center', wt: 900, fam: 'JBMono' }); txt(g, 'GJAHR', x + 390, y - 375, 30, { color: INK, align: 'center', wt: 900, fam: 'JBMono' }); g.restore(); }
   if (comp > 0) { g.save(); g.globalAlpha = comp; txt(g, 'packed + compressed (VARDATA)', x, y + 60, 28, { color: WHITE, align: 'center', wt: 900 }); g.restore(); }
   g.restore();
 }
@@ -130,8 +130,8 @@ function draw(g, t) {
   if (t < C.s2) pour(g, ['Transparent, pooled,', 'cluster tables?'], 330, 70, t, -0.8, ['pooled', 'cluster']);
   else if (t < C.s3) pour(g, ['The end: the S/4HANA', 'line that sounds senior'], 330, 62, t, C.s2, ['senior']);
   else if (t < C.s4) { pour(g, ['\u201CTransparent = you', 'can see the data\u201D?'], 330, 64, t, C.s3, ['see']); grate(g, seg(t, C.wrW, C.wrW + 1.6), 1240, 'You can see its data'); }
-  else if (t < C.s5) { pour(g, ['Its own jar'], 330, 80, t, C.s4, ['own']); tapeLabel(g, CX, 1250, 'Same name, same fields', 'transparent table', at(C.oneW)(t)); }
-  else if (t < C.s6) { pour(g, ['A pinch in a', 'shared box'], 320, 74, t, C.s5, ['shared']); tapeLabel(g, CX, 1330, 'Many small tables, one DB table', 'pooled table · table pool', at(C.poolT - 0.1)(t), 0.02); }
+  else if (t < C.s5) { pour(g, ['Its own jar'], 330, 80, t, C.s4, ['own']); tapeLabel(g, CX, 860, 'Same name, same fields', 'transparent table', at(C.oneW)(t)); }
+  else if (t < C.s6) { pour(g, ['A pinch in a', 'shared box'], 320, 74, t, C.s5, ['shared']); tapeLabel(g, CX, 1420, 'Many small tables, one DB table', 'pooled table · table pool', at(C.poolT - 0.1)(t), 0.02); }
   else if (t < C.s7) { pour(g, ['One tiffin', 'per document'], 300, 74, t, C.s6, ['tiffin']); steam(g, CX, 1200, 500, seg(t, C.joinW - 0.2, C.joinW + 1.4));
     vs(g, 1330, at(C.joinW, 0.6)(t), ['ECC: cluster', 'no JOIN on BSEG'], ['transparent', 'JOIN works']); }
   else if (t < C.s8) { pour(g, ['How many tables', 'live in each?'], 300, 70, t, C.s7, ['each']); [['transparent', 1, 0], ['pool', 7, 1], ['cluster', 3, 2]].forEach(([l, n, i]) => scale(g, CX, 760 + i * 260, n, at(C.s7 + 0.4 + i * 0.6, 0.8)(t), l + ' \u2192 one DB table')); }

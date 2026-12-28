@@ -1,0 +1,17 @@
+Interviewer asks: transparent, pooled and cluster tables. Explain. (SAP ABAP interview question, SE11)
+
+SAP interview questions, number 30.
+
+"Transparent means you can see the data" is the wrong answer. It is about how SAP stores the table in the database. Like a kitchen:
+
+1. Transparent table = its own jar: one SAP table = one database table, same name, same fields (VBAK, MARA, most tables)
+2. Pooled table = a pinch in a shared masala box: many small tables (e.g. old condition tables A004, A005) stored in one database table, the table pool (KAPOL)
+3. Cluster table = a tiffin carrier: related tables packed and compressed into one box per key; in ECC BSEG lived in cluster RFBLG, so no JOIN and no database views on it
+
+S/4HANA bonus: pooled and cluster tables are converted to transparent tables. BSEG and CDPOS are normal tables now and can be joined. "BSEG can't be joined" is an ECC answer.
+
+Which cluster held BSEG in ECC? Comment it, and send this to someone with an SAP interview this week.
+
+Question 30 of 100 SAP interview questions. Follow so you don't miss number 31.
+
+#sapabap #abapinterview #sapinterview #abapdeveloper #s4hana

@@ -1,0 +1,18 @@
+Report takes 20 minutes. Is it your code or the database? ST12 traces ABAP + SQL in one run (SAP ABAP)
+
+SAP debugging tricks, number 11.
+
+A report takes 20 minutes: is it your code or the database? Like a slow delivery truck: the driving, or the waiting at every toll gate? Running SAT and ST05 separately gives two runs with timings that never line up.
+
+1. ST12 (single transaction analysis) records the ABAP trace and the SQL trace together
+2. Trace for: Current Mode, enter the transaction, tick ABAP trace + SQL trace, execute
+3. Read the split: ABAP vs database, then the SQL summary for the slowest statements
+Trap: run it twice. The first run fills the buffers and looks slower than it is.
+
+Senior bonus: for a background job choose "For a Schedule": ST12 waits for the job and traces it. ST12 comes with the ST-A/PI add-on; if it is missing, ask Basis.
+
+Which T-code traces both? Comment it, and send this to the teammate who's on call tonight.
+
+Trick 11. Follow for trick 12.
+
+#sapabap #abapperformance #sapdebugging #abapdeveloper #saptips

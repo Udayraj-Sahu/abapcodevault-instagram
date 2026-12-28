@@ -9211,5 +9211,569 @@
    "learns_something": true,
    "notes": "fresher: the wrong answer first, then PBO and PAI named only after the plain idea (before the screen appears / after the user presses Enter) with a bank counter analogy and a growing loop diagram / experienced: with FIELD statements a value is transported only when its FIELD line is reached, an error message in FIELD ... MODULE makes only that field input-ready, CHAIN ... ENDCHAIN keeps the whole group input-ready"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "cds-rap-day17-gl-balance-acdoca",
+  "topic": "This SUM doubles your G/L balance: G/L balance from ACDOCA in a CDS view (SAP S/4HANA)",
+  "creative": {
+   "concept": "The munim's two khata books: one universal journal, the same posting written once per ledger",
+   "metaphor": "ACDOCA is the shop's one journal desk; the leading ledger 0L and a parallel ledger 2L are two khata books carrying the same entry; adding both books doubles the balance, filtering one book gives the truth",
+   "art": "an old trading house at night in indigo-dyed cloth and wood: a long wooden desk, an adding machine printing on a cream paper tape, indigo cloth-bound ledger books with brass title plates, a chalk slate in a wooden frame, a floor cushion where the munim sits, brass lamps blurred in the foreground",
+   "palette": [
+    "#0E1530",
+    "#24356E",
+    "#F4ECD8",
+    "#C2452D",
+    "#D9A441",
+    "#B7F34A"
+   ],
+   "hook_type": "hidden cost: a nib writes 'This SUM doubles your G/L balance' over an adding-machine tape printing 20,00,000 in red",
+   "first_frame": "cream paper headline being written by a fountain-pen nib over an adding machine whose tape shows BALANCE 20,00,000 ? in red",
+   "asker": "a curious fresher on the floor cushion: 'Why is my balance exactly double?', answered by the old munim (accountant)",
+   "breaks": [
+    "sum of the amount per account with no filter: the tape prints 10,00,000 + 10,00,000 = 20,00,000",
+    "the same Bank 10,00,000 entry in two books, 0L and 2L",
+    "without the ledger filter (red: 20 lakh, both books) vs with where rldnr = '0L' (green: 10 lakh)"
+   ],
+   "camera": [
+    "slow settle on the adding machine",
+    "drift left to the floor cushion",
+    "swing back to the tape",
+    "glide right to the ledger shelf",
+    "accelerating track to the slate",
+    "hold under the bonus card",
+    "wide pull-back over the desk"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow settle down onto the adding machine",
+     "from": "tape dolly -0.22 roll -0.5 deg",
+     "to": "tape dolly -0.1",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny lateral creep left",
+     "from": "tape dolly -0.1",
+     "to": "tape x-30 dolly -0.07",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "drift left along the desk to the floor cushion with a slight roll",
+     "from": "tape",
+     "to": "gaddi x-1250 dolly -0.3 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "swing back right and push in on the printing tape",
+     "from": "gaddi",
+     "to": "tape dolly -0.16",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "glide right and rise to the two ledger books with a counter-roll",
+     "from": "tape",
+     "to": "shelf x+1650 y-120 dolly -0.24 roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "fix",
+     "move": "accelerating track right to the slate, ending close",
+     "from": "shelf",
+     "to": "slate x+3250 dolly -0.06",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "bonus",
+     "move": "locked-off hold with a slight push",
+     "from": "slate dolly -0.06",
+     "to": "slate dolly -0.02",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back drifting left over the whole desk",
+     "from": "slate dolly -0.3",
+     "to": "desk x+1200 dolly -0.95",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one long desk, the camera travels tape -> cushion -> tape -> ledger shelf -> slate",
+    "the red doubled total is rubbed out by an eraser and reprinted in green",
+    "the closed books drop and flip open into the two ledgers",
+    "the locked pill grows into the brass bonus card"
+   ],
+   "typography": "heavy grotesk written on cream paper strips with a brick-red margin line, key words in brick red; chalk-slate code in mono with brass table/field names and lime literals; brown paper tags with a punched hole",
+   "animations": {
+    "headline_reveal": "a fountain-pen nib writes each headline line from left to right, the ink revealed behind the moving nib",
+    "wrong_answer": "the doubled total 20,00,000 is rubbed out by a block eraser moving back and forth, pink crumbs falling",
+    "object_entrance": "indigo ledger books drop flat onto the shelf and their covers flip open to the pages",
+    "emphasis": "a red pencil draws a circle around the key token (0L, hsl)",
+    "labels": "brown paper tags hanging on a string with a punched hole swing down into place",
+    "numbers": "an adding machine prints the amounts on a paper tape character by character"
+   },
+   "scenes": [
+    "hook: adding-machine tape shows the doubled balance 20,00,000",
+    "tease: locked senior bonus pill",
+    "ask: fresher asks why exactly double; shopkeeper with two books",
+    "break: ACDOCA = universal journal; sum per account prints 10 + 10 = 20 lakh",
+    "term: the same posting in ledger 0L and 2L; RLDNR = ledger; without vs with filter",
+    "fix: CDS view entity on ACDOCA, where rldnr = '0L', sum( hsl ) group by; eraser, 10 lakh",
+    "bonus: never sum TSL (mixed currencies), HSL = company code currency",
+    "recap: one journal, many ledgers; comment RLDNR; Day 18 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the doubled total comes first, then the universal journal (one table) and the ledger (one row per ledger, 0L leading) are named in plain words, then the one filter / experienced: never sum TSL (transaction currency per document) - HSL is company code currency (RHCUR); group by fiscal year too, because balance carry-forward lines live in ACDOCA per year; the doubling only happens when a parallel ledger exists, which the script says ('if your company keeps a second book')"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "scenario-yen-amount-100x-small",
+  "topic": "Interviewer asks: yen amounts show 100 times too small. Why? (SAP ABAP currency decimals, TCURX)",
+  "creative": {
+   "concept": "The airport forex counter at night: a price-tag gun that always prints two decimals",
+   "metaphor": "SAP's CURR field is a price-tag gun that always puts a dot before the last two digits; TCURX is the cabinet that knows each currency's real decimals; the currency key is the luggage tag that tells which drawer to read",
+   "art": "a night-time airport terminal: tall glass panels with runway lights far behind, an amber forex rate board, a yellow currency-exchange counter, a yellow price-tag gun printing a white tag, a steel drawer cabinet with notes fanning out, an SAP report screen, waiting-area seats blurred in the foreground",
+   "palette": [
+    "#0D1117",
+    "#1B222C",
+    "#FFB000",
+    "#FFD23F",
+    "#8EC9E8",
+    "#2BB673"
+   ],
+   "hook_type": "interviewer question over a forex board where JPY shows 10.00 in flashing red next to INR and USD 1,000.00",
+   "first_frame": "amber forex rate board: INR 1,000.00, USD 1,000.00, JPY 10.00 in red with 'should be 1,000', headline words riding in on a baggage belt",
+   "asker": "an interviewer at the exchange counter asks; the fresher across the counter shrugs, then facepalms",
+   "breaks": [
+    "the fresher's 'wrong exchange rate' answer goes through the X-ray scanner and is rejected",
+    "typed 1000 JPY, the price gun prints the stored value 10.00",
+    "raw value printed (red 10.00) vs printed with the currency key (green 1,000 JPY)"
+   ],
+   "camera": [
+    "slow pull-back from the rate board",
+    "pan left to the exchange counter",
+    "long glide right to the price gun",
+    "rise to the decimals cabinet",
+    "track right to the report screen",
+    "hold on the bonus card",
+    "wide pull-back over the terminal"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow pull-back from the rate board",
+     "from": "board dolly +0.05",
+     "to": "board dolly -0.12",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "continued gentle pull-back",
+     "from": "board dolly -0.12",
+     "to": "board dolly -0.16",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "pan left and down to the exchange counter with a slight counter-roll",
+     "from": "board",
+     "to": "counter x-1300 dolly -0.28 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "long glide right past the board to the price gun",
+     "from": "counter",
+     "to": "gun x+1500 dolly -0.2 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "rise and settle on the TCURX cabinet",
+     "from": "gun",
+     "to": "cabinet x+3000 y-260 dolly -0.28",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "fix",
+     "move": "track right and up to the report screen",
+     "from": "cabinet",
+     "to": "screen x+4500 y-420 dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "bonus",
+     "move": "locked-off hold with a slow push",
+     "from": "screen dolly -0.2",
+     "to": "screen dolly -0.14",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back drifting left over the whole terminal",
+     "from": "screen dolly -0.3",
+     "to": "terminal x+1800 dolly -1.0",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one terminal, the camera travels board -> counter -> price gun -> cabinet -> report screen",
+    "the stored 10.00 tag becomes the red JPY row on the report",
+    "the note counter counts up to 1000 as the row turns green",
+    "the locked pill grows into the yellow bonus card"
+   ],
+   "typography": "heavy grotesk words with soft drop shadows riding a baggage belt, key words in yellow; amber mono digits on black boards; white luggage tags with a yellow strip and elastic loop",
+   "animations": {
+    "headline_reveal": "each headline word rides in on a moving baggage conveyor belt from the right and bumps into its place",
+    "wrong_answer": "the fresher's answer card rides through an X-ray scanner, the screen flashes red, and it tips off the belt into a bin",
+    "object_entrance": "TCURX drawers slide out and coloured notes fan out of each drawer",
+    "emphasis": "a red scanner laser sweeps across the key token and leaves it yellow",
+    "labels": "white luggage tags with a yellow strip and an elastic loop pop in",
+    "numbers": "a note-counting machine's green LED counts up to the real amount"
+   },
+   "scenes": [
+    "hook: forex board with JPY 10.00 instead of 1,000",
+    "tease: locked senior bonus pill",
+    "ask: wrong exchange rate rejected by the X-ray; price tag gun analogy",
+    "break: CURR always 2 decimals; typed 1000 JPY stored as 10.00",
+    "term: TCURX cabinet JPY 0 / KWD 3 / not listed = 2; currency key; raw vs with currency key",
+    "fix: WRITE ... CURRENCY, ALV cfieldname; report shows 1,000 JPY",
+    "bonus: never * 100; CURRENCY_AMOUNT_SAP_TO_BAPI reads TCURX",
+    "recap: stored with 2 decimals, read with the currency; comment TCURX; #30 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the 10.00 instead of 1000 comes first, the two-decimal storage is shown with the price gun, then TCURX and the currency key are named in plain words, then the WRITE / ALV fix / experienced: never multiply by 100 (KWD has 3 decimals), CURRENCY_AMOUNT_SAP_TO_BAPI converts using TCURX; storage rule checked: currencies in TCURX use their decimals, others 2 (SAP community blogs 'internal storing formats of typical currencies', 'about amounts and currencies in SAP screens and databases')"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "debug-st12-one-trace",
+  "topic": "Report takes 20 minutes. Is it your code or the database? ST12 traces ABAP + SQL in one run (SAP ABAP)",
+  "creative": {
+   "concept": "The night highway: a slow delivery truck, is it the driving or the toll gates? One dashcam records both",
+   "metaphor": "the report is a delivery truck; ABAP time is the driving, database time is the waiting at toll gates; ST12 is one dashcam recording engine and road in a single run instead of two separate trips",
+   "art": "a night highway in deep teal: dark hills, amber street lamps, a white delivery truck with a mint cab and headlight beam, red-white toll gates rising from the road, a roadside gantry holding the ST12 screen, a results board with two speedometers, reflector posts blurred in the foreground, stars and a moon far behind",
+   "palette": [
+    "#06201F",
+    "#0B3532",
+    "#1C2324",
+    "#2EE6A6",
+    "#FFB547",
+    "#F7D046"
+   ],
+   "hook_type": "situation: green motorway signs 'Report: 20 minutes. Code or database?' over a truck on a night highway and a 20:00 stopwatch",
+   "first_frame": "two reflective green road signs flipping up over a night highway with the Z_SALES_REPORT truck and a white stopwatch showing 20:00",
+   "asker": "the on-call teammate on a 2 AM video call: 'Where do I even start?', answered by the developer at the desk",
+   "breaks": [
+    "two separate tools: the SAT and ST05 printouts from two runs with different timings blow away",
+    "ST12 result: ABAP 12% vs database 88%, one SELECT 48,210 executions",
+    "first run with cold buffers (20 min, red) vs the second run (the real number, green)"
+   ],
+   "camera": [
+    "slow settle on the truck",
+    "drift left into the cabin call",
+    "swing back along the road",
+    "crane up to the gantry screen",
+    "rise right to the results board",
+    "tilt down to the trap card",
+    "hold on the bonus card",
+    "wide pull-back over the highway"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow settle onto the truck with a slight lateral drift",
+     "from": "highway x+120 dolly -0.16 roll 0.6 deg",
+     "to": "highway x-40 dolly -0.1",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny drift left",
+     "from": "highway dolly -0.1",
+     "to": "highway x-80 dolly -0.08",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "drift left into the cabin with a counter-roll",
+     "from": "highway",
+     "to": "cabin x-1350 dolly -0.26 roll -0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "swing back right along the road",
+     "from": "cabin",
+     "to": "highway dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "crane up and right to the gantry screen, ending close",
+     "from": "highway",
+     "to": "gantry x+1600 y-260 dolly -0.08",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "read",
+     "move": "rise right to the results board",
+     "from": "gantry",
+     "to": "board x+3150 y-380 dolly -0.2",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "trap",
+     "move": "tilt down the board to the trap card",
+     "from": "board y-360",
+     "to": "board y+60 dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "bonus",
+     "move": "locked-off hold",
+     "from": "board dolly -0.2",
+     "to": "board dolly -0.16",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back drifting left over the highway",
+     "from": "board dolly -0.36",
+     "to": "highway x+900 dolly -1.0",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one road, the camera travels truck -> cabin -> truck -> gantry -> results board",
+    "the toll gates rising on the road become the database share on the speedometer",
+    "a headlight beam sweeps from the SQL row to the fix line",
+    "the locked pill grows into the mint bonus card"
+   ],
+   "typography": "heavy grotesk on green reflective motorway signs with a white border, key words in plate yellow; mono numbers on dark boards; yellow number-plate labels with screws",
+   "animations": {
+    "headline_reveal": "each headline line is a reflective road sign that flips up from flat and catches a sweeping headlight glint",
+    "wrong_answer": "the two separate printouts (SAT, ST05) are blown away by the wind of the passing truck and tumble off screen",
+    "object_entrance": "red-white toll gates rise out of the road with a springy overshoot",
+    "emphasis": "a headlight beam sweeps onto the slowest SQL row",
+    "labels": "yellow number-plate labels with four screws stretch open vertically",
+    "numbers": "speedometer needles swing to the ABAP and database percentages"
+   },
+   "scenes": [
+    "hook: truck on the night highway, report takes 20 minutes",
+    "tease: locked senior bonus pill",
+    "ask: 2 AM call, where do I start; truck driving vs toll gates",
+    "break: two tools, two runs, timings never line up",
+    "term: ST12 single transaction analysis, Current Mode, ABAP + SQL trace ticked",
+    "read: ABAP 12% vs DB 88%, SQL summary, fix the SELECT",
+    "trap: run twice, first run fills buffers",
+    "bonus: For a Schedule traces a background job; ST-A/PI add-on, ask Basis",
+    "recap: one run, both traces; comment ST12; trick 12 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the slow report and the code-or-database question come first, the truck analogy splits the time, then ST12 is named and shown step by step / experienced: 'For a Schedule' traces a background job by job name, user or program, ST12 ships with the ST-A/PI add-on (not standard core, ask Basis); run twice so buffers are filled. Checked against SAP community blogs 'Single Transaction Analysis (ST12) getting started' (2009) and 'ST12 trace step by step' (2013); the 12% / 88% / 48,210 figures are a labelled example, not a claim"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "interview-transparent-pool-cluster-25d",
+  "topic": "Interviewer asks: transparent, pooled and cluster tables. Explain. (SAP ABAP interview question, SE11)",
+  "creative": {
+   "concept": "The steel kitchen shelf: own jar, shared masala dabba, stacked tiffin carrier",
+   "metaphor": "how SAP keeps a table in the database is how a kitchen stores food: a transparent table is its own labelled jar, a pooled table is one katori in a shared masala dabba (table pool), a cluster table is a stacked tiffin carrier packing related tables per key (cluster RFBLG)",
+   "art": "an Indian home kitchen at night in deep plum tiles and stainless steel: glass jars with steel screw lids on a steel shelf, a round steel masala dabba with seven coloured spice katoris, a three-tier tiffin carrier with a steel handle, masking-tape labels in marker, steel thalis and tomatoes blurred in the foreground, ladles hanging far behind",
+   "palette": [
+    "#1E1024",
+    "#2E1836",
+    "#C5CBD3",
+    "#F2B705",
+    "#E0402A",
+    "#FF5FA2"
+   ],
+   "hook_type": "interviewer question poured into the frame letter by letter above three labelled glass jars VBAK / MARA / KNA1",
+   "first_frame": "headline 'Transparent, pooled, cluster tables?' filling bottom-up like poured haldi above three glass jars with steel lids on a steel shelf",
+   "asker": "an interviewer at the kitchen table asks; the fresher answers 'you can see its data' with a happy shrug, then facepalms",
+   "breaks": [
+    "the fresher's 'transparent = you can see the data' card is grated away",
+    "ECC cluster BSEG in RFBLG: JOIN not possible (red) vs a transparent table: JOIN works (green)",
+    "how many SAP tables share one database table: 1 / 7 / 3 on the weighing scale"
+   ],
+   "camera": [
+    "slow pull-back from the jars",
+    "drift left to the kitchen table",
+    "swing back to the jars",
+    "slide right to the masala dabba",
+    "rise to the tiffin carrier",
+    "accelerating move to the S/4HANA shelf",
+    "hold on the bonus card",
+    "wide pull-back over the kitchen"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "slow pull-back from the three jars",
+     "from": "jars dolly -0.12",
+     "to": "jars dolly -0.18",
+     "easing": "ease-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "tease",
+     "move": "gentle continued pull-back",
+     "from": "jars dolly -0.18",
+     "to": "jars dolly -0.2 x+20",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "drift left to the kitchen table with a slight roll",
+     "from": "jars",
+     "to": "table x-1350 dolly -0.28 roll 0.7 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "transparent",
+     "move": "swing back right and push in on the jars",
+     "from": "table",
+     "to": "jars y-120 dolly -0.1",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "pooled",
+     "move": "slide right and settle over the open masala dabba",
+     "from": "jars",
+     "to": "dabba x+1550 dolly -0.22 roll -0.6 deg",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "cluster",
+     "move": "rise right to the tiffin carrier",
+     "from": "dabba",
+     "to": "tiffin x+3050 y-320 dolly -0.3",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "count",
+     "move": "accelerating track right to the S/4HANA shelf",
+     "from": "tiffin",
+     "to": "s4 shelf x+4550 dolly -0.18",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "bonus",
+     "move": "locked-off hold",
+     "from": "s4 shelf dolly -0.18",
+     "to": "s4 shelf dolly -0.14",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back drifting left over the whole kitchen",
+     "from": "s4 shelf dolly -0.3",
+     "to": "kitchen x+1800 dolly -1.0",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one steel shelf, the camera travels jars -> table -> jars -> dabba -> tiffin -> S/4HANA shelf",
+    "the dabba lid slides off to reveal the katoris (the pool opens)",
+    "tiffin tiers drop and press together as the data is compressed",
+    "the locked pill grows into the pink bonus card where the BSEG tiffin becomes a jar"
+   ],
+   "typography": "heavy grotesk filling bottom-up like poured spice, key words in pink; mono table names in marker on cream masking tape; small caps steel-shelf captions in haldi yellow",
+   "animations": {
+    "headline_reveal": "each line fills bottom-up as if poured from a steel spoon, grains of haldi falling from the spoon above",
+    "wrong_answer": "the fresher's masking-tape answer card slides into a steel grater and falls out as shreds",
+    "object_entrance": "steel lids spin down and screw onto the jars",
+    "emphasis": "a puff of steam rises around the key comparison",
+    "labels": "masking-tape strips unroll left to right with marker writing",
+    "numbers": "a kitchen weighing-scale readout counts the number of SAP tables per database table"
+   },
+   "scenes": [
+    "hook: three jars VBAK / MARA / KNA1, the interview question",
+    "tease: locked S/4HANA bonus pill",
+    "ask: 'you can see the data' grated away; kitchen analogy",
+    "transparent: own jar, one SAP table = one DB table, same name and fields",
+    "pooled: masala dabba with condition tables A004 / A005 ..., table pool KAPOL",
+    "cluster: tiffin carrier BSEG / BSEC / BSED in RFBLG per document key, compressed; no JOIN in ECC",
+    "count: weighing scale 1 / 7 / 3 tables per DB table",
+    "bonus: S/4HANA converts pools and clusters to transparent; BSEG, CDPOS joinable",
+    "recap: own jar, shared box, tiffin; comment RFBLG; #31 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the wrong 'you can see it' answer is removed first, then each type is shown as a kitchen container and named after the plain idea (own jar = transparent, shared box = table pool, tiffin per key = cluster) / experienced: in ECC BSEG sat in cluster RFBLG with BSEC/BSED, so no JOINs or database views on it; in S/4HANA pooled and cluster tables are converted to transparent tables (BSEG, CDPOS joinable); condition tables A0xx as the pooled example (pool KAPOL in ECC); the 7 katoris in the dabba are an illustration, not the size of a real pool"
+  }
  }
 ]

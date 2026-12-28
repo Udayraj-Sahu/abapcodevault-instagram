@@ -1,0 +1,141 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-29",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The steel kitchen shelf: own jar, shared masala dabba, stacked tiffin carrier",
+    "metaphor": "how SAP keeps a table in the database is how a kitchen stores food: a transparent table is its own labelled jar, a pooled table is one katori in a shared masala dabba (table pool), a cluster table is a stacked tiffin carrier packing related tables per key (cluster RFBLG)",
+    "art": "an Indian home kitchen at night in deep plum tiles and stainless steel: glass jars with steel screw lids on a steel shelf, a round steel masala dabba with seven coloured spice katoris, a three-tier tiffin carrier with a steel handle, masking-tape labels in marker, steel thalis and tomatoes blurred in the foreground, ladles hanging far behind",
+    "palette": [
+      "#1E1024",
+      "#2E1836",
+      "#C5CBD3",
+      "#F2B705",
+      "#E0402A",
+      "#FF5FA2"
+    ],
+    "hook_type": "interviewer question poured into the frame letter by letter above three labelled glass jars VBAK / MARA / KNA1",
+    "first_frame": "headline 'Transparent, pooled, cluster tables?' filling bottom-up like poured haldi above three glass jars with steel lids on a steel shelf",
+    "asker": "an interviewer at the kitchen table asks; the fresher answers 'you can see its data' with a happy shrug, then facepalms",
+    "breaks": [
+      "the fresher's 'transparent = you can see the data' card is grated away",
+      "ECC cluster BSEG in RFBLG: JOIN not possible (red) vs a transparent table: JOIN works (green)",
+      "how many SAP tables share one database table: 1 / 7 / 3 on the weighing scale"
+    ],
+    "camera": [
+      "slow pull-back from the jars",
+      "drift left to the kitchen table",
+      "swing back to the jars",
+      "slide right to the masala dabba",
+      "rise to the tiffin carrier",
+      "accelerating move to the S/4HANA shelf",
+      "hold on the bonus card",
+      "wide pull-back over the kitchen"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-back from the three jars",
+        "from": "jars dolly -0.12",
+        "to": "jars dolly -0.18",
+        "easing": "ease-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "tease",
+        "move": "gentle continued pull-back",
+        "from": "jars dolly -0.18",
+        "to": "jars dolly -0.2 x+20",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "drift left to the kitchen table with a slight roll",
+        "from": "jars",
+        "to": "table x-1350 dolly -0.28 roll 0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "transparent",
+        "move": "swing back right and push in on the jars",
+        "from": "table",
+        "to": "jars y-120 dolly -0.1",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "pooled",
+        "move": "slide right and settle over the open masala dabba",
+        "from": "jars",
+        "to": "dabba x+1550 dolly -0.22 roll -0.6 deg",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "cluster",
+        "move": "rise right to the tiffin carrier",
+        "from": "dabba",
+        "to": "tiffin x+3050 y-320 dolly -0.3",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "count",
+        "move": "accelerating track right to the S/4HANA shelf",
+        "from": "tiffin",
+        "to": "s4 shelf x+4550 dolly -0.18",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "bonus",
+        "move": "locked-off hold",
+        "from": "s4 shelf dolly -0.18",
+        "to": "s4 shelf dolly -0.14",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back drifting left over the whole kitchen",
+        "from": "s4 shelf dolly -0.3",
+        "to": "kitchen x+1800 dolly -1.0",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one steel shelf, the camera travels jars -> table -> jars -> dabba -> tiffin -> S/4HANA shelf",
+      "the dabba lid slides off to reveal the katoris (the pool opens)",
+      "tiffin tiers drop and press together as the data is compressed",
+      "the locked pill grows into the pink bonus card where the BSEG tiffin becomes a jar"
+    ],
+    "typography": "heavy grotesk filling bottom-up like poured spice, key words in pink; mono table names in marker on cream masking tape; small caps steel-shelf captions in haldi yellow",
+    "animations": {
+      "headline_reveal": "each line fills bottom-up as if poured from a steel spoon, grains of haldi falling from the spoon above",
+      "wrong_answer": "the fresher's masking-tape answer card slides into a steel grater and falls out as shreds",
+      "object_entrance": "steel lids spin down and screw onto the jars",
+      "emphasis": "a puff of steam rises around the key comparison",
+      "labels": "masking-tape strips unroll left to right with marker writing",
+      "numbers": "a kitchen weighing-scale readout counts the number of SAP tables per database table"
+    },
+    "scenes": [
+      "hook: three jars VBAK / MARA / KNA1, the interview question",
+      "tease: locked S/4HANA bonus pill",
+      "ask: 'you can see the data' grated away; kitchen analogy",
+      "transparent: own jar, one SAP table = one DB table, same name and fields",
+      "pooled: masala dabba with condition tables A004 / A005 ..., table pool KAPOL",
+      "cluster: tiffin carrier BSEG / BSEC / BSED in RFBLG per document key, compressed; no JOIN in ECC",
+      "count: weighing scale 1 / 7 / 3 tables per DB table",
+      "bonus: S/4HANA converts pools and clusters to transparent; BSEG, CDPOS joinable",
+      "recap: own jar, shared box, tiffin; comment RFBLG; #31 follow line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: Transparent vs Pool vs Cluster",
+  "bonus_tease": "Stay till the bonus: it's the S/4HANA line that sounds senior.",
+  "bonus": "In S/4HANA, pooled and cluster tables are converted to transparent tables: BSEG and CDPOS are normal tables now and can be joined. 'BSEG can't be joined' is an ECC answer."
+}
