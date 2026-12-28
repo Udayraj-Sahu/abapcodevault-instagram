@@ -49,6 +49,8 @@ Then: what a junior checks first (and why it misses), the real cause, how a seni
 13. Transport imported, change still not in production. Cause: SO10 texts / client-dependent customizing travel separately
 14. Form prints in the wrong language for one customer. Cause: language comes from the partner / output, not SY-LANGU
 15. Appended a field to VBAK, but the Fiori app doesn't show it. Cause: S/4 apps read CDS views; extend the view, not just the table
+16. (added 29 Dec 2026, list was used up) Yen amounts show 100x too small in a Z report. Cause: CURR fields always store 2 decimals, TCURX holds the real decimals (JPY 0, KWD 3); print with WRITE ... CURRENCY / ALV currency field; BAPIs via CURRENCY_AMOUNT_SAP_TO_BAPI
+Next free items (add more real project cases here before using them): 11 still needs a verified cause.
 
 ## B. Debugging & performance (18:30)
 Hook: a real situation, e.g. "You can't start this program, but you must debug it."

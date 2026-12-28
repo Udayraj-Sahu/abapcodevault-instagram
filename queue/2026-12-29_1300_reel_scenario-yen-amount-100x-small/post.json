@@ -1,0 +1,131 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-29",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The airport forex counter at night: a price-tag gun that always prints two decimals",
+    "metaphor": "SAP's CURR field is a price-tag gun that always puts a dot before the last two digits; TCURX is the cabinet that knows each currency's real decimals; the currency key is the luggage tag that tells which drawer to read",
+    "art": "a night-time airport terminal: tall glass panels with runway lights far behind, an amber forex rate board, a yellow currency-exchange counter, a yellow price-tag gun printing a white tag, a steel drawer cabinet with notes fanning out, an SAP report screen, waiting-area seats blurred in the foreground",
+    "palette": [
+      "#0D1117",
+      "#1B222C",
+      "#FFB000",
+      "#FFD23F",
+      "#8EC9E8",
+      "#2BB673"
+    ],
+    "hook_type": "interviewer question over a forex board where JPY shows 10.00 in flashing red next to INR and USD 1,000.00",
+    "first_frame": "amber forex rate board: INR 1,000.00, USD 1,000.00, JPY 10.00 in red with 'should be 1,000', headline words riding in on a baggage belt",
+    "asker": "an interviewer at the exchange counter asks; the fresher across the counter shrugs, then facepalms",
+    "breaks": [
+      "the fresher's 'wrong exchange rate' answer goes through the X-ray scanner and is rejected",
+      "typed 1000 JPY, the price gun prints the stored value 10.00",
+      "raw value printed (red 10.00) vs printed with the currency key (green 1,000 JPY)"
+    ],
+    "camera": [
+      "slow pull-back from the rate board",
+      "pan left to the exchange counter",
+      "long glide right to the price gun",
+      "rise to the decimals cabinet",
+      "track right to the report screen",
+      "hold on the bonus card",
+      "wide pull-back over the terminal"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow pull-back from the rate board",
+        "from": "board dolly +0.05",
+        "to": "board dolly -0.12",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "continued gentle pull-back",
+        "from": "board dolly -0.12",
+        "to": "board dolly -0.16",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "pan left and down to the exchange counter with a slight counter-roll",
+        "from": "board",
+        "to": "counter x-1300 dolly -0.28 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "long glide right past the board to the price gun",
+        "from": "counter",
+        "to": "gun x+1500 dolly -0.2 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "rise and settle on the TCURX cabinet",
+        "from": "gun",
+        "to": "cabinet x+3000 y-260 dolly -0.28",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "track right and up to the report screen",
+        "from": "cabinet",
+        "to": "screen x+4500 y-420 dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "bonus",
+        "move": "locked-off hold with a slow push",
+        "from": "screen dolly -0.2",
+        "to": "screen dolly -0.14",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back drifting left over the whole terminal",
+        "from": "screen dolly -0.3",
+        "to": "terminal x+1800 dolly -1.0",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one terminal, the camera travels board -> counter -> price gun -> cabinet -> report screen",
+      "the stored 10.00 tag becomes the red JPY row on the report",
+      "the note counter counts up to 1000 as the row turns green",
+      "the locked pill grows into the yellow bonus card"
+    ],
+    "typography": "heavy grotesk words with soft drop shadows riding a baggage belt, key words in yellow; amber mono digits on black boards; white luggage tags with a yellow strip and elastic loop",
+    "animations": {
+      "headline_reveal": "each headline word rides in on a moving baggage conveyor belt from the right and bumps into its place",
+      "wrong_answer": "the fresher's answer card rides through an X-ray scanner, the screen flashes red, and it tips off the belt into a bin",
+      "object_entrance": "TCURX drawers slide out and coloured notes fan out of each drawer",
+      "emphasis": "a red scanner laser sweeps across the key token and leaves it yellow",
+      "labels": "white luggage tags with a yellow strip and an elastic loop pop in",
+      "numbers": "a note-counting machine's green LED counts up to the real amount"
+    },
+    "scenes": [
+      "hook: forex board with JPY 10.00 instead of 1,000",
+      "tease: locked senior bonus pill",
+      "ask: wrong exchange rate rejected by the X-ray; price tag gun analogy",
+      "break: CURR always 2 decimals; typed 1000 JPY stored as 10.00",
+      "term: TCURX cabinet JPY 0 / KWD 3 / not listed = 2; currency key; raw vs with currency key",
+      "fix: WRITE ... CURRENCY, ALV cfieldname; report shows 1,000 JPY",
+      "bonus: never * 100; CURRENCY_AMOUNT_SAP_TO_BAPI reads TCURX",
+      "recap: stored with 2 decimals, read with the currency; comment TCURX; #30 follow line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: Yen Amount 100x Too Small",
+  "bonus_tease": "Stay for the end: it stops the same bug in your BAPI calls.",
+  "bonus": "Never fix it by multiplying by 100 (KWD has 3 decimals, JPY 0). For BAPIs convert with CURRENCY_AMOUNT_SAP_TO_BAPI: it reads TCURX for you, 10.00 stored -> 1000 JPY."
+}

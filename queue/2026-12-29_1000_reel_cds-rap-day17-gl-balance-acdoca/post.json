@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-29",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "hidden_cost",
+  "creative": {
+    "concept": "The munim's two khata books: one universal journal, the same posting written once per ledger",
+    "metaphor": "ACDOCA is the shop's one journal desk; the leading ledger 0L and a parallel ledger 2L are two khata books carrying the same entry; adding both books doubles the balance, filtering one book gives the truth",
+    "art": "an old trading house at night in indigo-dyed cloth and wood: a long wooden desk, an adding machine printing on a cream paper tape, indigo cloth-bound ledger books with brass title plates, a chalk slate in a wooden frame, a floor cushion where the munim sits, brass lamps blurred in the foreground",
+    "palette": [
+      "#0E1530",
+      "#24356E",
+      "#F4ECD8",
+      "#C2452D",
+      "#D9A441",
+      "#B7F34A"
+    ],
+    "hook_type": "hidden cost: a nib writes 'This SUM doubles your G/L balance' over an adding-machine tape printing 20,00,000 in red",
+    "first_frame": "cream paper headline being written by a fountain-pen nib over an adding machine whose tape shows BALANCE 20,00,000 ? in red",
+    "asker": "a curious fresher on the floor cushion: 'Why is my balance exactly double?', answered by the old munim (accountant)",
+    "breaks": [
+      "sum of the amount per account with no filter: the tape prints 10,00,000 + 10,00,000 = 20,00,000",
+      "the same Bank 10,00,000 entry in two books, 0L and 2L",
+      "without the ledger filter (red: 20 lakh, both books) vs with where rldnr = '0L' (green: 10 lakh)"
+    ],
+    "camera": [
+      "slow settle on the adding machine",
+      "drift left to the floor cushion",
+      "swing back to the tape",
+      "glide right to the ledger shelf",
+      "accelerating track to the slate",
+      "hold under the bonus card",
+      "wide pull-back over the desk"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "slow settle down onto the adding machine",
+        "from": "tape dolly -0.22 roll -0.5 deg",
+        "to": "tape dolly -0.1",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny lateral creep left",
+        "from": "tape dolly -0.1",
+        "to": "tape x-30 dolly -0.07",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "drift left along the desk to the floor cushion with a slight roll",
+        "from": "tape",
+        "to": "gaddi x-1250 dolly -0.3 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "swing back right and push in on the printing tape",
+        "from": "gaddi",
+        "to": "tape dolly -0.16",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "glide right and rise to the two ledger books with a counter-roll",
+        "from": "tape",
+        "to": "shelf x+1650 y-120 dolly -0.24 roll -0.7 deg",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "fix",
+        "move": "accelerating track right to the slate, ending close",
+        "from": "shelf",
+        "to": "slate x+3250 dolly -0.06",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "bonus",
+        "move": "locked-off hold with a slight push",
+        "from": "slate dolly -0.06",
+        "to": "slate dolly -0.02",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back drifting left over the whole desk",
+        "from": "slate dolly -0.3",
+        "to": "desk x+1200 dolly -0.95",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one long desk, the camera travels tape -> cushion -> tape -> ledger shelf -> slate",
+      "the red doubled total is rubbed out by an eraser and reprinted in green",
+      "the closed books drop and flip open into the two ledgers",
+      "the locked pill grows into the brass bonus card"
+    ],
+    "typography": "heavy grotesk written on cream paper strips with a brick-red margin line, key words in brick red; chalk-slate code in mono with brass table/field names and lime literals; brown paper tags with a punched hole",
+    "animations": {
+      "headline_reveal": "a fountain-pen nib writes each headline line from left to right, the ink revealed behind the moving nib",
+      "wrong_answer": "the doubled total 20,00,000 is rubbed out by a block eraser moving back and forth, pink crumbs falling",
+      "object_entrance": "indigo ledger books drop flat onto the shelf and their covers flip open to the pages",
+      "emphasis": "a red pencil draws a circle around the key token (0L, hsl)",
+      "labels": "brown paper tags hanging on a string with a punched hole swing down into place",
+      "numbers": "an adding machine prints the amounts on a paper tape character by character"
+    },
+    "scenes": [
+      "hook: adding-machine tape shows the doubled balance 20,00,000",
+      "tease: locked senior bonus pill",
+      "ask: fresher asks why exactly double; shopkeeper with two books",
+      "break: ACDOCA = universal journal; sum per account prints 10 + 10 = 20 lakh",
+      "term: the same posting in ledger 0L and 2L; RLDNR = ledger; without vs with filter",
+      "fix: CDS view entity on ACDOCA, where rldnr = '0L', sum( hsl ) group by; eraser, 10 lakh",
+      "bonus: never sum TSL (mixed currencies), HSL = company code currency",
+      "recap: one journal, many ledgers; comment RLDNR; Day 18 follow line"
+    ]
+  },
+  "series_day": 17,
+  "yt_title": "SAP CDS: G/L Balance from ACDOCA (Ledger 0L)",
+  "bonus_tease": "Wait for the bonus: the one column that mixes rupees and dollars.",
+  "bonus": "Never sum TSL: it is in each document's own currency, so rupees and dollars get added together. HSL is always the company code currency (RHCUR)."
+}

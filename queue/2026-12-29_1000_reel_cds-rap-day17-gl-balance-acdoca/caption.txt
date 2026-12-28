@@ -1,0 +1,17 @@
+This SUM doubles your G/L balance: G/L balance from ACDOCA in a CDS view (SAP S/4HANA)
+
+Day 17 of CDS & RAP Mastery.
+
+In S/4HANA every posting lands in one table, ACDOCA, the Universal Journal. Sum the amount per account and the balance can come out exactly double. Like a shopkeeper who writes every sale in two books: ACDOCA keeps one row per ledger, so with a parallel ledger (e.g. 2L) the same posting is there twice.
+
+1. The ledger column is RLDNR; the leading ledger is 0L
+2. Filter it: where rldnr = '0L'
+3. sum( hsl ) group by rbukrs, gjahr, racct, rhcur (company code, fiscal year, account, currency)
+
+Senior bonus: never sum TSL. It is each document's own currency, so rupees and dollars get added together. HSL is always the company code currency.
+
+Which field holds the ledger? Comment it, and send this to a friend learning S/4HANA.
+
+Day 18 tomorrow at 10 AM: composite views. Follow so you don't miss it.
+
+#sapabap #cdsviews #s4hana #sapfico #abapdeveloper

@@ -1,0 +1,17 @@
+Interviewer asks: yen amounts show 100 times too small. Why? (SAP ABAP currency decimals, TCURX)
+
+SAP interview questions, number 29.
+
+"Wrong exchange rate" is the wrong answer: nothing was converted. SAP amount fields (type CURR) always have 2 decimals, like a price tag gun that always puts a dot before the last two digits. Yen has no decimals, so 1000 JPY is stored as 10.00.
+
+1. The real decimals per currency are in table TCURX (JPY 0, KWD 3; a currency not listed has 2)
+2. Every amount field points to its currency field: the currency key (WAERS)
+3. Never print the raw value: WRITE amount CURRENCY waers, or set the ALV column's currency field (fieldcat CFIELDNAME)
+
+Senior bonus: never fix it by multiplying by 100. For BAPIs use CURRENCY_AMOUNT_SAP_TO_BAPI: it reads TCURX for you.
+
+Which table holds currency decimals? Comment it, and send this to someone with an SAP interview this week.
+
+Question 29 of 100 SAP interview questions. Follow so you don't miss number 30.
+
+#sapabap #sapinterview #abapdeveloper #sapfico #saptips
