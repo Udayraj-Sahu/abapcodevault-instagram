@@ -1,0 +1,17 @@
+SAP background job shows the same old date every day: the variant fix
+
+SAP interview question 31: "Your daily job shows the same old date. Why?" The code says DEFAULT sy-datum, run by hand it shows today, but the job prints 1 December every morning. Most freshers blame the server clock.
+
+1. A job runs with a variant: saved selection-screen values (the paper boy's order slip)
+2. DEFAULT only fills an empty screen; a value saved in the variant always wins
+3. Fix: SE38 > Variants > Attributes, selection variable D (dynamic date calculation) for the date field, then pick Current date
+
+Interview bonus: for a value many jobs share, use type T. It reads a row in table TVARVC (maintained in STVARV): change one row, every job follows.
+
+Comment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.
+
+Send this to a friend with an SAP interview this week.
+
+Question 31 of 100 SAP interview questions. Follow so you don't miss number 32.
+
+#sapabap #sapinterview #abapdeveloper #sapbasis #s4hana

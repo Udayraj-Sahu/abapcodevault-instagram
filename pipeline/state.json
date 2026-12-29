@@ -242,7 +242,8 @@
     "Scenario (interview-style #29): yen amounts 100x too small (price-tag gun: CURR always 2 decimals, 1000 JPY stored as 10.00, TCURX JPY 0 / KWD 3, currency key WAERS, WRITE ... CURRENCY, ALV cfieldname; bonus never * 100, CURRENCY_AMOUNT_SAP_TO_BAPI)",
     "Debug #11: ST12 one trace for ABAP + SQL (night highway: truck driving = ABAP, toll gates = DB; Current Mode, tick ABAP + SQL trace; 12% vs 88% split, SQL summary; trap run twice, first run fills buffers; bonus For a Schedule traces a job, ST-A/PI add-on)",
     "Interview #30: transparent vs pooled vs cluster tables (kitchen: own jar = transparent, masala dabba = table pool KAPOL with condition tables A004..., tiffin per key = cluster RFBLG with BSEG/BSEC/BSED, no JOIN in ECC; bonus S/4HANA converts pools + clusters to transparent, BSEG/CDPOS joinable)",
-    "CDS & RAP Day 18: composite views (street pole wire tangle vs meter boxes + distribution board: basic view reads one table once, composite view = a view built on views, ZI_SalesOrderOverview from ZI_SalesOrder + _Customer, orders only rule fixed once; bonus to-many path multiplies rows)"
+    "CDS & RAP Day 18: composite views (street pole wire tangle vs meter boxes + distribution board: basic view reads one table once, composite view = a view built on views, ZI_SalesOrderOverview from ZI_SalesOrder + _Customer, orders only rule fixed once; bonus to-many path multiplies rows)",
+    "Scenario (interview-style #31): daily job shows the same old date (5 AM newspaper depot: the variant = the paper boy's order slip with a saved date 01.12.2026; DEFAULT sy-datum only fills an empty screen, the saved value wins; fix: variant attributes, selection variable D dynamic date, Current date; bonus type T reads TVARVC / STVARV, one row drives many jobs)"
   ],
   "recent_formats": {
     "reel": [
@@ -2490,7 +2491,7 @@
       "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
     },
     "scenario": {
-      "next": 17,
+      "next": 18,
       "skipped": [
         {
           "item": 11,
@@ -2506,7 +2507,7 @@
     "decode": {
       "next": 6
     },
-    "interview_num": 31,
+    "interview_num": 32,
     "debug_num": 12,
     "part2_done": [],
     "char_upgrade_progress": "step 4 part 1 done 29 Dec 2026: Indian skin tones (wheatish to deep brown), mostly black / dark-brown hair (1 in 9 keeps the old palette), office ID lanyard on office roles; left for step 4: saree drape and dupatta"

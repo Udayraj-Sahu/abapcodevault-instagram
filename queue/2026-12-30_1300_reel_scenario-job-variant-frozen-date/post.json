@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-30",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The 5 AM newspaper depot: the job is the morning press, the variant is the paper boy's order slip that still asks for the 1 December edition",
+    "metaphor": "a background job = the press that runs every morning; the variant = the order slip with saved values; a fixed date on the slip = asking for the 1 December paper forever; selection variable D current date = the slip says 'today's paper'; TVARVC = one master slip tied to many bundles",
+    "art": "a dark forest-green newspaper depot before dawn: corrugated wall, a steel press with a turning cylinder and a roller conveyor, newsprint front pages dropping onto a stack, a red tear-off calendar losing its pages, a cork clipboard with the order slip, twine-tied bundles hanging from a rack, blurred paper stacks in the foreground",
+    "palette": [
+      "#0F2A22",
+      "#173A2F",
+      "#EFEADF",
+      "#7CB8FF",
+      "#C23B2E",
+      "#45D483"
+    ],
+    "hook_type": "interviewer question; frame 0 is the conflict: a front page 'Stuck on 1 December. Every single day.' over the press printing 01.12.2026",
+    "first_frame": "the press already turning and papers dropping with 01.12.2026 in red, one big newsprint line in the centre",
+    "asker": "an interviewer at the depot desk asks why the daily job shows the same date; the fresher answers 'the server clock is wrong'",
+    "breaks": [
+      "the code says DEFAULT today but the job prints 01.12.2026 every morning while the tear-off calendar runs to 30",
+      "without (DEFAULT only fills an empty screen, red) vs with (the variant value always wins, green)"
+    ],
+    "camera": [
+      "settle down from close on the press",
+      "glide left to the interviewer's desk",
+      "swing back to the press as the calendar tears",
+      "rise right to the order slip",
+      "pull back from the slip",
+      "creep in for the stamp",
+      "track right to the bundle rack",
+      "wide pull-back over the depot"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "settle down and back from close on the press with a slight roll",
+        "from": "press x+60 y-200 dolly 0.04 roll -0.6 deg",
+        "to": "press dolly -0.12",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny backward creep",
+        "from": "press dolly -0.12",
+        "to": "press dolly -0.16",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "glide left along the floor to the interviewer's desk",
+        "from": "press",
+        "to": "desk x-1350 dolly -0.22 roll 0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "swing back right to the press and calendar, then accelerate right to the order slip",
+        "from": "desk",
+        "to": "slip x+1450 dolly -0.2",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "pull back slightly from the slip",
+        "from": "slip dolly -0.14",
+        "to": "slip dolly -0.26",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "fix",
+        "move": "creep in on the slip for the stamp",
+        "from": "slip dolly -0.3",
+        "to": "slip dolly -0.08",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "bonus",
+        "move": "track right to the bundle rack",
+        "from": "slip",
+        "to": "rack x+2800 dolly -0.3",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over the whole depot",
+        "from": "rack dolly -0.26",
+        "to": "depot x+700 dolly -1.0",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one depot floor, the camera travels press -> desk -> press -> slip -> rack",
+      "the fresher's answer strip folds twice and is tossed onto the pile",
+      "the red 01.12.2026 on the slip is covered by TODAY (D) and the front page flips to 30.12.2026",
+      "the locked pill grows into the sky-blue bonus card"
+    ],
+    "typography": "heavy grotesk printed on newsprint strips with brick-red key words and a serif masthead; SAP attribute table in a light GUI panel with mono values; labels on twine-tied bundle tags",
+    "animations": {
+      "headline_reveal": "a steel press roller rolls left to right across each line and leaves it printed behind it",
+      "wrong_answer": "the fresher's answer printed on a newspaper strip folds in half twice and is tossed in an arc onto the bundle pile",
+      "object_entrance": "front pages drop off the conveyor one by one and stack with a small tilt",
+      "emphasis": "a blue rubber TODAY stamp thumps down and leaves its mark",
+      "labels": "twine-tied bundle tags drop in on two strings",
+      "numbers": "a red tear-off calendar loses its pages 01 -> 30 while the printed date stays 01.12.2026"
+    },
+    "scenes": [
+      "hook: press prints 01.12.2026, big line Stuck on 1 December",
+      "tease: locked interview bonus pill",
+      "ask: interviewer asks; code says DEFAULT today; fresher: server clock is wrong, strip folded and tossed",
+      "break: by hand today, as a job 1 Dec; variant = saved screen values = order slip; calendar tears to 30",
+      "term: DEFAULT only fills an empty screen vs the variant value always wins",
+      "fix: variant attributes, selection variable D dynamic date, Current date; TODAY stamp",
+      "bonus: type T reads TVARVC, change one row in STVARV, every job follows",
+      "recap: a variant saves values, not today; Comment INTERVIEW; Question 31 follow line"
+    ]
+  },
+  "yt_title": "SAP Background Job Shows Old Date: Variant Fix",
+  "bonus_tease": "And stay for the end: one trick fixes fifty jobs at once.",
+  "bonus": "For a value many jobs share, use selection variable type T: it reads a row in table TVARVC (maintained in STVARV). Change that one row and every variant that points to it follows.",
+  "comment_keyword": "INTERVIEW"
+}

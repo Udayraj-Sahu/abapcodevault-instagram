@@ -50,6 +50,7 @@ Then: what a junior checks first (and why it misses), the real cause, how a seni
 14. Form prints in the wrong language for one customer. Cause: language comes from the partner / output, not SY-LANGU
 15. Appended a field to VBAK, but the Fiori app doesn't show it. Cause: S/4 apps read CDS views; extend the view, not just the table
 16. (added 29 Dec 2026, list was used up) Yen amounts show 100x too small in a Z report. Cause: CURR fields always store 2 decimals, TCURX holds the real decimals (JPY 0, KWD 3); print with WRITE ... CURRENCY / ALV currency field; BAPIs via CURRENCY_AMOUNT_SAP_TO_BAPI
+17. (added 30 Dec 2026, list was used up) The daily job shows the same old date every morning; the code says DEFAULT sy-datum. Cause: the job's variant saved a fixed date, and a saved value beats DEFAULT. Fix: variant attributes, selection variable D (dynamic date calculation), Current date. Experienced: type T reads one row of TVARVC (STVARV) for values many jobs share
 Next free items (add more real project cases here before using them): 11 still needs a verified cause.
 
 ## B. Debugging & performance (18:30)
