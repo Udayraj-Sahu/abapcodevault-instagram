@@ -98,13 +98,21 @@ def load_rules():
     for k in cfg["keywords"]:
         pats = [re.compile(r"(?<![A-Za-z0-9])" + re.escape(m) + r"(?![A-Za-z0-9])", re.I) for m in k["match"]]
         rules.append((pats, k["dm"]))
+    global FALLBACK_DM
+    FALLBACK_DM = cfg.get("fallback_dm") or None
     return rules, cfg.get("public_replies") or ["Sent it to your DMs!"]
+
+
+FALLBACK_DM = None
 
 
 def match(text, rules):
     for pats, dm in rules:
         if any(p.search(text or "") for p in pats):
             return dm
+    # any other comment (emojis, "nice", questions...) gets the general DM, if configured
+    if FALLBACK_DM and (text or "").strip():
+        return FALLBACK_DM
     return None
 
 

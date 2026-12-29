@@ -1,5 +1,5 @@
 {
-  "_help": "Comment-to-DM rules (scripts/comment_dm.py). A comment matching any word in 'match' (whole word, any case) gets that 'dm' by private reply, then one of 'public_replies' under the comment. First matching rule wins, so put specific words first.",
+  "_help": "Comment-to-DM rules (scripts/comment_dm.py). A comment matching any word in 'match' (whole word, any case) gets that 'dm' by private reply, then one of 'public_replies' under the comment. First matching rule wins, so put specific words first. Comments that match no rule (emojis, 'nice', questions) get 'fallback_dm'. Remove 'fallback_dm' to ignore them.",
   "keywords": [
     {
       "match": [
@@ -12,10 +12,12 @@
     {
       "match": [
         "SD",
+        "DECODE",
+        "DECODER",
+        "DECODED",
         "T-code",
         "TCODE",
-        "TCODES",
-        "DECODER"
+        "TCODES"
       ],
       "dm": "Hey! 👋 Here's your free SD T-code Decoder:\n\nhttps://abapcodevault.gumroad.com/l/sd-tcode-decoder\n\nEnter ₹0 at checkout and it downloads instantly. Learn 6 German words and 3 number rules, then read any SD T-code yourself. Try the 10-code self-test at the end 🔥\n\nMore free stuff: https://abapcodevault.gumroad.com/resources"
     },
@@ -71,5 +73,6 @@
     "Sent! 📩 Look in your message requests if it's not in your inbox.",
     "Done, it's in your DMs 🚀",
     "Sent to your inbox 📩 Happy learning!"
-  ]
+  ],
+  "fallback_dm": "Hey! 👋 Thanks for the comment 🙌\n\nHere are all our ABAP PDFs, free ones included:\nhttps://abapcodevault.gumroad.com/resources\n\nStep-by-step series (₹99 per part, free previews):\nSE11: https://abapcodevault.gumroad.com/l/se11-free-preview\nCDS: https://abapcodevault.gumroad.com/l/cds-free-preview\n\nEnter ₹0 at checkout for any free PDF. Happy learning 🚀"
 }
