@@ -244,7 +244,8 @@
     "Interview #30: transparent vs pooled vs cluster tables (kitchen: own jar = transparent, masala dabba = table pool KAPOL with condition tables A004..., tiffin per key = cluster RFBLG with BSEG/BSEC/BSED, no JOIN in ECC; bonus S/4HANA converts pools + clusters to transparent, BSEG/CDPOS joinable)",
     "CDS & RAP Day 18: composite views (street pole wire tangle vs meter boxes + distribution board: basic view reads one table once, composite view = a view built on views, ZI_SalesOrderOverview from ZI_SalesOrder + _Customer, orders only rule fixed once; bonus to-many path multiplies rows)",
     "Scenario (interview-style #31): daily job shows the same old date (5 AM newspaper depot: the variant = the paper boy's order slip with a saved date 01.12.2026; DEFAULT sy-datum only fills an empty screen, the saved value wins; fix: variant attributes, selection variable D dynamic date, Current date; bonus type T reads TVARVC / STVARV, one row drives many jobs)",
-    "Decode EP6: purchasing tables (a letter to the supplier: EK Einkauf + KO Kopf = EKKO header/envelope, PO Position = EKPO item, ET Einteilung = EKET delivery dates, BE Bestellentwicklung = EKBE PO history, BAN Banf = EBAN purchase requisition, KN Kontierung = EKKN; bonus EKKO-BSTYP F Bestellung / K Kontrakt / L Lieferplan / A Anfrage)"
+    "Decode EP6: purchasing tables (a letter to the supplier: EK Einkauf + KO Kopf = EKKO header/envelope, PO Position = EKPO item, ET Einteilung = EKET delivery dates, BE Bestellentwicklung = EKBE PO history, BAN Banf = EBAN purchase requisition, KN Kontierung = EKKN; bonus EKKO-BSTYP F Bestellung / K Kontrakt / L Lieferplan / A Anfrage)",
+    "Interview #32: SELECT SINGLE vs UP TO 1 ROWS (school assembly: full key = roll call, exactly one row; no full key = anyone from class 7, any row; newest order = ORDER BY erdat DESCENDING, vbeln DESCENDING ... UP TO 1 ROWS / ENDSELECT; bonus HANA has no default order, works in testing, fails in production)"
   ],
   "recent_formats": {
     "reel": [
@@ -865,6 +866,10 @@
       {
         "date": "2026-12-29",
         "note": "Main run 02:07. Insights not refreshed since 28 Dec 01:23 (latest.json): no reel with 10K+ views in the last 3 days, so no Part 2 tonight; 27 Dec reels after ~1 day: CDS day15 VDM 1,778, debug LOOP WHERE 1,697, interview search help 1,674, scenario wrong-language form 523 (scenario keeps trailing even as an interview question). Decision: keep the four slots. Scenario list A was used up (next = 16, item 11 still unverified), so item 16 (yen 100x too small) was added to TOPIC_PILLARS.md. Today: CDS Day 17 G/L balance from ACDOCA (munim's two khata books), 13:00 interview-style #29 yen amounts 100x too small (airport forex counter), 18:30 debug #11 ST12 one trace (night highway; slot1830 = debug, next = decode), 21:15 interview #30 transparent / pooled / cluster tables (steel kitchen shelf)."
+      },
+      {
+        "date": "2026-12-30",
+        "note": "Main run 02:07. Insights not refreshed since 29 Dec 05:53 (latest.json): no reel with 10K+ views in the last 3 days, so no Part 2 tonight; 28 Dec reels after ~1 day: scenario VBAK field missing in Fiori 1,812 (best 13:00 in a week, the interview-style hook helps), interview PBO/PAI 1,751, CDS day16 1,548, decode EP5 1,413, but skip rates stay 76-85%. Decision: keep the four slots; first night of the FIRST SECOND rules (conflict + one big centred line in frame 0, series tag and bonus pill only after 2 s, voice from 0.0 s) and comment_dm.json keyword asks (CDS / INTERVIEW / DECODE). Scenario list A was used up again, item 17 (job variant with a saved date) added to TOPIC_PILLARS.md. Today: CDS Day 18 composite views (street pole wire tangle -> meter boxes + distribution board), 13:00 interview-style #31 daily job shows the same old date (newspaper depot, variant = order slip, selection variable D), 18:30 decode EP6 purchasing tables EKKO/EKPO/EKET/EKBE/EBAN/EKKN (letter to the supplier; slot1830 = decode, next = debug), 21:15 interview #32 SELECT SINGLE vs UP TO 1 ROWS (school assembly)."
       }
     ],
     "story": {
@@ -2508,7 +2513,7 @@
     "decode": {
       "next": 7
     },
-    "interview_num": 32,
+    "interview_num": 33,
     "debug_num": 12,
     "part2_done": [],
     "char_upgrade_progress": "step 4 part 1 done 29 Dec 2026: Indian skin tones (wheatish to deep brown), mostly black / dark-brown hair (1 in 9 keeps the old palette), office ID lanyard on office roles; left for step 4: saree drape and dupatta"

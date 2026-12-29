@@ -91,6 +91,7 @@ function bonusCard(g, t) {
   const k = at(C.s7, 0.6)(t); if (k <= 0) return; g.save(); g.globalAlpha = clamp(k * 2); const s = back(clamp(k), 1.4); g.translate(CX, 880); g.scale(s, s); g.translate(-CX, -880);
   lift(g, 20, 0.5); g.fillStyle = VIO; rr(g, 50, 520, 980, 760, 22); g.fill(); flat(g); g.fillStyle = PAPER; rr(g, 64, 534, 952, 732, 16); g.fill();
   txt(g, 'SENIOR BONUS', CX, 590, 32, { color: VIO2, align: 'center', wt: 900, ls: 4 }); txt(g, 'EKKO-BSTYP: which letter?', CX, 660, 50, { color: INK, align: 'center', wt: 900 });
+  if (t < (C.fW ?? 99)) { g.save(); g.globalAlpha = 1 - seg(t, C.fW - 0.3, C.fW); txt(g, 'One header table,', CX, 860, 56, { color: INK, align: 'center', wt: 900 }); txt(g, 'four kinds of document', CX, 940, 56, { color: VIO2, align: 'center', wt: 900 }); g.restore(); }
   [['F', 'Bestellung', 'purchase order', 'fW'], ['K', 'Kontrakt', 'contract', 'kW'], ['L', 'Lieferplan', 'scheduling agreement', 'lW'], ['A', 'Anfrage', 'request for quotation', 'aW']].forEach(([c, de, en, w], i) => {
     const a = at(C[w], 0.4)(t); if (a <= 0) return; const yy = 760 + i * 120; g.save(); g.globalAlpha = clamp(a * 3); g.translate((1 - eo(a)) * 300, 0);
     g.fillStyle = VIO2; rr(g, 110, yy - 46, 100, 92, 12); g.fill(); txt(g, c, 160, yy, 56, { color: PAPER, align: 'center', wt: 900, fam: 'JBMono' });
@@ -124,6 +125,7 @@ function draw(g, t) {
   // ───── screen layer ─────
   bigLine(g, t);
   if (t < 2.0) {}
+  else if (t < C.s2) pocket(g, ['EKKO = 2 German', 'words. Watch.'], 470, 70, t, 2.0, ['german']);
   else if (t < C.s3) pocket(g, ['Bonus at the end:', 'PO or contract?', 'one field says'], 470, 62, t, Math.max(2.0, C.s2), ['contract']);
   else if (t < C.s4) { pocket(g, ['Why EKKO', 'for a purchase order?'], 470, 70, t, C.s3, ['ekko']); label(g, CX, 1190, 'A letter to your supplier', 'envelope = who + when · page = what', at(C.letW - 0.1)(t)); }
   else if (t < C.s5) { pocket(g, ['Don\u2019t memorise.', 'Decode.'], 470, 80, t, C.s4, ['decode']); letterbox(g, t); }

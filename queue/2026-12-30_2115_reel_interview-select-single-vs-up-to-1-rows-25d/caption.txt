@@ -1,0 +1,17 @@
+SAP ABAP interview: SELECT SINGLE vs SELECT UP TO 1 ROWS
+
+SAP interview question 32. Most freshers say they're the same: both give one row. Then the report shows a customer's oldest order as the latest.
+
+1. SELECT SINGLE = the roll call: use it with the full key, so only one row can match
+2. Without the full key you get any matching row (anyone from class 7, step out)
+3. One of many (the newest order)? ORDER BY erdat DESCENDING, vbeln DESCENDING ... UP TO 1 ROWS, then ENDSELECT
+
+Interview bonus: SAP HANA has no default row order. Without ORDER BY the row can change from run to run: works in testing, fails in production.
+
+Send this to a friend with an SAP interview this week.
+
+Comment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.
+
+Question 32 of 100 SAP interview questions. Follow so you don't miss number 33.
+
+#sapabap #abapinterview #sapinterview #abapdeveloper #s4hana

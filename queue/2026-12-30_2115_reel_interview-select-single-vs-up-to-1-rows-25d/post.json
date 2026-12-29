@@ -1,0 +1,133 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-30",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The school assembly: database rows are students holding order placards; SELECT SINGLE with the full key is a roll call, without it is 'anyone from class 7?', UP TO 1 ROWS + ORDER BY lines them up first",
+    "metaphor": "VBAK rows = students in the morning assembly each holding an order number and date; the full key = a roll number (exactly one steps out); no full key = whoever is closest (random); ORDER BY = lining up by date so the first in line is the newest",
+    "art": "a teal school courtyard in the morning: sand ground with brick-pattern marks, a building railing and classroom windows with red bunting, students in white and pale-blue shirts with red ties holding cream placards, a black microphone stand, a wooden desk for the interviewer, blurred wooden benches in the foreground",
+    "palette": [
+      "#0F3B3E",
+      "#165257",
+      "#E7D7B5",
+      "#FFF8EA",
+      "#FF4D4D",
+      "#3FD68A"
+    ],
+    "hook_type": "interviewer question; frame 0 is the conflict: 'It picked the OLDEST order.' over the assembly where the 2025 order steps out in red",
+    "first_frame": "the assembly with the student holding 4711 \u00b7 03.02.2025 stepped forward in red, the camera already pulling back, one big two-line statement in the centre",
+    "asker": "an interviewer at a wooden desk asks SELECT SINGLE or UP TO 1 ROWS; the fresher says 'they're the same'",
+    "breaks": [
+      "the report shows the customer's oldest order 4711 \u00b7 03.02.2025 as the latest",
+      "anyone from class 7: a random student steps out each moment",
+      "full key = exactly one row (green) vs no full key = any matching row (red)",
+      "bonus: run 1 in testing returns the newest order, run 2 in production returns the oldest"
+    ],
+    "camera": [
+      "pull back over the assembly",
+      "glide left to the interviewer's desk",
+      "swing back wide over the rows",
+      "push right to the microphone for the roll call",
+      "glide right to the sorted line",
+      "drift wide for the bonus",
+      "wide pull-back over the school ground"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "pull back over the assembly with a slight roll",
+        "from": "yard x-160 dolly -0.22 roll -0.6 deg",
+        "to": "yard x-40 dolly -0.36",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "slow backward creep",
+        "from": "yard dolly -0.36",
+        "to": "yard dolly -0.4",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "glide left to the interviewer's desk with a counter-roll",
+        "from": "yard",
+        "to": "desk x-1450 dolly -0.2 roll 0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "swing back wide over the rows",
+        "from": "desk",
+        "to": "yard x+40 dolly -0.46",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "accelerating push right to the microphone",
+        "from": "yard",
+        "to": "mic x+1500 dolly -0.22",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "glide right to the sorted line and creep",
+        "from": "mic",
+        "to": "line x+2980 dolly -0.32",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "bonus",
+        "move": "slow drift back left and wider",
+        "from": "line dolly -0.32",
+        "to": "line x+2700 dolly -0.5",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over the whole school ground",
+        "from": "line dolly -0.5",
+        "to": "ground x+800 dolly -1.05",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one school ground, the camera travels yard -> desk -> yard -> microphone -> line",
+      "the fresher's answer card gets a red cross and is torn in half",
+      "the students swap places into date order and the newest steps out",
+      "the locked pill grows into the red bonus card"
+    ],
+    "typography": "heavy grotesk on cream cloth school banners with red borders, unrolled from a wooden rod; code in mono on a dark-green blackboard with a wooden frame; labels on ID cards hanging from red lanyards",
+    "animations": {
+      "headline_reveal": "each headline is a cloth school banner that unrolls downward from a wooden rod",
+      "wrong_answer": "the fresher's answer card gets a red teacher's cross, then tears in half and the halves drop away",
+      "object_entrance": "students march in from the left, bobbing in step, and settle into the line",
+      "emphasis": "a wooden ruler slaps down under the key token",
+      "labels": "ID cards on red lanyards swing in and settle",
+      "numbers": "order numbers and dates are written onto the placards left to right"
+    },
+    "scenes": [
+      "hook: assembly, the oldest order steps out red; big line It picked the OLDEST order",
+      "tease: locked interview bonus pill",
+      "ask: fresher: they're the same; card crossed and torn; report shows 4711 \u00b7 03.02.2025 as latest",
+      "break: roll number = one student; anyone from class 7 = random",
+      "term: SELECT SINGLE with the full key = roll call; full key vs no full key",
+      "fix: ORDER BY erdat DESCENDING, vbeln DESCENDING ... UP TO 1 ROWS / ENDSELECT; students sort, newest 5120 \u00b7 30.12.2026 steps out",
+      "bonus: HANA has no default order; run 1 vs run 2",
+      "recap: full key SINGLE, one of many ORDER BY; Comment INTERVIEW; Question 32 follow line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: SELECT SINGLE vs UP TO 1 ROWS",
+  "bonus_tease": "Most people stop at the answer. The real bonus is at the end.",
+  "bonus": "On SAP HANA there is no default row order: without ORDER BY, SELECT SINGLE (without the full key) or UP TO 1 ROWS can return a different row from run to run, so it works in testing and fails in production.",
+  "comment_keyword": "INTERVIEW"
+}
