@@ -1,7 +1,7 @@
 {
   "handle": "@abapcodevault",
   "mode": "reels_only",
-  "last_queued_date": "2026-12-29",
+  "last_queued_date": "2026-12-30",
   "history": [
     "4 ABAP 7.40 syntax tricks (old vs new)",
     "sy-subrc cheat sheet",
@@ -241,7 +241,8 @@
     "CDS & RAP Day 17: G/L balance from ACDOCA (munim's two khata books: universal journal, one row per ledger RLDNR, where rldnr = '0L', sum( hsl ) group by rbukrs gjahr racct rhcur; bonus never sum TSL)",
     "Scenario (interview-style #29): yen amounts 100x too small (price-tag gun: CURR always 2 decimals, 1000 JPY stored as 10.00, TCURX JPY 0 / KWD 3, currency key WAERS, WRITE ... CURRENCY, ALV cfieldname; bonus never * 100, CURRENCY_AMOUNT_SAP_TO_BAPI)",
     "Debug #11: ST12 one trace for ABAP + SQL (night highway: truck driving = ABAP, toll gates = DB; Current Mode, tick ABAP + SQL trace; 12% vs 88% split, SQL summary; trap run twice, first run fills buffers; bonus For a Schedule traces a job, ST-A/PI add-on)",
-    "Interview #30: transparent vs pooled vs cluster tables (kitchen: own jar = transparent, masala dabba = table pool KAPOL with condition tables A004..., tiffin per key = cluster RFBLG with BSEG/BSEC/BSED, no JOIN in ECC; bonus S/4HANA converts pools + clusters to transparent, BSEG/CDPOS joinable)"
+    "Interview #30: transparent vs pooled vs cluster tables (kitchen: own jar = transparent, masala dabba = table pool KAPOL with condition tables A004..., tiffin per key = cluster RFBLG with BSEG/BSEC/BSED, no JOIN in ECC; bonus S/4HANA converts pools + clusters to transparent, BSEG/CDPOS joinable)",
+    "CDS & RAP Day 18: composite views (street pole wire tangle vs meter boxes + distribution board: basic view reads one table once, composite view = a view built on views, ZI_SalesOrderOverview from ZI_SalesOrder + _Customer, orders only rule fixed once; bonus to-many path multiplies rows)"
   ],
   "recent_formats": {
     "reel": [
@@ -2392,6 +2393,86 @@
           ],
           "cast_seed": "1e11825d"
         }
+      },
+      {
+        "slug": "cds-rap-day18-composite-views",
+        "style": {
+          "accent": "#FF8A3D",
+          "bg": "wine",
+          "captions": "lower",
+          "motion": "horizontal",
+          "sfx": "standard",
+          "voice": "am_puck",
+          "pace": "calm",
+          "grid": true,
+          "cuts": [
+            "spin",
+            "glitch",
+            "whip",
+            "stamp"
+          ],
+          "cast_seed": "2b4b1306"
+        }
+      },
+      {
+        "slug": "scenario-job-variant-frozen-date",
+        "style": {
+          "accent": "#7CB8FF",
+          "bg": "forest",
+          "captions": "toast",
+          "motion": "vertical",
+          "sfx": "punchy",
+          "voice": "bf_isabella",
+          "pace": "snappy",
+          "grid": false,
+          "cuts": [
+            "zoomthrough",
+            "slice",
+            "flash",
+            "wipe"
+          ],
+          "cast_seed": "fd1d1768"
+        }
+      },
+      {
+        "slug": "decode-ep06-purchasing-tables",
+        "style": {
+          "accent": "#A78BFA",
+          "bg": "graphite",
+          "captions": "lower",
+          "motion": "horizontal",
+          "sfx": "minimal",
+          "voice": "bm_lewis",
+          "pace": "calm",
+          "grid": true,
+          "cuts": [
+            "glitch",
+            "spin",
+            "whip",
+            "iris"
+          ],
+          "cast_seed": "dfda0131"
+        }
+      },
+      {
+        "slug": "interview-select-single-vs-up-to-1-rows-25d",
+        "style": {
+          "accent": "#FF4D4D",
+          "bg": "teal",
+          "captions": "boxed",
+          "motion": "drift",
+          "sfx": "soft",
+          "voice": "bm_daniel",
+          "pace": "fast",
+          "grid": false,
+          "cuts": [
+            "wipe",
+            "zoomthrough",
+            "flash",
+            "slice"
+          ],
+          "cast_seed": "7f8ade83"
+        }
       }
     ],
     "locked_style": null,
@@ -2399,7 +2480,7 @@
     "lock_views": 20000,
     "char_upgrade_step": 3,
     "cds_rap": {
-      "next_day": 18,
+      "next_day": 19,
       "started": "2026-12-10",
       "slot": "10:00"
     },

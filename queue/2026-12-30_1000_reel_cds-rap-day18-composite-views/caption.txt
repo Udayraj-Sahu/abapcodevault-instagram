@@ -1,0 +1,19 @@
+CDS composite views in SAP ABAP: build on views, not tables
+
+Day 18 of CDS & RAP Mastery.
+
+50 reports each join VBAK and KNA1 on their own. A rule changes (orders only, no quotations), you fix 49, one still shows the old total. Like 50 houses pulling their own wire to one street pole.
+
+1. A basic view reads one table, once (ZI_SalesOrder on VBAK, ZI_Customer on KNA1)
+2. A composite view is a view built from other views: it never touches a table (VDM view type: COMPOSITE)
+3. ZI_SalesOrderOverview selects from ZI_SalesOrder and follows _Customer for the name: change the rule in one view, all 50 reports get it
+
+Senior bonus: a to-many path in the field list (_Item.Material) turns one order into one row per item. Keep to-many paths as associations.
+
+Comment CDS and I'll send you a free CDS preview in your DMs.
+
+Send this to a friend who still joins VBAK in every report.
+
+Day 19 tomorrow at 10 AM: DCL, security without AUTHORITY-CHECK. Follow so you don't miss it.
+
+#sapabap #cdsviews #s4hana #abapdeveloper #sapfiori

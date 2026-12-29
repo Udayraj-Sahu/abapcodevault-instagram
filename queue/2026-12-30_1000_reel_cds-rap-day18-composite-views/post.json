@@ -1,0 +1,133 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-30",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "stop_doing_x",
+  "creative": {
+    "concept": "The street pole and the distribution board: reports that each join the tables are houses wiring the pole themselves; basic views are meter boxes, the composite view is the board everyone reads",
+    "metaphor": "VBAK and KNA1 are transformer cans on an Indian street pole; 50 report houses each pull their own tangled wires to it; a basic view is a meter box that reads one table once; the composite view is the distribution board built only on meters; reports, Fiori and APIs are lit rooms behind the board",
+    "art": "dusk Indian street in purple and sodium orange: a concrete pole with a crossbar and two grey transformer cans, a black wire tangle, small houses with warm windows, a meter wall with cream meter boxes and turning screws, a steel distribution board with green breakers, a building of lit windows, blurred overhead cables in the foreground",
+    "palette": [
+      "#1B1433",
+      "#4A2E6B",
+      "#FF8A3D",
+      "#FFF4E2",
+      "#3EE08F",
+      "#B7F34A"
+    ],
+    "hook_type": "stop doing X: one big neon line 'Stop joining VBAK 50 times.' over the wire tangle at the street pole",
+    "first_frame": "the street pole with VBAK and KNA1 cans and a tangle of black wires from four report houses, the camera already drifting right, one big neon line in the centre",
+    "asker": "a curious fresher at the pole: 'Why do I fix the same thing 50 times?', answered by a senior lineman with a helmet",
+    "breaks": [
+      "50 reports each join VBAK + KNA1; the rule 'orders only' changes; the counter rolls to 49 of 50 fixed and one wire sparks red",
+      "without (50 places to fix, red) vs with the composite view (1 place to fix, green)"
+    ],
+    "camera": [
+      "drift right from wide over the tangle",
+      "push in to the fresher and lineman",
+      "pull back left over the report houses",
+      "settle on the pole for the snip",
+      "accelerate right to the meter wall",
+      "track right to the distribution board",
+      "slow creep in on the board",
+      "wide pull-back over the whole street"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "drift right over the tangle with a slight roll",
+        "from": "pole x-420 dolly -0.42 roll 0.7 deg",
+        "to": "pole x-330 dolly -0.3",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny lateral creep",
+        "from": "pole x-330 dolly -0.3",
+        "to": "pole x-300 dolly -0.27",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "push in right to the two characters with a counter-roll",
+        "from": "pole x-300",
+        "to": "pole x+150 dolly -0.12 roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "pull back left over the report houses",
+        "from": "pole x+150 dolly -0.12",
+        "to": "houses x-650 dolly -0.5",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "settle on the pole for the snip, then accelerate right to the meter wall and on to the board",
+        "from": "pole x-150 dolly -0.36",
+        "to": "board x+2750 dolly -0.14",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "slow creep in on the distribution board",
+        "from": "board dolly -0.1",
+        "to": "board x+120 dolly -0.06",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "bonus",
+        "move": "glide right towards the lit building",
+        "from": "board dolly -0.06",
+        "to": "rooms x+3550 dolly -0.4",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over the whole street",
+        "from": "rooms dolly -0.4",
+        "to": "street x+1800 dolly -1.1",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one dusk street, the camera travels pole -> houses -> pole -> meter wall -> board -> lit building",
+      "the tangle is snipped and falls slack, then two clean cables run to the meter boxes",
+      "an orange cable grows from the meters into the board",
+      "the locked pill grows into the sodium-orange bonus card"
+    ],
+    "typography": "heavy grotesk as glowing cream neon tubes on dark plates with sodium-orange key words; code in mono on a blue blueprint wiring sheet with orange view names and lime literals; labels on white heat-shrink cable sleeves",
+    "animations": {
+      "headline_reveal": "each headline line flickers on like a neon tube warming up, line after line, then glows steady",
+      "wrong_answer": "the tangle of report wires is snipped by red-handled pliers and the wires fall slack and fade",
+      "object_entrance": "meter boxes slide in from the right and are screwed onto the wall, four screws turning",
+      "emphasis": "an electric spark zigzag crackles around the key token",
+      "labels": "white heat-shrink cable sleeves squeeze onto a black wire with the plain meaning and the term",
+      "numbers": "a meter-style counter rolls 0 -> 49 of 50 fixed, then flips 50 -> 1 place to fix"
+    },
+    "scenes": [
+      "hook: wire tangle at the pole, big line Stop joining VBAK 50 times",
+      "tease: locked senior bonus pill",
+      "ask: fresher asks why fix 50 times; houses pulling wires to the pole",
+      "break: each report joins VBAK + KNA1; rule orders only; 49 of 50 fixed, one wire red",
+      "term: pliers cut the tangle; basic view = meter box reading one table; composite view = board built on views",
+      "fix: composite view code from ZI_SalesOrder, _Customer.CustomerName, where SDDocumentCategory = 'C'; 50 -> 1 place to fix",
+      "bonus: to-many path multiplies rows, keep it an association",
+      "recap: fix once; Comment CDS; Day 19 follow line"
+    ]
+  },
+  "series_day": 18,
+  "yt_title": "SAP CDS Composite Views: Build on Views, Not Tables",
+  "bonus_tease": "Stay for the bonus: one path that quietly multiplies your rows.",
+  "bonus": "A to-many path in the field list (like _Item.Material on [0..*]) turns one order into one row per item. Keep to-many paths as exposed associations; use [0..1] paths for fields.",
+  "comment_keyword": "CDS"
+}

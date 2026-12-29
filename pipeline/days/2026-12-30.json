@@ -1,0 +1,902 @@
+{
+ "date": "2026-12-30",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "cds_rap",
+   "hook_formula": "stop_doing_x",
+   "series": "cds_rap",
+   "series_day": 18,
+   "tag": "CDS & RAP MASTERY · DAY 18",
+   "time": "10:00",
+   "slug": "cds-rap-day18-composite-views",
+   "voice": "am_puck",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#FF8A3D",
+    "bg": "wine",
+    "captions": "lower",
+    "motion": "horizontal",
+    "sfx": "standard",
+    "voice": "am_puck",
+    "pace": "calm",
+    "grid": true,
+    "cuts": [
+     "spin",
+     "glitch",
+     "whip",
+     "stamp"
+    ],
+    "cast_seed": "2b4b1306"
+   },
+   "yt_title": "SAP CDS Composite Views: Build on Views, Not Tables",
+   "comment_keyword": "CDS",
+   "bonus_tease": "Stay for the bonus: one path that quietly multiplies your rows.",
+   "bonus": "A to-many path in the field list (like _Item.Material on [0..*]) turns one order into one row per item. Keep to-many paths as exposed associations; use [0..1] paths for fields.",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Stop joining V B A K in every report.",
+     "spoken": "Stop joining VBAK in every report."
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "Stay for the bonus: one path that quietly multiplies your rows.",
+     "spoken": "Stay for the bonus: one path that quietly multiplies your rows."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Why do I fix the same thing fifty times? a fresher asks. Think of an old electric pole. Every house pulls its own wire to it.",
+     "spoken": "\"Why do I fix the same thing 50 times?\" a fresher asks. Think of an old electric pole. Every house pulls its own wire to it."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "That's your system. Each report joins the order table and the customer table on its own. Then a rule changes: orders only, no quotations. You fix forty nine reports. One still shows the old total.",
+     "spoken": "That's your system. Each report joins the order table and the customer table on its own. Then a rule changes: orders only, no quotations. You fix 49 reports. One still shows the old total."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "So cut the tangle and build in floors. A basic view reads one table, once, like a meter box. A view made of other views is called a composite view. It's the distribution board. It never touches a table.",
+     "spoken": "So cut the tangle and build in floors. A basic view reads one table, once, like a meter box. A view made of other views is called a composite view. It's the distribution board. It never touches a table."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "Select from the basic view, Z I Sales Order. Follow its customer association for the name. Put the rule here: orders only. Change it in this one view, and all fifty reports get it.",
+     "spoken": "Select from the basic view, ZI_SalesOrder. Follow its customer association for the name. Put the rule here: orders only. Change it in this one view, and all 50 reports get it."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: a to many path, like the order items, in the field list turns one order into one row per item. Keep those as associations.",
+     "spoken": "Bonus: a to-many path, like the order items, in the field list turns one order into one row per item. Keep those as associations."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Fix once, not fifty times. Comment C D S, and I'll DM you my free C D S preview. Day eighteen of CDS and RAP Mastery. Follow for day nineteen tomorrow at ten.",
+     "spoken": "Fix once, not 50 times. Comment CDS, and I'll DM you my free CDS preview. Day 18 of CDS & RAP Mastery. Follow for Day 19 tomorrow at 10."
+    }
+   ],
+   "caption": "CDS composite views in SAP ABAP: build on views, not tables\n\nDay 18 of CDS & RAP Mastery.\n\n50 reports each join VBAK and KNA1 on their own. A rule changes (orders only, no quotations), you fix 49, one still shows the old total. Like 50 houses pulling their own wire to one street pole.\n\n1. A basic view reads one table, once (ZI_SalesOrder on VBAK, ZI_Customer on KNA1)\n2. A composite view is a view built from other views: it never touches a table (VDM view type: COMPOSITE)\n3. ZI_SalesOrderOverview selects from ZI_SalesOrder and follows _Customer for the name: change the rule in one view, all 50 reports get it\n\nSenior bonus: a to-many path in the field list (_Item.Material) turns one order into one row per item. Keep to-many paths as associations.\n\nComment CDS and I'll send you a free CDS preview in your DMs.\n\nSend this to a friend who still joins VBAK in every report.\n\nDay 19 tomorrow at 10 AM: DCL, security without AUTHORITY-CHECK. Follow so you don't miss it.",
+   "hashtags": [
+    "#sapabap",
+    "#cdsviews",
+    "#s4hana",
+    "#abapdeveloper",
+    "#sapfiori"
+   ],
+   "creative": {
+    "concept": "The street pole and the distribution board: reports that each join the tables are houses wiring the pole themselves; basic views are meter boxes, the composite view is the board everyone reads",
+    "metaphor": "VBAK and KNA1 are transformer cans on an Indian street pole; 50 report houses each pull their own tangled wires to it; a basic view is a meter box that reads one table once; the composite view is the distribution board built only on meters; reports, Fiori and APIs are lit rooms behind the board",
+    "art": "dusk Indian street in purple and sodium orange: a concrete pole with a crossbar and two grey transformer cans, a black wire tangle, small houses with warm windows, a meter wall with cream meter boxes and turning screws, a steel distribution board with green breakers, a building of lit windows, blurred overhead cables in the foreground",
+    "palette": [
+     "#1B1433",
+     "#4A2E6B",
+     "#FF8A3D",
+     "#FFF4E2",
+     "#3EE08F",
+     "#B7F34A"
+    ],
+    "hook_type": "stop doing X: one big neon line 'Stop joining VBAK 50 times.' over the wire tangle at the street pole",
+    "first_frame": "the street pole with VBAK and KNA1 cans and a tangle of black wires from four report houses, the camera already drifting right, one big neon line in the centre",
+    "asker": "a curious fresher at the pole: 'Why do I fix the same thing 50 times?', answered by a senior lineman with a helmet",
+    "breaks": [
+     "50 reports each join VBAK + KNA1; the rule 'orders only' changes; the counter rolls to 49 of 50 fixed and one wire sparks red",
+     "without (50 places to fix, red) vs with the composite view (1 place to fix, green)"
+    ],
+    "camera": [
+     "drift right from wide over the tangle",
+     "push in to the fresher and lineman",
+     "pull back left over the report houses",
+     "settle on the pole for the snip",
+     "accelerate right to the meter wall",
+     "track right to the distribution board",
+     "slow creep in on the board",
+     "wide pull-back over the whole street"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "drift right over the tangle with a slight roll",
+      "from": "pole x-420 dolly -0.42 roll 0.7 deg",
+      "to": "pole x-330 dolly -0.3",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "tease",
+      "move": "tiny lateral creep",
+      "from": "pole x-330 dolly -0.3",
+      "to": "pole x-300 dolly -0.27",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "push in right to the two characters with a counter-roll",
+      "from": "pole x-300",
+      "to": "pole x+150 dolly -0.12 roll -0.5 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "pull back left over the report houses",
+      "from": "pole x+150 dolly -0.12",
+      "to": "houses x-650 dolly -0.5",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "term",
+      "move": "settle on the pole for the snip, then accelerate right to the meter wall and on to the board",
+      "from": "pole x-150 dolly -0.36",
+      "to": "board x+2750 dolly -0.14",
+      "easing": "ease-in",
+      "speed": "fast"
+     },
+     {
+      "shot": "fix",
+      "move": "slow creep in on the distribution board",
+      "from": "board dolly -0.1",
+      "to": "board x+120 dolly -0.06",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "bonus",
+      "move": "glide right towards the lit building",
+      "from": "board dolly -0.06",
+      "to": "rooms x+3550 dolly -0.4",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the whole street",
+      "from": "rooms dolly -0.4",
+      "to": "street x+1800 dolly -1.1",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one dusk street, the camera travels pole -> houses -> pole -> meter wall -> board -> lit building",
+     "the tangle is snipped and falls slack, then two clean cables run to the meter boxes",
+     "an orange cable grows from the meters into the board",
+     "the locked pill grows into the sodium-orange bonus card"
+    ],
+    "typography": "heavy grotesk as glowing cream neon tubes on dark plates with sodium-orange key words; code in mono on a blue blueprint wiring sheet with orange view names and lime literals; labels on white heat-shrink cable sleeves",
+    "animations": {
+     "headline_reveal": "each headline line flickers on like a neon tube warming up, line after line, then glows steady",
+     "wrong_answer": "the tangle of report wires is snipped by red-handled pliers and the wires fall slack and fade",
+     "object_entrance": "meter boxes slide in from the right and are screwed onto the wall, four screws turning",
+     "emphasis": "an electric spark zigzag crackles around the key token",
+     "labels": "white heat-shrink cable sleeves squeeze onto a black wire with the plain meaning and the term",
+     "numbers": "a meter-style counter rolls 0 -> 49 of 50 fixed, then flips 50 -> 1 place to fix"
+    },
+    "scenes": [
+     "hook: wire tangle at the pole, big line Stop joining VBAK 50 times",
+     "tease: locked senior bonus pill",
+     "ask: fresher asks why fix 50 times; houses pulling wires to the pole",
+     "break: each report joins VBAK + KNA1; rule orders only; 49 of 50 fixed, one wire red",
+     "term: pliers cut the tangle; basic view = meter box reading one table; composite view = board built on views",
+     "fix: composite view code from ZI_SalesOrder, _Customer.CustomerName, where SDDocumentCategory = 'C'; 50 -> 1 place to fix",
+     "bonus: to-many path multiplies rows, keep it an association",
+     "recap: fix once; Comment CDS; Day 19 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the 50-fixes pain comes first, then basic view (reads one table) and composite view (a view made of views) named in plain words with the pole/meter/board analogy / experienced: a to-many path expression in the select list multiplies the result rows (one row per item), so composites keep to-many targets as exposed associations; @VDM.viewType: #COMPOSITE marks the layer; VBTYP 'C' = order (SDDocumentCategory) vs 'B' quotation"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "scenario",
+   "hook_formula": "interviewer",
+   "series": "interview",
+   "interview_num": 31,
+   "tag": "SAP INTERVIEW QUESTIONS · #31",
+   "time": "13:00",
+   "slug": "scenario-job-variant-frozen-date",
+   "voice": "bf_isabella",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#7CB8FF",
+    "bg": "forest",
+    "captions": "toast",
+    "motion": "vertical",
+    "sfx": "punchy",
+    "voice": "bf_isabella",
+    "pace": "snappy",
+    "grid": false,
+    "cuts": [
+     "zoomthrough",
+     "slice",
+     "flash",
+     "wipe"
+    ],
+    "cast_seed": "fd1d1768"
+   },
+   "yt_title": "SAP Background Job Shows Old Date: Variant Fix",
+   "comment_keyword": "INTERVIEW",
+   "bonus_tease": "And stay for the end: one trick fixes fifty jobs at once.",
+   "bonus": "For a value many jobs share, use selection variable type T: it reads a row in table TVARVC (maintained in STVARV). Change that one row and every variant that points to it follows.",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: your daily job shows the same old date. Why?",
+     "spoken": "Interviewer asks: your daily job shows the same old date. Why?"
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "And stay for the end: one trick fixes fifty jobs at once.",
+     "spoken": "And stay for the end: one trick fixes 50 jobs at once."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "The code says: default, today's date. Yet the report says first December, every morning. Most freshers say: the server clock is wrong.",
+     "spoken": "The code says: default, today's date. Yet the report says 1 December, every morning. Most freshers say: the server clock is wrong."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "It isn't. Run it by hand and you get today. But a job runs with a variant: saved screen values, like a paper boy's order slip. Someone saved it on the first. So every morning, the slip still asks for the first December paper.",
+     "spoken": "It isn't. Run it by hand and you get today. But a job runs with a variant: saved screen values, like a paper boy's order slip. Someone saved it on the 1st. So every morning, the slip still asks for the 1 December paper."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "Here's the rule. Default today only fills an empty screen. A value saved in the variant always wins.",
+     "spoken": "Here's the rule. DEFAULT today only fills an empty screen. A value saved in the variant always wins."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "The fix: open the variant's attributes. Next to the date, set the selection variable to D, dynamic date. Then pick current date. Now the slip just says today's paper.",
+     "spoken": "The fix: open the variant's attributes. Next to the date, set the selection variable to D, dynamic date. Then pick current date. Now the slip just says today's paper."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: for a value many jobs share, use type T. It reads one row in table T VAR V C. Change that row in S T VAR V, and every job follows.",
+     "spoken": "Bonus: for a value many jobs share, use type T. It reads one row in table TVARVC. Change that row in STVARV, and every job follows."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "A variant saves values, not today. Comment interview, and I'll DM you twenty five free S four HANA interview questions. Question thirty one of a hundred SAP interview questions. Follow so you don't miss number thirty two.",
+     "spoken": "A variant saves values, not today. Comment INTERVIEW, and I'll DM you 25 free S/4HANA interview questions. Question 31 of 100 SAP interview questions. Follow so you don't miss number 32."
+    }
+   ],
+   "caption": "SAP background job shows the same old date every day: the variant fix\n\nSAP interview question 31: \"Your daily job shows the same old date. Why?\" The code says DEFAULT sy-datum, run by hand it shows today, but the job prints 1 December every morning. Most freshers blame the server clock.\n\n1. A job runs with a variant: saved selection-screen values (the paper boy's order slip)\n2. DEFAULT only fills an empty screen; a value saved in the variant always wins\n3. Fix: SE38 > Variants > Attributes, selection variable D (dynamic date calculation) for the date field, then pick Current date\n\nInterview bonus: for a value many jobs share, use type T. It reads a row in table TVARVC (maintained in STVARV): change one row, every job follows.\n\nComment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.\n\nSend this to a friend with an SAP interview this week.\n\nQuestion 31 of 100 SAP interview questions. Follow so you don't miss number 32.",
+   "hashtags": [
+    "#sapabap",
+    "#sapinterview",
+    "#abapdeveloper",
+    "#sapbasis",
+    "#s4hana"
+   ],
+   "creative": {
+    "concept": "The 5 AM newspaper depot: the job is the morning press, the variant is the paper boy's order slip that still asks for the 1 December edition",
+    "metaphor": "a background job = the press that runs every morning; the variant = the order slip with saved values; a fixed date on the slip = asking for the 1 December paper forever; selection variable D current date = the slip says 'today's paper'; TVARVC = one master slip tied to many bundles",
+    "art": "a dark forest-green newspaper depot before dawn: corrugated wall, a steel press with a turning cylinder and a roller conveyor, newsprint front pages dropping onto a stack, a red tear-off calendar losing its pages, a cork clipboard with the order slip, twine-tied bundles hanging from a rack, blurred paper stacks in the foreground",
+    "palette": [
+     "#0F2A22",
+     "#173A2F",
+     "#EFEADF",
+     "#7CB8FF",
+     "#C23B2E",
+     "#45D483"
+    ],
+    "hook_type": "interviewer question; frame 0 is the conflict: a front page 'Stuck on 1 December. Every single day.' over the press printing 01.12.2026",
+    "first_frame": "the press already turning and papers dropping with 01.12.2026 in red, one big newsprint line in the centre",
+    "asker": "an interviewer at the depot desk asks why the daily job shows the same date; the fresher answers 'the server clock is wrong'",
+    "breaks": [
+     "the code says DEFAULT today but the job prints 01.12.2026 every morning while the tear-off calendar runs to 30",
+     "without (DEFAULT only fills an empty screen, red) vs with (the variant value always wins, green)"
+    ],
+    "camera": [
+     "settle down from close on the press",
+     "glide left to the interviewer's desk",
+     "swing back to the press as the calendar tears",
+     "rise right to the order slip",
+     "pull back from the slip",
+     "creep in for the stamp",
+     "track right to the bundle rack",
+     "wide pull-back over the depot"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "settle down and back from close on the press with a slight roll",
+      "from": "press x+60 y-200 dolly 0.04 roll -0.6 deg",
+      "to": "press dolly -0.12",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "tease",
+      "move": "tiny backward creep",
+      "from": "press dolly -0.12",
+      "to": "press dolly -0.16",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "glide left along the floor to the interviewer's desk",
+      "from": "press",
+      "to": "desk x-1350 dolly -0.22 roll 0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "swing back right to the press and calendar, then accelerate right to the order slip",
+      "from": "desk",
+      "to": "slip x+1450 dolly -0.2",
+      "easing": "ease-in",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "pull back slightly from the slip",
+      "from": "slip dolly -0.14",
+      "to": "slip dolly -0.26",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "fix",
+      "move": "creep in on the slip for the stamp",
+      "from": "slip dolly -0.3",
+      "to": "slip dolly -0.08",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "bonus",
+      "move": "track right to the bundle rack",
+      "from": "slip",
+      "to": "rack x+2800 dolly -0.3",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the whole depot",
+      "from": "rack dolly -0.26",
+      "to": "depot x+700 dolly -1.0",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one depot floor, the camera travels press -> desk -> press -> slip -> rack",
+     "the fresher's answer strip folds twice and is tossed onto the pile",
+     "the red 01.12.2026 on the slip is covered by TODAY (D) and the front page flips to 30.12.2026",
+     "the locked pill grows into the sky-blue bonus card"
+    ],
+    "typography": "heavy grotesk printed on newsprint strips with brick-red key words and a serif masthead; SAP attribute table in a light GUI panel with mono values; labels on twine-tied bundle tags",
+    "animations": {
+     "headline_reveal": "a steel press roller rolls left to right across each line and leaves it printed behind it",
+     "wrong_answer": "the fresher's answer printed on a newspaper strip folds in half twice and is tossed in an arc onto the bundle pile",
+     "object_entrance": "front pages drop off the conveyor one by one and stack with a small tilt",
+     "emphasis": "a blue rubber TODAY stamp thumps down and leaves its mark",
+     "labels": "twine-tied bundle tags drop in on two strings",
+     "numbers": "a red tear-off calendar loses its pages 01 -> 30 while the printed date stays 01.12.2026"
+    },
+    "scenes": [
+     "hook: press prints 01.12.2026, big line Stuck on 1 December",
+     "tease: locked interview bonus pill",
+     "ask: interviewer asks; code says DEFAULT today; fresher: server clock is wrong, strip folded and tossed",
+     "break: by hand today, as a job 1 Dec; variant = saved screen values = order slip; calendar tears to 30",
+     "term: DEFAULT only fills an empty screen vs the variant value always wins",
+     "fix: variant attributes, selection variable D dynamic date, Current date; TODAY stamp",
+     "bonus: type T reads TVARVC, change one row in STVARV, every job follows",
+     "recap: a variant saves values, not today; Comment INTERVIEW; Question 31 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: a variant is explained as saved screen values (order slip) before the rule DEFAULT vs saved value / experienced: selection variable type T reads TVARVC (STVARV) so one central value drives many job variants; facts checked: SAP Help variant attributes - Selection variable column, F4 type D for dynamic date calculation, then the date calculation in Name of Variable"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "decode",
+   "hook_formula": "decode",
+   "series": "decode",
+   "episode": 6,
+   "tag": "SAP NAME DECODER · EP 6",
+   "time": "18:30",
+   "slug": "decode-ep06-purchasing-tables",
+   "voice": "bm_lewis",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#A78BFA",
+    "bg": "graphite",
+    "captions": "lower",
+    "motion": "horizontal",
+    "sfx": "minimal",
+    "voice": "bm_lewis",
+    "pace": "calm",
+    "grid": true,
+    "cuts": [
+     "glitch",
+     "spin",
+     "whip",
+     "iris"
+    ],
+    "cast_seed": "dfda0131"
+   },
+   "yt_title": "SAP MM Tables Decoded: EKKO, EKPO, EKET, EBAN",
+   "comment_keyword": "DECODE",
+   "bonus_tease": "The last part has the one field that tells a PO from a contract.",
+   "bonus": "EKKO holds more than purchase orders: EKKO-BSTYP says which document it is. F = Bestellung (purchase order), K = Kontrakt (contract), L = Lieferplan (scheduling agreement), A = Anfrage (request for quotation).",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "E K K O isn't random. It's German.",
+     "spoken": "EKKO isn't random. It's German."
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "The last part has the one field that tells a P O from a contract.",
+     "spoken": "The last part has the one field that tells a PO from a contract."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Why E K K O for a purchase order? a fresher asks. Think of a letter to your supplier. The envelope says who and when. The page inside lists what you want.",
+     "spoken": "\"Why EKKO for a purchase order?\" a fresher asks. Think of a letter to your supplier. The envelope says who and when. The page inside lists what you want."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Learn table names by heart, and they're gone by the interview. Decode them instead.",
+     "spoken": "Learn table names by heart, and they're gone by the interview. Decode them instead."
+    },
+    {
+     "kind": "scene",
+     "scene": "ekko",
+     "voiceover": "E K is Einkauf, buying. K O is Kopf, the head: the envelope. So E K K O is the purchasing header. E K P O: P O is Position, one line on the page, the item. Same as V B A K and V B A P in sales.",
+     "spoken": "EK is Einkauf, buying. KO is Kopf, the head: the envelope. So EKKO is the purchasing header. EKPO: PO is Position, one line on the page, the item. Same as VBAK and VBAP in sales."
+    },
+    {
+     "kind": "scene",
+     "scene": "list",
+     "voiceover": "E K E T: E T is Einteilung, the delivery dates, one item split over days. E K B E: B E is Bestellentwicklung, the P O history: goods receipts and invoices. And E B A N: B A N is Banf, the purchase request that comes before the order.",
+     "spoken": "EKET: ET is Einteilung, the delivery dates, one item split over days. EKBE: BE is Bestellentwicklung, the PO history: goods receipts and invoices. And EBAN: BAN is Banf, the purchase request that comes before the order."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: E K K O holds more than orders. The field B S T Y P says which. F, Bestellung, the order. K, Kontrakt, a contract. L, Lieferplan, a scheduling agreement. A, Anfrage, a request for quotation.",
+     "spoken": "Bonus: EKKO holds more than orders. The field BSTYP says which. F, Bestellung, the order. K, Kontrakt, a contract. L, Lieferplan, a scheduling agreement. A, Anfrage, a request for quotation."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "One more: E K K N. K N is Kontierung, account assignment: which cost centre pays. Comment decode, and I'll DM you my free T code decoder. Episode six. Follow for episode seven.",
+     "spoken": "One more: EKKN. KN is Kontierung, account assignment: which cost centre pays. Comment DECODE, and I'll DM you my free T-code decoder. Episode 6. Follow for episode 7."
+    }
+   ],
+   "caption": "SAP MM purchasing tables decoded: EKKO, EKPO, EKET, EKBE, EBAN\n\nSAP Name Decoder, episode 6. A purchase order is a letter to your supplier: the envelope says who and when, the page lists what you want.\n\n1. EKKO = EK Einkauf (buying) + KO Kopf (head): purchasing header\n2. EKPO = PO Position: the item line (same idea as VBAK / VBAP in sales)\n3. EKET = ET Einteilung: delivery dates (schedule lines)\n4. EKBE = BE Bestellentwicklung: PO history (goods receipts, invoices)\n5. EBAN = BAN Banf (Bestellanforderung): the purchase requisition before the order\n6. EKKN = KN Kontierung: account assignment (who pays)\n\nSenior bonus: EKKO-BSTYP says which document it is: F Bestellung (PO), K Kontrakt (contract), L Lieferplan (scheduling agreement), A Anfrage (RFQ).\n\nComment DECODE and I'll send you my free T-code decoder in your DMs.\n\nSend this to a friend learning SAP MM.\n\nEpisode 6. Follow for episode 7.",
+   "hashtags": [
+    "#sapabap",
+    "#sapmm",
+    "#sapdecoder",
+    "#s4hana",
+    "#abapdeveloper"
+   ],
+   "creative": {
+    "concept": "The letter to the supplier: a purchase order is a letter, envelope = header (Kopf), page = items (Position), slip = delivery dates (Einteilung), folder = PO history, a request note before it all (Banf)",
+    "metaphor": "EKKO is the envelope (who + when), EKPO the lines on the page, EKET the delivery-date slip, EKBE the folder of what happened later, EBAN the request note written before the letter, EKKN who pays the postage",
+    "art": "a night post-office desk in graphite with violet light: a pigeonhole wall, a kraft envelope addressed to a Pune steel supplier, cream sheets with item tables, a red letterbox, violet wax seals, perforated yellow postal labels, postage stamps as a progress meter, blurred parcel stacks in the foreground",
+    "palette": [
+     "#16171C",
+     "#22242B",
+     "#A78BFA",
+     "#6D4FD1",
+     "#F3EEE3",
+     "#C9A878"
+    ],
+    "hook_type": "decode: one big line 'EKKO isn't random. It's German.' over the kraft envelope",
+    "first_frame": "the PO envelope on the desk, the camera already pulling back, one big two-line statement in the centre",
+    "asker": "a curious fresher at the post counter: 'Why EKKO for a purchase order?', answered by the postmaster",
+    "breaks": [
+     "the memorised table list (EKKO EKPO EKET ... memorise x 100) is posted into a letterbox and gone by the interview",
+     "same pattern as sales: VBAK / VBAP = header / item, EKKO / EKPO = header / item"
+    ],
+    "camera": [
+     "pull back from close on the envelope",
+     "glide left to the post counter",
+     "creep back at the counter",
+     "hop right object by object: envelope, page, slip, folder",
+     "swing back left to the request note",
+     "wide on the envelope for the bonus",
+     "wide pull-back over the desk"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "pull back from close on the envelope with a slight roll",
+      "from": "envelope x+80 dolly -0.05 roll 0.6 deg",
+      "to": "envelope dolly -0.2",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "tease",
+      "move": "tiny lateral creep",
+      "from": "envelope dolly -0.2",
+      "to": "envelope x-30 dolly -0.24",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "glide left to the post counter with a counter-roll",
+      "from": "envelope",
+      "to": "counter x-1500 dolly -0.18 roll -0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "slow pull back at the counter",
+      "from": "counter dolly -0.14",
+      "to": "counter x+120 dolly -0.28",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ekko",
+      "move": "hop right to the envelope, then to the item page, each hop easing out with alternating roll",
+      "from": "counter",
+      "to": "page x+1250 dolly -0.22",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "list",
+      "move": "hop right to the date slip and the history folder, then swing all the way back left to the request note",
+      "from": "page",
+      "to": "note x-500 dolly -0.22",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "bonus",
+      "move": "wide drift back to the envelope",
+      "from": "note",
+      "to": "envelope dolly -0.5",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the whole desk",
+      "from": "envelope dolly -0.4",
+      "to": "desk x+800 dolly -1.05",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one desk, the camera hops object to object as each table is decoded",
+     "the memorised list is swallowed by the letterbox",
+     "each name's letters light up and drawers slide out with the German word",
+     "the locked pill grows into the violet bonus card"
+    ],
+    "typography": "heavy grotesk on cream paper strips sliding out of kraft envelope pockets with violet key words; table names as huge mono letters that light from grey to violet; perforated yellow postal labels",
+    "animations": {
+     "headline_reveal": "each headline line slides up out of a kraft envelope pocket",
+     "wrong_answer": "the memorised table-list sheet is posted into a red letterbox slot and swallowed",
+     "object_entrance": "envelope and sheets slide down a sorting chute at an angle and settle",
+     "emphasis": "a violet wax seal presses onto each decoded letter group",
+     "labels": "perforated yellow postal labels pop in",
+     "numbers": "a row of six postage stamps is stuck on one by one: decoded n/6"
+    },
+    "scenes": [
+     "hook: big line EKKO isn't random over the envelope",
+     "tease: locked senior bonus pill",
+     "ask: fresher asks why EKKO; a letter to your supplier",
+     "break: memorised list posted into the letterbox",
+     "ekko: EK Einkauf + KO Kopf = header (envelope), PO Position = item (page), same as VBAK / VBAP",
+     "list: ET Einteilung delivery dates, BE Bestellentwicklung PO history, BAN Banf purchase request",
+     "bonus: EKKO-BSTYP F / K / L / A",
+     "recap: EKKN Kontierung; Comment DECODE; Episode 7 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: each letter group gets its German word and the English meaning, linked to the letter analogy and to the SD pattern (VBAK / VBAP) / experienced: EKKO is shared by POs, contracts, scheduling agreements and RFQs; BSTYP F / K / L / A (checked on leanx.eu EKKO + EBAN pages); EKKN account assignment; table descriptions checked: EKKO Purchasing Document Header, EBAN Purchase Requisition, EKBE History per Purchasing Document, EKET Scheduling Agreement Schedule Lines"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "series": "interview",
+   "interview_num": 32,
+   "tag": "SAP INTERVIEW QUESTIONS · #32",
+   "time": "21:15",
+   "slug": "interview-select-single-vs-up-to-1-rows-25d",
+   "voice": "bm_daniel",
+   "voice_lang": "en",
+   "pace": "fast",
+   "style": {
+    "accent": "#FF4D4D",
+    "bg": "teal",
+    "captions": "boxed",
+    "motion": "drift",
+    "sfx": "soft",
+    "voice": "bm_daniel",
+    "pace": "fast",
+    "grid": false,
+    "cuts": [
+     "wipe",
+     "zoomthrough",
+     "flash",
+     "slice"
+    ],
+    "cast_seed": "7f8ade83"
+   },
+   "yt_title": "SAP ABAP Interview: SELECT SINGLE vs UP TO 1 ROWS",
+   "comment_keyword": "INTERVIEW",
+   "bonus_tease": "Most people stop at the answer. The real bonus is at the end.",
+   "bonus": "On SAP HANA there is no default row order: without ORDER BY, SELECT SINGLE (without the full key) or UP TO 1 ROWS can return a different row from run to run, so it works in testing and fails in production.",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: select single, or up to one rows?",
+     "spoken": "Interviewer asks: SELECT SINGLE, or UP TO 1 ROWS?"
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "Most people stop at the answer. The real bonus is at the end.",
+     "spoken": "Most people stop at the answer. The real bonus is at the end."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Most freshers say: they're the same, both give one row. Then their report shows a customer's oldest order as the latest.",
+     "spoken": "Most freshers say: they're the same, both give one row. Then their report shows a customer's oldest order as the latest."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Think of a school assembly. Call roll number twelve, and exactly one student steps out. But shout, anyone from class seven? You get whoever is closest. Random.",
+     "spoken": "Think of a school assembly. Call roll number 12, and exactly one student steps out. But shout, \"anyone from class 7?\" You get whoever is closest. Random."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "Select single is the roll call. Use it when you give the full key, so only one row can match. Without the full key, the database hands you any matching row.",
+     "spoken": "SELECT SINGLE is the roll call. Use it when you give the full key, so only one row can match. Without the full key, the database hands you any matching row."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "For the newest order, line them up first. Order by created date, descending, then up to one rows. Now the first row is always the newest. Like the front of the line.",
+     "spoken": "For the newest order, line them up first. ORDER BY created date, descending, then UP TO 1 ROWS. Now the first row is always the newest. Like the front of the line."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: HANA has no default order. Without order by, the row you get can change from run to run. It works in testing, then fails in production.",
+     "spoken": "Bonus: HANA has no default order. Without ORDER BY, the row you get can change from run to run. It works in testing, then fails in production."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Full key: select single. One of many: order by. Comment interview, and I'll DM you twenty five free S four HANA interview questions. Question thirty two of a hundred SAP interview questions. Follow so you don't miss number thirty three.",
+     "spoken": "Full key: SELECT SINGLE. One of many: ORDER BY. Comment INTERVIEW, and I'll DM you 25 free S/4HANA interview questions. Question 32 of 100 SAP interview questions. Follow so you don't miss number 33."
+    }
+   ],
+   "caption": "SAP ABAP interview: SELECT SINGLE vs SELECT UP TO 1 ROWS\n\nSAP interview question 32. Most freshers say they're the same: both give one row. Then the report shows a customer's oldest order as the latest.\n\n1. SELECT SINGLE = the roll call: use it with the full key, so only one row can match\n2. Without the full key you get any matching row (anyone from class 7, step out)\n3. One of many (the newest order)? ORDER BY erdat DESCENDING, vbeln DESCENDING ... UP TO 1 ROWS, then ENDSELECT\n\nInterview bonus: SAP HANA has no default row order. Without ORDER BY the row can change from run to run: works in testing, fails in production.\n\nSend this to a friend with an SAP interview this week.\n\nComment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.\n\nQuestion 32 of 100 SAP interview questions. Follow so you don't miss number 33.",
+   "hashtags": [
+    "#sapabap",
+    "#abapinterview",
+    "#sapinterview",
+    "#abapdeveloper",
+    "#s4hana"
+   ],
+   "creative": {
+    "concept": "The school assembly: database rows are students holding order placards; SELECT SINGLE with the full key is a roll call, without it is 'anyone from class 7?', UP TO 1 ROWS + ORDER BY lines them up first",
+    "metaphor": "VBAK rows = students in the morning assembly each holding an order number and date; the full key = a roll number (exactly one steps out); no full key = whoever is closest (random); ORDER BY = lining up by date so the first in line is the newest",
+    "art": "a teal school courtyard in the morning: sand ground with brick-pattern marks, a building railing and classroom windows with red bunting, students in white and pale-blue shirts with red ties holding cream placards, a black microphone stand, a wooden desk for the interviewer, blurred wooden benches in the foreground",
+    "palette": [
+     "#0F3B3E",
+     "#165257",
+     "#E7D7B5",
+     "#FFF8EA",
+     "#FF4D4D",
+     "#3FD68A"
+    ],
+    "hook_type": "interviewer question; frame 0 is the conflict: 'It picked the OLDEST order.' over the assembly where the 2025 order steps out in red",
+    "first_frame": "the assembly with the student holding 4711 · 03.02.2025 stepped forward in red, the camera already pulling back, one big two-line statement in the centre",
+    "asker": "an interviewer at a wooden desk asks SELECT SINGLE or UP TO 1 ROWS; the fresher says 'they're the same'",
+    "breaks": [
+     "the report shows the customer's oldest order 4711 · 03.02.2025 as the latest",
+     "anyone from class 7: a random student steps out each moment",
+     "full key = exactly one row (green) vs no full key = any matching row (red)",
+     "bonus: run 1 in testing returns the newest order, run 2 in production returns the oldest"
+    ],
+    "camera": [
+     "pull back over the assembly",
+     "glide left to the interviewer's desk",
+     "swing back wide over the rows",
+     "push right to the microphone for the roll call",
+     "glide right to the sorted line",
+     "drift wide for the bonus",
+     "wide pull-back over the school ground"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "pull back over the assembly with a slight roll",
+      "from": "yard x-160 dolly -0.22 roll -0.6 deg",
+      "to": "yard x-40 dolly -0.36",
+      "easing": "ease-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "tease",
+      "move": "slow backward creep",
+      "from": "yard dolly -0.36",
+      "to": "yard dolly -0.4",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "glide left to the interviewer's desk with a counter-roll",
+      "from": "yard",
+      "to": "desk x-1450 dolly -0.2 roll 0.5 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "swing back wide over the rows",
+      "from": "desk",
+      "to": "yard x+40 dolly -0.46",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "term",
+      "move": "accelerating push right to the microphone",
+      "from": "yard",
+      "to": "mic x+1500 dolly -0.22",
+      "easing": "ease-in",
+      "speed": "fast"
+     },
+     {
+      "shot": "fix",
+      "move": "glide right to the sorted line and creep",
+      "from": "mic",
+      "to": "line x+2980 dolly -0.32",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "bonus",
+      "move": "slow drift back left and wider",
+      "from": "line dolly -0.32",
+      "to": "line x+2700 dolly -0.5",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the whole school ground",
+      "from": "line dolly -0.5",
+      "to": "ground x+800 dolly -1.05",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one school ground, the camera travels yard -> desk -> yard -> microphone -> line",
+     "the fresher's answer card gets a red cross and is torn in half",
+     "the students swap places into date order and the newest steps out",
+     "the locked pill grows into the red bonus card"
+    ],
+    "typography": "heavy grotesk on cream cloth school banners with red borders, unrolled from a wooden rod; code in mono on a dark-green blackboard with a wooden frame; labels on ID cards hanging from red lanyards",
+    "animations": {
+     "headline_reveal": "each headline is a cloth school banner that unrolls downward from a wooden rod",
+     "wrong_answer": "the fresher's answer card gets a red teacher's cross, then tears in half and the halves drop away",
+     "object_entrance": "students march in from the left, bobbing in step, and settle into the line",
+     "emphasis": "a wooden ruler slaps down under the key token",
+     "labels": "ID cards on red lanyards swing in and settle",
+     "numbers": "order numbers and dates are written onto the placards left to right"
+    },
+    "scenes": [
+     "hook: assembly, the oldest order steps out red; big line It picked the OLDEST order",
+     "tease: locked interview bonus pill",
+     "ask: fresher: they're the same; card crossed and torn; report shows 4711 · 03.02.2025 as latest",
+     "break: roll number = one student; anyone from class 7 = random",
+     "term: SELECT SINGLE with the full key = roll call; full key vs no full key",
+     "fix: ORDER BY erdat DESCENDING, vbeln DESCENDING ... UP TO 1 ROWS / ENDSELECT; students sort, newest 5120 · 30.12.2026 steps out",
+     "bonus: HANA has no default order; run 1 vs run 2",
+     "recap: full key SINGLE, one of many ORDER BY; Comment INTERVIEW; Question 32 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the wrong report comes first, then the roll-call analogy explains full key vs any row before the SQL words / experienced: HANA gives no implicit order, so without ORDER BY the 'first' row is undefined and can differ between runs and systems; ORDER BY with a tie-breaker (vbeln) for orders on the same date; UP TO 1 ROWS into a work area needs ENDSELECT; SELECT SINGLE without the full key also raises an extended program check warning"
+   }
+  }
+ ]
+}

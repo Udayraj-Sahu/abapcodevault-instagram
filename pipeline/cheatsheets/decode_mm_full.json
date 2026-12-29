@@ -1,0 +1,75 @@
+{
+ "episode": 6,
+ "label": "FULL MM / PURCHASING DECODER",
+ "title": "Decode SAP purchasing tables",
+ "subtitle": "Don't memorise MM table lists. A purchase order is a letter to your supplier: EK (Einkauf, buying) + one German block for the part of the letter.",
+ "sections": [
+  {
+   "heading": "EK = EINKAUF (BUYING) + THE PART OF THE LETTER",
+   "rows": [
+    [
+     "EKKO",
+     "**EK** Einkauf + **KO** Kopf (head)",
+     "Header: the envelope"
+    ],
+    [
+     "EKPO",
+     "**EK** Einkauf + **PO** Position",
+     "Item: a line on the page"
+    ],
+    [
+     "EKET",
+     "**EK** Einkauf + **ET** Einteilung (schedule)",
+     "Delivery dates"
+    ],
+    [
+     "EKBE",
+     "**EK** Einkauf + **BE** Bestellentwicklung",
+     "PO history: GR + invoice"
+    ],
+    [
+     "EKKN",
+     "**EK** Einkauf + **KN** Kontierung",
+     "Account assignment"
+    ],
+    [
+     "EBAN",
+     "**E** Einkauf + **BAN** Banf (Bestellanforderung)",
+     "Purchase requisition"
+    ]
+   ]
+  },
+  {
+   "heading": "EKKO-BSTYP  ·  WHICH DOCUMENT IS IT?",
+   "rows": [
+    [
+     "F",
+     "**B**estellung",
+     "Purchase order"
+    ],
+    [
+     "K",
+     "**K**ontrakt",
+     "Contract"
+    ],
+    [
+     "L",
+     "**L**ieferplan",
+     "Scheduling agreement"
+    ],
+    [
+     "A",
+     "**A**nfrage",
+     "Request for quotation"
+    ]
+   ]
+  }
+ ],
+ "pattern": "Read any purchasing table: **EK = Einkauf (buying)**, then the part: **KO** head, **PO** item, **ET** dates, **BE** history, **KN** who pays. Same pattern as sales: **VBAK / VBAP / VBEP** = header / item / schedule lines.",
+ "quiz": [
+  "EKPO-EBELP",
+  "EKKO-BSTYP = K"
+ ],
+ "answers": "EBELP = the item number of the purchasing document (P = Position) · BSTYP K = Kontrakt, a contract",
+ "keyword": "DECODE"
+}
