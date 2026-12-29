@@ -9775,5 +9775,549 @@
    "learns_something": true,
    "notes": "fresher: the wrong 'you can see it' answer is removed first, then each type is shown as a kitchen container and named after the plain idea (own jar = transparent, shared box = table pool, tiffin per key = cluster) / experienced: in ECC BSEG sat in cluster RFBLG with BSEC/BSED, so no JOINs or database views on it; in S/4HANA pooled and cluster tables are converted to transparent tables (BSEG, CDPOS joinable); condition tables A0xx as the pooled example (pool KAPOL in ECC); the 7 katoris in the dabba are an illustration, not the size of a real pool"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "cds-rap-day18-composite-views",
+  "topic": "CDS composite views in SAP ABAP: build on views, not tables",
+  "creative": {
+   "concept": "The street pole and the distribution board: reports that each join the tables are houses wiring the pole themselves; basic views are meter boxes, the composite view is the board everyone reads",
+   "metaphor": "VBAK and KNA1 are transformer cans on an Indian street pole; 50 report houses each pull their own tangled wires to it; a basic view is a meter box that reads one table once; the composite view is the distribution board built only on meters; reports, Fiori and APIs are lit rooms behind the board",
+   "art": "dusk Indian street in purple and sodium orange: a concrete pole with a crossbar and two grey transformer cans, a black wire tangle, small houses with warm windows, a meter wall with cream meter boxes and turning screws, a steel distribution board with green breakers, a building of lit windows, blurred overhead cables in the foreground",
+   "palette": [
+    "#1B1433",
+    "#4A2E6B",
+    "#FF8A3D",
+    "#FFF4E2",
+    "#3EE08F",
+    "#B7F34A"
+   ],
+   "hook_type": "stop doing X: one big neon line 'Stop joining VBAK 50 times.' over the wire tangle at the street pole",
+   "first_frame": "the street pole with VBAK and KNA1 cans and a tangle of black wires from four report houses, the camera already drifting right, one big neon line in the centre",
+   "asker": "a curious fresher at the pole: 'Why do I fix the same thing 50 times?', answered by a senior lineman with a helmet",
+   "breaks": [
+    "50 reports each join VBAK + KNA1; the rule 'orders only' changes; the counter rolls to 49 of 50 fixed and one wire sparks red",
+    "without (50 places to fix, red) vs with the composite view (1 place to fix, green)"
+   ],
+   "camera": [
+    "drift right from wide over the tangle",
+    "push in to the fresher and lineman",
+    "pull back left over the report houses",
+    "settle on the pole for the snip",
+    "accelerate right to the meter wall",
+    "track right to the distribution board",
+    "slow creep in on the board",
+    "wide pull-back over the whole street"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "drift right over the tangle with a slight roll",
+     "from": "pole x-420 dolly -0.42 roll 0.7 deg",
+     "to": "pole x-330 dolly -0.3",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny lateral creep",
+     "from": "pole x-330 dolly -0.3",
+     "to": "pole x-300 dolly -0.27",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "push in right to the two characters with a counter-roll",
+     "from": "pole x-300",
+     "to": "pole x+150 dolly -0.12 roll -0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "pull back left over the report houses",
+     "from": "pole x+150 dolly -0.12",
+     "to": "houses x-650 dolly -0.5",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "settle on the pole for the snip, then accelerate right to the meter wall and on to the board",
+     "from": "pole x-150 dolly -0.36",
+     "to": "board x+2750 dolly -0.14",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "slow creep in on the distribution board",
+     "from": "board dolly -0.1",
+     "to": "board x+120 dolly -0.06",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "bonus",
+     "move": "glide right towards the lit building",
+     "from": "board dolly -0.06",
+     "to": "rooms x+3550 dolly -0.4",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the whole street",
+     "from": "rooms dolly -0.4",
+     "to": "street x+1800 dolly -1.1",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one dusk street, the camera travels pole -> houses -> pole -> meter wall -> board -> lit building",
+    "the tangle is snipped and falls slack, then two clean cables run to the meter boxes",
+    "an orange cable grows from the meters into the board",
+    "the locked pill grows into the sodium-orange bonus card"
+   ],
+   "typography": "heavy grotesk as glowing cream neon tubes on dark plates with sodium-orange key words; code in mono on a blue blueprint wiring sheet with orange view names and lime literals; labels on white heat-shrink cable sleeves",
+   "animations": {
+    "headline_reveal": "each headline line flickers on like a neon tube warming up, line after line, then glows steady",
+    "wrong_answer": "the tangle of report wires is snipped by red-handled pliers and the wires fall slack and fade",
+    "object_entrance": "meter boxes slide in from the right and are screwed onto the wall, four screws turning",
+    "emphasis": "an electric spark zigzag crackles around the key token",
+    "labels": "white heat-shrink cable sleeves squeeze onto a black wire with the plain meaning and the term",
+    "numbers": "a meter-style counter rolls 0 -> 49 of 50 fixed, then flips 50 -> 1 place to fix"
+   },
+   "scenes": [
+    "hook: wire tangle at the pole, big line Stop joining VBAK 50 times",
+    "tease: locked senior bonus pill",
+    "ask: fresher asks why fix 50 times; houses pulling wires to the pole",
+    "break: each report joins VBAK + KNA1; rule orders only; 49 of 50 fixed, one wire red",
+    "term: pliers cut the tangle; basic view = meter box reading one table; composite view = board built on views",
+    "fix: composite view code from ZI_SalesOrder, _Customer.CustomerName, where SDDocumentCategory = 'C'; 50 -> 1 place to fix",
+    "bonus: to-many path multiplies rows, keep it an association",
+    "recap: fix once; Comment CDS; Day 19 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the 50-fixes pain comes first, then basic view (reads one table) and composite view (a view made of views) named in plain words with the pole/meter/board analogy / experienced: a to-many path expression in the select list multiplies the result rows (one row per item), so composites keep to-many targets as exposed associations; @VDM.viewType: #COMPOSITE marks the layer; VBTYP 'C' = order (SDDocumentCategory) vs 'B' quotation"
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "scenario-job-variant-frozen-date",
+  "topic": "SAP background job shows the same old date every day: the variant fix",
+  "creative": {
+   "concept": "The 5 AM newspaper depot: the job is the morning press, the variant is the paper boy's order slip that still asks for the 1 December edition",
+   "metaphor": "a background job = the press that runs every morning; the variant = the order slip with saved values; a fixed date on the slip = asking for the 1 December paper forever; selection variable D current date = the slip says 'today's paper'; TVARVC = one master slip tied to many bundles",
+   "art": "a dark forest-green newspaper depot before dawn: corrugated wall, a steel press with a turning cylinder and a roller conveyor, newsprint front pages dropping onto a stack, a red tear-off calendar losing its pages, a cork clipboard with the order slip, twine-tied bundles hanging from a rack, blurred paper stacks in the foreground",
+   "palette": [
+    "#0F2A22",
+    "#173A2F",
+    "#EFEADF",
+    "#7CB8FF",
+    "#C23B2E",
+    "#45D483"
+   ],
+   "hook_type": "interviewer question; frame 0 is the conflict: a front page 'Stuck on 1 December. Every single day.' over the press printing 01.12.2026",
+   "first_frame": "the press already turning and papers dropping with 01.12.2026 in red, one big newsprint line in the centre",
+   "asker": "an interviewer at the depot desk asks why the daily job shows the same date; the fresher answers 'the server clock is wrong'",
+   "breaks": [
+    "the code says DEFAULT today but the job prints 01.12.2026 every morning while the tear-off calendar runs to 30",
+    "without (DEFAULT only fills an empty screen, red) vs with (the variant value always wins, green)"
+   ],
+   "camera": [
+    "settle down from close on the press",
+    "glide left to the interviewer's desk",
+    "swing back to the press as the calendar tears",
+    "rise right to the order slip",
+    "pull back from the slip",
+    "creep in for the stamp",
+    "track right to the bundle rack",
+    "wide pull-back over the depot"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "settle down and back from close on the press with a slight roll",
+     "from": "press x+60 y-200 dolly 0.04 roll -0.6 deg",
+     "to": "press dolly -0.12",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny backward creep",
+     "from": "press dolly -0.12",
+     "to": "press dolly -0.16",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "glide left along the floor to the interviewer's desk",
+     "from": "press",
+     "to": "desk x-1350 dolly -0.22 roll 0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "swing back right to the press and calendar, then accelerate right to the order slip",
+     "from": "desk",
+     "to": "slip x+1450 dolly -0.2",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "pull back slightly from the slip",
+     "from": "slip dolly -0.14",
+     "to": "slip dolly -0.26",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "fix",
+     "move": "creep in on the slip for the stamp",
+     "from": "slip dolly -0.3",
+     "to": "slip dolly -0.08",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "bonus",
+     "move": "track right to the bundle rack",
+     "from": "slip",
+     "to": "rack x+2800 dolly -0.3",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the whole depot",
+     "from": "rack dolly -0.26",
+     "to": "depot x+700 dolly -1.0",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one depot floor, the camera travels press -> desk -> press -> slip -> rack",
+    "the fresher's answer strip folds twice and is tossed onto the pile",
+    "the red 01.12.2026 on the slip is covered by TODAY (D) and the front page flips to 30.12.2026",
+    "the locked pill grows into the sky-blue bonus card"
+   ],
+   "typography": "heavy grotesk printed on newsprint strips with brick-red key words and a serif masthead; SAP attribute table in a light GUI panel with mono values; labels on twine-tied bundle tags",
+   "animations": {
+    "headline_reveal": "a steel press roller rolls left to right across each line and leaves it printed behind it",
+    "wrong_answer": "the fresher's answer printed on a newspaper strip folds in half twice and is tossed in an arc onto the bundle pile",
+    "object_entrance": "front pages drop off the conveyor one by one and stack with a small tilt",
+    "emphasis": "a blue rubber TODAY stamp thumps down and leaves its mark",
+    "labels": "twine-tied bundle tags drop in on two strings",
+    "numbers": "a red tear-off calendar loses its pages 01 -> 30 while the printed date stays 01.12.2026"
+   },
+   "scenes": [
+    "hook: press prints 01.12.2026, big line Stuck on 1 December",
+    "tease: locked interview bonus pill",
+    "ask: interviewer asks; code says DEFAULT today; fresher: server clock is wrong, strip folded and tossed",
+    "break: by hand today, as a job 1 Dec; variant = saved screen values = order slip; calendar tears to 30",
+    "term: DEFAULT only fills an empty screen vs the variant value always wins",
+    "fix: variant attributes, selection variable D dynamic date, Current date; TODAY stamp",
+    "bonus: type T reads TVARVC, change one row in STVARV, every job follows",
+    "recap: a variant saves values, not today; Comment INTERVIEW; Question 31 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: a variant is explained as saved screen values (order slip) before the rule DEFAULT vs saved value / experienced: selection variable type T reads TVARVC (STVARV) so one central value drives many job variants; facts checked: SAP Help variant attributes - Selection variable column, F4 type D for dynamic date calculation, then the date calculation in Name of Variable"
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "decode-ep06-purchasing-tables",
+  "topic": "SAP MM purchasing tables decoded: EKKO, EKPO, EKET, EKBE, EBAN",
+  "creative": {
+   "concept": "The letter to the supplier: a purchase order is a letter, envelope = header (Kopf), page = items (Position), slip = delivery dates (Einteilung), folder = PO history, a request note before it all (Banf)",
+   "metaphor": "EKKO is the envelope (who + when), EKPO the lines on the page, EKET the delivery-date slip, EKBE the folder of what happened later, EBAN the request note written before the letter, EKKN who pays the postage",
+   "art": "a night post-office desk in graphite with violet light: a pigeonhole wall, a kraft envelope addressed to a Pune steel supplier, cream sheets with item tables, a red letterbox, violet wax seals, perforated yellow postal labels, postage stamps as a progress meter, blurred parcel stacks in the foreground",
+   "palette": [
+    "#16171C",
+    "#22242B",
+    "#A78BFA",
+    "#6D4FD1",
+    "#F3EEE3",
+    "#C9A878"
+   ],
+   "hook_type": "decode: one big line 'EKKO isn't random. It's German.' over the kraft envelope",
+   "first_frame": "the PO envelope on the desk, the camera already pulling back, one big two-line statement in the centre",
+   "asker": "a curious fresher at the post counter: 'Why EKKO for a purchase order?', answered by the postmaster",
+   "breaks": [
+    "the memorised table list (EKKO EKPO EKET ... memorise x 100) is posted into a letterbox and gone by the interview",
+    "same pattern as sales: VBAK / VBAP = header / item, EKKO / EKPO = header / item"
+   ],
+   "camera": [
+    "pull back from close on the envelope",
+    "glide left to the post counter",
+    "creep back at the counter",
+    "hop right object by object: envelope, page, slip, folder",
+    "swing back left to the request note",
+    "wide on the envelope for the bonus",
+    "wide pull-back over the desk"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "pull back from close on the envelope with a slight roll",
+     "from": "envelope x+80 dolly -0.05 roll 0.6 deg",
+     "to": "envelope dolly -0.2",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny lateral creep",
+     "from": "envelope dolly -0.2",
+     "to": "envelope x-30 dolly -0.24",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "glide left to the post counter with a counter-roll",
+     "from": "envelope",
+     "to": "counter x-1500 dolly -0.18 roll -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "slow pull back at the counter",
+     "from": "counter dolly -0.14",
+     "to": "counter x+120 dolly -0.28",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ekko",
+     "move": "hop right to the envelope, then to the item page, each hop easing out with alternating roll",
+     "from": "counter",
+     "to": "page x+1250 dolly -0.22",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "list",
+     "move": "hop right to the date slip and the history folder, then swing all the way back left to the request note",
+     "from": "page",
+     "to": "note x-500 dolly -0.22",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "bonus",
+     "move": "wide drift back to the envelope",
+     "from": "note",
+     "to": "envelope dolly -0.5",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the whole desk",
+     "from": "envelope dolly -0.4",
+     "to": "desk x+800 dolly -1.05",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one desk, the camera hops object to object as each table is decoded",
+    "the memorised list is swallowed by the letterbox",
+    "each name's letters light up and drawers slide out with the German word",
+    "the locked pill grows into the violet bonus card"
+   ],
+   "typography": "heavy grotesk on cream paper strips sliding out of kraft envelope pockets with violet key words; table names as huge mono letters that light from grey to violet; perforated yellow postal labels",
+   "animations": {
+    "headline_reveal": "each headline line slides up out of a kraft envelope pocket",
+    "wrong_answer": "the memorised table-list sheet is posted into a red letterbox slot and swallowed",
+    "object_entrance": "envelope and sheets slide down a sorting chute at an angle and settle",
+    "emphasis": "a violet wax seal presses onto each decoded letter group",
+    "labels": "perforated yellow postal labels pop in",
+    "numbers": "a row of six postage stamps is stuck on one by one: decoded n/6"
+   },
+   "scenes": [
+    "hook: big line EKKO isn't random over the envelope",
+    "tease: locked senior bonus pill",
+    "ask: fresher asks why EKKO; a letter to your supplier",
+    "break: memorised list posted into the letterbox",
+    "ekko: EK Einkauf + KO Kopf = header (envelope), PO Position = item (page), same as VBAK / VBAP",
+    "list: ET Einteilung delivery dates, BE Bestellentwicklung PO history, BAN Banf purchase request",
+    "bonus: EKKO-BSTYP F / K / L / A",
+    "recap: EKKN Kontierung; Comment DECODE; Episode 7 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: each letter group gets its German word and the English meaning, linked to the letter analogy and to the SD pattern (VBAK / VBAP) / experienced: EKKO is shared by POs, contracts, scheduling agreements and RFQs; BSTYP F / K / L / A (checked on leanx.eu EKKO + EBAN pages); EKKN account assignment; table descriptions checked: EKKO Purchasing Document Header, EBAN Purchase Requisition, EKBE History per Purchasing Document, EKET Scheduling Agreement Schedule Lines"
+  }
+ },
+ {
+  "date": "2026-12-30",
+  "slug": "interview-select-single-vs-up-to-1-rows-25d",
+  "topic": "SAP ABAP interview: SELECT SINGLE vs SELECT UP TO 1 ROWS",
+  "creative": {
+   "concept": "The school assembly: database rows are students holding order placards; SELECT SINGLE with the full key is a roll call, without it is 'anyone from class 7?', UP TO 1 ROWS + ORDER BY lines them up first",
+   "metaphor": "VBAK rows = students in the morning assembly each holding an order number and date; the full key = a roll number (exactly one steps out); no full key = whoever is closest (random); ORDER BY = lining up by date so the first in line is the newest",
+   "art": "a teal school courtyard in the morning: sand ground with brick-pattern marks, a building railing and classroom windows with red bunting, students in white and pale-blue shirts with red ties holding cream placards, a black microphone stand, a wooden desk for the interviewer, blurred wooden benches in the foreground",
+   "palette": [
+    "#0F3B3E",
+    "#165257",
+    "#E7D7B5",
+    "#FFF8EA",
+    "#FF4D4D",
+    "#3FD68A"
+   ],
+   "hook_type": "interviewer question; frame 0 is the conflict: 'It picked the OLDEST order.' over the assembly where the 2025 order steps out in red",
+   "first_frame": "the assembly with the student holding 4711 · 03.02.2025 stepped forward in red, the camera already pulling back, one big two-line statement in the centre",
+   "asker": "an interviewer at a wooden desk asks SELECT SINGLE or UP TO 1 ROWS; the fresher says 'they're the same'",
+   "breaks": [
+    "the report shows the customer's oldest order 4711 · 03.02.2025 as the latest",
+    "anyone from class 7: a random student steps out each moment",
+    "full key = exactly one row (green) vs no full key = any matching row (red)",
+    "bonus: run 1 in testing returns the newest order, run 2 in production returns the oldest"
+   ],
+   "camera": [
+    "pull back over the assembly",
+    "glide left to the interviewer's desk",
+    "swing back wide over the rows",
+    "push right to the microphone for the roll call",
+    "glide right to the sorted line",
+    "drift wide for the bonus",
+    "wide pull-back over the school ground"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "pull back over the assembly with a slight roll",
+     "from": "yard x-160 dolly -0.22 roll -0.6 deg",
+     "to": "yard x-40 dolly -0.36",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "tease",
+     "move": "slow backward creep",
+     "from": "yard dolly -0.36",
+     "to": "yard dolly -0.4",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "glide left to the interviewer's desk with a counter-roll",
+     "from": "yard",
+     "to": "desk x-1450 dolly -0.2 roll 0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "swing back wide over the rows",
+     "from": "desk",
+     "to": "yard x+40 dolly -0.46",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "accelerating push right to the microphone",
+     "from": "yard",
+     "to": "mic x+1500 dolly -0.22",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "glide right to the sorted line and creep",
+     "from": "mic",
+     "to": "line x+2980 dolly -0.32",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "bonus",
+     "move": "slow drift back left and wider",
+     "from": "line dolly -0.32",
+     "to": "line x+2700 dolly -0.5",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the whole school ground",
+     "from": "line dolly -0.5",
+     "to": "ground x+800 dolly -1.05",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one school ground, the camera travels yard -> desk -> yard -> microphone -> line",
+    "the fresher's answer card gets a red cross and is torn in half",
+    "the students swap places into date order and the newest steps out",
+    "the locked pill grows into the red bonus card"
+   ],
+   "typography": "heavy grotesk on cream cloth school banners with red borders, unrolled from a wooden rod; code in mono on a dark-green blackboard with a wooden frame; labels on ID cards hanging from red lanyards",
+   "animations": {
+    "headline_reveal": "each headline is a cloth school banner that unrolls downward from a wooden rod",
+    "wrong_answer": "the fresher's answer card gets a red teacher's cross, then tears in half and the halves drop away",
+    "object_entrance": "students march in from the left, bobbing in step, and settle into the line",
+    "emphasis": "a wooden ruler slaps down under the key token",
+    "labels": "ID cards on red lanyards swing in and settle",
+    "numbers": "order numbers and dates are written onto the placards left to right"
+   },
+   "scenes": [
+    "hook: assembly, the oldest order steps out red; big line It picked the OLDEST order",
+    "tease: locked interview bonus pill",
+    "ask: fresher: they're the same; card crossed and torn; report shows 4711 · 03.02.2025 as latest",
+    "break: roll number = one student; anyone from class 7 = random",
+    "term: SELECT SINGLE with the full key = roll call; full key vs no full key",
+    "fix: ORDER BY erdat DESCENDING, vbeln DESCENDING ... UP TO 1 ROWS / ENDSELECT; students sort, newest 5120 · 30.12.2026 steps out",
+    "bonus: HANA has no default order; run 1 vs run 2",
+    "recap: full key SINGLE, one of many ORDER BY; Comment INTERVIEW; Question 32 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the wrong report comes first, then the roll-call analogy explains full key vs any row before the SQL words / experienced: HANA gives no implicit order, so without ORDER BY the 'first' row is undefined and can differ between runs and systems; ORDER BY with a tie-breaker (vbeln) for orders on the same date; UP TO 1 ROWS into a work area needs ENDSELECT; SELECT SINGLE without the full key also raises an extended program check warning"
+  }
  }
 ]
