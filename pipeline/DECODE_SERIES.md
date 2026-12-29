@@ -23,8 +23,8 @@ look every episode (repetition check as always).
 
 ## Comment-for-cheat-sheet (user decision 18 Dec 2026)
 - Every decode reel ends with: "Want the full cheat sheet? Comment DECODE." (on screen as a chip, spoken once, and in the
-  caption: "Comment DECODE and I'll send you the free cheat sheet"). The user sends the DMs by hand for now, so never
-  promise an automatic or instant DM.
+  caption: "Comment DECODE and I'll send you the free cheat sheet"). Since 29 Dec the Comment to DM workflow sends the Gumroad SD decoder link automatically (keyword DECODE in comment_dm.json),
+  so "I'll DM you the full cheat sheet" is fine.
 - With every decode reel, make its one-page PDF: write pipeline/cheatsheets/decode_epNN.json (format: see the header of
   pipeline/keynote/core/render/cheatsheet.mjs; **letters** in bold for the decoded letters; only facts from the reel and
   this plan), then from pipeline/keynote run: node core/render/cheatsheet.mjs ../cheatsheets/decode_epNN.json
