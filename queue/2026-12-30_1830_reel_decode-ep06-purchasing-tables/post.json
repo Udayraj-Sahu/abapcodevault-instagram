@@ -1,0 +1,131 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-30",
+  "publish_time": "18:30",
+  "pillar": "decode",
+  "hook_formula": "decode",
+  "creative": {
+    "concept": "The letter to the supplier: a purchase order is a letter, envelope = header (Kopf), page = items (Position), slip = delivery dates (Einteilung), folder = PO history, a request note before it all (Banf)",
+    "metaphor": "EKKO is the envelope (who + when), EKPO the lines on the page, EKET the delivery-date slip, EKBE the folder of what happened later, EBAN the request note written before the letter, EKKN who pays the postage",
+    "art": "a night post-office desk in graphite with violet light: a pigeonhole wall, a kraft envelope addressed to a Pune steel supplier, cream sheets with item tables, a red letterbox, violet wax seals, perforated yellow postal labels, postage stamps as a progress meter, blurred parcel stacks in the foreground",
+    "palette": [
+      "#16171C",
+      "#22242B",
+      "#A78BFA",
+      "#6D4FD1",
+      "#F3EEE3",
+      "#C9A878"
+    ],
+    "hook_type": "decode: one big line 'EKKO isn't random. It's German.' over the kraft envelope",
+    "first_frame": "the PO envelope on the desk, the camera already pulling back, one big two-line statement in the centre",
+    "asker": "a curious fresher at the post counter: 'Why EKKO for a purchase order?', answered by the postmaster",
+    "breaks": [
+      "the memorised table list (EKKO EKPO EKET ... memorise x 100) is posted into a letterbox and gone by the interview",
+      "same pattern as sales: VBAK / VBAP = header / item, EKKO / EKPO = header / item"
+    ],
+    "camera": [
+      "pull back from close on the envelope",
+      "glide left to the post counter",
+      "creep back at the counter",
+      "hop right object by object: envelope, page, slip, folder",
+      "swing back left to the request note",
+      "wide on the envelope for the bonus",
+      "wide pull-back over the desk"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "pull back from close on the envelope with a slight roll",
+        "from": "envelope x+80 dolly -0.05 roll 0.6 deg",
+        "to": "envelope dolly -0.2",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny lateral creep",
+        "from": "envelope dolly -0.2",
+        "to": "envelope x-30 dolly -0.24",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "glide left to the post counter with a counter-roll",
+        "from": "envelope",
+        "to": "counter x-1500 dolly -0.18 roll -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "slow pull back at the counter",
+        "from": "counter dolly -0.14",
+        "to": "counter x+120 dolly -0.28",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ekko",
+        "move": "hop right to the envelope, then to the item page, each hop easing out with alternating roll",
+        "from": "counter",
+        "to": "page x+1250 dolly -0.22",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "list",
+        "move": "hop right to the date slip and the history folder, then swing all the way back left to the request note",
+        "from": "page",
+        "to": "note x-500 dolly -0.22",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "bonus",
+        "move": "wide drift back to the envelope",
+        "from": "note",
+        "to": "envelope dolly -0.5",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over the whole desk",
+        "from": "envelope dolly -0.4",
+        "to": "desk x+800 dolly -1.05",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one desk, the camera hops object to object as each table is decoded",
+      "the memorised list is swallowed by the letterbox",
+      "each name's letters light up and drawers slide out with the German word",
+      "the locked pill grows into the violet bonus card"
+    ],
+    "typography": "heavy grotesk on cream paper strips sliding out of kraft envelope pockets with violet key words; table names as huge mono letters that light from grey to violet; perforated yellow postal labels",
+    "animations": {
+      "headline_reveal": "each headline line slides up out of a kraft envelope pocket",
+      "wrong_answer": "the memorised table-list sheet is posted into a red letterbox slot and swallowed",
+      "object_entrance": "envelope and sheets slide down a sorting chute at an angle and settle",
+      "emphasis": "a violet wax seal presses onto each decoded letter group",
+      "labels": "perforated yellow postal labels pop in",
+      "numbers": "a row of six postage stamps is stuck on one by one: decoded n/6"
+    },
+    "scenes": [
+      "hook: big line EKKO isn't random over the envelope",
+      "tease: locked senior bonus pill",
+      "ask: fresher asks why EKKO; a letter to your supplier",
+      "break: memorised list posted into the letterbox",
+      "ekko: EK Einkauf + KO Kopf = header (envelope), PO Position = item (page), same as VBAK / VBAP",
+      "list: ET Einteilung delivery dates, BE Bestellentwicklung PO history, BAN Banf purchase request",
+      "bonus: EKKO-BSTYP F / K / L / A",
+      "recap: EKKN Kontierung; Comment DECODE; Episode 7 follow line"
+    ]
+  },
+  "yt_title": "SAP MM Tables Decoded: EKKO, EKPO, EKET, EBAN",
+  "bonus_tease": "The last part has the one field that tells a PO from a contract.",
+  "bonus": "EKKO holds more than purchase orders: EKKO-BSTYP says which document it is. F = Bestellung (purchase order), K = Kontrakt (contract), L = Lieferplan (scheduling agreement), A = Anfrage (request for quotation).",
+  "comment_keyword": "DECODE"
+}

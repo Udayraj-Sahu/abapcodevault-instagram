@@ -243,7 +243,8 @@
     "Debug #11: ST12 one trace for ABAP + SQL (night highway: truck driving = ABAP, toll gates = DB; Current Mode, tick ABAP + SQL trace; 12% vs 88% split, SQL summary; trap run twice, first run fills buffers; bonus For a Schedule traces a job, ST-A/PI add-on)",
     "Interview #30: transparent vs pooled vs cluster tables (kitchen: own jar = transparent, masala dabba = table pool KAPOL with condition tables A004..., tiffin per key = cluster RFBLG with BSEG/BSEC/BSED, no JOIN in ECC; bonus S/4HANA converts pools + clusters to transparent, BSEG/CDPOS joinable)",
     "CDS & RAP Day 18: composite views (street pole wire tangle vs meter boxes + distribution board: basic view reads one table once, composite view = a view built on views, ZI_SalesOrderOverview from ZI_SalesOrder + _Customer, orders only rule fixed once; bonus to-many path multiplies rows)",
-    "Scenario (interview-style #31): daily job shows the same old date (5 AM newspaper depot: the variant = the paper boy's order slip with a saved date 01.12.2026; DEFAULT sy-datum only fills an empty screen, the saved value wins; fix: variant attributes, selection variable D dynamic date, Current date; bonus type T reads TVARVC / STVARV, one row drives many jobs)"
+    "Scenario (interview-style #31): daily job shows the same old date (5 AM newspaper depot: the variant = the paper boy's order slip with a saved date 01.12.2026; DEFAULT sy-datum only fills an empty screen, the saved value wins; fix: variant attributes, selection variable D dynamic date, Current date; bonus type T reads TVARVC / STVARV, one row drives many jobs)",
+    "Decode EP6: purchasing tables (a letter to the supplier: EK Einkauf + KO Kopf = EKKO header/envelope, PO Position = EKPO item, ET Einteilung = EKET delivery dates, BE Bestellentwicklung = EKBE PO history, BAN Banf = EBAN purchase requisition, KN Kontierung = EKKN; bonus EKKO-BSTYP F Bestellung / K Kontrakt / L Lieferplan / A Anfrage)"
   ],
   "recent_formats": {
     "reel": [
@@ -2503,9 +2504,9 @@
     "debug": {
       "next": 12
     },
-    "slot1830": "decode",
+    "slot1830": "debug",
     "decode": {
-      "next": 6
+      "next": 7
     },
     "interview_num": 32,
     "debug_num": 12,

@@ -82,7 +82,7 @@ function roller(g, lines, y0, size, t, t0, hot = []) {   // headline: a press ro
 }
 function bigLine(g, a, b, t) {   // FIRST SECOND: one big centred line on a front page, 0-2 s
   const k = 1 - seg(t, 1.85, 2.15); if (k <= 0) return; g.save(); g.globalAlpha = k; lift(g, 16, 0.5); g.fillStyle = NEWS; rr(g, 50, 790, 980, 300, 10); g.fill(); flat(g);
-  txt(g, a, CX, 880, 96, { color: INK, align: 'center', wt: 900 }); txt(g, b, CX, 1000, 96, { color: '#C23B2E', align: 'center', wt: 900 }); g.restore();
+  txt(g, a, CX, 880, 84, { color: INK, align: 'center', wt: 900 }); txt(g, b, CX, 1000, 84, { color: '#C23B2E', align: 'center', wt: 900 }); g.restore();
 }
 function strip(g, s, a, toss) {   // the wrong answer on a newspaper strip: folds twice, then is tossed away
   if (a <= 0 || toss >= 1) return; g.save(); g.globalAlpha = clamp(a * 3) * (1 - seg(toss, 0.6, 1)); const f1 = seg(toss, 0, 0.25), f2 = seg(toss, 0.25, 0.45), fly = seg(toss, 0.45, 1);
@@ -155,7 +155,7 @@ function draw(g, t) {
     vs(g, 1180, at(C.vsW, 0.6)(t), ['DEFAULT sy-datum', 'only fills an empty screen'], ['value in the variant', 'always wins']); }
   else if (t < C.s7) { attrs(g, at(C.s6 + 0.2)(t), t); stamp(g, CX, 1210, 'TODAY', seg(t, C.curW + 0.3, C.curW + 1.3)); }
   else if (t < C.s8) bonusCard(g, t);
-  else { roller(g, ['A variant saves', 'values, not today'], 330, 66, t, C.s8, ['values']);
+  else { g.save(); g.globalAlpha = 0.65 * seg(t, C.s8, C.s8 + 0.6); g.fillStyle = BG; g.fillRect(0, 560, W, 760); g.restore(); roller(g, ['A variant saves', 'values, not today'], 330, 66, t, C.s8, ['values']);
     bundleTag(g, CX, 1000, 'Comment INTERVIEW', '25 free S/4HANA interview questions by DM', at(C.cmW - 0.1)(t));
     followChip(g, 1230, 'Question 31 of 100 · follow for #32', at(C.flW - 0.1)(t), { bg: NEWS, fg: INK, icon: '#1F5A9E', px: 28 }); }
   seriesTag(g, 'SAP INTERVIEW QUESTIONS · #31', { bg: 'rgba(15,42,34,0.88)', fg: NEWS, dot: BLUE, a: seg(t, 2.0, 2.4) });
@@ -173,6 +173,6 @@ export default {
   break: S(4, s => { C.varW = Math.max(s.t0 + 1.6, K(s, 'variant', 0.4)); C.calW = Math.max(C.varW + 1.0, K(s, 'every', 0.7, C.varW)); return [['tick', C.varW], ['tick', C.calW]]; }),
   term: S(5, s => { C.vsW = Math.max(s.t0 + 1.6, K(s, 'saved', 0.6, s.t0 + 1.0)); return [['snap', C.vsW]]; }),
   fix: S(6, s => { C.dW = Math.max(s.t0 + 1.2, K(s, 'dynamic', 0.4)); C.curW = Math.max(C.dW + 0.8, K(s, 'current', 0.55, C.dW)); C.dynW = C.curW + 0.4; C.okW = Math.max(C.curW + 0.8, K(s, 'today', 0.8, C.curW)); return [['tick', C.dW], ['tick', C.curW], ['land', C.curW + 0.55]]; }),
-  bonus: S(7, s => { C.tvW = Math.max(s.t0 + 0.9, K(s, 'table', 0.35)); C.stW = Math.max(C.tvW + 1.2, K(s, 'change', 0.75, C.tvW)); return [['land', s.t0 + 0.1], ['tick', C.tvW], ['snap', C.stW]]; }),
+  bonus: S(7, s => { C.tvW = s.t0 + 1.0; C.stW = Math.max(C.tvW + 1.2, K(s, 'change', 0.75, C.tvW)); return [['land', s.t0 + 0.1], ['tick', C.tvW], ['snap', C.stW]]; }),
   recap: S(8, s => { C.cmW = K(s, 'comment', 0.35); C.flW = Math.max(C.cmW + 1.0, K(s, 'question', 0.7, C.cmW)); return [['pop', C.cmW], ['pop', C.flW]]; }),
 };

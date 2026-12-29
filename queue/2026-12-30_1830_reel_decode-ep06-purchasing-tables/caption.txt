@@ -1,0 +1,20 @@
+SAP MM purchasing tables decoded: EKKO, EKPO, EKET, EKBE, EBAN
+
+SAP Name Decoder, episode 6. A purchase order is a letter to your supplier: the envelope says who and when, the page lists what you want.
+
+1. EKKO = EK Einkauf (buying) + KO Kopf (head): purchasing header
+2. EKPO = PO Position: the item line (same idea as VBAK / VBAP in sales)
+3. EKET = ET Einteilung: delivery dates (schedule lines)
+4. EKBE = BE Bestellentwicklung: PO history (goods receipts, invoices)
+5. EBAN = BAN Banf (Bestellanforderung): the purchase requisition before the order
+6. EKKN = KN Kontierung: account assignment (who pays)
+
+Senior bonus: EKKO-BSTYP says which document it is: F Bestellung (PO), K Kontrakt (contract), L Lieferplan (scheduling agreement), A Anfrage (RFQ).
+
+Comment DECODE and I'll send you my free T-code decoder in your DMs.
+
+Send this to a friend learning SAP MM.
+
+Episode 6. Follow for episode 7.
+
+#sapabap #sapmm #sapdecoder #s4hana #abapdeveloper

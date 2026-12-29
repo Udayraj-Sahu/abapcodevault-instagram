@@ -183,6 +183,6 @@ export default {
   break: S(4, s => { C.fixW = Math.max(s.t0 + 1.5, K(s, 'fix', 0.6)); C.missW = Math.max(C.fixW + 1.2, K(s, 'still', 0.85, C.fixW)); return [['tick', C.fixW], ['error', C.missW]]; }),
   term: S(5, s => { C.snipW = s.t0 + 0.4; C.basicW = Math.max(s.t0 + 1.2, K(s, 'basic', 0.3)); C.compW = Math.max(C.basicW + 1.8, K(s, 'composite', 0.6, C.basicW)); return [['snap', C.snipW], ['land', C.basicW], ['land', C.compW]]; }),
   fix: S(6, s => { C.fromW = Math.max(s.t0 + 0.8, K(s, 'basic', 0.25)); C.pathW = Math.max(C.fromW + 1.0, K(s, 'customer', 0.4, C.fromW)); C.ruleW = Math.max(C.pathW + 1.0, K(s, 'change', 0.75, C.pathW)); C.oneW = C.ruleW + 0.3; return [['tick', C.fromW], ['tick', C.pathW], ['snap', C.oneW]]; }),
-  bonus: S(7, s => { C.manyW = Math.max(s.t0 + 0.8, K(s, 'many', 0.3)); C.keepW = Math.max(C.manyW + 1.5, K(s, 'keep', 0.8, C.manyW)); return [['land', s.t0 + 0.1], ['error', C.manyW], ['tick', C.keepW]]; }),
+  bonus: S(7, s => { C.manyW = s.t0 + 1.2; C.keepW = Math.max(C.manyW + 1.5, K(s, 'keep', 0.8, C.manyW)); return [['land', s.t0 + 0.1], ['error', C.manyW], ['tick', C.keepW]]; }),
   recap: S(8, s => { C.cmW = K(s, 'comment', 0.4); C.flW = Math.max(C.cmW + 1.0, K(s, 'day', 0.7, C.cmW)); return [['pop', C.cmW], ['pop', C.flW]]; }),
 };
