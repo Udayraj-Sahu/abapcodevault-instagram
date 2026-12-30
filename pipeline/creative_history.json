@@ -10319,5 +10319,549 @@
    "learns_something": true,
    "notes": "fresher: the wrong report comes first, then the roll-call analogy explains full key vs any row before the SQL words / experienced: HANA gives no implicit order, so without ORDER BY the 'first' row is undefined and can differ between runs and systems; ORDER BY with a tie-breaker (vbeln) for orders on the same date; UP TO 1 ROWS into a work area needs ENDSELECT; SELECT SINGLE without the full key also raises an extended program check warning"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "cds-rap-day19-dcl-security",
+  "topic": "CDS access control (DCL) in SAP ABAP: security without AUTHORITY-CHECK",
+  "creative": {
+   "concept": "The office tower lift with key-card floors: reports that each run their own AUTHORITY-CHECK are guards on every floor; access control puts one rule in the lift itself, so it only stops at the floors your key card (PFCG role) opens",
+   "metaphor": "the CDS view is a glass lift in a night office tower; every floor is one sales order type (OR domestic, RE returns, ZEX export); 50 report guards sit at the floor doors and one chair is empty; the DCL role is the key-card reader in the lift; the PFCG role is the card; privileged access is the service lift",
+   "art": "night glass office tower in deep midnight blue with cyan light strips, a brushed-steel lift car in a glass shaft, floor slabs with lit order-type signs, guard chairs with tiny desk lamps, a key-card reader with a cyan scan line, a machine room with a controller cabinet at the top, city lights far behind",
+   "palette": [
+    "#070B1E",
+    "#12204A",
+    "#4FD8FF",
+    "#E9F4FF",
+    "#FF5A6E",
+    "#7CF29A"
+   ],
+   "hook_type": "old vs new: one big line 'The intern sees every order.' while the lift doors slide open on the red export floor",
+   "first_frame": "the glass lift already rising past the floors with the intern inside, doors opening onto the red ZEX export floor, one big centred line",
+   "asker": "a curious fresher in the lobby: 'Why can the new intern see every order?', answered by a senior facility manager with a lanyard",
+   "breaks": [
+    "50 reports each guard themselves with AUTHORITY-CHECK; one guard chair is empty and the intern walks into the export floor",
+    "without (50 guards, one missing, red) vs with access control (one card reader in the lift, green)"
+   ],
+   "camera": [
+    "crane up past the floors to the export floor",
+    "hold with a slight tilt on the open doors",
+    "drop down the shaft to the lobby",
+    "crane up floor by floor along the guard chairs",
+    "drop to the card reader in the lift",
+    "rise to the machine room and push on the controller",
+    "fall down the shaft to the empty car",
+    "pull back to the whole tower"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "crane up past the floors with a slight roll",
+     "from": "floor 2 y-1000 dolly -0.35 roll 0.6 deg",
+     "to": "floor 3 y-1700 dolly -0.25",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny tilt hold on the open doors",
+     "from": "floor 3 y-1700 dolly -0.25",
+     "to": "floor 3 y-1730 dolly -0.22",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "drop down the shaft to the lobby and push in on the two characters",
+     "from": "floor 3 y-1700",
+     "to": "lobby y-120 dolly -0.1 roll -0.4 deg",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "break",
+     "move": "crane up floor by floor along the guard chairs",
+     "from": "lobby y-200 dolly -0.3",
+     "to": "floor 3 y-1650 dolly -0.32",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "drop down the shaft to the lift car and its card reader with a counter-roll",
+     "from": "floor 3 y-1650",
+     "to": "floor 1 y-790 dolly -0.18 roll 0.4 deg",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "rise to the machine room, then slow push on the controller cabinet",
+     "from": "floor 1 dolly -0.15",
+     "to": "machine room y-2540 dolly -0.12",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "bonus",
+     "move": "fall down the shaft to the empty lift car",
+     "from": "machine room y-2350",
+     "to": "floor 1 y-560 dolly -0.3",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back to the whole tower",
+     "from": "floor 1 dolly -0.3",
+     "to": "tower y-1100 dolly -1.3",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one night tower, the camera travels up and down the lift shaft",
+    "the guard chairs fold away floor by floor as the card reader lights",
+    "the lift car becomes the code panel: its steel doors part to reveal the DCL",
+    "the locked pill grows into the cyan bonus card"
+   ],
+   "typography": "condensed bold sans on brushed-steel lift-door plates with cyan key words; code in mono on a dark controller screen with cyan keywords and green literals; labels on steel floor-button plates with a lit round button",
+   "animations": {
+    "headline_reveal": "two brushed-steel lift doors slide apart from the centre and the headline line is revealed between them, line after line",
+    "wrong_answer": "the yellow '50 AUTHORITY-CHECKs' sticky note is squashed flat between closing lift doors and drops away",
+    "object_entrance": "guard chairs and signs rise up out of the floor slab like a lift arriving, with a small bounce",
+    "emphasis": "a cyan key-card scan line sweeps across the key token and leaves it glowing",
+    "labels": "steel floor-button plates: a round button lights up, then the plain meaning and the term",
+    "numbers": "a seven-segment lift floor display counts guards 0 -> 50, then flips to 1 rule"
+   },
+   "scenes": [
+    "hook: lift opens on the export floor, big line The intern sees every order",
+    "tease: locked senior bonus pill",
+    "ask: fresher asks in the lobby, analogy lift = view, floor = order type",
+    "break: 50 report guards, one chair empty, intern on the export floor",
+    "term: rule moves into the lift; access control in DCL; key card = PFCG role",
+    "fix: #CHECK in the view, define role with aspect pfcg_auth( V_VBAK_AAT, AUART, ACTVT = '03' ); 50 -> 1",
+    "bonus: 0 rows no error; WITH PRIVILEGED ACCESS",
+    "recap: one rule; Comment CDS; Day 20 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the leak comes first (one report forgets its check), then access control named in plain words with the lift/key-card analogy; DCL and PFCG explained when introduced / experienced: a role with no matching value gives 0 rows silently (no exception, no dump); WITH PRIVILEGED ACCESS bypasses CDS access control; DCL filters only ABAP SQL reads of the CDS entity, a SELECT on VBAK itself is not filtered; V_VBAK_AAT fields AUART + ACTVT, 03 = display"
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "scenario-direct-update-vbak-no-history",
+  "topic": "SAP ABAP interview question: why does UPDATE VBAK leave no change history?",
+  "creative": {
+   "concept": "The sub-registrar's office: a direct UPDATE is whitener on the original land record; the page looks right but the register book has no stamp and the copy in the next file is still old; the BAPI is the official counter that stamps the book and updates every copy",
+   "metaphor": "VBAK is the original land-record page, CDHDR / CDPOS is the registrar's stamped register book, VBKD is the photocopy in the next file, the direct UPDATE is a whitener pen, BAPI_SALESORDER_CHANGE is the counter window with the clerk, the rubber stamp and the token number",
+   "art": "a warm government office at noon in ember orange and old paper: a long wooden counter, green cloth-bound files tied with red string, a ceiling fan, a steel almirah, a rubber stamp and an ink pad, a whitener pen, a tube light, a token display above the counter window",
+   "palette": [
+    "#2A1208",
+    "#5C2A12",
+    "#F2E6CC",
+    "#2EE6A6",
+    "#FF5A4F",
+    "#FFB547"
+   ],
+   "hook_type": "interviewer: one big line 'Changed. No trace.' over the record page wet with whitener and an empty register book",
+   "first_frame": "the camera already zooming in on a land-record page where a whitener pen paints over the old PO number, the open register book beside it with an empty row, one big centred line",
+   "asker": "an interviewer across a wooden desk with a file, answered by the narrator; a stern auditor with glasses asks 'who changed it?' inside the story",
+   "breaks": [
+    "the UPDATE on VBAK changes the page, the register row stays empty and the VBKD copy still shows the old PO number",
+    "without (direct UPDATE: no stamp, old copy, red) vs with the BAPI (stamped register row, every copy updated, green)"
+   ],
+   "camera": [
+    "fast zoom in on the whitened page",
+    "hold on the register book",
+    "zoom out to the interviewer's desk",
+    "slide along the counter from the page to the copy file",
+    "zoom into the register book rows",
+    "travel to the counter window and push in",
+    "zoom in on the token display",
+    "wide zoom-out over the whole office"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "fast zoom in on the whitened page",
+     "from": "page dolly -0.6",
+     "to": "page dolly -0.15",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "tease",
+     "move": "slight drift right to the register book",
+     "from": "page x0",
+     "to": "book x+160",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "zoom out and swing left to the interviewer's desk",
+     "from": "book dolly -0.15",
+     "to": "desk x-1400 dolly -0.45",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "slide right along the counter from the page to the VBKD copy file",
+     "from": "desk x-1400",
+     "to": "copy x+700 dolly -0.35",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "zoom into the empty register rows with a small tilt",
+     "from": "copy x+700",
+     "to": "book x+250 dolly -0.05 roll 0.5 deg",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "travel right to the counter window and push in",
+     "from": "book x+250",
+     "to": "counter x+1900 dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "bonus",
+     "move": "punch in on the counter form",
+     "from": "counter dolly -0.2",
+     "to": "counter x+1950 dolly -0.08",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "recap",
+     "move": "wide zoom-out over the whole office",
+     "from": "counter dolly -0.08",
+     "to": "office x+300 dolly -1.2",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one registrar's office, the camera zooms and slides between the page, the register, the copy file and the counter",
+    "the whitener stripe on the page morphs into the empty register row",
+    "the token number on the display becomes the BAPI name",
+    "the locked pill grows into the stamp-red bonus card"
+   ],
+   "typography": "slab serif like a government rubber stamp for headlines with mint key words; code in mono on a carbon-copy form sheet; labels on brown file tags tied with red string",
+   "animations": {
+    "headline_reveal": "each headline line is stamped onto the paper: a rubber stamp comes down, the inked line appears slightly rotated with an ink spread",
+    "wrong_answer": "the fresher's answer slip is painted over with a white whitener stroke and disappears under it",
+    "object_entrance": "files slide out of the steel almirah and drop open on the counter with a paper flap",
+    "emphasis": "a mint highlighter marker sweeps under the key word",
+    "labels": "brown cardboard file tags swing in on red string with the plain meaning and the term",
+    "numbers": "a red LED token display above the counter clicks from 0 to the number"
+   },
+   "scenes": [
+    "hook: whitener on the page, empty register, big line Changed. No trace.",
+    "tease: locked senior bonus pill",
+    "ask: interviewer's project story, PO number fixed with UPDATE VBAK, auditor asks who changed it",
+    "break: whitener page, empty register book, VBKD copy old",
+    "term: freshers say no commit; change documents CDHDR/CDPOS written by the application; direct UPDATE skips locks and checks",
+    "fix: BAPI_SALESORDER_CHANGE + BAPI_TRANSACTION_COMMIT at the counter, register stamped",
+    "bonus: ORDER_HEADER_INX UPDATEFLAG U and PURCH_NO_C X",
+    "recap: history comes from the app; Comment INTERVIEW; question 34 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the empty history comes first with the whitener/register analogy, then change documents named plainly (written by the application at save, not by the database) / experienced: a direct UPDATE also skips the SAP lock (ENQUEUE), validations and the other copies (VBKD-BSTKD holds the PO number too), change document object VERKBELEG; BAPI_SALESORDER_CHANGE needs ORDER_HEADER_INX-UPDATEFLAG = 'U' plus PURCH_NO_C = 'X' and BAPI_TRANSACTION_COMMIT"
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "debug-memory-inspector",
+  "topic": "SAP ABAP out of memory dump: find the internal table with the Memory Inspector",
+  "creative": {
+   "concept": "The electricity bill at home: the out-of-memory dump is a tripped main fuse; a memory snapshot is a meter reading of every appliance; two readings compared show the appliance that keeps eating units, LT_LOG",
+   "metaphor": "the program is a flat, internal tables are appliances (fridge LT_VBAP, AC LT_PRICES, a geyser LT_LOG left on), the dump is the tripped main fuse, a memory snapshot is a meter reading photo, S_MEMORY_INSPECTOR is the bill that compares two readings, bound memory is what the meter would drop by if that appliance were unplugged",
+   "art": "a night Indian flat in deep navy and soft blue light: a fuse box with a red tripped switch, a spinning analog meter disc, appliances drawn as line-art boxes with tiny unit counters, a printed electricity bill with two columns, a torch beam, a phone lighting the teammate's face",
+   "palette": [
+    "#071127",
+    "#13264D",
+    "#7CB8FF",
+    "#EEF3FF",
+    "#FF5A4F",
+    "#FFD166"
+   ],
+   "hook_type": "situation: the main fuse trips and the flat goes dark, one big line 'Out of memory. Again.'",
+   "first_frame": "a spark as the fuse switch drops to OFF, the dump code glowing on a laptop in the dark flat, the camera already sliding sideways, one big centred line",
+   "asker": "the on-call teammate on a phone at 2 AM: 'Which table is eating it?', answered by the narrator holding a torch",
+   "breaks": [
+    "the dump TSV_TNEW_PAGE_ALLOC_FAILED; a breakpoint in a loop of a million passes goes nowhere",
+    "without (one breakpoint, a million passes, red) vs with two snapshots compared (one table that grew, green)"
+   ],
+   "camera": [
+    "whip from the fuse box to the laptop",
+    "hold on the laptop",
+    "cut to the teammate on the phone",
+    "track across the appliances",
+    "pan to the meter and snap a reading",
+    "cut to the bill on the table",
+    "spotlight push on the geyser",
+    "pull out through the window"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "whip pan from the fuse box to the laptop",
+     "from": "fuse x-900 dolly -0.3",
+     "to": "laptop x-200 dolly -0.2",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "tease",
+     "move": "locked hold with a tiny breathing scale",
+     "from": "laptop dolly -0.2",
+     "to": "laptop dolly -0.18",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "hard cut to the teammate on the phone, slow push in",
+     "from": "phone x+700 dolly -0.25",
+     "to": "phone x+720 dolly -0.12",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "break",
+     "move": "track left across the appliances to the laptop",
+     "from": "appliances x+400 dolly -0.5",
+     "to": "laptop x-250 dolly -0.3",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "pan up to the meter and snap a reading with a flash",
+     "from": "laptop x-250",
+     "to": "meter x-1600 y-300 dolly -0.2 roll 0.5 deg",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "cut to the bill on the table and creep down the rows",
+     "from": "bill x+1700 dolly -0.2",
+     "to": "bill x+1700 y+60 dolly -0.12",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "bonus",
+     "move": "spotlight push on the geyser",
+     "from": "geyser x+600 dolly -0.35",
+     "to": "geyser x+600 dolly -0.1",
+     "easing": "ease-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "pull out wide through the window",
+     "from": "geyser dolly -0.1",
+     "to": "flat x+200 dolly -1.2",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "hard cuts on the beats (fuse trip, teammate, bill), travel inside one dark flat between them",
+    "the meter photo slides into the bill as the first column",
+    "the geyser's unit counter becomes the LT_LOG row in the bill",
+    "the locked pill grows into the soft-blue bonus card"
+   ],
+   "typography": "rounded heavy sans glowing like a LED panel for headlines with blue key words; dump text and table names in mono on a printed bill; labels on small appliance energy-rating stickers",
+   "animations": {
+    "headline_reveal": "each headline line powers on like a digital meter display: segments light from left to right, dim first then full",
+    "wrong_answer": "the 'breakpoint in the loop' note gets short-circuited: a spark runs along it and it chars to black and crumbles",
+    "object_entrance": "appliances switch on: their outline draws in, then a tiny power LED blinks green",
+    "emphasis": "a torch beam swings onto the key row and the rest dims",
+    "labels": "energy-rating stickers with star bars slap onto each appliance with the plain meaning and the term",
+    "numbers": "the analog meter disc spins and the counter rolls from 120 MB to 1.9 GB"
+   },
+   "scenes": [
+    "hook: fuse trips, big line Out of memory. Again.",
+    "tease: locked senior bonus pill",
+    "ask: teammate on the phone asks which table, analogy electricity bill",
+    "break: dump TSV_TNEW_PAGE_ALLOC_FAILED, breakpoint in a million-pass loop",
+    "term: memory snapshot = meter reading, Memory Analysis tool or /hmusa, two readings",
+    "fix: compare in S_MEMORY_INSPECTOR, LT_LOG grew, clear per package",
+    "bonus: bound vs referenced memory",
+    "recap: two readings one culprit; Comment PDF; trick 13 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the dump and the 'which table?' question come first, memory snapshot explained as a meter reading before the term, the fix is a concrete log table never cleared / experienced: /hmusa writes a memory snapshot from any screen, S_MEMORY_INSPECTOR compares two snapshots (ranked list of memory objects), bound memory = memory freed if the object is deleted vs referenced memory that can include shared parts; TSV_TNEW_PAGE_ALLOC_FAILED = an internal table could not be extended"
+  }
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "interview-table-maintenance-generator-25d",
+  "topic": "SAP ABAP interview question: what is a table maintenance generator (TMG)?",
+  "creative": {
+   "concept": "The scoreboard at a local cricket ground: the Z table is the board, without a control box every change needs the electrician (a developer); the TMG is the control box built once so the scorer (business user) changes it himself",
+   "metaphor": "the Z table is a floodlit scoreboard, the developer is the electrician on a ladder, the TMG is the scorer's control box, the authorization group is the key on the scorer's lanyard, the function group is the cabinet behind the board, one step = all numbers on one panel, two step = the batting list where a tap opens one batsman's card, events = the board writing the time automatically when a new batsman walks in",
+   "art": "a floodlit local cricket ground at night in deep forest green with magenta accents: a tall black scoreboard with white-on-black numbers, floodlight towers, a wooden scorer's hut with a steel control box, a wooden ladder, chalk crease lines, a boundary rope, small spectators on a stand",
+   "palette": [
+    "#071A12",
+    "#0F3324",
+    "#FF5FA2",
+    "#F3F7EE",
+    "#FFD23F",
+    "#FF4F4F"
+   ],
+   "hook_type": "interviewer: one big line '\"It's just SM30.\" Wrong.' while the scoreboard flickers",
+   "first_frame": "the floodlit scoreboard with an electrician on a ladder, the fresher's 'It's just SM30' card being bowled out, the camera already tilting up, one big centred line",
+   "asker": "an interviewer in a cap at the boundary with a clipboard asks, a fresher in whites gives the wrong answer",
+   "breaks": [
+    "every Z table change needs a developer, ticket and transport: the electrician climbs the ladder again and again, counter rises",
+    "without (developer ticket per row, red) vs with TMG (the scorer changes it in SM30, green)"
+   ],
+   "camera": [
+    "tilt up from the pitch to the scoreboard",
+    "slight hold",
+    "track left to the interviewer at the boundary",
+    "crane up the ladder with the electrician",
+    "tilt down to the scorer's hut and the control box",
+    "push in on the control box panel",
+    "glide across to the batting list board",
+    "pull back over the whole ground"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "tilt up from the pitch to the scoreboard with a roll",
+     "from": "pitch y+300 dolly -0.4 roll 0.8 deg",
+     "to": "board y-300 dolly -0.25",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny hold drift",
+     "from": "board dolly -0.25",
+     "to": "board x+30 dolly -0.23",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "track left along the boundary rope to the interviewer and fresher",
+     "from": "board x0",
+     "to": "boundary x-1500 dolly -0.12 roll -0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "crane up the ladder with the electrician",
+     "from": "ladder x+380 y+200 dolly -0.3",
+     "to": "ladder x+380 y-450 dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "term",
+     "move": "tilt down and swing right to the scorer's hut",
+     "from": "ladder y-450",
+     "to": "hut x+1500 y+80 dolly -0.25 roll 0.4 deg",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "slow push in on the control box panel",
+     "from": "hut dolly -0.25",
+     "to": "hut x+1520 dolly -0.12",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "bonus",
+     "move": "glide right to the batting list board",
+     "from": "hut x+1520",
+     "to": "list x+2700 dolly -0.25",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "big pull-back over the whole ground",
+     "from": "list dolly -0.25",
+     "to": "ground x+1200 dolly -1.2",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one night cricket ground, the camera travels board -> boundary -> ladder -> scorer's hut -> batting list",
+    "the electrician's ladder folds away as the control box lights up",
+    "the control box panel turns into the generated maintenance screen",
+    "the locked pill grows into the magenta bonus card"
+   ],
+   "typography": "tall condensed scoreboard numerals for headlines, white on black with magenta key words; field names in mono on the control-box screen; labels on chalk-white boundary-board signs",
+   "animations": {
+    "headline_reveal": "scoreboard panels flip: each word is a black plate that rotates on a horizontal axis and shows its white letters",
+    "wrong_answer": "the fresher's 'It's just SM30' card is a set of stumps that gets bowled: a ball hits it and the card cartwheels away",
+    "object_entrance": "floodlights switch on one by one and the objects fade up from the dark under their beams",
+    "emphasis": "a magenta floodlight cone swings onto the key word",
+    "labels": "chalk-white boundary-board signs swing down on two chains with the plain meaning and the term",
+    "numbers": "scoreboard digits roll up like a run counter: tickets 0 -> 47"
+   },
+   "scenes": [
+    "hook: scoreboard, 'It's just SM30' bowled, big line Wrong",
+    "tease: locked interview bonus pill",
+    "ask: wrong answer SM30 is only the door, analogy scoreboard",
+    "break: every change = developer, ticket, transport; electrician on the ladder",
+    "term: TMG = generated screens so users maintain rows, made in SE11, used in SM30",
+    "fix: authorization group, function group, one step vs two step",
+    "bonus: events 05 new entry and 01 before save",
+    "recap: generated screens one key one or two steps; Comment SE11; question 35 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the wrong answer and the developer-ticket pain come first, then TMG named in plain words (screens generated so users maintain a Z table) with the scoreboard/control box analogy / experienced: maintenance screens are generated into a function group, authorization group checked with S_TABU_DIS, one step vs two step screens, TMG events 05 (creating a new entry) and 01 (before saving the data in the database) to fill audit fields and run checks"
+  }
  }
 ]

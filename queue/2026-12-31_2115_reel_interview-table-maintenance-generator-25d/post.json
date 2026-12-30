@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-31",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The scoreboard at a local cricket ground: the Z table is the board, without a control box every change needs the electrician (a developer); the TMG is the control box built once so the scorer (business user) changes it himself",
+    "metaphor": "the Z table is a floodlit scoreboard, the developer is the electrician on a ladder, the TMG is the scorer's control box, the authorization group is the key on the scorer's lanyard, the function group is the cabinet behind the board, one step = all numbers on one panel, two step = the batting list where a tap opens one batsman's card, events = the board writing the time automatically when a new batsman walks in",
+    "art": "a floodlit local cricket ground at night in deep forest green with magenta accents: a tall black scoreboard with white-on-black numbers, floodlight towers, a wooden scorer's hut with a steel control box, a wooden ladder, chalk crease lines, a boundary rope, small spectators on a stand",
+    "palette": [
+      "#071A12",
+      "#0F3324",
+      "#FF5FA2",
+      "#F3F7EE",
+      "#FFD23F",
+      "#FF4F4F"
+    ],
+    "hook_type": "interviewer: one big line '\"It's just SM30.\" Wrong.' while the scoreboard flickers",
+    "first_frame": "the floodlit scoreboard with an electrician on a ladder, the fresher's 'It's just SM30' card being bowled out, the camera already tilting up, one big centred line",
+    "asker": "an interviewer in a cap at the boundary with a clipboard asks, a fresher in whites gives the wrong answer",
+    "breaks": [
+      "every Z table change needs a developer, ticket and transport: the electrician climbs the ladder again and again, counter rises",
+      "without (developer ticket per row, red) vs with TMG (the scorer changes it in SM30, green)"
+    ],
+    "camera": [
+      "tilt up from the pitch to the scoreboard",
+      "slight hold",
+      "track left to the interviewer at the boundary",
+      "crane up the ladder with the electrician",
+      "tilt down to the scorer's hut and the control box",
+      "push in on the control box panel",
+      "glide across to the batting list board",
+      "pull back over the whole ground"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "tilt up from the pitch to the scoreboard with a roll",
+        "from": "pitch y+300 dolly -0.4 roll 0.8 deg",
+        "to": "board y-300 dolly -0.25",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny hold drift",
+        "from": "board dolly -0.25",
+        "to": "board x+30 dolly -0.23",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "track left along the boundary rope to the interviewer and fresher",
+        "from": "board x0",
+        "to": "boundary x-1500 dolly -0.12 roll -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "crane up the ladder with the electrician",
+        "from": "ladder x+380 y+200 dolly -0.3",
+        "to": "ladder x+380 y-450 dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "tilt down and swing right to the scorer's hut",
+        "from": "ladder y-450",
+        "to": "hut x+1500 y+80 dolly -0.25 roll 0.4 deg",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "slow push in on the control box panel",
+        "from": "hut dolly -0.25",
+        "to": "hut x+1520 dolly -0.12",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "bonus",
+        "move": "glide right to the batting list board",
+        "from": "hut x+1520",
+        "to": "list x+2700 dolly -0.25",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "big pull-back over the whole ground",
+        "from": "list dolly -0.25",
+        "to": "ground x+1200 dolly -1.2",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one night cricket ground, the camera travels board -> boundary -> ladder -> scorer's hut -> batting list",
+      "the electrician's ladder folds away as the control box lights up",
+      "the control box panel turns into the generated maintenance screen",
+      "the locked pill grows into the magenta bonus card"
+    ],
+    "typography": "tall condensed scoreboard numerals for headlines, white on black with magenta key words; field names in mono on the control-box screen; labels on chalk-white boundary-board signs",
+    "animations": {
+      "headline_reveal": "scoreboard panels flip: each word is a black plate that rotates on a horizontal axis and shows its white letters",
+      "wrong_answer": "the fresher's 'It's just SM30' card is a set of stumps that gets bowled: a ball hits it and the card cartwheels away",
+      "object_entrance": "floodlights switch on one by one and the objects fade up from the dark under their beams",
+      "emphasis": "a magenta floodlight cone swings onto the key word",
+      "labels": "chalk-white boundary-board signs swing down on two chains with the plain meaning and the term",
+      "numbers": "scoreboard digits roll up like a run counter: tickets 0 -> 47"
+    },
+    "scenes": [
+      "hook: scoreboard, 'It's just SM30' bowled, big line Wrong",
+      "tease: locked interview bonus pill",
+      "ask: wrong answer SM30 is only the door, analogy scoreboard",
+      "break: every change = developer, ticket, transport; electrician on the ladder",
+      "term: TMG = generated screens so users maintain rows, made in SE11, used in SM30",
+      "fix: authorization group, function group, one step vs two step",
+      "bonus: events 05 new entry and 01 before save",
+      "recap: generated screens one key one or two steps; Comment SE11; question 35 follow line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: Table Maintenance Generator (TMG)",
+  "bonus_tease": "The end has the answer to the follow-up question they'll ask next.",
+  "bonus": "TMG events: event 05 runs when a new entry is created (fill created by / created on), event 01 runs before the data is saved to the database (last checks).",
+  "comment_keyword": "SE11"
+}

@@ -1,0 +1,17 @@
+SAP ABAP interview question: what is a table maintenance generator (TMG)?
+
+Most freshers say "it's SM30". SM30 is only the door. Without a TMG every new row in a Z table is a developer ticket, like calling the electrician to change the cricket scoreboard.
+
+1. TMG = screens generated for you, so business users add, change and delete rows in a Z table without code
+2. Built in SE11 (Utilities > Table Maintenance Generator), used in SM30
+3. You choose an authorization group (the key), a function group (where the screens live) and one step (one editable list) or two step (list + a detail screen per row)
+
+Senior bonus, the follow-up: TMG events. Event 05 runs when a new entry is created (fill created by / created on), event 01 runs before saving to the database (last checks).
+
+Comment SE11 and I'll send you a free SE11 preview in your DMs.
+
+Send this to a friend with an SAP interview this week.
+
+Question 34 of 100 SAP interview questions. Follow so you don't miss number 35.
+
+#sapabap #sapinterview #abapdeveloper #se11 #s4hana

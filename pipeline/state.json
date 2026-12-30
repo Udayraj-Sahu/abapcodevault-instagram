@@ -248,7 +248,8 @@
   "Interview #32: SELECT SINGLE vs UP TO 1 ROWS (school assembly: full key = roll call, exactly one row; no full key = anyone from class 7, any row; newest order = ORDER BY erdat DESCENDING, vbeln DESCENDING ... UP TO 1 ROWS / ENDSELECT; bonus HANA has no default order, works in testing, fails in production)",
   "CDS & RAP Day 19: DCL access control (office tower lift with key-card floors: 50 reports with their own AUTHORITY-CHECK = guards on every floor, one forgets; @AccessControl.authorizationCheck: #CHECK + define role grant select where ( SalesOrderType ) = aspect pfcg_auth( V_VBAK_AAT, AUART, ACTVT = '03' ); bonus no matching role = 0 rows no error, WITH PRIVILEGED ACCESS skips it)",
   "Scenario (interview-style #33): UPDATE VBAK left no change history (sub-registrar's office: whitener on the land record, empty register book = CDHDR/CDPOS written by the application at save (object VERKBELEG), VBKD-BSTKD copy still old, locks and checks skipped; fix BAPI_SALESORDER_CHANGE + BAPI_TRANSACTION_COMMIT; bonus ORDER_HEADER_INX UPDATEFLAG U + PURCH_NO_C X)",
-  "Debug #12: which internal table eats the memory (electricity bill at home: dump TSV_TNEW_PAGE_ALLOC_FAILED = tripped fuse, memory snapshot = meter reading from the debugger's Memory Analysis tool or /hmusa, two readings compared in S_MEMORY_INSPECTOR, LT_LOG appended every pass never cleared; bonus sort by bound not referenced memory)"
+  "Debug #12: which internal table eats the memory (electricity bill at home: dump TSV_TNEW_PAGE_ALLOC_FAILED = tripped fuse, memory snapshot = meter reading from the debugger's Memory Analysis tool or /hmusa, two readings compared in S_MEMORY_INSPECTOR, LT_LOG appended every pass never cleared; bonus sort by bound not referenced memory)",
+  "Interview #34: what is a table maintenance generator (cricket scoreboard: Z table = board, without TMG every change = developer ticket transport; TMG = generated screens so users maintain rows, built in SE11, used in SM30; authorization group, function group, one step vs two step; bonus events 05 new entry fill ERNAM/ERDAT, 01 before saving)"
  ],
  "recent_formats": {
   "reel": [
@@ -873,6 +874,10 @@
    {
     "date": "2026-12-30",
     "note": "Main run 02:07. Insights not refreshed since 29 Dec 05:53 (latest.json): no reel with 10K+ views in the last 3 days, so no Part 2 tonight; 28 Dec reels after ~1 day: scenario VBAK field missing in Fiori 1,812 (best 13:00 in a week, the interview-style hook helps), interview PBO/PAI 1,751, CDS day16 1,548, decode EP5 1,413, but skip rates stay 76-85%. Decision: keep the four slots; first night of the FIRST SECOND rules (conflict + one big centred line in frame 0, series tag and bonus pill only after 2 s, voice from 0.0 s) and comment_dm.json keyword asks (CDS / INTERVIEW / DECODE). Scenario list A was used up again, item 17 (job variant with a saved date) added to TOPIC_PILLARS.md. Today: CDS Day 18 composite views (street pole wire tangle -> meter boxes + distribution board), 13:00 interview-style #31 daily job shows the same old date (newspaper depot, variant = order slip, selection variable D), 18:30 decode EP6 purchasing tables EKKO/EKPO/EKET/EKBE/EBAN/EKKN (letter to the supplier; slot1830 = decode, next = debug), 21:15 interview #32 SELECT SINGLE vs UP TO 1 ROWS (school assembly)."
+   },
+   {
+    "date": "2026-12-31",
+    "note": "Main run 02:07. Insights not refreshed since 30 Dec 03:28 (latest.json): no reel with 10K+ views in the last 3 days, so no Part 2 tonight; 29 Dec reels after ~1 day: interview transparent/pool/cluster 1,920 (17.4 s avg watch, 39 saves, best watch time in a week), debug ST12 1,568, scenario yen 1,468, CDS day17 474 (weakest CDS day); skip rates 72-76%. Decision: keep the four slots and the FIRST SECOND rules. Scenario list A used up again, item 18 (UPDATE VBAK, no change history) added to TOPIC_PILLARS.md. Today: CDS Day 19 DCL access control (office tower lift with key-card floors), 13:00 interview-style #33 UPDATE VBAK left no change history (sub-registrar's office, whitener), 18:30 debug #12 Memory Inspector (electricity bill; slot1830 = debug, next = decode), 21:15 interview #34 table maintenance generator (cricket scoreboard)."
    }
   ],
   "story": {
@@ -2596,7 +2601,7 @@
   "decode": {
    "next": 7
   },
-  "interview_num": 34,
+  "interview_num": 35,
   "debug_num": 13,
   "part2_done": [],
   "char_upgrade_progress": "step 4 part 1 done 29 Dec 2026: Indian skin tones (wheatish to deep brown), mostly black / dark-brown hair (1 in 9 keeps the old palette), office ID lanyard on office roles; left for step 4: saree drape and dupatta"
