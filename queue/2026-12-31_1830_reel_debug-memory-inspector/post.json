@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-31",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The electricity bill at home: the out-of-memory dump is a tripped main fuse; a memory snapshot is a meter reading of every appliance; two readings compared show the appliance that keeps eating units, LT_LOG",
+    "metaphor": "the program is a flat, internal tables are appliances (fridge LT_VBAP, AC LT_PRICES, a geyser LT_LOG left on), the dump is the tripped main fuse, a memory snapshot is a meter reading photo, S_MEMORY_INSPECTOR is the bill that compares two readings, bound memory is what the meter would drop by if that appliance were unplugged",
+    "art": "a night Indian flat in deep navy and soft blue light: a fuse box with a red tripped switch, a spinning analog meter disc, appliances drawn as line-art boxes with tiny unit counters, a printed electricity bill with two columns, a torch beam, a phone lighting the teammate's face",
+    "palette": [
+      "#071127",
+      "#13264D",
+      "#7CB8FF",
+      "#EEF3FF",
+      "#FF5A4F",
+      "#FFD166"
+    ],
+    "hook_type": "situation: the main fuse trips and the flat goes dark, one big line 'Out of memory. Again.'",
+    "first_frame": "a spark as the fuse switch drops to OFF, the dump code glowing on a laptop in the dark flat, the camera already sliding sideways, one big centred line",
+    "asker": "the on-call teammate on a phone at 2 AM: 'Which table is eating it?', answered by the narrator holding a torch",
+    "breaks": [
+      "the dump TSV_TNEW_PAGE_ALLOC_FAILED; a breakpoint in a loop of a million passes goes nowhere",
+      "without (one breakpoint, a million passes, red) vs with two snapshots compared (one table that grew, green)"
+    ],
+    "camera": [
+      "whip from the fuse box to the laptop",
+      "hold on the laptop",
+      "cut to the teammate on the phone",
+      "track across the appliances",
+      "pan to the meter and snap a reading",
+      "cut to the bill on the table",
+      "spotlight push on the geyser",
+      "pull out through the window"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "whip pan from the fuse box to the laptop",
+        "from": "fuse x-900 dolly -0.3",
+        "to": "laptop x-200 dolly -0.2",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "tease",
+        "move": "locked hold with a tiny breathing scale",
+        "from": "laptop dolly -0.2",
+        "to": "laptop dolly -0.18",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "hard cut to the teammate on the phone, slow push in",
+        "from": "phone x+700 dolly -0.25",
+        "to": "phone x+720 dolly -0.12",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "break",
+        "move": "track left across the appliances to the laptop",
+        "from": "appliances x+400 dolly -0.5",
+        "to": "laptop x-250 dolly -0.3",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "pan up to the meter and snap a reading with a flash",
+        "from": "laptop x-250",
+        "to": "meter x-1600 y-300 dolly -0.2 roll 0.5 deg",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "cut to the bill on the table and creep down the rows",
+        "from": "bill x+1700 dolly -0.2",
+        "to": "bill x+1700 y+60 dolly -0.12",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "bonus",
+        "move": "spotlight push on the geyser",
+        "from": "geyser x+600 dolly -0.35",
+        "to": "geyser x+600 dolly -0.1",
+        "easing": "ease-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "pull out wide through the window",
+        "from": "geyser dolly -0.1",
+        "to": "flat x+200 dolly -1.2",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "hard cuts on the beats (fuse trip, teammate, bill), travel inside one dark flat between them",
+      "the meter photo slides into the bill as the first column",
+      "the geyser's unit counter becomes the LT_LOG row in the bill",
+      "the locked pill grows into the soft-blue bonus card"
+    ],
+    "typography": "rounded heavy sans glowing like a LED panel for headlines with blue key words; dump text and table names in mono on a printed bill; labels on small appliance energy-rating stickers",
+    "animations": {
+      "headline_reveal": "each headline line powers on like a digital meter display: segments light from left to right, dim first then full",
+      "wrong_answer": "the 'breakpoint in the loop' note gets short-circuited: a spark runs along it and it chars to black and crumbles",
+      "object_entrance": "appliances switch on: their outline draws in, then a tiny power LED blinks green",
+      "emphasis": "a torch beam swings onto the key row and the rest dims",
+      "labels": "energy-rating stickers with star bars slap onto each appliance with the plain meaning and the term",
+      "numbers": "the analog meter disc spins and the counter rolls from 120 MB to 1.9 GB"
+    },
+    "scenes": [
+      "hook: fuse trips, big line Out of memory. Again.",
+      "tease: locked senior bonus pill",
+      "ask: teammate on the phone asks which table, analogy electricity bill",
+      "break: dump TSV_TNEW_PAGE_ALLOC_FAILED, breakpoint in a million-pass loop",
+      "term: memory snapshot = meter reading, Memory Analysis tool or /hmusa, two readings",
+      "fix: compare in S_MEMORY_INSPECTOR, LT_LOG grew, clear per package",
+      "bonus: bound vs referenced memory",
+      "recap: two readings one culprit; Comment PDF; trick 13 follow line"
+    ]
+  },
+  "yt_title": "SAP ABAP Out of Memory Dump: Find the Table",
+  "bonus_tease": "The last part has the one number that points at the real culprit.",
+  "bonus": "Sort the memory objects by bound memory, not referenced memory: bound = what you get back if that table is gone; referenced memory can count shared data twice.",
+  "comment_keyword": "PDF"
+}

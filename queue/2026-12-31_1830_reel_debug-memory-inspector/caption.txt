@@ -1,0 +1,18 @@
+SAP ABAP out of memory dump: find the internal table with the Memory Inspector
+
+Your job dies at 2 AM with TSV_TNEW_PAGE_ALLOC_FAILED: one internal table couldn't grow any more. Like an electricity bill that's too high: the meter says too much, but which appliance?
+
+1. A memory snapshot = a picture of all the memory your program holds at one moment
+2. Save one from the debugger's Memory Analysis tool (or type /hmusa): at the start of the loop and 1,000 passes later
+3. Compare both in S_MEMORY_INSPECTOR: the table that grew is the culprit (here LT_LOG, one line per pass, never cleared)
+4. Fix: clear it after each package, or write the log once at the end
+
+Senior bonus: sort by bound memory, not referenced memory. Bound = what you'd get back if that table were gone; referenced memory can count shared data twice.
+
+Comment PDF and I'll send you all our free ABAP PDFs in your DMs.
+
+Send this to the teammate who's on call tonight.
+
+Trick 12 of SAP Debugging Tricks. Follow for trick 13.
+
+#sapabap #abapdeveloper #sapdebugging #s4hana #sapbasis
