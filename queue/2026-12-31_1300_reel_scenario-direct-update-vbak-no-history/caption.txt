@@ -1,0 +1,18 @@
+SAP ABAP interview question: why does UPDATE VBAK leave no change history?
+
+A customer's PO number was wrong. A colleague ran one UPDATE on VBAK. VA03 shows the new number, but the auditor asks who changed it, and the change history is empty. Like whitener on the original land record: no stamp in the registrar's book.
+
+1. Most freshers say: the UPDATE didn't commit. It did.
+2. Change documents (CDHDR / CDPOS, object VERKBELEG) are written by the application when you save in VA02, not by the database
+3. A direct UPDATE also skips locks, checks and the other copies: VBKD-BSTKD still has the old PO number
+4. Fix: BAPI_SALESORDER_CHANGE with the new PO number + BAPI_TRANSACTION_COMMIT (locks, checks, updates every copy, writes the history)
+
+Senior bonus: fill ORDER_HEADER_INX too: UPDATEFLAG = 'U' and PURCH_NO_C = 'X'. Without the X flag nothing changes.
+
+Comment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.
+
+Send this to a friend with an SAP interview this week.
+
+Question 33 of 100 SAP interview questions. Follow so you don't miss number 34.
+
+#sapabap #sapinterview #s4hana #abapdeveloper #sapsd

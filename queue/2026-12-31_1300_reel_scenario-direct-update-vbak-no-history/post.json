@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "publish_date": "2026-12-31",
+  "publish_time": "13:00",
+  "pillar": "scenario",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The sub-registrar's office: a direct UPDATE is whitener on the original land record; the page looks right but the register book has no stamp and the copy in the next file is still old; the BAPI is the official counter that stamps the book and updates every copy",
+    "metaphor": "VBAK is the original land-record page, CDHDR / CDPOS is the registrar's stamped register book, VBKD is the photocopy in the next file, the direct UPDATE is a whitener pen, BAPI_SALESORDER_CHANGE is the counter window with the clerk, the rubber stamp and the token number",
+    "art": "a warm government office at noon in ember orange and old paper: a long wooden counter, green cloth-bound files tied with red string, a ceiling fan, a steel almirah, a rubber stamp and an ink pad, a whitener pen, a tube light, a token display above the counter window",
+    "palette": [
+      "#2A1208",
+      "#5C2A12",
+      "#F2E6CC",
+      "#2EE6A6",
+      "#FF5A4F",
+      "#FFB547"
+    ],
+    "hook_type": "interviewer: one big line 'Changed. No trace.' over the record page wet with whitener and an empty register book",
+    "first_frame": "the camera already zooming in on a land-record page where a whitener pen paints over the old PO number, the open register book beside it with an empty row, one big centred line",
+    "asker": "an interviewer across a wooden desk with a file, answered by the narrator; a stern auditor with glasses asks 'who changed it?' inside the story",
+    "breaks": [
+      "the UPDATE on VBAK changes the page, the register row stays empty and the VBKD copy still shows the old PO number",
+      "without (direct UPDATE: no stamp, old copy, red) vs with the BAPI (stamped register row, every copy updated, green)"
+    ],
+    "camera": [
+      "fast zoom in on the whitened page",
+      "hold on the register book",
+      "zoom out to the interviewer's desk",
+      "slide along the counter from the page to the copy file",
+      "zoom into the register book rows",
+      "travel to the counter window and push in",
+      "zoom in on the token display",
+      "wide zoom-out over the whole office"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "fast zoom in on the whitened page",
+        "from": "page dolly -0.6",
+        "to": "page dolly -0.15",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "tease",
+        "move": "slight drift right to the register book",
+        "from": "page x0",
+        "to": "book x+160",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "zoom out and swing left to the interviewer's desk",
+        "from": "book dolly -0.15",
+        "to": "desk x-1400 dolly -0.45",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "slide right along the counter from the page to the VBKD copy file",
+        "from": "desk x-1400",
+        "to": "copy x+700 dolly -0.35",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "zoom into the empty register rows with a small tilt",
+        "from": "copy x+700",
+        "to": "book x+250 dolly -0.05 roll 0.5 deg",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "travel right to the counter window and push in",
+        "from": "book x+250",
+        "to": "counter x+1900 dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "bonus",
+        "move": "punch in on the counter form",
+        "from": "counter dolly -0.2",
+        "to": "counter x+1950 dolly -0.08",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "recap",
+        "move": "wide zoom-out over the whole office",
+        "from": "counter dolly -0.08",
+        "to": "office x+300 dolly -1.2",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one registrar's office, the camera zooms and slides between the page, the register, the copy file and the counter",
+      "the whitener stripe on the page morphs into the empty register row",
+      "the token number on the display becomes the BAPI name",
+      "the locked pill grows into the stamp-red bonus card"
+    ],
+    "typography": "slab serif like a government rubber stamp for headlines with mint key words; code in mono on a carbon-copy form sheet; labels on brown file tags tied with red string",
+    "animations": {
+      "headline_reveal": "each headline line is stamped onto the paper: a rubber stamp comes down, the inked line appears slightly rotated with an ink spread",
+      "wrong_answer": "the fresher's answer slip is painted over with a white whitener stroke and disappears under it",
+      "object_entrance": "files slide out of the steel almirah and drop open on the counter with a paper flap",
+      "emphasis": "a mint highlighter marker sweeps under the key word",
+      "labels": "brown cardboard file tags swing in on red string with the plain meaning and the term",
+      "numbers": "a red LED token display above the counter clicks from 0 to the number"
+    },
+    "scenes": [
+      "hook: whitener on the page, empty register, big line Changed. No trace.",
+      "tease: locked senior bonus pill",
+      "ask: interviewer's project story, PO number fixed with UPDATE VBAK, auditor asks who changed it",
+      "break: whitener page, empty register book, VBKD copy old",
+      "term: freshers say no commit; change documents CDHDR/CDPOS written by the application; direct UPDATE skips locks and checks",
+      "fix: BAPI_SALESORDER_CHANGE + BAPI_TRANSACTION_COMMIT at the counter, register stamped",
+      "bonus: ORDER_HEADER_INX UPDATEFLAG U and PURCH_NO_C X",
+      "recap: history comes from the app; Comment INTERVIEW; question 34 follow line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: UPDATE VBAK Left No Change History",
+  "bonus_tease": "Wait for the bonus: the second structure everyone forgets in the fix.",
+  "bonus": "BAPI_SALESORDER_CHANGE needs ORDER_HEADER_INX too: UPDATEFLAG = 'U' and PURCH_NO_C = 'X'. Without the X flag the field is not changed.",
+  "comment_keyword": "INTERVIEW"
+}

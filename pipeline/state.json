@@ -246,7 +246,8 @@
   "Scenario (interview-style #31): daily job shows the same old date (5 AM newspaper depot: the variant = the paper boy's order slip with a saved date 01.12.2026; DEFAULT sy-datum only fills an empty screen, the saved value wins; fix: variant attributes, selection variable D dynamic date, Current date; bonus type T reads TVARVC / STVARV, one row drives many jobs)",
   "Decode EP6: purchasing tables (a letter to the supplier: EK Einkauf + KO Kopf = EKKO header/envelope, PO Position = EKPO item, ET Einteilung = EKET delivery dates, BE Bestellentwicklung = EKBE PO history, BAN Banf = EBAN purchase requisition, KN Kontierung = EKKN; bonus EKKO-BSTYP F Bestellung / K Kontrakt / L Lieferplan / A Anfrage)",
   "Interview #32: SELECT SINGLE vs UP TO 1 ROWS (school assembly: full key = roll call, exactly one row; no full key = anyone from class 7, any row; newest order = ORDER BY erdat DESCENDING, vbeln DESCENDING ... UP TO 1 ROWS / ENDSELECT; bonus HANA has no default order, works in testing, fails in production)",
-  "CDS & RAP Day 19: DCL access control (office tower lift with key-card floors: 50 reports with their own AUTHORITY-CHECK = guards on every floor, one forgets; @AccessControl.authorizationCheck: #CHECK + define role grant select where ( SalesOrderType ) = aspect pfcg_auth( V_VBAK_AAT, AUART, ACTVT = '03' ); bonus no matching role = 0 rows no error, WITH PRIVILEGED ACCESS skips it)"
+  "CDS & RAP Day 19: DCL access control (office tower lift with key-card floors: 50 reports with their own AUTHORITY-CHECK = guards on every floor, one forgets; @AccessControl.authorizationCheck: #CHECK + define role grant select where ( SalesOrderType ) = aspect pfcg_auth( V_VBAK_AAT, AUART, ACTVT = '03' ); bonus no matching role = 0 rows no error, WITH PRIVILEGED ACCESS skips it)",
+  "Scenario (interview-style #33): UPDATE VBAK left no change history (sub-registrar's office: whitener on the land record, empty register book = CDHDR/CDPOS written by the application at save (object VERKBELEG), VBKD-BSTKD copy still old, locks and checks skipped; fix BAPI_SALESORDER_CHANGE + BAPI_TRANSACTION_COMMIT; bonus ORDER_HEADER_INX UPDATEFLAG U + PURCH_NO_C X)"
  ],
  "recent_formats": {
   "reel": [
@@ -2578,7 +2579,7 @@
    "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
   },
   "scenario": {
-   "next": 18,
+   "next": 19,
    "skipped": [
     {
      "item": 11,
@@ -2594,7 +2595,7 @@
   "decode": {
    "next": 7
   },
-  "interview_num": 33,
+  "interview_num": 34,
   "debug_num": 12,
   "part2_done": [],
   "char_upgrade_progress": "step 4 part 1 done 29 Dec 2026: Indian skin tones (wheatish to deep brown), mostly black / dark-brown hair (1 in 9 keeps the old palette), office ID lanyard on office roles; left for step 4: saree drape and dupatta"
