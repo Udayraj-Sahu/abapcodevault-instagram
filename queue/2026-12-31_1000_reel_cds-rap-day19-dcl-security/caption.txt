@@ -1,0 +1,20 @@
+CDS access control (DCL) in SAP ABAP: security without AUTHORITY-CHECK
+
+Day 19 of CDS & RAP Mastery.
+
+50 reports, 50 AUTHORITY-CHECKs. One report forgets its check and the new intern sees every export order. Like an office tower where every floor needs its own guard.
+
+1. Access control = a rule inside the CDS view that decides which rows each user may read, written in DCL
+2. In the view: @AccessControl.authorizationCheck: #CHECK
+3. define role ZI_SalesOrder { grant select on ZI_SalesOrder where ( SalesOrderType ) = aspect pfcg_auth( V_VBAK_AAT, AUART, ACTVT = '03' ); }
+4. Every ABAP SQL SELECT on the view now gets the filter automatically, from the user's PFCG role
+
+Senior bonus: no matching order type in the role = 0 rows, no error, no dump. WITH PRIVILEGED ACCESS skips the rule: trusted code only.
+
+Comment CDS and I'll send you a free CDS preview in your DMs.
+
+Send this to a friend who still writes AUTHORITY-CHECK in every report.
+
+Day 20 tomorrow at 10 AM: metadata extensions. Follow so you don't miss it.
+
+#sapabap #cdsviews #s4hana #abapdeveloper
