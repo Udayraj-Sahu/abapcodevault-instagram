@@ -1,0 +1,142 @@
+{
+  "type": "reel",
+  "publish_date": "2027-01-01",
+  "publish_time": "18:30",
+  "pillar": "decode",
+  "hook_formula": "decode",
+  "creative": {
+    "concept": "The kirana shop's khata: every ledger entry has a head (BKPF) and lines under it (BSEG); a wooden cabinet with four drawers holds the dues: customers owing / settled, suppliers owed / settled (BSID BSAD BSIK BSAK); in S/4HANA the drawers are only windows onto one long journal scroll (ACDOCA)",
+    "metaphor": "the accounting document is a khata entry, its head line is BKPF, the lines under it are BSEG, the four cabinet drawers are the index tables, the brass label holders are the decoded names, the long journal scroll is the universal journal",
+    "art": "a kirana shop counter at night in midnight blue with mint highlights: a red cloth-bound khata ledger open on the counter, big letter tiles, a wooden four-drawer cabinet with brass label holders, shelves of jars in the back, a long cream journal scroll",
+    "palette": [
+      "#0B0F1E",
+      "#141A30",
+      "#2EE6A6",
+      "#F3E9D2",
+      "#A3242C",
+      "#C9A253"
+    ],
+    "hook_type": "decode: one big line 'Stop memorising BSEG.' over dark letter tiles B S E G, a mint ink underline swipes",
+    "first_frame": "dark letter tiles B S E G on the wall, the camera already sliding right, one big centred line 'Stop memorising BSEG.' with a mint underline drawing itself",
+    "asker": "a curious fresher at the kirana counter asks why BKPF; the shopkeeper with the khata answers",
+    "breaks": [
+      "the 'memorise BKPF BSEG BSID BSAD BSIK BSAK' flash card gets scribbled out: rote lists mix up BSID and BSIK",
+      "without decoding (a list you forget, scribbled) vs decoded (letters you read: I open, A cleared, D customer, K vendor)"
+    ],
+    "camera": [
+      "slide right along the letter tiles",
+      "hold",
+      "slide left to the khata and the two people",
+      "push in on the khata head and lines",
+      "hold on the khata",
+      "glide right to the four-drawer cabinet",
+      "hold while the vendor drawers open",
+      "slide right to the journal scroll",
+      "pull back over the counter"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "lateral slide right along the letter tiles",
+        "from": "tiles x-220 dolly -0.3 roll 0.6 deg",
+        "to": "tiles x0 dolly -0.36",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny drift",
+        "from": "tiles x0",
+        "to": "tiles x+30 dolly -0.34",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "long slide left to the khata and the two people",
+        "from": "tiles x+1500",
+        "to": "khata x0 y-150 dolly -0.2 roll -0.4 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "slow creep left",
+        "from": "khata x0",
+        "to": "khata x-30 dolly -0.24",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "bkpf",
+        "move": "push in on the khata head line, then the item lines",
+        "from": "khata dolly -0.24",
+        "to": "khata y-230 dolly -0.35",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "list",
+        "move": "glide right to the four-drawer cabinet",
+        "from": "khata x0",
+        "to": "cabinet x+3000 y-470 dolly -0.2 roll 0.35 deg",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "vendors",
+        "move": "near-static hold while the lower drawers slide out",
+        "from": "cabinet x+3000",
+        "to": "cabinet x+2970 dolly -0.24",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "bonus",
+        "move": "slide right to the journal scroll as it unrolls",
+        "from": "cabinet x+2960",
+        "to": "journal x+4500 y-500 dolly -0.3",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over the whole counter",
+        "from": "journal dolly -0.32",
+        "to": "counter x+2200 dolly -1.3",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one kirana counter, the camera slides tiles -> khata -> cabinet -> journal",
+      "the khata head line lights up and becomes the KPF tile, the item lines become SEG",
+      "drawers slide out one by one as their letters are decoded",
+      "the drawers fade to dashed outlines (views) and the journal scroll unrolls behind them"
+    ],
+    "typography": "bold sans headlines in cream written by an ink nib, mint key words; table names in mono on cream label cards in brass holders",
+    "animations": {
+      "headline_reveal": "an ink pen nib writes each headline line left to right, the ink revealed behind the nib",
+      "wrong_answer": "the 'memorise' flash card is scribbled over with ink hatching stroke by stroke, then fades",
+      "object_entrance": "cabinet drawers slide out towards the camera with a growing shadow",
+      "emphasis": "a mint ink underline swipes under the key word",
+      "labels": "brass label holders: a cream card slides in sideways with the plain meaning and the term",
+      "numbers": "abacus beads slide across for 'decoded n/6'"
+    },
+    "scenes": [
+      "hook: Stop memorising BSEG over dark tiles",
+      "tease: locked S/4HANA bonus pill",
+      "ask: fresher asks why BKPF; khata analogy",
+      "break: memorised list scribbled out",
+      "bkpf: B Buchhaltungsbeleg, KPF Kopf = header, SEG Segment = line items",
+      "list: I open, A ausgeglichen, D Debitor: BSID, BSAD",
+      "vendors: K Kreditor: BSIK, BSAK",
+      "bonus: S/4HANA compatibility views, read never write, ACDOCA",
+      "recap: BSIS Sachkonto; Comment DECODE; episode 8 follow line"
+    ]
+  },
+  "yt_title": "SAP FI Tables Decoded: BKPF, BSEG, BSID, BSIK",
+  "bonus_tease": "There's an S/4HANA detail at the end that most freshers miss.",
+  "bonus": "In S/4HANA, BSID, BSAD, BSIK and BSAK are compatibility views, kept so old code still reads them: read them, never write to them. New code reads the universal journal ACDOCA.",
+  "comment_keyword": "DECODE"
+}

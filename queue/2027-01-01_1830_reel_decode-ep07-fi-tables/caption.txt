@@ -1,0 +1,19 @@
+SAP FI tables decoded: BKPF, BSEG, BSID, BSAD, BSIK, BSAK
+
+SAP Name Decoder, episode 7. An accounting document is like an entry in a kirana shop's khata: a head (date, who) and lines under it (how much, where).
+
+1. BKPF = B Buchhaltungsbeleg (accounting document) + KPF Kopf (head): document header
+2. BSEG = SEG Segment: the line items
+3. BSID / BSAD = I open items, A ausgeglichen (cleared) + D Debitor (customer)
+4. BSIK / BSAK = the same for K Kreditor (vendor)
+5. BSIS / BSAS = S Sachkonto: G/L account open / cleared items
+
+S/4HANA bonus: BSID, BSAD, BSIK and BSAK are compatibility views there, kept so old code still reads them. Read, never write. New code reads the universal journal ACDOCA.
+
+Comment DECODE and I'll send you my free T-code decoder in your DMs.
+
+Send this to a friend learning SAP FI.
+
+Episode 7. Follow for episode 8.
+
+#sapabap #sapfico #sapdecoder #s4hana #abapdeveloper

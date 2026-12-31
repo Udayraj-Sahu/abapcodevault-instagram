@@ -115,8 +115,8 @@ function draw(g, t) {
   const keys = [[0, { x: TILES - 220, y: -560, dolly: -0.3, rot: 0.01 }], [C.s2, { x: TILES, y: -560, dolly: -0.36 }, 'o'], [C.s3 - 0.1, { x: TILES + 30, y: -560, dolly: -0.34 }, 'lin'],
     [C.s3 + 1.3, { x: BOOK, y: -150, dolly: -0.2, rot: -0.007 }, 'io'], [C.s4 - 0.1, { x: BOOK - 30, y: -170, dolly: -0.24 }, 'lin'],
     [C.s5 + 0.9, { x: BOOK, y: -230, dolly: -0.35, rot: 0 }, 'io'], [C.s6 - 0.1, { x: BOOK + 20, y: -230, dolly: -0.38 }, 'lin'],
-    [C.s6 + 1.3, { x: CAB, y: -470, dolly: -0.2, rot: 0.006 }, 'io'], [C.s7 - 0.1, { x: CAB - 30, y: -470, dolly: -0.22 }, 'lin'],
-    [C.s8 - 0.1, { x: CAB - 40, y: -470, dolly: -0.24 }, 'lin'], [C.s8 + 1.3, { x: JRNL, y: -500, dolly: -0.3 }, 'io'], [C.s9 - 0.1, { x: JRNL, y: -500, dolly: -0.32 }, 'lin'], [C.end, { x: 2200, y: -300, dolly: -1.3 }, 'io']];
+    [C.s6 + 1.3, { x: CAB, y: -500, dolly: -0.5, rot: 0.006 }, 'io'], [C.s7 - 0.1, { x: CAB - 30, y: -500, dolly: -0.52 }, 'lin'],
+    [C.s8 - 0.1, { x: CAB - 40, y: -500, dolly: -0.54 }, 'lin'], [C.s8 + 1.3, { x: JRNL, y: -500, dolly: -0.3 }, 'io'], [C.s9 - 0.1, { x: JRNL, y: -500, dolly: -0.32 }, 'lin'], [C.end, { x: 2200, y: -300, dolly: -1.3 }, 'io']];
   const cam = camAt(keys, t); cam.y += 100;
   const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#060812'); bg.addColorStop(1, MID2); g.fillStyle = bg; g.fillRect(0, 0, W, H);
   keyLight(g, { x: 220, y: 240, r: 1500, warm: 'rgba(255,214,150,0.13)' });
