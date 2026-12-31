@@ -682,5 +682,9 @@
   "2026-12-31_1300_reel_scenario-direct-update-vbak-no-history": {
     "media_id": "17917293729485795",
     "published_at": "2026-12-31T13:10:16+05:30"
+  },
+  "2026-12-31_1830_reel_debug-memory-inspector": {
+    "media_id": "17914313151325681",
+    "published_at": "2026-12-31T18:39:37+05:30"
   }
 }
