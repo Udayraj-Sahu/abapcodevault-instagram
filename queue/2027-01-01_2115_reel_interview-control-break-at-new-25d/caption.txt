@@ -1,0 +1,18 @@
+SAP ABAP interview question: what are control break statements? (AT NEW, AT END OF)
+
+Most freshers say "IF conditions inside a loop". Close, but no. Think of a school marks register sorted by class: when the class changes, the teacher draws a line and writes the class total.
+
+1. Control break statements fire when a value changes while you LOOP AT a sorted internal table: AT FIRST, AT NEW, AT END OF, AT LAST
+2. SORT the table by those fields first
+3. AT NEW class fires when class OR any field to its left changes, so column order matters
+4. SUM inside AT END OF adds up the number fields of that group
+
+Interview bonus: inside AT NEW the fields to the right of the control field are masked (blank or ****). Copy the row into a second work area before AT NEW and read the copy.
+
+Comment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.
+
+Send this to a friend with an SAP interview this week.
+
+Question 36 of 100 SAP interview questions. Follow so you don't miss number 37.
+
+#sapabap #sapinterview #abapdeveloper #abap #s4hana

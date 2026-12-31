@@ -65,10 +65,10 @@ function slip(g, x, y, plain, term, a) {   // pinned paper slip
 }
 function wiped(g, t) {   // wrong answer card wiped by a duster
   const a = at(C.s3 + 0.1, 0.4)(t); if (a <= 0) return; const k1 = seg(t, C.closeW, C.closeW + 0.45), k2 = seg(t, C.closeW + 0.5, C.closeW + 0.95);
-  g.save(); g.globalAlpha = clamp(a * 2) * (1 - seg(t, C.closeW + 0.95, C.closeW + 1.2)); g.fillStyle = BOARDC; rr(g, 90, 1090, 900, 180, 10); g.fill();
-  txt(g, 'MOST FRESHERS SAY', CX, 1135, 24, { color: 'rgba(242,238,230,0.7)', align: 'center', wt: 900, ls: 3 }); txt(g, '"IF conditions inside a loop"', CX, 1200, 46, { color: CHALK, align: 'center', wt: 700 });
-  g.fillStyle = BOARDC; if (k1 > 0) g.fillRect(90, 1090, 900 * k1, 90); if (k2 > 0) g.fillRect(990 - 900 * k2, 1180, 900 * k2, 90);
-  const dk = k2 > 0 ? 990 - 900 * k2 : 90 + 900 * k1, dy = k2 > 0 ? 1225 : 1135; if ((k1 > 0 && k1 < 1) || (k2 > 0 && k2 < 1)) { g.fillStyle = '#8A5A34'; rr(g, dk - 70, dy - 40, 140, 80, 10); g.fill(); g.fillStyle = '#DDD'; g.fillRect(dk - 70, dy + 22, 140, 18); }
+  g.save(); g.globalAlpha = clamp(a * 2) * (1 - seg(t, C.closeW + 0.95, C.closeW + 1.2)); g.fillStyle = BOARDC; rr(g, 90, 560, 900, 180, 10); g.fill();
+  txt(g, 'MOST FRESHERS SAY', CX, 605, 24, { color: 'rgba(242,238,230,0.7)', align: 'center', wt: 900, ls: 3 }); txt(g, '"IF conditions inside a loop"', CX, 670, 46, { color: CHALK, align: 'center', wt: 700 });
+  g.fillStyle = BOARDC; if (k1 > 0) g.fillRect(90, 560, 900 * k1, 90); if (k2 > 0) g.fillRect(990 - 900 * k2, 650, 900 * k2, 90);
+  const dk = k2 > 0 ? 990 - 900 * k2 : 90 + 900 * k1, dy = k2 > 0 ? 695 : 605; if ((k1 > 0 && k1 < 1) || (k2 > 0 && k2 < 1)) { g.fillStyle = '#8A5A34'; rr(g, dk - 70, dy - 40, 140, 80, 10); g.fill(); g.fillStyle = '#DDD'; g.fillRect(dk - 70, dy + 22, 140, 18); }
   g.restore();
 }
 function manual(g, t) {   // break: the manual way with a variable; last class forgotten
@@ -101,7 +101,7 @@ function bonusCard(g, t) {
   lift(g, 20, 0.5); g.fillStyle = ORG; rr(g, 50, 540, 980, 740, 20); g.fill(); flat(g); g.fillStyle = EMB; rr(g, 64, 554, 952, 712, 14); g.fill();
   txt(g, 'INTERVIEW BONUS', CX, 605, 30, { color: ORG, align: 'center', wt: 900, ls: 4 }); txt(g, 'Inside AT NEW, the right side is masked', CX, 668, 40, { color: CHALK, align: 'center', wt: 900 });
   const k1 = at(C.maskW, 0.5)(t); if (k1 > 0) { g.save(); g.globalAlpha = clamp(k1 * 2); g.fillStyle = BOARDC; rr(g, 110, 720, 860, 160, 10); g.fill();
-    txt(g, 'class   name     marks', 140, 760, 30, { color: 'rgba(242,238,230,0.6)', wt: 600, fam: 'JBMono' }); txt(g, '8B      ******   ***', 140, 830, 40, { color: RED, wt: 700, fam: 'JBMono' }); g.restore(); }
+    txt(g, 'class   name', 140, 760, 30, { color: 'rgba(242,238,230,0.6)', wt: 600, fam: 'JBMono' }); txt(g, '8B      ******', 140, 830, 40, { color: RED, wt: 700, fam: 'JBMono' }); g.restore(); }
   const k2 = at(C.copyW, 0.5)(t); if (k2 > 0) { g.save(); g.globalAlpha = clamp(k2 * 2); g.fillStyle = 'rgba(89,217,142,0.12)'; rr(g, 110, 910, 860, 330, 10); g.fill(); g.strokeStyle = GRN; g.lineWidth = 4; g.stroke();
     ['LOOP AT lt_marks INTO DATA(ls_m).', '  DATA(ls_copy) = ls_m.', '  AT NEW class.', '    WRITE: / ls_copy-name.', '  ENDAT.'].forEach((l, i) => txt(g, l, 140, 960 + i * 54, 30, { color: i === 1 || i === 3 ? GRN : CHALK, wt: 600, fam: 'JBMono' })); g.restore(); }
   g.restore();

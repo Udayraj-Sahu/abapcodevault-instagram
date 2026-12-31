@@ -1,0 +1,131 @@
+{
+  "type": "reel",
+  "publish_date": "2027-01-01",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The school marks register: the internal table is the register sorted by class; when the class changes the teacher draws a line and writes the class total, which is what AT NEW / AT END OF and SUM do for you",
+    "metaphor": "the internal table is the marks register on the blackboard, each row a student, the class column is the control field, the chalk line and class total are AT END OF with SUM, the manual variable is the teacher keeping the old class in her head and forgetting the last one",
+    "art": "an evening school classroom in warm ember light with orange chalk accents: a green blackboard in a wooden frame, wooden desks, answer sheets stacked by class, windows with low sun, chalk dust floating in the light",
+    "palette": [
+      "#1E0F0A",
+      "#2E1710",
+      "#FF8A3D",
+      "#F2EEE6",
+      "#1F3A2E",
+      "#FF5C5C"
+    ],
+    "hook_type": "interviewer: the fresher's '\"IF inside a loop.\"' on a green board being wiped by a duster, big line 'Not quite.'",
+    "first_frame": "the blackboard marks register in close-up, the camera already moving, one big centred chalk-board card '\"IF inside a loop.\" / Not quite.' with a duster sweeping across",
+    "asker": "an interviewer at the teacher's desk asks, a fresher at a school desk answers 'IF conditions inside a loop' and facepalms",
+    "breaks": [
+      "the manual way: a variable with the old class and an IF on every row, and the last class's total never prints (total 8B ???)",
+      "without (manual IF + variable, last total lost, red) vs with control breaks (the loop fires AT END OF and SUM for every class, totals 163 and 225, orange)"
+    ],
+    "camera": [
+      "push in on the blackboard",
+      "hold",
+      "hard cut to the desks",
+      "hard cut back to the blackboard, close",
+      "hard cut to the stacked answer sheets",
+      "hard cut to the board top, slow push",
+      "hard cut to the bonus wall",
+      "hard cut out to the whole classroom"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "push in on the blackboard register with a slight roll",
+        "from": "board x+120 dolly -0.28 roll 0.7 deg",
+        "to": "board x0 dolly -0.36",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny creep",
+        "from": "board dolly -0.36",
+        "to": "board x-20 dolly -0.38",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "hard cut to the desks, then a slow lateral creep right",
+        "from": "desks x-1600 dolly -0.05 roll -0.45 deg",
+        "to": "desks x-1520 dolly -0.2",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "break",
+        "move": "hard cut to a close board shot, then tilt down as rows are written",
+        "from": "board y-660 dolly -0.4",
+        "to": "board y-560 dolly -0.3",
+        "easing": "linear",
+        "speed": "medium"
+      },
+      {
+        "shot": "term",
+        "move": "hard cut to the answer-sheet stack, slow pull back",
+        "from": "stack x+1600 dolly -0.25",
+        "to": "stack x+1540 dolly -0.15",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "fix",
+        "move": "hard cut to the top of the board, slow push in",
+        "from": "board y-800 dolly -0.15",
+        "to": "board y-700 dolly -0.3",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "bonus",
+        "move": "hard cut to the dark wall behind the bonus card, tiny drift",
+        "from": "wall x+3100 dolly -0.3",
+        "to": "wall x+3140 dolly -0.36",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "recap",
+        "move": "hard cut wide, then a big pull-back over the classroom",
+        "from": "board dolly -0.6",
+        "to": "classroom x+800 dolly -1.2",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "hard cuts with a chalk-dust flash between places of one classroom: board -> desks -> board -> answer sheets -> board -> bonus wall",
+      "the register rows are written onto the board and the chalk total line appears where the class changes",
+      "the locked pill grows into the orange bonus card"
+    ],
+    "typography": "chalk-like semibold headlines in off-white on the green board with orange key words; code and register rows in mono; labels on pinned paper slips",
+    "animations": {
+      "headline_reveal": "chalk writing: letters appear one by one with chalk dust falling from each stroke",
+      "wrong_answer": "the 'IF conditions inside a loop' answer is wiped off the board by a wooden duster in two swipes",
+      "object_entrance": "answer sheets drop onto the stack one by one with a slap",
+      "emphasis": "an orange chalk box is drawn round the key code line",
+      "labels": "paper slips pinned with a red drawing pin, swinging in: plain meaning big, the term small",
+      "numbers": "class totals appear in chalk under a drawn line: 163 and 225"
+    },
+    "scenes": [
+      "hook: IF inside a loop, not quite",
+      "tease: locked interview bonus pill",
+      "ask: wrong answer wiped; school marks register analogy",
+      "break: manual variable + IF, last class total never prints",
+      "term: control break statements AT FIRST / AT NEW / AT END OF / AT LAST inside LOOP AT",
+      "fix: SORT first, AT NEW fires on the field or any field to its left, SUM in AT END OF",
+      "bonus: fields right of the control field are masked; copy the row before AT NEW",
+      "recap: sort first, watch the left, sum at the end; Comment INTERVIEW; question 37 follow line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: Control Break Statements AT NEW",
+  "bonus_tease": "Stay for the end: one copy line saves your fields.",
+  "bonus": "Inside AT NEW / AT END OF the work-area fields to the right of the control field are masked (blank or ****). Copy the row into another work area before AT NEW and read from the copy.",
+  "comment_keyword": "INTERVIEW"
+}

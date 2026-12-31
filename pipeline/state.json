@@ -252,7 +252,8 @@
   "Interview #34: what is a table maintenance generator (cricket scoreboard: Z table = board, without TMG every change = developer ticket transport; TMG = generated screens so users maintain rows, built in SE11, used in SM30; authorization group, function group, one step vs two step; bonus events 05 new entry fill ERNAM/ERDAT, 01 before saving)",
   "CDS & RAP Day 20: metadata extensions (newspaper layout desk: view = story, metadata extension = layout on top; @Metadata.allowExtensions, annotate view, headerInfo/lineItem/selectionField/facet/criticality 1-2-3; bonus layers CORE..CUSTOMER, extension beats the view)",
   "Interview-style scenario #35: the sales report shows double the revenue (dhaba bill: VBAK join VBAP repeats the header net value per item = join fan-out; fix SUM( vbap~netwr ) GROUP BY order, check in VA03; bonus rejected items stay in VBAP with ABGRU)",
-  "SAP Name Decoder EP7: FI tables (kirana khata: BKPF = Buchhaltungsbeleg + Kopf header, BSEG = Segment line items, BS + I open / A ausgeglichen + D Debitor / K Kreditor = BSID BSAD BSIK BSAK, BSIS Sachkonto; bonus S/4HANA compatibility views, read never write, ACDOCA) + FULL FI decoder PDF"
+  "SAP Name Decoder EP7: FI tables (kirana khata: BKPF = Buchhaltungsbeleg + Kopf header, BSEG = Segment line items, BS + I open / A ausgeglichen + D Debitor / K Kreditor = BSID BSAD BSIK BSAK, BSIS Sachkonto; bonus S/4HANA compatibility views, read never write, ACDOCA) + FULL FI decoder PDF",
+  "Interview #36: what are control break statements (school marks register: AT FIRST / AT NEW / AT END OF / AT LAST inside LOOP AT a sorted table; manual IF + variable loses the last total; SORT first, AT NEW fires on the field or any field to its left, SUM in AT END OF; bonus fields right of the control field are masked, copy the row before AT NEW)"
  ],
  "recent_formats": {
   "reel": [
@@ -2688,7 +2689,7 @@
   "decode": {
    "next": 8
   },
-  "interview_num": 36,
+  "interview_num": 37,
   "debug_num": 13,
   "part2_done": [],
   "char_upgrade_progress": "step 4 part 1 done 29 Dec 2026: Indian skin tones (wheatish to deep brown), mostly black / dark-brown hair (1 in 9 keeps the old palette), office ID lanyard on office roles; left for step 4: saree drape and dupatta"
