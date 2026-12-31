@@ -10863,5 +10863,141 @@
    "learns_something": true,
    "notes": "fresher: the wrong answer and the developer-ticket pain come first, then TMG named in plain words (screens generated so users maintain a Z table) with the scoreboard/control box analogy / experienced: maintenance screens are generated into a function group, authorization group checked with S_TABU_DIS, one step vs two step screens, TMG events 05 (creating a new entry) and 01 (before saving the data in the database) to fill audit fields and run checks"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "cds-rap-day20-metadata-extensions",
+  "topic": "CDS metadata extensions in SAP ABAP: move your @UI annotations out of the view",
+  "creative": {
+   "concept": "The newspaper layout desk: the reporter writes the story (the CDS view = data), the layout desk decides where it goes on the page (the metadata extension = @UI layout); tracing sheets stacked on a light table are the layers, the top sheet wins",
+   "metaphor": "the printed Fiori list is the newspaper page, the CDS view is the reporter's story sheet, the 80 @UI lines are layout scribbles drowning the story, the metadata extension is a transparent tracing sheet laid on top of the story, the layers are stacked tracing sheets CORE..CUSTOMER where the top one wins",
+   "art": "a night newsroom in deep wine and violet: a long dark-wood desk, printed newsprint pages, a reporter's desk, a steel paper spike, a glowing light table with transparent violet tracing sheets, page proofs pinned on the back wall",
+   "palette": [
+    "#2A0E1C",
+    "#3D1628",
+    "#A78BFA",
+    "#F4EEE2",
+    "#E5484D",
+    "#3FC47A"
+   ],
+   "hook_type": "result first: the finished Fiori list with red/yellow/green statuses and one big line 'Zero UI lines. Same Fiori app.' with a red-pencil circle",
+   "first_frame": "the printed Fiori list page with coloured status dots, the camera already panning left, one big centred line 'Zero UI lines | in this view.' being circled in red pencil",
+   "asker": "a curious fresher at the reporter desk asks where the columns come from; the senior editor answers",
+   "breaks": [
+    "every @UI line inside the view: 10 lines of select, 80 lines of layout, a press counter runs to 80 and the overstuffed story sheet is spiked",
+    "without (all in the view, red) vs with a metadata extension (view = data, layout on top, green)"
+   ],
+   "camera": [
+    "pan left across the printed page",
+    "slow hold",
+    "track left to the reporter desk",
+    "track right to the story sheet and the spike",
+    "glide right to the light table",
+    "hold on the tracing sheet",
+    "crane up over the stacked layers",
+    "pull back over the newsroom"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "sideways pan across the printed Fiori page with a small dolly in",
+     "from": "page x+260 dolly -0.2 roll -0.6 deg",
+     "to": "page x0 dolly -0.32",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny drift hold",
+     "from": "page x0 dolly -0.32",
+     "to": "page x-30 dolly -0.3",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "track left along the desk to the reporter desk",
+     "from": "page x0",
+     "to": "reporter x-1500 dolly -0.15 roll 0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "track right past the page to the story sheet and the spike",
+     "from": "reporter x-1500",
+     "to": "story x+1500 y-330 dolly -0.3",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "accelerating glide right to the light table",
+     "from": "story x+1500",
+     "to": "light table x+3000 y-520 dolly -0.28",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "near-static hold with a slow lean in",
+     "from": "light table dolly -0.28",
+     "to": "light table dolly -0.3",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "bonus",
+     "move": "crane up over the light table to the stacked layers",
+     "from": "light table y-540",
+     "to": "light table y-1000 dolly -0.4",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the whole newsroom",
+     "from": "light table dolly -0.42",
+     "to": "newsroom x+800 dolly -1.3",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one long newsroom desk, the camera travels page -> reporter desk -> story sheet -> light table",
+    "the overstuffed story sheet is spiked and the clean view sheet slides onto the light table",
+    "the violet tracing sheet (metadata extension) slides on top of the view sheet",
+    "the locked pill grows into the violet bonus card of stacked layer sheets"
+   ],
+   "typography": "letterpress-style condensed headlines in newsprint white on wine blocks, violet key words; code in mono on paper and violet tracing sheets; proof-correction margin notes for labels",
+   "animations": {
+    "headline_reveal": "letterpress type blocks slide in one letter at a time from the right into a composing stick, each letter on its own dark block",
+    "wrong_answer": "the 'every @UI line in the view' note and the overstuffed story sheet are pushed down onto a steel paper spike and crumple",
+    "object_entrance": "sheets slide in onto the light table from the right with a slight rotation and settle with a paper shadow",
+    "emphasis": "a red-pencil circle is drawn round the key word or card",
+    "labels": "proof-correction margin notes with a red-pencil caret: plain meaning big, the term small in mono",
+    "numbers": "a press impression counter rolls layout lines 0 -> 80"
+   },
+   "scenes": [
+    "hook: printed Fiori list, big line Zero UI lines in this view",
+    "tease: locked senior bonus pill",
+    "ask: fresher asks where the columns come from; newspaper analogy",
+    "break: 10 lines of select vs 80 lines of layout, story sheet spiked",
+    "term: metadata extension = layout in its own file on top; @Metadata.allowExtensions: true; without vs with",
+    "fix: headerInfo, lineItem, selectionField, facet, criticality 1/2/3",
+    "bonus: layers CORE..CUSTOMER, extension beats the view",
+    "recap: data in the view, layout in the extension; Comment ANNOTATION; Day 21 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the finished app first, then the pain of a view full of layout, then the metadata extension named in plain words (layout in its own file on top of the view) with the newspaper analogy and the five @UI annotations / experienced: @Metadata.layer priority CORE < LOCALIZATION < INDUSTRY < PARTNER < CUSTOMER and metadata extension annotations always beat the annotations in the view's own source (ABAP keyword documentation, ANNOTATE VIEW); the view must allow extensions"
+  }
  }
 ]

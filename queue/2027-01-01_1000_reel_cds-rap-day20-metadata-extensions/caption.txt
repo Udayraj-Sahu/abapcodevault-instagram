@@ -1,0 +1,20 @@
+CDS metadata extensions in SAP ABAP: move your @UI annotations out of the view
+
+Day 20 of CDS & RAP Mastery.
+
+10 lines of select, 80 lines of @UI layout in one view. Change one column and you touch, test and transport the data model again. Like a reporter who also has to lay out the newspaper page.
+
+1. Metadata extension = a separate file with the UI layout, on top of the view (annotate view ZC_SalesOrder with { ... })
+2. The view needs one line: @Metadata.allowExtensions: true
+3. @UI.headerInfo names the object, @UI.lineItem = a column in the list, @UI.selectionField = a filter on top, @UI.facet = the detail page
+4. criticality colours a status: 1 red, 2 yellow, 3 green
+
+Senior bonus: two extensions for one view? @Metadata.layer decides: CORE < LOCALIZATION < INDUSTRY < PARTNER < CUSTOMER. And any extension beats the @UI annotations inside the view itself.
+
+Comment ANNOTATION and I'll send you a free CDS annotations cheat sheet in your DMs.
+
+Send this to a friend whose CDS view is 80% @UI lines.
+
+Day 21 tomorrow at 10 AM: AMDP, when and when not. Follow so you don't miss it.
+
+#sapabap #cdsviews #s4hana #sapfiori #abapdeveloper

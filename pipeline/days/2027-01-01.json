@@ -1,0 +1,692 @@
+{
+ "date": "2027-01-01",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "cds_rap",
+   "hook_formula": "result_first",
+   "series": "cds_rap",
+   "series_day": 20,
+   "tag": "CDS & RAP MASTERY · DAY 20",
+   "time": "10:00",
+   "slug": "cds-rap-day20-metadata-extensions",
+   "voice": "am_adam",
+   "voice_lang": "en",
+   "pace": "fast",
+   "style": {
+    "accent": "#A78BFA",
+    "bg": "wine",
+    "captions": "toast",
+    "motion": "horizontal",
+    "sfx": "minimal",
+    "voice": "am_adam",
+    "pace": "fast",
+    "grid": true,
+    "cuts": [
+     "iris",
+     "stamp",
+     "whip",
+     "flash"
+    ],
+    "cast_seed": "1f46cb58"
+   },
+   "yt_title": "SAP CDS Metadata Extensions: UI Annotations Explained",
+   "comment_keyword": "ANNOTATION",
+   "bonus_tease": "Stay for the bonus: who wins when two layouts disagree.",
+   "bonus": "Two metadata extensions for one view? The layer decides: CORE (weakest), LOCALIZATION, INDUSTRY, PARTNER, CUSTOMER (wins). And any metadata extension beats the @UI annotations written in the view itself.",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Zero U I lines. Same Fiori app.",
+     "spoken": "Zero UI lines. Same Fiori app."
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "Stay for the bonus: who wins when two layouts disagree.",
+     "spoken": "Stay for the bonus: who wins when two layouts disagree."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Where did the columns come from? a fresher asks. Think of a newspaper. The reporter writes the story. The layout desk decides where it goes on the page.",
+     "spoken": "Where did the columns come from? a fresher asks. Think of a newspaper. The reporter writes the story. The layout desk decides where it goes on the page."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Most people put every U I annotation inside the view. Ten lines of select, eighty lines of layout. Change one column, and you touch, test and transport the data model again.",
+     "spoken": "Most people put every UI annotation inside the view. 10 lines of select, 80 lines of layout. Change one column, and you touch, test and transport the data model again."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "So split the jobs. The view keeps the data. The layout goes in a separate file on top of the view. That's called a metadata extension. The view only needs one line: allow extensions, true.",
+     "spoken": "So split the jobs. The view keeps the data. The layout goes in a separate file on top of the view. That's called a metadata extension. The view only needs one line: allow extensions, true."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "In it you write annotate view, then the layout. Header info names the object. Line item puts a column in the list. Selection field adds a filter on top. Facet builds the detail page. And criticality colours the status: one red, two yellow, three green.",
+     "spoken": "In it you write annotate view, then the layout. Header info names the object. Line item puts a column in the list. Selection field adds a filter on top. Facet builds the detail page. And criticality colours the status: 1 red, 2 yellow, 3 green."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: two extensions for one view? The layer decides. Core is the weakest, then localization, industry, partner, and customer wins. And any extension beats the annotations inside the view.",
+     "spoken": "Bonus: two extensions for one view? The layer decides. Core is the weakest, then localization, industry, partner, and customer wins. And any extension beats the annotations inside the view."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Data in the view, layout in the extension. Comment annotation, and I'll DM you my free C D S annotations cheat sheet. Day twenty of CDS and RAP Mastery. Follow for day twenty one tomorrow at ten.",
+     "spoken": "Data in the view, layout in the extension. Comment ANNOTATION, and I'll DM you my free CDS annotations cheat sheet. Day 20 of CDS and RAP Mastery. Follow for day 21 tomorrow at 10."
+    }
+   ],
+   "caption": "CDS metadata extensions in SAP ABAP: move your @UI annotations out of the view\n\nDay 20 of CDS & RAP Mastery.\n\n10 lines of select, 80 lines of @UI layout in one view. Change one column and you touch, test and transport the data model again. Like a reporter who also has to lay out the newspaper page.\n\n1. Metadata extension = a separate file with the UI layout, on top of the view (annotate view ZC_SalesOrder with { ... })\n2. The view needs one line: @Metadata.allowExtensions: true\n3. @UI.headerInfo names the object, @UI.lineItem = a column in the list, @UI.selectionField = a filter on top, @UI.facet = the detail page\n4. criticality colours a status: 1 red, 2 yellow, 3 green\n\nSenior bonus: two extensions for one view? @Metadata.layer decides: CORE < LOCALIZATION < INDUSTRY < PARTNER < CUSTOMER. And any extension beats the @UI annotations inside the view itself.\n\nComment ANNOTATION and I'll send you a free CDS annotations cheat sheet in your DMs.\n\nSend this to a friend whose CDS view is 80% @UI lines.\n\nDay 21 tomorrow at 10 AM: AMDP, when and when not. Follow so you don't miss it.",
+   "hashtags": [
+    "#sapabap",
+    "#cdsviews",
+    "#s4hana",
+    "#sapfiori",
+    "#abapdeveloper"
+   ],
+   "creative": {
+    "concept": "The newspaper layout desk: the reporter writes the story (the CDS view = data), the layout desk decides where it goes on the page (the metadata extension = @UI layout); tracing sheets stacked on a light table are the layers, the top sheet wins",
+    "metaphor": "the printed Fiori list is the newspaper page, the CDS view is the reporter's story sheet, the 80 @UI lines are layout scribbles drowning the story, the metadata extension is a transparent tracing sheet laid on top of the story, the layers are stacked tracing sheets CORE..CUSTOMER where the top one wins",
+    "art": "a night newsroom in deep wine and violet: a long dark-wood desk, printed newsprint pages, a reporter's desk, a steel paper spike, a glowing light table with transparent violet tracing sheets, page proofs pinned on the back wall",
+    "palette": [
+     "#2A0E1C",
+     "#3D1628",
+     "#A78BFA",
+     "#F4EEE2",
+     "#E5484D",
+     "#3FC47A"
+    ],
+    "hook_type": "result first: the finished Fiori list with red/yellow/green statuses and one big line 'Zero UI lines. Same Fiori app.' with a red-pencil circle",
+    "first_frame": "the printed Fiori list page with coloured status dots, the camera already panning left, one big centred line 'Zero UI lines | in this view.' being circled in red pencil",
+    "asker": "a curious fresher at the reporter desk asks where the columns come from; the senior editor answers",
+    "breaks": [
+     "every @UI line inside the view: 10 lines of select, 80 lines of layout, a press counter runs to 80 and the overstuffed story sheet is spiked",
+     "without (all in the view, red) vs with a metadata extension (view = data, layout on top, green)"
+    ],
+    "camera": [
+     "pan left across the printed page",
+     "slow hold",
+     "track left to the reporter desk",
+     "track right to the story sheet and the spike",
+     "glide right to the light table",
+     "hold on the tracing sheet",
+     "crane up over the stacked layers",
+     "pull back over the newsroom"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "sideways pan across the printed Fiori page with a small dolly in",
+      "from": "page x+260 dolly -0.2 roll -0.6 deg",
+      "to": "page x0 dolly -0.32",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "tease",
+      "move": "tiny drift hold",
+      "from": "page x0 dolly -0.32",
+      "to": "page x-30 dolly -0.3",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "track left along the desk to the reporter desk",
+      "from": "page x0",
+      "to": "reporter x-1500 dolly -0.15 roll 0.5 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "track right past the page to the story sheet and the spike",
+      "from": "reporter x-1500",
+      "to": "story x+1500 y-330 dolly -0.3",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "accelerating glide right to the light table",
+      "from": "story x+1500",
+      "to": "light table x+3000 y-520 dolly -0.28",
+      "easing": "ease-in",
+      "speed": "fast"
+     },
+     {
+      "shot": "fix",
+      "move": "near-static hold with a slow lean in",
+      "from": "light table dolly -0.28",
+      "to": "light table dolly -0.3",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "bonus",
+      "move": "crane up over the light table to the stacked layers",
+      "from": "light table y-540",
+      "to": "light table y-1000 dolly -0.4",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the whole newsroom",
+      "from": "light table dolly -0.42",
+      "to": "newsroom x+800 dolly -1.3",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one long newsroom desk, the camera travels page -> reporter desk -> story sheet -> light table",
+     "the overstuffed story sheet is spiked and the clean view sheet slides onto the light table",
+     "the violet tracing sheet (metadata extension) slides on top of the view sheet",
+     "the locked pill grows into the violet bonus card of stacked layer sheets"
+    ],
+    "typography": "letterpress-style condensed headlines in newsprint white on wine blocks, violet key words; code in mono on paper and violet tracing sheets; proof-correction margin notes for labels",
+    "animations": {
+     "headline_reveal": "letterpress type blocks slide in one letter at a time from the right into a composing stick, each letter on its own dark block",
+     "wrong_answer": "the 'every @UI line in the view' note and the overstuffed story sheet are pushed down onto a steel paper spike and crumple",
+     "object_entrance": "sheets slide in onto the light table from the right with a slight rotation and settle with a paper shadow",
+     "emphasis": "a red-pencil circle is drawn round the key word or card",
+     "labels": "proof-correction margin notes with a red-pencil caret: plain meaning big, the term small in mono",
+     "numbers": "a press impression counter rolls layout lines 0 -> 80"
+    },
+    "scenes": [
+     "hook: printed Fiori list, big line Zero UI lines in this view",
+     "tease: locked senior bonus pill",
+     "ask: fresher asks where the columns come from; newspaper analogy",
+     "break: 10 lines of select vs 80 lines of layout, story sheet spiked",
+     "term: metadata extension = layout in its own file on top; @Metadata.allowExtensions: true; without vs with",
+     "fix: headerInfo, lineItem, selectionField, facet, criticality 1/2/3",
+     "bonus: layers CORE..CUSTOMER, extension beats the view",
+     "recap: data in the view, layout in the extension; Comment ANNOTATION; Day 21 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the finished app first, then the pain of a view full of layout, then the metadata extension named in plain words (layout in its own file on top of the view) with the newspaper analogy and the five @UI annotations / experienced: @Metadata.layer priority CORE < LOCALIZATION < INDUSTRY < PARTNER < CUSTOMER and metadata extension annotations always beat the annotations in the view's own source (ABAP keyword documentation, ANNOTATE VIEW); the view must allow extensions"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "scenario",
+   "hook_formula": "interviewer",
+   "tag": "SAP INTERVIEW QUESTIONS · #35",
+   "time": "13:00",
+   "slug": "scenario-sales-report-double-revenue",
+   "voice": "bf_emma",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#4FD8FF",
+    "bg": "graphite",
+    "captions": "kinetic",
+    "motion": "zoom",
+    "sfx": "soft",
+    "voice": "bf_emma",
+    "pace": "calm",
+    "grid": false,
+    "cuts": [
+     "zoomthrough",
+     "spin",
+     "wipe",
+     "glitch"
+    ],
+    "cast_seed": "d5d91d36"
+   },
+   "yt_title": "SAP ABAP Interview: Sales Report Shows Double Revenue",
+   "comment_keyword": "INTERVIEW",
+   "bonus_tease": "Don't skip the end: one field hides cancelled lines.",
+   "bonus": "Rejected items stay in VBAP: VBAP-ABGRU (reason for rejection) is filled. Sum item values without filtering ABGRU = space and cancelled lines count as sales.",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: the sales report shows double the revenue. Why?",
+     "spoken": "Interviewer asks: the sales report shows double the revenue. Why?"
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "Don't skip the end: one field hides cancelled lines.",
+     "spoken": "Don't skip the end: one field hides cancelled lines."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "The client says: order forty seven eleven is worth twelve hundred rupees. Your report says twenty four hundred. Think of a dhaba bill, with the table total printed on every dish line.",
+     "spoken": "The client says: order 4711 is worth 1,200 rupees. Your report says 2,400. Think of a dhaba bill, with the table total printed on every dish line."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "The report joins the order header, V B A K, with its items, V B A P. Two items, so two rows. And each row carries the header's net value, twelve hundred. Sum it, and you get twenty four hundred.",
+     "spoken": "The report joins the order header, VBAK, with its items, VBAP. Two items, so two rows. And each row carries the header's net value, 1,200. Sum it, and you get 2,400."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "Most freshers say: the order was saved twice. It isn't. A join repeats the header once for every item. That's called join fan-out. So never sum a header field after a join with the items.",
+     "spoken": "Most freshers say: the order was saved twice. It isn't. A join repeats the header once for every item. That's called join fan-out. So never sum a header field after a join with the items."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "The fix: sum at the right level. Sum the item net value, V B A P net value, grouped by order. Seven hundred plus five hundred, twelve hundred. Then check one order by hand against V A zero three.",
+     "spoken": "The fix: sum at the right level. Sum the item net value, VBAP-NETWR, grouped by order. 700 plus 500, 1,200. Then check one order by hand against VA03."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: rejected items stay in V B A P. The field A B G R U, reason for rejection, is filled. Sum the items without filtering it, and cancelled lines count as sales.",
+     "spoken": "Bonus: rejected items stay in VBAP. The field ABGRU, reason for rejection, is filled. Sum the items without filtering it, and cancelled lines count as sales."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Header values repeat, so sum the items. Comment interview, and I'll DM you twenty five free S four HANA interview questions. Question thirty five of a hundred SAP interview questions. Follow so you don't miss number thirty six.",
+     "spoken": "Header values repeat, so sum the items. Comment INTERVIEW, and I'll DM you 25 free S/4HANA interview questions. Question 35 of 100 SAP interview questions. Follow so you don't miss number 36."
+    }
+   ],
+   "caption": "SAP ABAP interview question: your sales report shows double the revenue. Why?\n\nThe client says order 4711 is worth Rs 1,200, the report says Rs 2,400. Like a dhaba bill with the table total printed on every dish line.\n\n1. The report joins VBAK (header) with VBAP (items): 2 items = 2 rows\n2. Every row repeats the header net value VBAK-NETWR, so SUM gives 2 x 1,200 = 2,400\n3. That's join fan-out, not a double save. Never sum a header field after a join with the items\n4. Fix: SUM( vbap~netwr ) GROUP BY vbak~vbeln (700 + 500 = 1,200), then check one order by hand in VA03\n\nSenior bonus: rejected items stay in VBAP with VBAP-ABGRU (reason for rejection) filled. Filter them out or cancelled lines count as sales.\n\nComment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.\n\nSend this to a friend who builds sales reports.\n\nQuestion 35 of 100 SAP interview questions. Follow so you don't miss number 36.",
+   "hashtags": [
+    "#sapabap",
+    "#sapinterview",
+    "#sapsd",
+    "#abapdeveloper",
+    "#s4hana"
+   ],
+   "creative": {
+    "concept": "The dhaba bill: order 4711 is one table's meal worth Rs 1,200 with two dishes; the join prints the table total on every dish line and the cashier adds the lines to Rs 2,400 (join fan-out); the fix adds the dish prices instead",
+    "metaphor": "the VBAK header is the table's total, the VBAP items are the dish tickets in the kitchen, the join is the receipt printer that prints the table total on every dish line, the report SUM is the cashier's calculator, rejected items are cancelled dishes still on the bill",
+    "art": "a night-time Punjabi dhaba in graphite and warm bulb light with cyan accents: hanging bulbs, a big calculator, a wooden table with steel plates, a thermal receipt printer, kitchen order tickets on a steel rail, a cash counter",
+    "palette": [
+     "#17191D",
+     "#24282E",
+     "#4FD8FF",
+     "#F6F3EA",
+     "#FF5A52",
+     "#45D483"
+    ],
+    "hook_type": "interviewer: the wrong total first, one big line 'Report: Rs 2,400 / Real: Rs 1,200' with the wrong number struck through",
+    "first_frame": "the giant calculator showing Rs 2,400 with the camera already zooming in, one big centred line 'Report: Rs 2,400 · Real: Rs 1,200', the red figure being struck through",
+    "asker": "an interviewer at a dhaba table asks, quoting the client; a developer shrugs then facepalms",
+    "breaks": [
+     "the join gives 2 rows for 2 items and each repeats the header net 1,200: the receipt printer prints 1,200 twice and the calculator ticks 1,200 -> 2,400",
+     "without (SUM of the header field after the join, red) vs with (SUM of the item field per order, green, 700 + 500 = 1,200)"
+    ],
+    "camera": [
+     "zoom in on the calculator",
+     "hold on the display",
+     "zoom out and travel left to the dining table",
+     "zoom into the receipt printer",
+     "zoom through to the kitchen ticket rail",
+     "zoom across to the cash counter",
+     "slow drift in at the counter",
+     "pull out over the dhaba"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "fast zoom in on the calculator display",
+      "from": "calculator dolly -0.05 roll 0.6 deg",
+      "to": "calculator dolly -0.42",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "tease",
+      "move": "near-static creep in",
+      "from": "calculator dolly -0.42",
+      "to": "calculator dolly -0.45",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "zoom out while travelling left to the dining table",
+      "from": "calculator x0 dolly -0.45",
+      "to": "table x-1450 dolly -0.1 roll -0.35 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "zoom in on the receipt printer while the paper feeds out, then tilt up the paper",
+      "from": "table x-1450",
+      "to": "printer x+1450 y-640 dolly -0.25",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "zoom-through: push past the printer to the kitchen ticket rail",
+      "from": "printer x+1450",
+      "to": "kitchen x+2850 y-560 dolly 0.05 roll 0.4 deg",
+      "easing": "ease-in",
+      "speed": "fast"
+     },
+     {
+      "shot": "fix",
+      "move": "zoom across to the cash counter",
+      "from": "kitchen x+2850",
+      "to": "cash x+4200 y-300 dolly -0.3",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "bonus",
+      "move": "slow drift back from the counter",
+      "from": "cash dolly -0.2",
+      "to": "cash x+4140 dolly -0.05",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-out over the whole dhaba",
+      "from": "cash dolly -0.05",
+      "to": "dhaba x+1400 dolly -1.3",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one dhaba, the camera zooms calculator -> table -> receipt printer -> kitchen rail -> cash counter",
+     "the receipt paper feeding out becomes the fan-out diagram",
+     "the wrong-answer slip is torn off the receipt roll",
+     "the locked pill grows into the cyan bonus bill with a cancelled line"
+    ],
+    "typography": "heavy sans headlines in receipt white with cyan key words; amounts and field names in mono on thermal paper and a cyan calculator display; labels on clipped order tickets",
+    "animations": {
+     "headline_reveal": "thermal receipt: each headline line feeds out of a slot top-down with a cyan dot-matrix shimmer at the print edge",
+     "wrong_answer": "the 'the order was saved twice' slip is torn off along the perforation and flutters away",
+     "object_entrance": "kitchen tickets drop onto the steel rail and plates slide in",
+     "emphasis": "a cyan calculator-display frame flashes round the number",
+     "labels": "steel order-ticket clips snap a ticket in with a springy bounce: plain meaning big, term small in mono",
+     "numbers": "calculator digits tick Rs 1,200 -> Rs 2,400"
+    },
+    "scenes": [
+     "hook: calculator Rs 2,400 vs real Rs 1,200",
+     "tease: locked senior bonus pill",
+     "ask: interviewer quotes the client; dhaba bill analogy",
+     "break: VBAK join VBAP, 2 items = 2 rows, header net repeats, sum 2,400",
+     "term: not saved twice, join fan-out; never sum a header field after the join",
+     "fix: SUM( vbap~netwr ) GROUP BY order, 700 + 500 = 1,200, check in VA03",
+     "bonus: rejected items stay in VBAP with ABGRU",
+     "recap: header values repeat so sum the items; Comment INTERVIEW; question 36 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: one order with two items, the doubled total shown first, then why a join repeats the header per item (join fan-out) with the dhaba bill analogy, then the fix of summing VBAP-NETWR per order / experienced: rejected items are not deleted, they stay in VBAP with VBAP-ABGRU (reason for rejection) filled, so item sums must filter ABGRU = space"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "decode",
+   "hook_formula": "decode",
+   "series": "decode",
+   "episode": 7,
+   "tag": "SAP NAME DECODER · EP 7",
+   "time": "18:30",
+   "slug": "decode-ep07-fi-tables",
+   "voice": "am_fenrir",
+   "voice_lang": "en",
+   "pace": "snappy",
+   "style": {
+    "accent": "#2EE6A6",
+    "bg": "midnight",
+    "captions": "word",
+    "motion": "horizontal",
+    "sfx": "standard",
+    "voice": "am_fenrir",
+    "pace": "snappy",
+    "grid": true,
+    "cuts": [
+     "slice",
+     "whip",
+     "stamp",
+     "iris"
+    ],
+    "cast_seed": "c048404c"
+   },
+   "yt_title": "SAP FI Tables Decoded: BKPF, BSEG, BSID, BSIK",
+   "comment_keyword": "DECODE",
+   "bonus_tease": "There's an S/4HANA detail at the end that most freshers miss.",
+   "bonus": "In S/4HANA, BSID, BSAD, BSIK and BSAK are compatibility views, kept so old code still reads them: read them, never write to them. New code reads the universal journal ACDOCA.",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Stop memorising B S E G.",
+     "spoken": "Stop memorising BSEG."
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "There's an S four HANA detail at the end that most freshers miss.",
+     "spoken": "There's an S/4HANA detail at the end that most freshers miss."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Why B K P F for an accounting document? a fresher asks. Think of the khata at a kirana shop. Every entry has a head: the date and who. And lines under it: how much, and where.",
+     "spoken": "Why BKPF for an accounting document? a fresher asks. Think of the khata at a kirana shop. Every entry has a head: the date and who. And lines under it: how much, and where."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Learn F I tables by heart, and you'll mix up B S I D and B S I K in the interview. Decode them instead.",
+     "spoken": "Learn FI tables by heart, and you'll mix up BSID and BSIK in the interview. Decode them instead."
+    },
+    {
+     "kind": "scene",
+     "scene": "bkpf",
+     "voiceover": "B is Buchhaltungsbeleg, the accounting document. K P F is Kopf, the head, with the vowel dropped. So B K P F is the document header. B S E G: S E G is Segment, one line of the entry. So B S E G holds the line items.",
+     "spoken": "B is Buchhaltungsbeleg, the accounting document. KPF is Kopf, the head, with the vowel dropped. So BKPF is the document header. BSEG: SEG is Segment, one line of the entry. So BSEG holds the line items."
+    },
+    {
+     "kind": "scene",
+     "scene": "list",
+     "voiceover": "Now the four drawers of dues. B S, then two letters. I means open items: SAP never spelt this letter out. A is ausgeglichen, cleared. D is Debitor, the customer. So B S I D is customer open items, B S A D customer cleared.",
+     "spoken": "Now the four drawers of dues. BS, then two letters. I means open items: SAP never spelt this letter out. A is ausgeglichen, cleared. D is Debitor, the customer. So BSID is customer open items, BSAD customer cleared."
+    },
+    {
+     "kind": "scene",
+     "scene": "vendors",
+     "voiceover": "K is Kreditor, the vendor. So B S I K is vendor open items, and B S A K vendor cleared.",
+     "spoken": "K is Kreditor, the vendor. So BSIK is vendor open items, and BSAK vendor cleared."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: in S four HANA, these four are compatibility views, kept so old code still reads them. Read them, never write to them. New code reads the universal journal, A C D O C A.",
+     "spoken": "Bonus: in S/4HANA, these four are compatibility views, kept so old code still reads them. Read them, never write to them. New code reads the universal journal, ACDOCA."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "One more: B S I S. S is Sachkonto, the G L account, so G L open items. Comment decode, and I'll DM you my free T code decoder. Episode seven. Follow for episode eight.",
+     "spoken": "One more: BSIS. S is Sachkonto, the G/L account, so G/L open items. Comment DECODE, and I'll DM you my free T-code decoder. Episode 7. Follow for episode 8."
+    }
+   ],
+   "caption": "SAP FI tables decoded: BKPF, BSEG, BSID, BSAD, BSIK, BSAK\n\nSAP Name Decoder, episode 7. An accounting document is like an entry in a kirana shop's khata: a head (date, who) and lines under it (how much, where).\n\n1. BKPF = B Buchhaltungsbeleg (accounting document) + KPF Kopf (head): document header\n2. BSEG = SEG Segment: the line items\n3. BSID / BSAD = I open items, A ausgeglichen (cleared) + D Debitor (customer)\n4. BSIK / BSAK = the same for K Kreditor (vendor)\n5. BSIS / BSAS = S Sachkonto: G/L account open / cleared items\n\nS/4HANA bonus: BSID, BSAD, BSIK and BSAK are compatibility views there, kept so old code still reads them. Read, never write. New code reads the universal journal ACDOCA.\n\nComment DECODE and I'll send you my free T-code decoder in your DMs.\n\nSend this to a friend learning SAP FI.\n\nEpisode 7. Follow for episode 8.",
+   "hashtags": [
+    "#sapabap",
+    "#sapfico",
+    "#sapdecoder",
+    "#s4hana",
+    "#abapdeveloper"
+   ],
+   "creative": {
+    "concept": "The kirana shop's khata: every ledger entry has a head (BKPF) and lines under it (BSEG); a wooden cabinet with four drawers holds the dues: customers owing / settled, suppliers owed / settled (BSID BSAD BSIK BSAK); in S/4HANA the drawers are only windows onto one long journal scroll (ACDOCA)",
+    "metaphor": "the accounting document is a khata entry, its head line is BKPF, the lines under it are BSEG, the four cabinet drawers are the index tables, the brass label holders are the decoded names, the long journal scroll is the universal journal",
+    "art": "a kirana shop counter at night in midnight blue with mint highlights: a red cloth-bound khata ledger open on the counter, big letter tiles, a wooden four-drawer cabinet with brass label holders, shelves of jars in the back, a long cream journal scroll",
+    "palette": [
+     "#0B0F1E",
+     "#141A30",
+     "#2EE6A6",
+     "#F3E9D2",
+     "#A3242C",
+     "#C9A253"
+    ],
+    "hook_type": "decode: one big line 'Stop memorising BSEG.' over dark letter tiles B S E G, a mint ink underline swipes",
+    "first_frame": "dark letter tiles B S E G on the wall, the camera already sliding right, one big centred line 'Stop memorising BSEG.' with a mint underline drawing itself",
+    "asker": "a curious fresher at the kirana counter asks why BKPF; the shopkeeper with the khata answers",
+    "breaks": [
+     "the 'memorise BKPF BSEG BSID BSAD BSIK BSAK' flash card gets scribbled out: rote lists mix up BSID and BSIK",
+     "without decoding (a list you forget, scribbled) vs decoded (letters you read: I open, A cleared, D customer, K vendor)"
+    ],
+    "camera": [
+     "slide right along the letter tiles",
+     "hold",
+     "slide left to the khata and the two people",
+     "push in on the khata head and lines",
+     "hold on the khata",
+     "glide right to the four-drawer cabinet",
+     "hold while the vendor drawers open",
+     "slide right to the journal scroll",
+     "pull back over the counter"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "lateral slide right along the letter tiles",
+      "from": "tiles x-220 dolly -0.3 roll 0.6 deg",
+      "to": "tiles x0 dolly -0.36",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "tease",
+      "move": "tiny drift",
+      "from": "tiles x0",
+      "to": "tiles x+30 dolly -0.34",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "long slide left to the khata and the two people",
+      "from": "tiles x+1500",
+      "to": "khata x0 y-150 dolly -0.2 roll -0.4 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "slow creep left",
+      "from": "khata x0",
+      "to": "khata x-30 dolly -0.24",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "bkpf",
+      "move": "push in on the khata head line, then the item lines",
+      "from": "khata dolly -0.24",
+      "to": "khata y-230 dolly -0.35",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "list",
+      "move": "glide right to the four-drawer cabinet",
+      "from": "khata x0",
+      "to": "cabinet x+3000 y-470 dolly -0.2 roll 0.35 deg",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "vendors",
+      "move": "near-static hold while the lower drawers slide out",
+      "from": "cabinet x+3000",
+      "to": "cabinet x+2970 dolly -0.24",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "bonus",
+      "move": "slide right to the journal scroll as it unrolls",
+      "from": "cabinet x+2960",
+      "to": "journal x+4500 y-500 dolly -0.3",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the whole counter",
+      "from": "journal dolly -0.32",
+      "to": "counter x+2200 dolly -1.3",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one kirana counter, the camera slides tiles -> khata -> cabinet -> journal",
+     "the khata head line lights up and becomes the KPF tile, the item lines become SEG",
+     "drawers slide out one by one as their letters are decoded",
+     "the drawers fade to dashed outlines (views) and the journal scroll unrolls behind them"
+    ],
+    "typography": "bold sans headlines in cream written by an ink nib, mint key words; table names in mono on cream label cards in brass holders",
+    "animations": {
+     "headline_reveal": "an ink pen nib writes each headline line left to right, the ink revealed behind the nib",
+     "wrong_answer": "the 'memorise' flash card is scribbled over with ink hatching stroke by stroke, then fades",
+     "object_entrance": "cabinet drawers slide out towards the camera with a growing shadow",
+     "emphasis": "a mint ink underline swipes under the key word",
+     "labels": "brass label holders: a cream card slides in sideways with the plain meaning and the term",
+     "numbers": "abacus beads slide across for 'decoded n/6'"
+    },
+    "scenes": [
+     "hook: Stop memorising BSEG over dark tiles",
+     "tease: locked S/4HANA bonus pill",
+     "ask: fresher asks why BKPF; khata analogy",
+     "break: memorised list scribbled out",
+     "bkpf: B Buchhaltungsbeleg, KPF Kopf = header, SEG Segment = line items",
+     "list: I open, A ausgeglichen, D Debitor: BSID, BSAD",
+     "vendors: K Kreditor: BSIK, BSAK",
+     "bonus: S/4HANA compatibility views, read never write, ACDOCA",
+     "recap: BSIS Sachkonto; Comment DECODE; episode 8 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: header vs line items with the khata analogy, then each letter decoded (Buchhaltungsbeleg, Kopf, Segment, ausgeglichen, Debitor, Kreditor, Sachkonto), with I = open items flagged as not documented by SAP / experienced: in S/4HANA the secondary index tables BSID/BSAD/BSIK/BSAK only exist in compatibility mode (views kept for old code), never write to them, new code reads the universal journal ACDOCA"
+   }
+  }
+ ]
+}

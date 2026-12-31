@@ -1,7 +1,7 @@
 {
  "handle": "@abapcodevault",
  "mode": "reels_only",
- "last_queued_date": "2026-12-31",
+ "last_queued_date": "2027-01-01",
  "history": [
   "4 ABAP 7.40 syntax tricks (old vs new)",
   "sy-subrc cheat sheet",
@@ -249,7 +249,8 @@
   "CDS & RAP Day 19: DCL access control (office tower lift with key-card floors: 50 reports with their own AUTHORITY-CHECK = guards on every floor, one forgets; @AccessControl.authorizationCheck: #CHECK + define role grant select where ( SalesOrderType ) = aspect pfcg_auth( V_VBAK_AAT, AUART, ACTVT = '03' ); bonus no matching role = 0 rows no error, WITH PRIVILEGED ACCESS skips it)",
   "Scenario (interview-style #33): UPDATE VBAK left no change history (sub-registrar's office: whitener on the land record, empty register book = CDHDR/CDPOS written by the application at save (object VERKBELEG), VBKD-BSTKD copy still old, locks and checks skipped; fix BAPI_SALESORDER_CHANGE + BAPI_TRANSACTION_COMMIT; bonus ORDER_HEADER_INX UPDATEFLAG U + PURCH_NO_C X)",
   "Debug #12: which internal table eats the memory (electricity bill at home: dump TSV_TNEW_PAGE_ALLOC_FAILED = tripped fuse, memory snapshot = meter reading from the debugger's Memory Analysis tool or /hmusa, two readings compared in S_MEMORY_INSPECTOR, LT_LOG appended every pass never cleared; bonus sort by bound not referenced memory)",
-  "Interview #34: what is a table maintenance generator (cricket scoreboard: Z table = board, without TMG every change = developer ticket transport; TMG = generated screens so users maintain rows, built in SE11, used in SM30; authorization group, function group, one step vs two step; bonus events 05 new entry fill ERNAM/ERDAT, 01 before saving)"
+  "Interview #34: what is a table maintenance generator (cricket scoreboard: Z table = board, without TMG every change = developer ticket transport; TMG = generated screens so users maintain rows, built in SE11, used in SM30; authorization group, function group, one step vs two step; bonus events 05 new entry fill ERNAM/ERDAT, 01 before saving)",
+  "CDS & RAP Day 20: metadata extensions (newspaper layout desk: view = story, metadata extension = layout on top; @Metadata.allowExtensions, annotate view, headerInfo/lineItem/selectionField/facet/criticality 1-2-3; bonus layers CORE..CUSTOMER, extension beats the view)"
  ],
  "recent_formats": {
   "reel": [
@@ -878,6 +879,10 @@
    {
     "date": "2026-12-31",
     "note": "Main run 02:07. Insights not refreshed since 30 Dec 03:28 (latest.json): no reel with 10K+ views in the last 3 days, so no Part 2 tonight; 29 Dec reels after ~1 day: interview transparent/pool/cluster 1,920 (17.4 s avg watch, 39 saves, best watch time in a week), debug ST12 1,568, scenario yen 1,468, CDS day17 474 (weakest CDS day); skip rates 72-76%. Decision: keep the four slots and the FIRST SECOND rules. Scenario list A used up again, item 18 (UPDATE VBAK, no change history) added to TOPIC_PILLARS.md. Today: CDS Day 19 DCL access control (office tower lift with key-card floors), 13:00 interview-style #33 UPDATE VBAK left no change history (sub-registrar's office, whitener), 18:30 debug #12 Memory Inspector (electricity bill; slot1830 = debug, next = decode), 21:15 interview #34 table maintenance generator (cricket scoreboard)."
+   },
+   {
+    "date": "2027-01-01",
+    "note": "Main run 02:07. Insights from 31 Dec 03:03 (latest.json): no reel with 10K+ views in the last 3 days, so no Part 2 tonight; 30 Dec reels after ~1 day: CDS day18 composite views 1,926 (26 saves), decode EP6 1,626 (15 sends, the most shared reel of the week), interview SELECT SINGLE 854 (early), scenario job variant 482 (weakest); skip rates 72-76%. Decision: keep the four slots and FIRST SECOND rules; decode keeps earning sends, so EP7 goes ahead. Scenario list A used up again, item 19 (header value summed after a VBAK-VBAP join) added. Today: CDS Day 20 metadata extensions (newspaper layout desk), 13:00 interview-style #35 sales report shows double revenue (dhaba bill), 18:30 decode EP7 FI tables (kirana khata; slot1830 = decode, next = debug), 21:15 interview #36 control break statements."
    }
   ],
   "story": {
@@ -2568,6 +2573,86 @@
      ],
      "cast_seed": "95b390e6"
     }
+   },
+   {
+    "slug": "cds-rap-day20-metadata-extensions",
+    "style": {
+     "accent": "#A78BFA",
+     "bg": "wine",
+     "captions": "toast",
+     "motion": "horizontal",
+     "sfx": "minimal",
+     "voice": "am_adam",
+     "pace": "fast",
+     "grid": true,
+     "cuts": [
+      "iris",
+      "stamp",
+      "whip",
+      "flash"
+     ],
+     "cast_seed": "1f46cb58"
+    }
+   },
+   {
+    "slug": "scenario-sales-report-double-revenue",
+    "style": {
+     "accent": "#4FD8FF",
+     "bg": "graphite",
+     "captions": "kinetic",
+     "motion": "zoom",
+     "sfx": "soft",
+     "voice": "bf_emma",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "zoomthrough",
+      "spin",
+      "wipe",
+      "glitch"
+     ],
+     "cast_seed": "d5d91d36"
+    }
+   },
+   {
+    "slug": "decode-ep07-fi-tables",
+    "style": {
+     "accent": "#2EE6A6",
+     "bg": "midnight",
+     "captions": "word",
+     "motion": "horizontal",
+     "sfx": "standard",
+     "voice": "am_fenrir",
+     "pace": "snappy",
+     "grid": true,
+     "cuts": [
+      "slice",
+      "whip",
+      "stamp",
+      "iris"
+     ],
+     "cast_seed": "c048404c"
+    }
+   },
+   {
+    "slug": "interview-control-break-at-new-25d",
+    "style": {
+     "accent": "#FF8A3D",
+     "bg": "ember",
+     "captions": "lower",
+     "motion": "cut",
+     "sfx": "punchy",
+     "voice": "am_liam",
+     "pace": "calm",
+     "grid": false,
+     "cuts": [
+      "zoomthrough",
+      "spin",
+      "flash",
+      "glitch"
+     ],
+     "cast_seed": "cd858c3c"
+    }
    }
   ],
   "locked_style": null,
@@ -2575,7 +2660,7 @@
   "lock_views": 20000,
   "char_upgrade_step": 3,
   "cds_rap": {
-   "next_day": 20,
+   "next_day": 21,
    "started": "2026-12-10",
    "slot": "10:00"
   },
