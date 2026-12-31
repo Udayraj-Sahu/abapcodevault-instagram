@@ -250,7 +250,8 @@
   "Scenario (interview-style #33): UPDATE VBAK left no change history (sub-registrar's office: whitener on the land record, empty register book = CDHDR/CDPOS written by the application at save (object VERKBELEG), VBKD-BSTKD copy still old, locks and checks skipped; fix BAPI_SALESORDER_CHANGE + BAPI_TRANSACTION_COMMIT; bonus ORDER_HEADER_INX UPDATEFLAG U + PURCH_NO_C X)",
   "Debug #12: which internal table eats the memory (electricity bill at home: dump TSV_TNEW_PAGE_ALLOC_FAILED = tripped fuse, memory snapshot = meter reading from the debugger's Memory Analysis tool or /hmusa, two readings compared in S_MEMORY_INSPECTOR, LT_LOG appended every pass never cleared; bonus sort by bound not referenced memory)",
   "Interview #34: what is a table maintenance generator (cricket scoreboard: Z table = board, without TMG every change = developer ticket transport; TMG = generated screens so users maintain rows, built in SE11, used in SM30; authorization group, function group, one step vs two step; bonus events 05 new entry fill ERNAM/ERDAT, 01 before saving)",
-  "CDS & RAP Day 20: metadata extensions (newspaper layout desk: view = story, metadata extension = layout on top; @Metadata.allowExtensions, annotate view, headerInfo/lineItem/selectionField/facet/criticality 1-2-3; bonus layers CORE..CUSTOMER, extension beats the view)"
+  "CDS & RAP Day 20: metadata extensions (newspaper layout desk: view = story, metadata extension = layout on top; @Metadata.allowExtensions, annotate view, headerInfo/lineItem/selectionField/facet/criticality 1-2-3; bonus layers CORE..CUSTOMER, extension beats the view)",
+  "Interview-style scenario #35: the sales report shows double the revenue (dhaba bill: VBAK join VBAP repeats the header net value per item = join fan-out; fix SUM( vbap~netwr ) GROUP BY order, check in VA03; bonus rejected items stay in VBAP with ABGRU)"
  ],
  "recent_formats": {
   "reel": [
@@ -2670,7 +2671,7 @@
    "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
   },
   "scenario": {
-   "next": 19,
+   "next": 20,
    "skipped": [
     {
      "item": 11,
@@ -2686,7 +2687,7 @@
   "decode": {
    "next": 7
   },
-  "interview_num": 35,
+  "interview_num": 36,
   "debug_num": 13,
   "part2_done": [],
   "char_upgrade_progress": "step 4 part 1 done 29 Dec 2026: Indian skin tones (wheatish to deep brown), mostly black / dark-brown hair (1 in 9 keeps the old palette), office ID lanyard on office roles; left for step 4: saree drape and dupatta"

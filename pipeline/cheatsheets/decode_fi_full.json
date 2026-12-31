@@ -1,0 +1,80 @@
+{
+ "episode": 7,
+ "label": "FULL FI DECODER",
+ "title": "Decode SAP FI tables",
+ "subtitle": "Don't memorise FI table lists. An accounting document is like an entry in a kirana shop's khata: a head (date, who) and lines under it (how much, where).",
+ "sections": [
+  {
+   "heading": "THE DOCUMENT: HEAD + LINES",
+   "rows": [
+    [
+     "BKPF",
+     "**B** Buchhaltungsbeleg + **KPF** Kopf (head)",
+     "Accounting document header"
+    ],
+    [
+     "BSEG",
+     "**B** Beleg + **SEG** Segment",
+     "Line items of the document"
+    ]
+   ]
+  },
+  {
+   "heading": "BS + TWO LETTERS = THE INDEX TABLES",
+   "rows": [
+    [
+     "BSID",
+     "**I** open items + **D** Debitor",
+     "Customer open items"
+    ],
+    [
+     "BSAD",
+     "**A** ausgeglichen + **D** Debitor",
+     "Customer cleared items"
+    ],
+    [
+     "BSIK",
+     "**I** open items + **K** Kreditor",
+     "Vendor open items"
+    ],
+    [
+     "BSAK",
+     "**A** ausgeglichen + **K** Kreditor",
+     "Vendor cleared items"
+    ],
+    [
+     "BSIS",
+     "**I** open items + **S** Sachkonto",
+     "G/L account open items"
+    ],
+    [
+     "BSAS",
+     "**A** ausgeglichen + **S** Sachkonto",
+     "G/L account cleared items"
+    ]
+   ]
+  },
+  {
+   "heading": "S/4HANA",
+   "rows": [
+    [
+     "BSID ... BSAK",
+     "compatibility views",
+     "Kept so old code still reads them: read, never write"
+    ],
+    [
+     "ACDOCA",
+     "universal journal",
+     "New code reads the line items here"
+    ]
+   ]
+  }
+ ],
+ "pattern": "Read any FI index table: **BS** + **I** open / **A** ausgeglichen (cleared) + **D** Debitor (customer) / **K** Kreditor (vendor) / **S** Sachkonto (G/L). SAP never documented the I; A for ausgeglichen is the usual reading.",
+ "quiz": [
+  "BSAS",
+  "BSIK"
+ ],
+ "answers": "BSAS = G/L account cleared items (A ausgeglichen, S Sachkonto) · BSIK = vendor open items (I open, K Kreditor)",
+ "keyword": "DECODE"
+}

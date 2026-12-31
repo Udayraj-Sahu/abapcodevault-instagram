@@ -10999,5 +10999,141 @@
    "learns_something": true,
    "notes": "fresher: the finished app first, then the pain of a view full of layout, then the metadata extension named in plain words (layout in its own file on top of the view) with the newspaper analogy and the five @UI annotations / experienced: @Metadata.layer priority CORE < LOCALIZATION < INDUSTRY < PARTNER < CUSTOMER and metadata extension annotations always beat the annotations in the view's own source (ABAP keyword documentation, ANNOTATE VIEW); the view must allow extensions"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "slug": "scenario-sales-report-double-revenue",
+  "topic": "SAP ABAP interview question: your sales report shows double the revenue. Why?",
+  "creative": {
+   "concept": "The dhaba bill: order 4711 is one table's meal worth Rs 1,200 with two dishes; the join prints the table total on every dish line and the cashier adds the lines to Rs 2,400 (join fan-out); the fix adds the dish prices instead",
+   "metaphor": "the VBAK header is the table's total, the VBAP items are the dish tickets in the kitchen, the join is the receipt printer that prints the table total on every dish line, the report SUM is the cashier's calculator, rejected items are cancelled dishes still on the bill",
+   "art": "a night-time Punjabi dhaba in graphite and warm bulb light with cyan accents: hanging bulbs, a big calculator, a wooden table with steel plates, a thermal receipt printer, kitchen order tickets on a steel rail, a cash counter",
+   "palette": [
+    "#17191D",
+    "#24282E",
+    "#4FD8FF",
+    "#F6F3EA",
+    "#FF5A52",
+    "#45D483"
+   ],
+   "hook_type": "interviewer: the wrong total first, one big line 'Report: Rs 2,400 / Real: Rs 1,200' with the wrong number struck through",
+   "first_frame": "the giant calculator showing Rs 2,400 with the camera already zooming in, one big centred line 'Report: Rs 2,400 · Real: Rs 1,200', the red figure being struck through",
+   "asker": "an interviewer at a dhaba table asks, quoting the client; a developer shrugs then facepalms",
+   "breaks": [
+    "the join gives 2 rows for 2 items and each repeats the header net 1,200: the receipt printer prints 1,200 twice and the calculator ticks 1,200 -> 2,400",
+    "without (SUM of the header field after the join, red) vs with (SUM of the item field per order, green, 700 + 500 = 1,200)"
+   ],
+   "camera": [
+    "zoom in on the calculator",
+    "hold on the display",
+    "zoom out and travel left to the dining table",
+    "zoom into the receipt printer",
+    "zoom through to the kitchen ticket rail",
+    "zoom across to the cash counter",
+    "slow drift in at the counter",
+    "pull out over the dhaba"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "fast zoom in on the calculator display",
+     "from": "calculator dolly -0.05 roll 0.6 deg",
+     "to": "calculator dolly -0.42",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "tease",
+     "move": "near-static creep in",
+     "from": "calculator dolly -0.42",
+     "to": "calculator dolly -0.45",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "zoom out while travelling left to the dining table",
+     "from": "calculator x0 dolly -0.45",
+     "to": "table x-1450 dolly -0.1 roll -0.35 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "zoom in on the receipt printer while the paper feeds out, then tilt up the paper",
+     "from": "table x-1450",
+     "to": "printer x+1450 y-640 dolly -0.25",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "zoom-through: push past the printer to the kitchen ticket rail",
+     "from": "printer x+1450",
+     "to": "kitchen x+2850 y-560 dolly 0.05 roll 0.4 deg",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "zoom across to the cash counter",
+     "from": "kitchen x+2850",
+     "to": "cash x+4200 y-300 dolly -0.3",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "bonus",
+     "move": "slow drift back from the counter",
+     "from": "cash dolly -0.2",
+     "to": "cash x+4140 dolly -0.05",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-out over the whole dhaba",
+     "from": "cash dolly -0.05",
+     "to": "dhaba x+1400 dolly -1.3",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one dhaba, the camera zooms calculator -> table -> receipt printer -> kitchen rail -> cash counter",
+    "the receipt paper feeding out becomes the fan-out diagram",
+    "the wrong-answer slip is torn off the receipt roll",
+    "the locked pill grows into the cyan bonus bill with a cancelled line"
+   ],
+   "typography": "heavy sans headlines in receipt white with cyan key words; amounts and field names in mono on thermal paper and a cyan calculator display; labels on clipped order tickets",
+   "animations": {
+    "headline_reveal": "thermal receipt: each headline line feeds out of a slot top-down with a cyan dot-matrix shimmer at the print edge",
+    "wrong_answer": "the 'the order was saved twice' slip is torn off along the perforation and flutters away",
+    "object_entrance": "kitchen tickets drop onto the steel rail and plates slide in",
+    "emphasis": "a cyan calculator-display frame flashes round the number",
+    "labels": "steel order-ticket clips snap a ticket in with a springy bounce: plain meaning big, term small in mono",
+    "numbers": "calculator digits tick Rs 1,200 -> Rs 2,400"
+   },
+   "scenes": [
+    "hook: calculator Rs 2,400 vs real Rs 1,200",
+    "tease: locked senior bonus pill",
+    "ask: interviewer quotes the client; dhaba bill analogy",
+    "break: VBAK join VBAP, 2 items = 2 rows, header net repeats, sum 2,400",
+    "term: not saved twice, join fan-out; never sum a header field after the join",
+    "fix: SUM( vbap~netwr ) GROUP BY order, 700 + 500 = 1,200, check in VA03",
+    "bonus: rejected items stay in VBAP with ABGRU",
+    "recap: header values repeat so sum the items; Comment INTERVIEW; question 36 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: one order with two items, the doubled total shown first, then why a join repeats the header per item (join fan-out) with the dhaba bill analogy, then the fix of summing VBAP-NETWR per order / experienced: rejected items are not deleted, they stay in VBAP with VBAP-ABGRU (reason for rejection) filled, so item sums must filter ABGRU = space"
+  }
  }
 ]

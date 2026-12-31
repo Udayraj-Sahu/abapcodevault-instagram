@@ -1,0 +1,18 @@
+SAP ABAP interview question: your sales report shows double the revenue. Why?
+
+The client says order 4711 is worth Rs 1,200, the report says Rs 2,400. Like a dhaba bill with the table total printed on every dish line.
+
+1. The report joins VBAK (header) with VBAP (items): 2 items = 2 rows
+2. Every row repeats the header net value VBAK-NETWR, so SUM gives 2 x 1,200 = 2,400
+3. That's join fan-out, not a double save. Never sum a header field after a join with the items
+4. Fix: SUM( vbap~netwr ) GROUP BY vbak~vbeln (700 + 500 = 1,200), then check one order by hand in VA03
+
+Senior bonus: rejected items stay in VBAP with VBAP-ABGRU (reason for rejection) filled. Filter them out or cancelled lines count as sales.
+
+Comment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.
+
+Send this to a friend who builds sales reports.
+
+Question 35 of 100 SAP interview questions. Follow so you don't miss number 36.
+
+#sapabap #sapinterview #sapsd #abapdeveloper #s4hana
