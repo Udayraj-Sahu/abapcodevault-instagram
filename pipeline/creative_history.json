@@ -11416,5 +11416,549 @@
    "learns_something": true,
    "notes": "fresher: the class-total idea with the marks register, the manual IF way breaking (last total lost), then control break statements named with the four AT statements and SORT + SUM / experienced: AT NEW fires when the control field or any field to its left changes (ABAP keyword documentation), and inside the control level the fields to the right are masked (blank / asterisks), so copy the row before AT NEW"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "cds-rap-day21-amdp-when-and-when-not",
+  "topic": "AMDP is always faster? No. AMDP vs CDS view in SAP ABAP",
+  "creative": {
+   "concept": "The restaurant kitchen at night: a CDS view is a dish from the menu (say what you want, the kitchen knows the fastest way), AMDP is your own recipe card with many steps, cooked in the same kitchen, so a recipe card for a plain dish is not faster, just harder to share",
+   "metaphor": "the database is the kitchen, a CDS view is the menu dish, AMDP is the chef's own step-by-step recipe card, equal kitchen timers on two plates show the same speed, a spice shelf of three jars is the seniors' order CDS -> ABAP SQL -> AMDP",
+   "art": "a forest-green night kitchen: checkered green wall tiles, a long brushed-steel kitchen line, copper-orange heat lamps over two steaming plates, a steel order rail with paper tickets, a wooden recipe stand, glass spice jars on a wooden shelf",
+   "palette": [
+    "#0C2419",
+    "#123526",
+    "#FF4D4D",
+    "#C9D1CC",
+    "#F3EFE4",
+    "#F5B942"
+   ],
+   "hook_type": "myth: two plates under heat lamps with equal timers CDS 40 ms and AMDP 40 ms, one big line 'AMDP is always faster? No.' with a steam ring",
+   "first_frame": "two steaming plates at the pass with equal 40 ms timer tags, the camera already tilting and pushing in, one big centred line 'AMDP is always | faster? No.' with a steam ring expanding round it",
+   "asker": "a curious fresher in the kitchen asks what AMDP even is; the head chef answers",
+   "breaks": [
+    "AMDP written for a simple join: two timer dials sweep to the same 40 ms, the 'AMDP = always faster' ticket sinks into the pot",
+    "without (AMDP for a plain join, red: no reuse, HANA only) vs with the rule (CDS for joins, AMDP for many steps, green)"
+   ],
+   "camera": [
+    "tilt and push in on the pass",
+    "slow hold",
+    "track left to the chef corner",
+    "track right to the order rail",
+    "accelerating glide to the recipe stand",
+    "hold on the recipe card",
+    "tilt up to the spice shelf",
+    "pull back over the kitchen"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "tilt correction with a push in on the two plates",
+     "from": "pass x-240 dolly -0.18 rot 0.7 deg",
+     "to": "pass x0 dolly -0.3 rot 0",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny drift hold",
+     "from": "pass x0 dolly -0.3",
+     "to": "pass x+30 dolly -0.28",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "track left along the kitchen line to the chef corner with a counter tilt",
+     "from": "pass x0",
+     "to": "chef x-1500 dolly -0.14 rot -0.6 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "long track right past the pass to the order rail, rising",
+     "from": "chef x-1500 y-140",
+     "to": "rail x+1500 y-420 dolly -0.26",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "accelerating glide right to the recipe stand",
+     "from": "rail x+1500",
+     "to": "stand x+3000 y-300 dolly -0.22",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "near-static hold with a slight lean back",
+     "from": "stand dolly -0.25",
+     "to": "stand dolly -0.2",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "bonus",
+     "move": "tilt up from the recipe stand to the spice shelf",
+     "from": "stand y-330",
+     "to": "shelf y-1050 dolly -0.36 rot -0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the whole kitchen line",
+     "from": "shelf dolly -0.38",
+     "to": "kitchen x+900 dolly -1.25",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one kitchen line, the camera travels pass -> chef corner -> order rail -> recipe stand -> spice shelf",
+    "the 'AMDP = always faster' ticket sinks into the pot and the recipe card rises out of the pass hatch",
+    "the two when-cards slide up out of the hatch one after the other",
+    "the locked pill grows into the red bonus card with the three numbered jars"
+   ],
+   "typography": "heavy rounded kitchen-board sans in cream on dark-green tiles, red key words, code in mono on dark hatch cards, labels on cream kitchen tags",
+   "animations": {
+    "headline_reveal": "words are ladled in: each word drops from above and lands with a small cream ripple ellipse under it",
+    "wrong_answer": "the 'AMDP = always faster' ticket sinks into a steaming stock pot and dissolves with bubbles",
+    "object_entrance": "cards slide up out of a steel pass hatch from below, clipped by the hatch edge",
+    "emphasis": "a wobbling steam ring expands round the key item and fades",
+    "labels": "cream kitchen tags hanging from a steel hook on a string, swinging in: plain meaning big, the term small in mono",
+    "numbers": "two kitchen-timer dials sweep to the same 40 ms"
+   },
+   "scenes": [
+    "hook: two plates, equal timers, big line AMDP is always faster? No.",
+    "tease: locked senior bonus pill",
+    "ask: fresher asks what AMDP is; restaurant kitchen analogy, menu dish vs own recipe",
+    "break: AMDP for a simple join, timers equal, ticket sinks, no reuse, HANA only",
+    "term: AMDP = class method in SQLScript BY DATABASE PROCEDURE FOR HDB, runs in the database",
+    "fix: CDS for joins/filters/totals + reuse; AMDP for many steps, in-between results, RANK",
+    "bonus: CDS -> ABAP SQL -> AMDP; edit AMDP only in Eclipse ADT",
+    "recap: CDS first; Comment CDS; link in bio; Day 22 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: AMDP explained in plain words first (your own step-by-step recipe run inside the database) with the menu-vs-recipe analogy, then when to pick CDS vs AMDP / experienced: both run in HANA so a plain join is not faster as AMDP; guideline order CDS -> ABAP SQL -> AMDP; AMDP methods (if_amdp_marker_hdb, BY DATABASE PROCEDURE FOR HDB LANGUAGE SQLSCRIPT USING) can only be edited in ADT, not in SE24/SE80"
+  }
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "scenario-material-description-blank-language",
+  "topic": "SAP ABAP interview question: some material descriptions are blank in the report. Why?",
+  "creative": {
+   "concept": "The museum plaques: every exhibit (material) has one brass plaque per language, the English tour guide (the report reading with SY-LANGU) reads only the English plaque, so an exhibit from the German wing with only a German plaque gets silence (a blank column)",
+   "metaphor": "the report is the museum catalogue board with empty description cells, materials are exhibits on plinths, MAKT is a wall of brass plaques one row per language, the guide's torch is SY-LANGU, the fallback is the guide reading the German plaque when the English slot is empty",
+   "art": "a deep wine-red museum gallery at night: panelled walls with brass picture rails, parquet floor, ivory plinths with a hex bolt and a pump on display, brass plaques with corner screws, an ivory catalogue board, warm spotlights",
+   "palette": [
+    "#240A14",
+    "#3A1020",
+    "#D9B25F",
+    "#F6F0E2",
+    "#A78BFA",
+    "#E5484D"
+   ],
+   "hook_type": "conflict: the report page with two blank description cells outlined in dashed red, one big line 'Blank. But the text exists.' under a narrowing spotlight",
+   "first_frame": "the ivory catalogue board ZMM_STOCK with two dashed-red blank description cells, the camera already sliding left, one big centred line 'Blank. | But the text exists.' with a spotlight ring narrowing",
+   "asker": "an interviewer on the museum bench asks why some descriptions are blank; the candidate thinks, then answers",
+   "breaks": [
+    "the report reads only the logon language: the visitor counter clicks rows found for E 1 -> 0 and the guide's torch lands on the empty E plaque slot",
+    "without a fallback (one language only, blank, red) vs with a fallback (read sy-langu, then D, always a text, green)"
+   ],
+   "camera": [
+    "horizontal slide across the catalogue board",
+    "slow hold",
+    "slide left to the bench",
+    "long slide right to the exhibit and its plaque rack",
+    "accelerating slide right to the plaque wall",
+    "hold on the code card",
+    "crane up to the SPRAS key tag",
+    "pull back over the gallery"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "horizontal slide right-to-left across the catalogue board with a light push",
+     "from": "catalog x+300 dolly -0.22",
+     "to": "catalog x0 dolly -0.3",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny drift hold",
+     "from": "catalog x0 dolly -0.3",
+     "to": "catalog x-30 dolly -0.29",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "slide left along the gallery to the bench, dropping lower",
+     "from": "catalog x0 y-300",
+     "to": "bench x-1500 y-130 dolly -0.14",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "long slide right past the catalogue to the exhibit plinths",
+     "from": "bench x-1500",
+     "to": "exhibit x+1500 y-330 dolly -0.26",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "accelerating slide right to the brass plaque wall",
+     "from": "exhibit x+1500",
+     "to": "plaque wall x+3000 y-480 dolly -0.24",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "fix",
+     "move": "near-static hold, slight lean back",
+     "from": "wall dolly -0.27",
+     "to": "wall dolly -0.22",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "bonus",
+     "move": "crane straight up the plaque wall to the SPRAS key tag",
+     "from": "wall y-500",
+     "to": "key tag y-1400 dolly -0.38",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the whole gallery",
+     "from": "key tag dolly -0.4",
+     "to": "gallery x+800 dolly -1.3",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one gallery, the camera slides catalogue -> bench -> exhibit -> plaque wall -> key tag",
+    "the guide's torch beam falls on the empty E slot of the plaque rack",
+    "the velvet rope closes over the wrong answer and the text-table plaque turns in on its hinge",
+    "the locked pill grows into the brass bonus card with the E and D key letters"
+   ],
+   "typography": "gold engraved heavy sans on dark wine blocks, violet key words; code in mono on dark hinge cards; labels on brass plaques with corner screws",
+   "animations": {
+    "headline_reveal": "engraving: a bright burin point moves left to right across the line leaving gold letters, with tiny sparks",
+    "wrong_answer": "a red velvet museum rope swings across the 'the data is missing' card and it fades behind frosted glass",
+    "object_entrance": "cards turn in on a vertical hinge like a gallery door opening",
+    "emphasis": "a museum spotlight ring narrows onto the key item and darkens the rest",
+    "labels": "brass plaques with four corner screws turning in on a hinge: plain meaning big, the term small in mono",
+    "numbers": "a mechanical visitor counter clicks rows found for E from 1 to 0"
+   },
+   "scenes": [
+    "hook: report with blank descriptions, big line Blank. But the text exists.",
+    "tease: locked senior bonus pill",
+    "ask: Pune plant report blank, German team fine; museum plaque analogy",
+    "break: report reads SY-LANGU, material only has a German text, rows found 1 -> 0",
+    "term: not missing; language-dependent text table MAKT one row per language; without vs with fallback",
+    "fix: read sy-langu, if sy-subrc <> 0 read D; maintain the text in MM02",
+    "bonus: SPRAS one letter E / D, EN / DE on screen = conversion exit ISOLA",
+    "recap: texts live per language; Comment INTERVIEW; link in bio; question 37 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the blank column shown first, then the idea (texts stored per language) before the term language-dependent text table / MAKT, one museum analogy, a fallback read as the fix / experienced: SPRAS (data element SPRAS, domain SPRAS, type LANG length 1) stores E / D internally and the 2-letter ISO code shown on screen comes from the conversion exit ISOLA, so literals in code must be the 1-letter key"
+  }
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "debug-update-function-module",
+  "topic": "Your breakpoint never stops. But the code runs. Debug an update function module in SAP ABAP",
+  "creative": {
+   "concept": "The office outbox at 2 AM: CALL FUNCTION IN UPDATE TASK drops a letter in the outbox tray, COMMIT WORK sends the courier, who opens it later in his van (a separate update work process), so the breakpoint at your desk is never hit; update debugging means riding along in the van",
+   "metaphor": "your dialog session is your desk, the update function module call is a letter in the outbox, COMMIT WORK is the courier collecting it, the courier van is the update work process UPD with a second debugger screen, SM13 is the shelf of returned letters stamped ERR",
+   "art": "a plum-purple night office with big windows over a sleeping city with a few lit windows, a wooden desk with a monitor, a lilac outbox tray, a white courier van with a pink stripe at the kerb, kraft-paper return boxes on a shelf",
+   "palette": [
+    "#1E0F24",
+    "#34183D",
+    "#FF5FA2",
+    "#FBF3EA",
+    "#7FB8FF",
+    "#C89A62"
+   ],
+   "hook_type": "situation: the debugger screen with a red breakpoint that is never hit and a green 'Order 4711 saved' toast, one big line 'Breakpoint set. Never stops.'",
+   "first_frame": "the desk monitor with a red breakpoint dot on the IN UPDATE TASK call and a green saved toast, the camera already drifting right, one big centred line 'Breakpoint set. | Never stops.' with a pink highlighter stroke sweeping under it",
+   "asker": "a teammate on call at 2:14 AM asks why the breakpoint doesn't stop; the senior answers",
+   "breaks": [
+    "the letter drops into the outbox, is collected at COMMIT WORK and driven away; the franking counter shows WP: UPD, the 'just set a breakpoint' note is stamped RETURN TO SENDER",
+    "without update debugging (breakpoint in your session, never hit) vs with it (a second debugger opens inside the update task)"
+   ],
+   "camera": [
+    "drift right onto the desk monitor",
+    "slow hold",
+    "drift left to the on-call corner",
+    "long drift right to the outbox",
+    "drift on to the courier van",
+    "hold on the van",
+    "rise to the SM13 shelf",
+    "pull back over the office"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "sideways drift with a small push in on the monitor",
+     "from": "desk x+160 dolly -0.16 rot -0.5 deg",
+     "to": "desk x0 dolly -0.3",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny drift hold",
+     "from": "desk dolly -0.3",
+     "to": "desk x+20 dolly -0.31",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "drift left to the on-call corner, settling lower",
+     "from": "desk x0 y-250",
+     "to": "call x-1500 y-150 dolly -0.15 rot 0.5 deg",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "long drift right past the desk to the outbox tray",
+     "from": "call x-1500",
+     "to": "outbox x+1500 y-300 dolly -0.24",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "drift right following the letter to the courier van",
+     "from": "outbox x+1500",
+     "to": "van x+3000 y-280 dolly -0.2",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "fix",
+     "move": "near-static hold with a gentle lean back",
+     "from": "van dolly -0.22",
+     "to": "van dolly -0.18",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "bonus",
+     "move": "vertical rise from the van to the SM13 return shelf",
+     "from": "van y-320",
+     "to": "shelf y-1100 dolly -0.35",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over office and street",
+     "from": "shelf dolly -0.37",
+     "to": "office x+900 dolly -1.25",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one night office and street, the camera drifts desk -> on-call corner -> outbox -> van -> return shelf",
+    "the letter Z_UPDATE_ORDER drops into the outbox and is carried off at COMMIT WORK",
+    "the second debugger screen appears above the van when update debugging is switched on",
+    "the locked pill grows into the pink bonus card over the SM13 boxes stamped ERR"
+   ],
+   "typography": "heavy sans in warm paper white on plum blocks, pink highlighter behind key words, code in mono on dark monitors, labels on perforated postage stamps",
+   "animations": {
+    "headline_reveal": "a date-stamp roller rolls left to right across each line and inks the letters behind it",
+    "wrong_answer": "the 'just set a breakpoint' note is franked with a pink RETURN TO SENDER stamp and slides back out of frame to the left",
+    "object_entrance": "cards are posted through a letterbox slit: they squeeze in tilted from above and flop flat",
+    "emphasis": "a pink highlighter pass behind the key word",
+    "labels": "postage stamps with perforated edges and a pink inner frame: plain meaning big, the term small in mono",
+    "numbers": "a franking-machine counter prints the work process WP: UPD"
+   },
+   "scenes": [
+    "hook: breakpoint set, order saved, big line Breakpoint set. Never stops.",
+    "tease: locked senior bonus pill",
+    "ask: teammate on call asks why; office outbox analogy",
+    "break: IN UPDATE TASK only registers, runs at COMMIT WORK in a separate update work process; breakpoint never hit",
+    "term: Settings > Update Debugging = update debugging; second debugger at COMMIT WORK",
+    "fix: 3 steps + trap no COMMIT WORK = never runs",
+    "bonus: SM13 status ERR, express message Update was terminated, repeat from SM13",
+    "recap: breakpoint, update debugging, commit; Comment PDF; link in bio; trick 14 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: why a breakpoint in an update function module is never hit (the call is only registered, it runs at COMMIT WORK in the update work process) with one outbox/courier analogy, then the Update Debugging setting and 3 steps / experienced: without COMMIT WORK the update FM never runs (ROLLBACK WORK discards it); failed V1 updates stay in SM13 with status ERR, the short dump is in ST22, the user gets the express message 'Update was terminated', and the record can be repeated from SM13 after the fix"
+  }
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "interview-clear-refresh-free-25d",
+  "topic": "Interviewer asks: CLEAR, REFRESH, FREE. What's the difference? (SAP ABAP interview question)",
+  "creative": {
+   "concept": "The hotel at midnight: an internal table is a hotel room and its rows are suitcases; CLEAR empties the room and you keep the key (a small first memory block), REFRESH is the old wing's word for the same clean-up, FREE is checking out and handing the key back; the header-line trap is a door card outside with the same room number that CLEAR wipes while the suitcases stay",
+   "metaphor": "the internal table is room 204, rows are suitcases, the header line is the door card with the same number, memory is the room key, the key rack shows the three statements, the old wing is legacy code with header lines",
+   "art": "a midnight-blue hotel corridor: maroon carpet with a gold chevron pattern, warm wall sconces, a navy reception board with split-flap-style rows, a wooden door 204 with a cream door card and a room full of coloured suitcases, a wooden key rack with three big key tags",
+   "palette": [
+    "#0A1230",
+    "#162251",
+    "#FFD23F",
+    "#F5F1E6",
+    "#5A1E2E",
+    "#6B4A35"
+   ],
+   "hook_type": "conflict: the plant 2 stock report full of plant 1 rows marked 'last run' in red, one big line 'CLEAR didn't clear it.' in a blinking room-light frame",
+   "first_frame": "the reception board 'STOCK REPORT · PLANT 2' with three red Pune rows, the camera already zooming in, one big centred line 'CLEAR didn't | clear it.' inside a blinking yellow dashed frame",
+   "asker": "an interviewer at the hotel reception desk asks the question; the candidate shrugs at first, then answers",
+   "breaks": [
+    "CLEAR itab inside a loop over plants only wipes the door card (header line): the suitcases stay and the elevator indicator counts rows 120 -> 240, plant 2 shows plant 1's rows",
+    "without the brackets (CLEAR itab = header line only, red) vs with them (CLEAR itab[] = all rows, green)"
+   ],
+   "camera": [
+    "zoom in on the reception board",
+    "slow hold",
+    "travel left to the reception desk",
+    "long travel right to room 204",
+    "hold on the door and the suitcases",
+    "rise and travel to the key rack",
+    "crane up to the old wing sign",
+    "pull back over the corridor"
+   ],
+   "camera_paths": [
+    {
+     "shot": "hook",
+     "move": "straight zoom in on the reception board",
+     "from": "board dolly -0.05",
+     "to": "board dolly -0.32",
+     "easing": "ease-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "tease",
+     "move": "tiny creep in",
+     "from": "board dolly -0.32",
+     "to": "board x+20 dolly -0.34",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "ask",
+     "move": "travel left along the corridor to the reception desk, zooming out a little",
+     "from": "board x0 y-300",
+     "to": "desk x-1500 y-140 dolly -0.16",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "break",
+     "move": "long travel right past the board to room 204",
+     "from": "desk x-1500",
+     "to": "room x+1500 y-200 dolly -0.22",
+     "easing": "ease-in-out",
+     "speed": "fast"
+    },
+    {
+     "shot": "term",
+     "move": "slow push toward the door card, then ease back",
+     "from": "room dolly -0.3",
+     "to": "room x-30 dolly -0.26",
+     "easing": "linear",
+     "speed": "slow"
+    },
+    {
+     "shot": "fix",
+     "move": "accelerating rise and travel right to the key rack",
+     "from": "room y-240",
+     "to": "key rack x+3000 y-560 dolly -0.3",
+     "easing": "ease-in",
+     "speed": "fast"
+    },
+    {
+     "shot": "bonus",
+     "move": "crane up from the key rack to the old wing sign",
+     "from": "key rack y-570",
+     "to": "old wing y-1500 dolly -0.36",
+     "easing": "ease-in-out",
+     "speed": "medium"
+    },
+    {
+     "shot": "recap",
+     "move": "wide pull-back over the whole corridor",
+     "from": "old wing dolly -0.38",
+     "to": "corridor x+800 dolly -1.3",
+     "easing": "ease-in-out",
+     "speed": "slow"
+    }
+   ],
+   "transitions": [
+    "no cuts: one hotel corridor, the camera travels reception board -> desk -> room 204 -> key rack -> old wing sign",
+    "the door card wipes clean while the suitcases stay in the room",
+    "the 'CLEAR is broken' card drops through a laundry-chute trapdoor and the header-line keycard slides in",
+    "the locked pill grows into the yellow interview bonus card"
+   ],
+   "typography": "split-flap style heavy sans in cream on navy blocks, yellow key words, code in mono on elevator cards, labels on hotel keycards with a magnetic stripe",
+   "animations": {
+    "headline_reveal": "split-flap board: each letter flips through random letters for a moment before it lands",
+    "wrong_answer": "the 'CLEAR is broken' card drops through a laundry-chute trapdoor whose two brass flaps swing open",
+    "object_entrance": "elevator doors slide apart to reveal each card",
+    "emphasis": "a blinking yellow dashed room-number light frame round the key item",
+    "labels": "hotel keycards with a navy magnetic stripe and a gold chip, sliding in from the right: plain meaning big, the term small in mono",
+    "numbers": "an elevator floor indicator counts rows 120 -> 240"
+   },
+   "scenes": [
+    "hook: plant 2 report with plant 1 rows, big line CLEAR didn't clear it.",
+    "tease: locked interview bonus pill",
+    "ask: interviewer asks; hotel room analogy, keep the key vs check out",
+    "break: CLEAR itab in a loop only wipes the header line, rows 120 -> 240",
+    "term: header line = a work area with the table's own name; CLEAR itab vs CLEAR itab[]",
+    "fix: CLEAR keeps a small first block, REFRESH obsolete, FREE gives all memory back",
+    "bonus: on a header-line table REFRESH empties rows, CLEAR doesn't; new code CLEAR or FREE",
+    "recap: CLEAR to reuse, FREE to give back; Comment INTERVIEW; link in bio; question 38 follow line"
+   ]
+  },
+  "quality": {
+   "beginner_can_follow": true,
+   "terms_explained": true,
+   "logical_order": true,
+   "example_accurate": true,
+   "visuals_teach": true,
+   "facts_correct": true,
+   "learns_something": true,
+   "notes": "fresher: the visible bug first (plant 2 shows plant 1 rows), then header line explained in plain words before the term, then the three statements with one hotel analogy / experienced: per the ABAP keyword documentation CLEAR itab deletes all rows and releases memory except the initial memory requirement, FREE itab also releases the initial memory, REFRESH itab is an obsolete statement that always addresses the table body, so on a WITH HEADER LINE table REFRESH itab = CLEAR itab[] while CLEAR itab clears only the header line"
+  }
  }
 ]

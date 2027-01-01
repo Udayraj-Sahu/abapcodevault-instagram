@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "publish_date": "2027-01-02",
+  "publish_time": "21:15",
+  "pillar": "interview",
+  "hook_formula": "interviewer",
+  "creative": {
+    "concept": "The hotel at midnight: an internal table is a hotel room and its rows are suitcases; CLEAR empties the room and you keep the key (a small first memory block), REFRESH is the old wing's word for the same clean-up, FREE is checking out and handing the key back; the header-line trap is a door card outside with the same room number that CLEAR wipes while the suitcases stay",
+    "metaphor": "the internal table is room 204, rows are suitcases, the header line is the door card with the same number, memory is the room key, the key rack shows the three statements, the old wing is legacy code with header lines",
+    "art": "a midnight-blue hotel corridor: maroon carpet with a gold chevron pattern, warm wall sconces, a navy reception board with split-flap-style rows, a wooden door 204 with a cream door card and a room full of coloured suitcases, a wooden key rack with three big key tags",
+    "palette": [
+      "#0A1230",
+      "#162251",
+      "#FFD23F",
+      "#F5F1E6",
+      "#5A1E2E",
+      "#6B4A35"
+    ],
+    "hook_type": "conflict: the plant 2 stock report full of plant 1 rows marked 'last run' in red, one big line 'CLEAR didn't clear it.' in a blinking room-light frame",
+    "first_frame": "the reception board 'STOCK REPORT \u00b7 PLANT 2' with three red Pune rows, the camera already zooming in, one big centred line 'CLEAR didn't | clear it.' inside a blinking yellow dashed frame",
+    "asker": "an interviewer at the hotel reception desk asks the question; the candidate shrugs at first, then answers",
+    "breaks": [
+      "CLEAR itab inside a loop over plants only wipes the door card (header line): the suitcases stay and the elevator indicator counts rows 120 -> 240, plant 2 shows plant 1's rows",
+      "without the brackets (CLEAR itab = header line only, red) vs with them (CLEAR itab[] = all rows, green)"
+    ],
+    "camera": [
+      "zoom in on the reception board",
+      "slow hold",
+      "travel left to the reception desk",
+      "long travel right to room 204",
+      "hold on the door and the suitcases",
+      "rise and travel to the key rack",
+      "crane up to the old wing sign",
+      "pull back over the corridor"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "straight zoom in on the reception board",
+        "from": "board dolly -0.05",
+        "to": "board dolly -0.32",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny creep in",
+        "from": "board dolly -0.32",
+        "to": "board x+20 dolly -0.34",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "travel left along the corridor to the reception desk, zooming out a little",
+        "from": "board x0 y-300",
+        "to": "desk x-1500 y-140 dolly -0.16",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "long travel right past the board to room 204",
+        "from": "desk x-1500",
+        "to": "room x+1500 y-200 dolly -0.22",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "slow push toward the door card, then ease back",
+        "from": "room dolly -0.3",
+        "to": "room x-30 dolly -0.26",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "fix",
+        "move": "accelerating rise and travel right to the key rack",
+        "from": "room y-240",
+        "to": "key rack x+3000 y-560 dolly -0.3",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "bonus",
+        "move": "crane up from the key rack to the old wing sign",
+        "from": "key rack y-570",
+        "to": "old wing y-1500 dolly -0.36",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over the whole corridor",
+        "from": "old wing dolly -0.38",
+        "to": "corridor x+800 dolly -1.3",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one hotel corridor, the camera travels reception board -> desk -> room 204 -> key rack -> old wing sign",
+      "the door card wipes clean while the suitcases stay in the room",
+      "the 'CLEAR is broken' card drops through a laundry-chute trapdoor and the header-line keycard slides in",
+      "the locked pill grows into the yellow interview bonus card"
+    ],
+    "typography": "split-flap style heavy sans in cream on navy blocks, yellow key words, code in mono on elevator cards, labels on hotel keycards with a magnetic stripe",
+    "animations": {
+      "headline_reveal": "split-flap board: each letter flips through random letters for a moment before it lands",
+      "wrong_answer": "the 'CLEAR is broken' card drops through a laundry-chute trapdoor whose two brass flaps swing open",
+      "object_entrance": "elevator doors slide apart to reveal each card",
+      "emphasis": "a blinking yellow dashed room-number light frame round the key item",
+      "labels": "hotel keycards with a navy magnetic stripe and a gold chip, sliding in from the right: plain meaning big, the term small in mono",
+      "numbers": "an elevator floor indicator counts rows 120 -> 240"
+    },
+    "scenes": [
+      "hook: plant 2 report with plant 1 rows, big line CLEAR didn't clear it.",
+      "tease: locked interview bonus pill",
+      "ask: interviewer asks; hotel room analogy, keep the key vs check out",
+      "break: CLEAR itab in a loop only wipes the header line, rows 120 -> 240",
+      "term: header line = a work area with the table's own name; CLEAR itab vs CLEAR itab[]",
+      "fix: CLEAR keeps a small first block, REFRESH obsolete, FREE gives all memory back",
+      "bonus: on a header-line table REFRESH empties rows, CLEAR doesn't; new code CLEAR or FREE",
+      "recap: CLEAR to reuse, FREE to give back; Comment INTERVIEW; link in bio; question 38 follow line"
+    ]
+  },
+  "yt_title": "SAP ABAP Interview: CLEAR vs REFRESH vs FREE",
+  "bonus_tease": "The bonus is the header line trap interviewers love to test.",
+  "bonus": "On a table with a header line, REFRESH itab empties the rows but CLEAR itab only clears the header line. That's why old code is full of REFRESH. New code: no header lines, just CLEAR or FREE.",
+  "comment_keyword": "INTERVIEW"
+}

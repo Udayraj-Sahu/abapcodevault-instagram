@@ -256,7 +256,8 @@
   "Interview #36: what are control break statements (school marks register: AT FIRST / AT NEW / AT END OF / AT LAST inside LOOP AT a sorted table; manual IF + variable loses the last total; SORT first, AT NEW fires on the field or any field to its left, SUM in AT END OF; bonus fields right of the control field are masked, copy the row before AT NEW)",
   "CDS & RAP Day 21: AMDP when and when not (restaurant kitchen: CDS view = menu dish, AMDP = own recipe card with many steps, both cooked in HANA so a plain join isn't faster; CDS for joins/filters/totals + reuse, AMDP for multi-step logic and RANK; bonus order CDS -> ABAP SQL -> AMDP, AMDP edited only in ADT)",
   "Interview-style scenario #37: some material descriptions are blank (museum plaques: MAKT one row per language, report reads SY-LANGU, materials from the German plant only have D text; fix fallback read + maintain in MM02; bonus SPRAS stored as 1 letter E/D, EN/DE shown via conversion exit ISOLA)",
-  "Debug #13: debug an update function module (office outbox: IN UPDATE TASK only registers, runs at COMMIT WORK in the update work process; Settings > Update Debugging, second debugger at COMMIT WORK; trap no COMMIT WORK = never runs; bonus SM13 ERR, express message Update was terminated, repeat from SM13)"
+  "Debug #13: debug an update function module (office outbox: IN UPDATE TASK only registers, runs at COMMIT WORK in the update work process; Settings > Update Debugging, second debugger at COMMIT WORK; trap no COMMIT WORK = never runs; bonus SM13 ERR, express message Update was terminated, repeat from SM13)",
+  "Interview #38: CLEAR vs REFRESH vs FREE (hotel room: CLEAR empties and keeps a small first block, REFRESH obsolete, FREE releases all memory; header line trap CLEAR itab vs CLEAR itab[]; bonus REFRESH on header-line tables)"
  ],
  "recent_formats": {
   "reel": [
@@ -889,6 +890,10 @@
    {
     "date": "2027-01-01",
     "note": "Main run 02:07. Insights from 31 Dec 03:03 (latest.json): no reel with 10K+ views in the last 3 days, so no Part 2 tonight; 30 Dec reels after ~1 day: CDS day18 composite views 1,926 (26 saves), decode EP6 1,626 (15 sends, the most shared reel of the week), interview SELECT SINGLE 854 (early), scenario job variant 482 (weakest); skip rates 72-76%. Decision: keep the four slots and FIRST SECOND rules; decode keeps earning sends, so EP7 goes ahead. Scenario list A used up again, item 19 (header value summed after a VBAK-VBAP join) added. Today: CDS Day 20 metadata extensions (newspaper layout desk), 13:00 interview-style #35 sales report shows double revenue (dhaba bill), 18:30 decode EP7 FI tables (kirana khata; slot1830 = decode, next = debug), 21:15 interview #36 control break statements."
+   },
+   {
+    "date": "2027-01-02",
+    "note": "Main run 02:07. Insights from 1 Jan 03:05 (latest.json): no reel with 10K+ views in the last 3 days, so no Part 2 tonight; 31 Dec reels after ~1 day: interview table maintenance generator 1,782 (26 saves), debug Memory Inspector 1,494 (29 saves, most saved), scenario direct UPDATE VBAK 647, CDS day19 DCL 591 (weakest); skip rates 70-80%. Decision: keep the four slots and FIRST SECOND rules; first night of RESOURCE PROMOTION (caption line + small on-screen 'more free PDFs: link in bio' under the keyword chip, new bioLine() in scenes/_series.js). Scenario list A used up again, item 20 (material descriptions blank: MAKT per language) added. Today: CDS Day 21 AMDP when and when not (night restaurant kitchen), 13:00 interview-style #37 material descriptions blank (museum plaques), 18:30 debug #13 update function module debugging (office outbox + courier van; slot1830 = debug, next = decode EP8), 21:15 interview #38 CLEAR vs REFRESH vs FREE (hotel at midnight)."
    }
   ],
   "story": {
@@ -2772,7 +2777,7 @@
   "decode": {
    "next": 8
   },
-  "interview_num": 38,
+  "interview_num": 39,
   "debug_num": 14,
   "part2_done": [],
   "char_upgrade_progress": "step 4 part 1 done 29 Dec 2026: Indian skin tones (wheatish to deep brown), mostly black / dark-brown hair (1 in 9 keeps the old palette), office ID lanyard on office roles; left for step 4: saree drape and dupatta",

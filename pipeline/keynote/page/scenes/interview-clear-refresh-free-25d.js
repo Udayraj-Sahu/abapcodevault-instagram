@@ -134,7 +134,7 @@ function draw(g, t) {
     [C.s3 + 1.4, { x: DESK, y: -140, dolly: -0.16 }, 'io'], [C.s4 - 0.1, { x: DESK - 30, y: -150, dolly: -0.2 }, 'lin'],
     [C.s4 + 1.5, { x: ROOM, y: -200, dolly: -0.22 }, 'io'], [C.s5 - 0.1, { x: ROOM + 40, y: -220, dolly: -0.3 }, 'lin'], [C.s6 - 0.1, { x: ROOM - 30, y: -240, dolly: -0.26 }, 'lin'],
     [C.s6 + 1.3, { x: KEYS, y: -560, dolly: -0.3 }, 'i'], [C.s7 - 0.1, { x: KEYS, y: -570, dolly: -0.34 }, 'lin'],
-    [C.s7 + 1.3, { x: KEYS, y: -1150, dolly: -0.36 }, 'io'], [C.s8 - 0.1, { x: KEYS, y: -1160, dolly: -0.38 }, 'lin'], [C.end, { x: 800, y: -320, dolly: -1.3 }, 'io']];
+    [C.s7 + 1.3, { x: KEYS, y: -1500, dolly: -0.36 }, 'io'], [C.s8 - 0.1, { x: KEYS, y: -1510, dolly: -0.38 }, 'lin'], [C.end, { x: 800, y: -320, dolly: -1.3 }, 'io']];
   const cam = camAt(keys, t); cam.y += 100;
   const bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#050920'); bg.addColorStop(1, NAVY2); g.fillStyle = bg; g.fillRect(0, 0, W, H);
   keyLight(g, { x: 220, y: 240, r: 1500, warm: 'rgba(255,220,150,0.12)' });
@@ -144,7 +144,7 @@ function draw(g, t) {
     actor(g2, DESK + 240, FLOOR - 300, 1.3, t, 'boss', SEED() + 'iv', { pose: t > C.s3 && t < C.s3 + 2.2 ? 'point' : 'cross', mood: 'smug', look: -1, talk: t > C.s3 && t < C.s3 + 2.0 });
     actor(g2, DESK - 240, FLOOR - 300, 1.26, t, 'intern', SEED() + 'cd', { pose: t > C.s3 + 2.2 && t < C.s4 ? 'shrug' : 'stand', mood: t < C.s5 ? 'think' : 'happy', look: 1, talk: false });
     door(g2, ROOM, t); keyRack(g2, KEYS, t);
-    g2.save(); g2.fillStyle = '#10163A'; rr(g2, KEYS - 380, -1520, 760, 180, 16); g2.fill(); g2.strokeStyle = '#8A8FA8'; g2.lineWidth = 4; g2.stroke(); txt(g2, 'OLD WING · header lines', KEYS, -1430, 46, { color: '#C7CADB', align: 'center', wt: 900 }); g2.restore();
+    g2.save(); g2.fillStyle = '#10163A'; rr(g2, KEYS - 380, -1900, 760, 180, 16); g2.fill(); g2.strokeStyle = '#8A8FA8'; g2.lineWidth = 4; g2.stroke(); txt(g2, 'OLD WING · header lines', KEYS, -1810, 46, { color: '#C7CADB', align: 'center', wt: 900 }); g2.restore();
   });
   layer(g, cam, 0.6, g2 => { g2.fillStyle = 'rgba(0,0,0,0.3)'; for (let x = -3000; x < 6000; x += 1500) { rr(g2, x, -1900, 100, 2700, 30); g2.fill(); } }, { dof: 1 });
   // ───── screen layer ─────
@@ -152,7 +152,7 @@ function draw(g, t) {
   if (t < 2.0) {}
   else if (t < C.s3) flap(g, ['Bonus: the header', 'line trap'], 360, 66, t, Math.max(2.0, C.s2), ['trap']);
   else if (t < C.s4) { flap(g, ['CLEAR, REFRESH,', 'FREE?'], 360, 76, t, C.s3, ['free']);
-    keycard(g, CX, 1200, 'Empty the room, or check out?', 'keep the key vs give it back', at(C.hotelW)(t)); }
+    keycard(g, CX, 800, 'Empty the room, or check out?', 'keep the key vs give it back', at(C.hotelW)(t)); }
   else if (t < C.s5) { flap(g, ['Plant 2 shows', "plant 1's rows"], 360, 70, t, C.s4, ['plant']);
     floorIndicator(g, CX, 1180, lerp(120, 240, seg(t, C.s4 + 2.5, C.s4 + 4.5)), 'rows in the table', at(C.s4 + 1.5)(t)); }
   else if (t < C.s6) { flap(g, ["It isn't broken"], 380, 80, t, C.s5, ['broken']); chuteWrong(g, t);

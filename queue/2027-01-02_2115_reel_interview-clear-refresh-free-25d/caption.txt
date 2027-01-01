@@ -1,0 +1,20 @@
+Interviewer asks: CLEAR, REFRESH, FREE. What's the difference? (SAP ABAP interview question)
+
+Most freshers say "all three empty the table". Half true. Think of a hotel room: empty the room and keep the key, or check out and give the key back.
+
+1. CLEAR itab: deletes all rows, keeps a small first block of memory (the initial memory), ready to refill
+2. REFRESH itab: deletes the rows. Obsolete statement, use CLEAR in new code
+3. FREE itab: deletes the rows and releases ALL the memory. Use it when a big table is done for good
+4. Header line trap: on an old table WITH HEADER LINE, CLEAR itab only wipes the header line (a work area with the same name). CLEAR itab[] empties the rows
+
+Interview bonus: on a header-line table REFRESH itab empties the rows but CLEAR itab doesn't. That's why old code is full of REFRESH. New code: no header lines, just CLEAR or FREE.
+
+Comment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.
+
+Send this to a friend with an SAP interview this week.
+
+Question 38 of 100 SAP interview questions. Follow so you don't miss number 39.
+
+More free ABAP PDFs + my paid series: link in bio 📘
+
+#sapabap #sapinterview #abapdeveloper #s4hana #sapdeveloper

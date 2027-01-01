@@ -718,14 +718,14 @@
     {
      "kind": "scene",
      "scene": "ask",
-     "voiceover": "Most freshers say: all three empty the table. Half true. Think of a hotel room. You can empty the room and keep the key, or check out and give the key back.",
-     "spoken": "Most freshers say: all three empty the table. Half true. Think of a hotel room. You can empty the room and keep the key, or check out and give the key back."
+     "voiceover": "Most freshers say: all three empty the table. Half true. Think of a hotel room: empty it and keep the key, or check out.",
+     "spoken": "Most freshers say: all three empty the table. Half true. Think of a hotel room: empty it and keep the key, or check out."
     },
     {
      "kind": "scene",
      "scene": "break",
-     "voiceover": "Old code often has a table with a header line. Inside a loop over plants, it says clear i tab. But that only wipes the header line. The rows stay, so plant two's report also shows plant one's rows.",
-     "spoken": "Old code often has a table with a header line. Inside a loop over plants, it says CLEAR itab. But that only wipes the header line. The rows stay, so plant 2's report also shows plant 1's rows."
+     "voiceover": "Old code often has a table with a header line. In a loop over plants, it says clear i tab. That only wipes the header line. The rows stay, so plant two's report shows plant one's rows too.",
+     "spoken": "Old code often has a table with a header line. In a loop over plants, it says CLEAR itab. That only wipes the header line. The rows stay, so plant 2's report shows plant 1's rows too."
     },
     {
      "kind": "scene",
@@ -736,14 +736,14 @@
     {
      "kind": "scene",
      "scene": "fix",
-     "voiceover": "So, the three. Clear deletes all rows and keeps a small first block of memory, ready to refill. Refresh only deletes the rows, and it's obsolete now. Free deletes the rows and gives all the memory back. Use it when a big table is done for good.",
-     "spoken": "So, the three. CLEAR deletes all rows and keeps a small first block of memory, ready to refill. REFRESH only deletes the rows, and it's obsolete now. FREE deletes the rows and gives all the memory back. Use it when a big table is done for good."
+     "voiceover": "So, the three. Clear deletes all rows, and keeps a small first block of memory to refill. Refresh only deletes the rows, and it's obsolete. Free deletes the rows and gives all memory back, when a big table is done.",
+     "spoken": "So, the three. CLEAR deletes all rows, and keeps a small first block of memory to refill. REFRESH only deletes the rows, and it's obsolete. FREE deletes the rows and gives all memory back, when a big table is done."
     },
     {
      "kind": "scene",
      "scene": "bonus",
-     "voiceover": "Bonus: on a header line table, refresh i tab empties the rows, but clear i tab doesn't. That's why old code is full of refresh. New code: no header lines, just clear or free.",
-     "spoken": "Bonus: on a header line table, REFRESH itab empties the rows, but CLEAR itab doesn't. That's why old code is full of REFRESH. New code: no header lines, just CLEAR or FREE."
+     "voiceover": "Bonus: on a header line table, refresh i tab empties the rows. But clear i tab doesn't. That's why old code is full of refresh. New code: just clear or free.",
+     "spoken": "Bonus: on a header line table, REFRESH itab empties the rows. But CLEAR itab doesn't. That's why old code is full of REFRESH. New code: just CLEAR or FREE."
     },
     {
      "kind": "scene",
@@ -752,7 +752,7 @@
      "spoken": "CLEAR to reuse, FREE to give back. Comment INTERVIEW, and I'll DM you 25 free S/4HANA interview questions. Question 38 of 100 SAP interview questions. Follow so you don't miss number 39."
     }
    ],
-   "caption": "SAP ABAP interview question: CLEAR vs REFRESH vs FREE. What's the difference?\n\nMost freshers say \"all three empty the table\". Half true. Think of a hotel room: empty the room and keep the key, or check out and give the key back.\n\n1. CLEAR itab: deletes all rows, keeps a small first block of memory (the initial memory), ready to refill\n2. REFRESH itab: deletes the rows. Obsolete statement, use CLEAR in new code\n3. FREE itab: deletes the rows and releases ALL the memory. Use it when a big table is done for good\n4. Header line trap: on an old table WITH HEADER LINE, CLEAR itab only wipes the header line (a work area with the same name). CLEAR itab[] empties the rows\n\nInterview bonus: on a header-line table REFRESH itab empties the rows but CLEAR itab doesn't. That's why old code is full of REFRESH. New code: no header lines, just CLEAR or FREE.\n\nComment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.\n\nSend this to a friend with an SAP interview this week.\n\nQuestion 38 of 100 SAP interview questions. Follow so you don't miss number 39.\n\nMore free ABAP PDFs + my paid series: link in bio 📘",
+   "caption": "Interviewer asks: CLEAR, REFRESH, FREE. What's the difference? (SAP ABAP interview question)\n\nMost freshers say \"all three empty the table\". Half true. Think of a hotel room: empty the room and keep the key, or check out and give the key back.\n\n1. CLEAR itab: deletes all rows, keeps a small first block of memory (the initial memory), ready to refill\n2. REFRESH itab: deletes the rows. Obsolete statement, use CLEAR in new code\n3. FREE itab: deletes the rows and releases ALL the memory. Use it when a big table is done for good\n4. Header line trap: on an old table WITH HEADER LINE, CLEAR itab only wipes the header line (a work area with the same name). CLEAR itab[] empties the rows\n\nInterview bonus: on a header-line table REFRESH itab empties the rows but CLEAR itab doesn't. That's why old code is full of REFRESH. New code: no header lines, just CLEAR or FREE.\n\nComment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.\n\nSend this to a friend with an SAP interview this week.\n\nQuestion 38 of 100 SAP interview questions. Follow so you don't miss number 39.\n\nMore free ABAP PDFs + my paid series: link in bio 📘",
    "hashtags": [
     "#sapabap",
     "#sapinterview",
@@ -842,7 +842,7 @@
       "shot": "bonus",
       "move": "crane up from the key rack to the old wing sign",
       "from": "key rack y-570",
-      "to": "old wing y-1150 dolly -0.36",
+      "to": "old wing y-1500 dolly -0.36",
       "easing": "ease-in-out",
       "speed": "medium"
      },
