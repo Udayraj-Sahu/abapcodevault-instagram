@@ -1,0 +1,20 @@
+SAP ABAP interview question: some material descriptions are blank in the report. Why?
+
+The Pune plant's report shows no description for some materials, but the German team sees them fine. Like a museum with one plaque per language: the English guide only reads the English plaque.
+
+1. The report reads MAKT with the logon language SY-LANGU
+2. Materials from the German plant only have a German text, so for an English user the SELECT finds nothing and the column stays blank
+3. The data isn't missing: MAKT is a language-dependent text table, one row per material and language (MATNR, SPRAS, MAKTX)
+4. Fix: read SY-LANGU first, if sy-subrc <> 0 read again in a fallback language, and get the text maintained in MM02 in every language the plants use
+
+Senior bonus: SPRAS is stored as one letter (E = English, D = German). The EN / DE you see on screen comes from the conversion exit ISOLA, so in code use sy-langu or 'D', never 'DE'.
+
+Comment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.
+
+Send this to a friend who supports a plant in another country.
+
+Question 37 of 100 SAP interview questions. Follow so you don't miss number 38.
+
+More free ABAP PDFs (and my paid series): link in bio 📘
+
+#sapabap #sapinterview #s4hana #sapmm #abapdeveloper

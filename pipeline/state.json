@@ -254,7 +254,8 @@
   "Interview-style scenario #35: the sales report shows double the revenue (dhaba bill: VBAK join VBAP repeats the header net value per item = join fan-out; fix SUM( vbap~netwr ) GROUP BY order, check in VA03; bonus rejected items stay in VBAP with ABGRU)",
   "SAP Name Decoder EP7: FI tables (kirana khata: BKPF = Buchhaltungsbeleg + Kopf header, BSEG = Segment line items, BS + I open / A ausgeglichen + D Debitor / K Kreditor = BSID BSAD BSIK BSAK, BSIS Sachkonto; bonus S/4HANA compatibility views, read never write, ACDOCA) + FULL FI decoder PDF",
   "Interview #36: what are control break statements (school marks register: AT FIRST / AT NEW / AT END OF / AT LAST inside LOOP AT a sorted table; manual IF + variable loses the last total; SORT first, AT NEW fires on the field or any field to its left, SUM in AT END OF; bonus fields right of the control field are masked, copy the row before AT NEW)",
-  "CDS & RAP Day 21: AMDP when and when not (restaurant kitchen: CDS view = menu dish, AMDP = own recipe card with many steps, both cooked in HANA so a plain join isn't faster; CDS for joins/filters/totals + reuse, AMDP for multi-step logic and RANK; bonus order CDS -> ABAP SQL -> AMDP, AMDP edited only in ADT)"
+  "CDS & RAP Day 21: AMDP when and when not (restaurant kitchen: CDS view = menu dish, AMDP = own recipe card with many steps, both cooked in HANA so a plain join isn't faster; CDS for joins/filters/totals + reuse, AMDP for multi-step logic and RANK; bonus order CDS -> ABAP SQL -> AMDP, AMDP edited only in ADT)",
+  "Interview-style scenario #37: some material descriptions are blank (museum plaques: MAKT one row per language, report reads SY-LANGU, materials from the German plant only have D text; fix fallback read + maintain in MM02; bonus SPRAS stored as 1 letter E/D, EN/DE shown via conversion exit ISOLA)"
  ],
  "recent_formats": {
   "reel": [
@@ -2754,7 +2755,7 @@
    "note": "User, 10 Dec 2026: don't lock the style. The 20K-view lock (VIRAL_PLAN 10.5) is off; every reel keeps a new style pack from pick_style.py."
   },
   "scenario": {
-   "next": 20,
+   "next": 21,
    "skipped": [
     {
      "item": 11,
@@ -2770,7 +2771,7 @@
   "decode": {
    "next": 8
   },
-  "interview_num": 37,
+  "interview_num": 38,
   "debug_num": 13,
   "part2_done": [],
   "char_upgrade_progress": "step 4 part 1 done 29 Dec 2026: Indian skin tones (wheatish to deep brown), mostly black / dark-brown hair (1 in 9 keeps the old palette), office ID lanyard on office roles; left for step 4: saree drape and dupatta",
