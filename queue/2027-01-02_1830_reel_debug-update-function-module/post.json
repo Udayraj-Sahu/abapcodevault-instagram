@@ -1,0 +1,132 @@
+{
+  "type": "reel",
+  "publish_date": "2027-01-02",
+  "publish_time": "18:30",
+  "pillar": "debug_perf",
+  "hook_formula": "situation",
+  "creative": {
+    "concept": "The office outbox at 2 AM: CALL FUNCTION IN UPDATE TASK drops a letter in the outbox tray, COMMIT WORK sends the courier, who opens it later in his van (a separate update work process), so the breakpoint at your desk is never hit; update debugging means riding along in the van",
+    "metaphor": "your dialog session is your desk, the update function module call is a letter in the outbox, COMMIT WORK is the courier collecting it, the courier van is the update work process UPD with a second debugger screen, SM13 is the shelf of returned letters stamped ERR",
+    "art": "a plum-purple night office with big windows over a sleeping city with a few lit windows, a wooden desk with a monitor, a lilac outbox tray, a white courier van with a pink stripe at the kerb, kraft-paper return boxes on a shelf",
+    "palette": [
+      "#1E0F24",
+      "#34183D",
+      "#FF5FA2",
+      "#FBF3EA",
+      "#7FB8FF",
+      "#C89A62"
+    ],
+    "hook_type": "situation: the debugger screen with a red breakpoint that is never hit and a green 'Order 4711 saved' toast, one big line 'Breakpoint set. Never stops.'",
+    "first_frame": "the desk monitor with a red breakpoint dot on the IN UPDATE TASK call and a green saved toast, the camera already drifting right, one big centred line 'Breakpoint set. | Never stops.' with a pink highlighter stroke sweeping under it",
+    "asker": "a teammate on call at 2:14 AM asks why the breakpoint doesn't stop; the senior answers",
+    "breaks": [
+      "the letter drops into the outbox, is collected at COMMIT WORK and driven away; the franking counter shows WP: UPD, the 'just set a breakpoint' note is stamped RETURN TO SENDER",
+      "without update debugging (breakpoint in your session, never hit) vs with it (a second debugger opens inside the update task)"
+    ],
+    "camera": [
+      "drift right onto the desk monitor",
+      "slow hold",
+      "drift left to the on-call corner",
+      "long drift right to the outbox",
+      "drift on to the courier van",
+      "hold on the van",
+      "rise to the SM13 shelf",
+      "pull back over the office"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "sideways drift with a small push in on the monitor",
+        "from": "desk x+160 dolly -0.16 rot -0.5 deg",
+        "to": "desk x0 dolly -0.3",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny drift hold",
+        "from": "desk dolly -0.3",
+        "to": "desk x+20 dolly -0.31",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "drift left to the on-call corner, settling lower",
+        "from": "desk x0 y-250",
+        "to": "call x-1500 y-150 dolly -0.15 rot 0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "long drift right past the desk to the outbox tray",
+        "from": "call x-1500",
+        "to": "outbox x+1500 y-300 dolly -0.24",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "drift right following the letter to the courier van",
+        "from": "outbox x+1500",
+        "to": "van x+3000 y-280 dolly -0.2",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "fix",
+        "move": "near-static hold with a gentle lean back",
+        "from": "van dolly -0.22",
+        "to": "van dolly -0.18",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "bonus",
+        "move": "vertical rise from the van to the SM13 return shelf",
+        "from": "van y-320",
+        "to": "shelf y-1100 dolly -0.35",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over office and street",
+        "from": "shelf dolly -0.37",
+        "to": "office x+900 dolly -1.25",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one night office and street, the camera drifts desk -> on-call corner -> outbox -> van -> return shelf",
+      "the letter Z_UPDATE_ORDER drops into the outbox and is carried off at COMMIT WORK",
+      "the second debugger screen appears above the van when update debugging is switched on",
+      "the locked pill grows into the pink bonus card over the SM13 boxes stamped ERR"
+    ],
+    "typography": "heavy sans in warm paper white on plum blocks, pink highlighter behind key words, code in mono on dark monitors, labels on perforated postage stamps",
+    "animations": {
+      "headline_reveal": "a date-stamp roller rolls left to right across each line and inks the letters behind it",
+      "wrong_answer": "the 'just set a breakpoint' note is franked with a pink RETURN TO SENDER stamp and slides back out of frame to the left",
+      "object_entrance": "cards are posted through a letterbox slit: they squeeze in tilted from above and flop flat",
+      "emphasis": "a pink highlighter pass behind the key word",
+      "labels": "postage stamps with perforated edges and a pink inner frame: plain meaning big, the term small in mono",
+      "numbers": "a franking-machine counter prints the work process WP: UPD"
+    },
+    "scenes": [
+      "hook: breakpoint set, order saved, big line Breakpoint set. Never stops.",
+      "tease: locked senior bonus pill",
+      "ask: teammate on call asks why; office outbox analogy",
+      "break: IN UPDATE TASK only registers, runs at COMMIT WORK in a separate update work process; breakpoint never hit",
+      "term: Settings > Update Debugging = update debugging; second debugger at COMMIT WORK",
+      "fix: 3 steps + trap no COMMIT WORK = never runs",
+      "bonus: SM13 status ERR, express message Update was terminated, repeat from SM13",
+      "recap: breakpoint, update debugging, commit; Comment PDF; link in bio; trick 14 follow line"
+    ]
+  },
+  "yt_title": "Debug an Update Function Module in SAP ABAP",
+  "bonus_tease": "Stay for the end: where failed updates go to wait.",
+  "bonus": "A failed update lands in SM13 with status ERR (the dump is in ST22) and the user gets the express message 'Update was terminated'. After the fix you can repeat the update from SM13.",
+  "comment_keyword": "PDF"
+}

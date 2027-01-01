@@ -31,12 +31,12 @@ function backWall(g, t) {   // night windows with a city
     for (let i = 0; i < 9; i++) { const bx = x + 50 + i * 60, bh = 200 + ((i * 131 + x) % 500); g.fillStyle = '#121E3C'; g.fillRect(bx, -230 - bh, 50, bh);
       for (let w = 0; w < bh / 50 - 1; w++) if (((i * 7 + w * 3 + x) % 5) === 0) { g.fillStyle = 'rgba(255,214,120,0.5)'; g.fillRect(bx + 14, -210 - bh + w * 50 + 20, 10, 14); } } }
 }
-function monitor(g, x, y, t, title, lines, bp, hit) {
+function monitor(g, x, y, t, title, lines, bp, hit, stand = true) {
   g.save(); lift(g, 14, 0.45); g.fillStyle = '#111016'; rr(g, x - 330, y - 230, 660, 440, 16); g.fill(); flat(g); g.fillStyle = '#0F1A2A'; rr(g, x - 305, y - 205, 610, 390, 8); g.fill();
   g.fillStyle = '#2A2F40'; g.fillRect(x - 305, y - 205, 610, 50); txt(g, title, x - 285, y - 180, 24, { color: SKY, wt: 800, fam: 'JBMono' });
   lines.forEach((l, i) => { const yy = y - 110 + i * 52; if (i === bp) { g.fillStyle = hit ? 'rgba(255,214,80,0.3)' : 'rgba(0,0,0,0)'; g.fillRect(x - 305, yy - 24, 610, 48); g.fillStyle = RED; g.beginPath(); g.arc(x - 280, yy, 13, 0, TAU); g.fill(); }
     txt(g, l, x - 255, yy, 26, { color: PAPER, wt: 600, fam: 'JBMono' }); });
-  g.fillStyle = '#111016'; g.fillRect(x - 30, y + 210, 60, FLOOR - y - 250); rr(g, x - 140, FLOOR - 50, 280, 30, 8); g.fill(); g.restore();
+  if (stand) { g.fillStyle = '#111016'; g.fillRect(x - 30, y + 210, 60, FLOOR - y - 250); rr(g, x - 140, FLOOR - 50, 280, 30, 8); g.fill(); } g.restore();
 }
 function desk(g, x) { g.fillStyle = '#6A4A3A'; g.fillRect(x - 480, FLOOR - 60, 960, 40); g.fillStyle = '#4A3228'; g.fillRect(x - 450, FLOOR - 20, 40, 20); g.fillRect(x + 410, FLOOR - 20, 40, 20); }
 function toast(g, x, y, a) { if (a <= 0) return; g.save(); g.globalAlpha = clamp(a * 2); g.fillStyle = GRN; rr(g, x - 250, y - 34, 500, 68, 34); g.fill(); txt(g, '✓ Order 4711 saved', x, y + 1, 30, { color: INK, align: 'center', wt: 900 }); g.restore(); }
@@ -141,9 +141,9 @@ function draw(g, t) {
     monitor(g2, DESK, -180, t, 'ZSAVE_ORDER  ·  debugger', ['CALL FUNCTION', "  'Z_UPDATE_ORDER'", '  IN UPDATE TASK ...', 'COMMIT WORK.'], 1, false); toast(g2, DESK, -470, 1);
     actor(g2, CALL - 200, FLOOR - 160, 1.28, t, 'dev', SEED() + 'oc', { pose: t > C.s3 && t < C.s3 + 2.6 ? 'shrug' : 'stand', mood: t < C.s4 ? 'think' : 'shock', look: 1, talk: t > C.s3 && t < C.s3 + 2.2 });
     actor(g2, CALL + 220, FLOOR - 160, 1.3, t, 'boss', SEED() + 'sr', { pose: t > C.s3 + 2.2 && t < C.s4 + 1 ? 'point' : 'cross', mood: 'smug', look: -1, talk: t > C.s3 + 2.2 && t < C.s4 });
-    txt(g2, '2:14 AM', CALL, -620, 90, { color: 'rgba(255,95,162,0.75)', align: 'center', wt: 900, fam: 'JBMono' });
+    txt(g2, '2:14 AM', CALL, -330, 90, { color: 'rgba(255,95,162,0.75)', align: 'center', wt: 900, fam: 'JBMono' });
     outbox(g2, BOX, t); van(g2, VAN, t);
-    if (t > C.udW) monitor(g2, VAN + 20, -860, t, 'Debugger 2 · update task', ["FUNCTION 'Z_UPDATE_ORDER'.", '  UPDATE zorders ...', 'ENDFUNCTION.'], 1, true);
+    if (t > C.udW) monitor(g2, VAN + 20, -560, t, 'Debugger 2 · update task', ["FUNCTION 'Z_UPDATE_ORDER'.", '  UPDATE zorders ...', 'ENDFUNCTION.'], 1, true, false);
     sm13Shelf(g2, VAN, t);
   });
   layer(g, cam, 0.6, g2 => { g2.fillStyle = 'rgba(0,0,0,0.28)'; for (let x = -3000; x < 6000; x += 1500) { rr(g2, x, -1900, 90, 2700, 24); g2.fill(); } }, { dof: 1 });
@@ -152,7 +152,7 @@ function draw(g, t) {
   if (t < 2.0) {}
   else if (t < C.s3) roller(g, ['Bonus: where failed', 'updates go to wait'], 360, 62, t, Math.max(2.0, C.s2), ['failed']);
   else if (t < C.s4) { roller(g, ["Why doesn't it", 'stop?'], 360, 80, t, C.s3, ['stop']);
-    stampLabel(g, CX, 1200, 'The courier opens it later', 'not at your desk', at(C.outW)(t)); }
+    stampLabel(g, CX, 800, 'The courier opens it later', 'not at your desk', at(C.outW)(t)); }
   else if (t < C.s5) { roller(g, ['It runs somewhere', 'else, later'], 360, 72, t, C.s4, ['else']); returnNote(g, t);
     franking(g, CX, 700, 'WP: UPD', 'a separate work process', at(C.updW)(t)); }
   else if (t < C.s6) { roller(g, ['Ride along', 'in the van'], 360, 80, t, C.s5, ['ride']);

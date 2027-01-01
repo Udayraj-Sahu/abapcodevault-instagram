@@ -520,8 +520,8 @@
     {
      "kind": "scene",
      "scene": "bonus",
-     "voiceover": "Bonus: a failed update lands in S M thirteen with status error, and the user gets an express message: update was terminated. After the fix, you can repeat the update right there.",
-     "spoken": "Bonus: a failed update lands in SM13 with status error, and the user gets an express message: Update was terminated. After the fix, you can repeat the update right there."
+     "voiceover": "Bonus: a failed update lands in S M thirteen, with status error. The user gets an express message: update was terminated. After the fix, you can repeat the update right there.",
+     "spoken": "Bonus: a failed update lands in SM13, with status error. The user gets an express message: Update was terminated. After the fix, you can repeat the update right there."
     },
     {
      "kind": "scene",
@@ -530,7 +530,7 @@
      "spoken": "Breakpoint, update debugging, then commit. Comment PDF, and I'll DM you all my free SAP PDFs. Trick 13. Follow for trick 14."
     }
    ],
-   "caption": "Debug an update function module in SAP ABAP: your breakpoint never stops, but the code runs.\n\nCALL FUNCTION ... IN UPDATE TASK is like dropping a letter in the office outbox: the courier opens it later, in his van, not at your desk.\n\n1. IN UPDATE TASK only registers the call. It runs at COMMIT WORK, in a separate update work process (UPD), so a normal breakpoint is never hit\n2. In the debugger: Settings > Update Debugging (switch it on before you save)\n3. Step past COMMIT WORK: a second debugger opens inside the update task and stops at your breakpoint\n4. Trap: no COMMIT WORK = the update function module never runs at all\n\nSenior bonus: a failed update lands in SM13 with status ERR (the dump is in ST22) and the user gets the express message 'Update was terminated'. After the fix you can repeat the update from SM13.\n\nComment PDF and I'll send you all our free ABAP PDFs in your DMs.\n\nSend this to the teammate who's on call tonight.\n\nTrick 13 of SAP Debugging Tricks. Follow for trick 14.\n\nAll my free + paid ABAP PDFs: link in bio 📘",
+   "caption": "Your breakpoint never stops. But the code runs. Debug an update function module in SAP ABAP\n\nCALL FUNCTION ... IN UPDATE TASK is like dropping a letter in the office outbox: the courier opens it later, in his van, not at your desk.\n\n1. IN UPDATE TASK only registers the call. It runs at COMMIT WORK, in a separate update work process (UPD), so a normal breakpoint is never hit\n2. In the debugger: Settings > Update Debugging (switch it on before you save)\n3. Step past COMMIT WORK: a second debugger opens inside the update task and stops at your breakpoint\n4. Trap: no COMMIT WORK = the update function module never runs at all\n\nSenior bonus: a failed update lands in SM13 with status ERR (the dump is in ST22) and the user gets the express message 'Update was terminated'. After the fix you can repeat the update from SM13.\n\nComment PDF and I'll send you all our free ABAP PDFs in your DMs.\n\nSend this to the teammate who's on call tonight.\n\nTrick 13 of SAP Debugging Tricks. Follow for trick 14.\n\nAll my free + paid ABAP PDFs: link in bio 📘",
    "hashtags": [
     "#sapabap",
     "#abapdebugging",
