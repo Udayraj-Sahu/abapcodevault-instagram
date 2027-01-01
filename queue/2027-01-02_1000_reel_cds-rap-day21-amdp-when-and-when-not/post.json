@@ -1,0 +1,133 @@
+{
+  "type": "reel",
+  "publish_date": "2027-01-02",
+  "publish_time": "10:00",
+  "pillar": "cds_rap",
+  "hook_formula": "myth",
+  "creative": {
+    "concept": "The restaurant kitchen at night: a CDS view is a dish from the menu (say what you want, the kitchen knows the fastest way), AMDP is your own recipe card with many steps, cooked in the same kitchen, so a recipe card for a plain dish is not faster, just harder to share",
+    "metaphor": "the database is the kitchen, a CDS view is the menu dish, AMDP is the chef's own step-by-step recipe card, equal kitchen timers on two plates show the same speed, a spice shelf of three jars is the seniors' order CDS -> ABAP SQL -> AMDP",
+    "art": "a forest-green night kitchen: checkered green wall tiles, a long brushed-steel kitchen line, copper-orange heat lamps over two steaming plates, a steel order rail with paper tickets, a wooden recipe stand, glass spice jars on a wooden shelf",
+    "palette": [
+      "#0C2419",
+      "#123526",
+      "#FF4D4D",
+      "#C9D1CC",
+      "#F3EFE4",
+      "#F5B942"
+    ],
+    "hook_type": "myth: two plates under heat lamps with equal timers CDS 40 ms and AMDP 40 ms, one big line 'AMDP is always faster? No.' with a steam ring",
+    "first_frame": "two steaming plates at the pass with equal 40 ms timer tags, the camera already tilting and pushing in, one big centred line 'AMDP is always | faster? No.' with a steam ring expanding round it",
+    "asker": "a curious fresher in the kitchen asks what AMDP even is; the head chef answers",
+    "breaks": [
+      "AMDP written for a simple join: two timer dials sweep to the same 40 ms, the 'AMDP = always faster' ticket sinks into the pot",
+      "without (AMDP for a plain join, red: no reuse, HANA only) vs with the rule (CDS for joins, AMDP for many steps, green)"
+    ],
+    "camera": [
+      "tilt and push in on the pass",
+      "slow hold",
+      "track left to the chef corner",
+      "track right to the order rail",
+      "accelerating glide to the recipe stand",
+      "hold on the recipe card",
+      "tilt up to the spice shelf",
+      "pull back over the kitchen"
+    ],
+    "camera_paths": [
+      {
+        "shot": "hook",
+        "move": "tilt correction with a push in on the two plates",
+        "from": "pass x-240 dolly -0.18 rot 0.7 deg",
+        "to": "pass x0 dolly -0.3 rot 0",
+        "easing": "ease-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "tease",
+        "move": "tiny drift hold",
+        "from": "pass x0 dolly -0.3",
+        "to": "pass x+30 dolly -0.28",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "ask",
+        "move": "track left along the kitchen line to the chef corner with a counter tilt",
+        "from": "pass x0",
+        "to": "chef x-1500 dolly -0.14 rot -0.6 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "break",
+        "move": "long track right past the pass to the order rail, rising",
+        "from": "chef x-1500 y-140",
+        "to": "rail x+1500 y-420 dolly -0.26",
+        "easing": "ease-in-out",
+        "speed": "fast"
+      },
+      {
+        "shot": "term",
+        "move": "accelerating glide right to the recipe stand",
+        "from": "rail x+1500",
+        "to": "stand x+3000 y-300 dolly -0.22",
+        "easing": "ease-in",
+        "speed": "fast"
+      },
+      {
+        "shot": "fix",
+        "move": "near-static hold with a slight lean back",
+        "from": "stand dolly -0.25",
+        "to": "stand dolly -0.2",
+        "easing": "linear",
+        "speed": "slow"
+      },
+      {
+        "shot": "bonus",
+        "move": "tilt up from the recipe stand to the spice shelf",
+        "from": "stand y-330",
+        "to": "shelf y-1050 dolly -0.36 rot -0.5 deg",
+        "easing": "ease-in-out",
+        "speed": "medium"
+      },
+      {
+        "shot": "recap",
+        "move": "wide pull-back over the whole kitchen line",
+        "from": "shelf dolly -0.38",
+        "to": "kitchen x+900 dolly -1.25",
+        "easing": "ease-in-out",
+        "speed": "slow"
+      }
+    ],
+    "transitions": [
+      "no cuts: one kitchen line, the camera travels pass -> chef corner -> order rail -> recipe stand -> spice shelf",
+      "the 'AMDP = always faster' ticket sinks into the pot and the recipe card rises out of the pass hatch",
+      "the two when-cards slide up out of the hatch one after the other",
+      "the locked pill grows into the red bonus card with the three numbered jars"
+    ],
+    "typography": "heavy rounded kitchen-board sans in cream on dark-green tiles, red key words, code in mono on dark hatch cards, labels on cream kitchen tags",
+    "animations": {
+      "headline_reveal": "words are ladled in: each word drops from above and lands with a small cream ripple ellipse under it",
+      "wrong_answer": "the 'AMDP = always faster' ticket sinks into a steaming stock pot and dissolves with bubbles",
+      "object_entrance": "cards slide up out of a steel pass hatch from below, clipped by the hatch edge",
+      "emphasis": "a wobbling steam ring expands round the key item and fades",
+      "labels": "cream kitchen tags hanging from a steel hook on a string, swinging in: plain meaning big, the term small in mono",
+      "numbers": "two kitchen-timer dials sweep to the same 40 ms"
+    },
+    "scenes": [
+      "hook: two plates, equal timers, big line AMDP is always faster? No.",
+      "tease: locked senior bonus pill",
+      "ask: fresher asks what AMDP is; restaurant kitchen analogy, menu dish vs own recipe",
+      "break: AMDP for a simple join, timers equal, ticket sinks, no reuse, HANA only",
+      "term: AMDP = class method in SQLScript BY DATABASE PROCEDURE FOR HDB, runs in the database",
+      "fix: CDS for joins/filters/totals + reuse; AMDP for many steps, in-between results, RANK",
+      "bonus: CDS -> ABAP SQL -> AMDP; edit AMDP only in Eclipse ADT",
+      "recap: CDS first; Comment CDS; link in bio; Day 22 follow line"
+    ]
+  },
+  "series_day": 21,
+  "yt_title": "SAP ABAP AMDP vs CDS View: When to Use AMDP",
+  "bonus_tease": "The end has the one rule seniors follow before writing any.",
+  "bonus": "Seniors go CDS view first, then ABAP SQL, AMDP last. And AMDP methods are edited only in Eclipse (ADT), not in SE24.",
+  "comment_keyword": "CDS"
+}

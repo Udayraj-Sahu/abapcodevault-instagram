@@ -42,3 +42,9 @@ export function followChip(g, y, s, a, o = {}) {
   g.beginPath(); g.moveTo(-w / 2 + 44, -9); g.lineTo(-w / 2 + 44, 9); g.moveTo(-w / 2 + 35, 0); g.lineTo(-w / 2 + 53, 0); g.stroke();
   txt(g, s, 30, 1, px, { color: fg, wt: 900, fam, align: 'center' }); g.restore();
 }
+
+// RESOURCE PROMOTION (user decision 1 Jan 2027): one small muted line under the comment-keyword chip
+export function bioLine(g, y, a, o = {}) {
+  const { color = 'rgba(255,255,255,0.62)', px = 30, fam = 'InterTight', s = 'more free PDFs: link in bio' } = o;
+  if (a <= 0) return; g.save(); g.globalAlpha = clamp(a * 2) * 0.95; txt(g, s, W / 2, y, px, { color, wt: 700, fam, align: 'center' }); g.restore();
+}

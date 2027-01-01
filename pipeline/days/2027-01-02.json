@@ -1,0 +1,896 @@
+{
+ "date": "2027-01-02",
+ "handle": "@abapcodevault",
+ "posts": [
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "cds_rap",
+   "hook_formula": "myth",
+   "series": "cds_rap",
+   "series_day": 21,
+   "tag": "CDS & RAP MASTERY · DAY 21",
+   "time": "10:00",
+   "slug": "cds-rap-day21-amdp-when-and-when-not",
+   "voice": "bm_george",
+   "voice_lang": "en",
+   "pace": "fast",
+   "style": {
+    "accent": "#FF4D4D",
+    "bg": "forest",
+    "captions": "kinetic",
+    "motion": "tilt",
+    "sfx": "standard",
+    "voice": "bm_george",
+    "pace": "fast",
+    "grid": true,
+    "cuts": [
+     "stamp",
+     "iris",
+     "whip",
+     "slice"
+    ],
+    "cast_seed": "11d948f8"
+   },
+   "yt_title": "SAP ABAP AMDP vs CDS View: When to Use AMDP",
+   "comment_keyword": "CDS",
+   "bonus_tease": "The end has the one rule seniors follow before writing any.",
+   "bonus": "Seniors go CDS view first, then ABAP SQL, AMDP last. And AMDP methods are edited only in Eclipse (ADT), not in SE24.",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "A M D P is always faster? No, it isn't.",
+     "spoken": "AMDP is always faster? No, it isn't."
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "The end has the one rule seniors follow before writing any.",
+     "spoken": "The end has the one rule seniors follow before writing any."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "What even is A M D P? a fresher asks. Think of a restaurant. You order from the menu, and the kitchen knows the fastest way to cook it.",
+     "spoken": "What even is AMDP? a fresher asks. Think of a restaurant. You order from the menu, and the kitchen knows the fastest way to cook it."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Many freshers hear: it runs on HANA, so it's faster. So they write one for a simple join. Same speed as a CDS view. But no other app can reuse it.",
+     "spoken": "Many freshers hear: it runs on HANA, so it's faster. So they write one for a simple join. Same speed as a CDS view. But no other app can reuse it."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "A CDS view is the menu dish: you say what you want. Sometimes you need your own recipe, many steps in a row. So you write a method in S Q L script that runs inside the database. That's called A M D P, a database procedure managed by your code.",
+     "spoken": "A CDS view is the menu dish: you say what you want. Sometimes you need your own recipe, many steps in a row. So you write a method in SQLScript that runs inside the database. That's called AMDP, a database procedure managed by your code."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "So when? For joins, filters and totals, a CDS view. Every app can reuse it. A M D P for many steps with in-between results, or a HANA feature like RANK.",
+     "spoken": "So when? For joins, filters and totals, a CDS view. Every app can reuse it. AMDP for many steps with in-between results, or a HANA feature like RANK."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: seniors go CDS first, then open SQL, A M D P last. And you edit A M D P only in Eclipse, not in SE24.",
+     "spoken": "Bonus: seniors go CDS first, then open SQL, AMDP last. And you edit AMDP only in Eclipse, not in SE24."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "CDS first. Comment CDS, and I'll DM you my free CDS preview. Day twenty one of CDS and RAP Mastery. Follow for day twenty two tomorrow at ten.",
+     "spoken": "CDS first. Comment CDS, and I'll DM you my free CDS preview. Day 21 of CDS and RAP Mastery. Follow for day 22 tomorrow at 10."
+    }
+   ],
+   "caption": "AMDP is always faster? No. AMDP vs CDS view in SAP ABAP\n\nDay 21 of CDS & RAP Mastery.\n\nA simple join of orders and customers written as an AMDP runs about as fast as the same CDS view: both run inside HANA. The AMDP just can't be reused by other apps and runs only on HANA. Like a restaurant: the menu dish (CDS) vs your own recipe card (AMDP), cooked in the same kitchen.\n\n1. AMDP = ABAP Managed Database Procedure: a method of an ABAP class (INTERFACES if_amdp_marker_hdb) written in SQLScript, BY DATABASE PROCEDURE FOR HDB LANGUAGE SQLSCRIPT USING <tables>\n2. CDS view: joins, filters, totals. Reusable, with annotations and access control (DCL)\n3. AMDP: many steps with in-between results, or HANA-only features like RANK\n\nSenior bonus: the order seniors follow is CDS view first, then ABAP SQL, AMDP last. And AMDP methods are edited only in Eclipse ADT, not in SE24.\n\nComment CDS and I'll send you the free CDS View Mastery preview in your DMs.\n\nSend this to the friend who writes AMDP for everything.\n\nDay 22 tomorrow at 10 AM: top customers with AMDP and RANK. Follow so you don't miss it.\n\nAll my free + paid ABAP PDFs: link in bio 📘",
+   "hashtags": [
+    "#sapabap",
+    "#cdsviews",
+    "#s4hana",
+    "#saphana",
+    "#abapdeveloper"
+   ],
+   "creative": {
+    "concept": "The restaurant kitchen at night: a CDS view is a dish from the menu (say what you want, the kitchen knows the fastest way), AMDP is your own recipe card with many steps, cooked in the same kitchen, so a recipe card for a plain dish is not faster, just harder to share",
+    "metaphor": "the database is the kitchen, a CDS view is the menu dish, AMDP is the chef's own step-by-step recipe card, equal kitchen timers on two plates show the same speed, a spice shelf of three jars is the seniors' order CDS -> ABAP SQL -> AMDP",
+    "art": "a forest-green night kitchen: checkered green wall tiles, a long brushed-steel kitchen line, copper-orange heat lamps over two steaming plates, a steel order rail with paper tickets, a wooden recipe stand, glass spice jars on a wooden shelf",
+    "palette": [
+     "#0C2419",
+     "#123526",
+     "#FF4D4D",
+     "#C9D1CC",
+     "#F3EFE4",
+     "#F5B942"
+    ],
+    "hook_type": "myth: two plates under heat lamps with equal timers CDS 40 ms and AMDP 40 ms, one big line 'AMDP is always faster? No.' with a steam ring",
+    "first_frame": "two steaming plates at the pass with equal 40 ms timer tags, the camera already tilting and pushing in, one big centred line 'AMDP is always | faster? No.' with a steam ring expanding round it",
+    "asker": "a curious fresher in the kitchen asks what AMDP even is; the head chef answers",
+    "breaks": [
+     "AMDP written for a simple join: two timer dials sweep to the same 40 ms, the 'AMDP = always faster' ticket sinks into the pot",
+     "without (AMDP for a plain join, red: no reuse, HANA only) vs with the rule (CDS for joins, AMDP for many steps, green)"
+    ],
+    "camera": [
+     "tilt and push in on the pass",
+     "slow hold",
+     "track left to the chef corner",
+     "track right to the order rail",
+     "accelerating glide to the recipe stand",
+     "hold on the recipe card",
+     "tilt up to the spice shelf",
+     "pull back over the kitchen"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "tilt correction with a push in on the two plates",
+      "from": "pass x-240 dolly -0.18 rot 0.7 deg",
+      "to": "pass x0 dolly -0.3 rot 0",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "tease",
+      "move": "tiny drift hold",
+      "from": "pass x0 dolly -0.3",
+      "to": "pass x+30 dolly -0.28",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "track left along the kitchen line to the chef corner with a counter tilt",
+      "from": "pass x0",
+      "to": "chef x-1500 dolly -0.14 rot -0.6 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "long track right past the pass to the order rail, rising",
+      "from": "chef x-1500 y-140",
+      "to": "rail x+1500 y-420 dolly -0.26",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "accelerating glide right to the recipe stand",
+      "from": "rail x+1500",
+      "to": "stand x+3000 y-300 dolly -0.22",
+      "easing": "ease-in",
+      "speed": "fast"
+     },
+     {
+      "shot": "fix",
+      "move": "near-static hold with a slight lean back",
+      "from": "stand dolly -0.25",
+      "to": "stand dolly -0.2",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "bonus",
+      "move": "tilt up from the recipe stand to the spice shelf",
+      "from": "stand y-330",
+      "to": "shelf y-1050 dolly -0.36 rot -0.5 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the whole kitchen line",
+      "from": "shelf dolly -0.38",
+      "to": "kitchen x+900 dolly -1.25",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one kitchen line, the camera travels pass -> chef corner -> order rail -> recipe stand -> spice shelf",
+     "the 'AMDP = always faster' ticket sinks into the pot and the recipe card rises out of the pass hatch",
+     "the two when-cards slide up out of the hatch one after the other",
+     "the locked pill grows into the red bonus card with the three numbered jars"
+    ],
+    "typography": "heavy rounded kitchen-board sans in cream on dark-green tiles, red key words, code in mono on dark hatch cards, labels on cream kitchen tags",
+    "animations": {
+     "headline_reveal": "words are ladled in: each word drops from above and lands with a small cream ripple ellipse under it",
+     "wrong_answer": "the 'AMDP = always faster' ticket sinks into a steaming stock pot and dissolves with bubbles",
+     "object_entrance": "cards slide up out of a steel pass hatch from below, clipped by the hatch edge",
+     "emphasis": "a wobbling steam ring expands round the key item and fades",
+     "labels": "cream kitchen tags hanging from a steel hook on a string, swinging in: plain meaning big, the term small in mono",
+     "numbers": "two kitchen-timer dials sweep to the same 40 ms"
+    },
+    "scenes": [
+     "hook: two plates, equal timers, big line AMDP is always faster? No.",
+     "tease: locked senior bonus pill",
+     "ask: fresher asks what AMDP is; restaurant kitchen analogy, menu dish vs own recipe",
+     "break: AMDP for a simple join, timers equal, ticket sinks, no reuse, HANA only",
+     "term: AMDP = class method in SQLScript BY DATABASE PROCEDURE FOR HDB, runs in the database",
+     "fix: CDS for joins/filters/totals + reuse; AMDP for many steps, in-between results, RANK",
+     "bonus: CDS -> ABAP SQL -> AMDP; edit AMDP only in Eclipse ADT",
+     "recap: CDS first; Comment CDS; link in bio; Day 22 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: AMDP explained in plain words first (your own step-by-step recipe run inside the database) with the menu-vs-recipe analogy, then when to pick CDS vs AMDP / experienced: both run in HANA so a plain join is not faster as AMDP; guideline order CDS -> ABAP SQL -> AMDP; AMDP methods (if_amdp_marker_hdb, BY DATABASE PROCEDURE FOR HDB LANGUAGE SQLSCRIPT USING) can only be edited in ADT, not in SE24/SE80"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "scenario",
+   "hook_formula": "interviewer",
+   "tag": "SAP INTERVIEW QUESTIONS · #37",
+   "time": "13:00",
+   "slug": "scenario-material-description-blank-language",
+   "voice": "am_adam",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#A78BFA",
+    "bg": "wine",
+    "captions": "toast",
+    "motion": "horizontal",
+    "sfx": "minimal",
+    "voice": "am_adam",
+    "pace": "calm",
+    "grid": false,
+    "cuts": [
+     "zoomthrough",
+     "flash",
+     "spin",
+     "glitch"
+    ],
+    "cast_seed": "bfd18e00"
+   },
+   "yt_title": "SAP ABAP Interview: Material Description Is Blank",
+   "comment_keyword": "INTERVIEW",
+   "bonus_tease": "Wait for the bonus: what SE16 shows versus what's really stored.",
+   "bonus": "The language key SPRAS is stored as one letter: E = English, D = German (Deutsch). The EN / DE you see in SE16 comes from the conversion exit ISOLA, so in code use sy-langu or 'D', never 'DE'.",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: some material descriptions are blank. Why?",
+     "spoken": "Interviewer asks: some material descriptions are blank. Why?"
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "Wait for the bonus: what SE sixteen shows versus what's really stored.",
+     "spoken": "Wait for the bonus: what SE16 shows versus what's really stored."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "In the Pune plant's report, some materials have no description. The German team sees them fine. Think of a museum. Every exhibit has one plaque per language, and the English guide only reads the English one.",
+     "spoken": "In the Pune plant's report, some materials have no description. The German team sees them fine. Think of a museum. Every exhibit has one plaque per language, and the English guide only reads the English one."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "The report reads the text with the user's logon language, S Y lang U. These materials came from the German plant, so they only have a German text. For an English user, the select finds nothing. The column stays blank.",
+     "spoken": "The report reads the text with the user's logon language, SY-LANGU. These materials came from the German plant, so they only have a German text. For an English user, the select finds nothing. The column stays blank."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "Most freshers say: the data is missing. It isn't. Texts live in their own table, one row per language. That's called a language-dependent text table. For materials it's M A K T.",
+     "spoken": "Most freshers say: the data is missing. It isn't. Texts live in their own table, one row per language. That's called a language-dependent text table. For materials it's MAKT."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "The fix: read the logon language first. If nothing comes back, read it again in a fallback language, like German. And ask the business to maintain it in M M zero two, for every plant language.",
+     "spoken": "The fix: read the logon language first. If nothing comes back, read it again in a fallback language, like German. And ask the business to maintain it in MM02, for every plant language."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: the language is stored as one letter. E for English, D for German, Deutsch. The E N and D E you see on screen is a conversion exit, ISOLA. So in code, use D, never D E.",
+     "spoken": "Bonus: the language is stored as one letter. E for English, D for German, Deutsch. The EN and DE you see on screen is a conversion exit, ISOLA. So in code, use D, never DE."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Texts live per language, so plan a fallback. Comment interview, and I'll DM you twenty five free S four HANA interview questions. Question thirty seven of one hundred SAP interview questions. Follow so you don't miss number thirty eight.",
+     "spoken": "Texts live per language, so plan a fallback. Comment INTERVIEW, and I'll DM you 25 free S/4HANA interview questions. Question 37 of 100 SAP interview questions. Follow so you don't miss number 38."
+    }
+   ],
+   "caption": "SAP ABAP interview question: some material descriptions are blank in the report. Why?\n\nThe Pune plant's report shows no description for some materials, but the German team sees them fine. Like a museum with one plaque per language: the English guide only reads the English plaque.\n\n1. The report reads MAKT with the logon language SY-LANGU\n2. Materials from the German plant only have a German text, so for an English user the SELECT finds nothing and the column stays blank\n3. The data isn't missing: MAKT is a language-dependent text table, one row per material and language (MATNR, SPRAS, MAKTX)\n4. Fix: read SY-LANGU first, if sy-subrc <> 0 read again in a fallback language, and get the text maintained in MM02 in every language the plants use\n\nSenior bonus: SPRAS is stored as one letter (E = English, D = German). The EN / DE you see on screen comes from the conversion exit ISOLA, so in code use sy-langu or 'D', never 'DE'.\n\nComment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.\n\nSend this to a friend who supports a plant in another country.\n\nQuestion 37 of 100 SAP interview questions. Follow so you don't miss number 38.\n\nMore free ABAP PDFs (and my paid series): link in bio 📘",
+   "hashtags": [
+    "#sapabap",
+    "#sapinterview",
+    "#s4hana",
+    "#sapmm",
+    "#abapdeveloper"
+   ],
+   "creative": {
+    "concept": "The museum plaques: every exhibit (material) has one brass plaque per language, the English tour guide (the report reading with SY-LANGU) reads only the English plaque, so an exhibit from the German wing with only a German plaque gets silence (a blank column)",
+    "metaphor": "the report is the museum catalogue board with empty description cells, materials are exhibits on plinths, MAKT is a wall of brass plaques one row per language, the guide's torch is SY-LANGU, the fallback is the guide reading the German plaque when the English slot is empty",
+    "art": "a deep wine-red museum gallery at night: panelled walls with brass picture rails, parquet floor, ivory plinths with a hex bolt and a pump on display, brass plaques with corner screws, an ivory catalogue board, warm spotlights",
+    "palette": [
+     "#240A14",
+     "#3A1020",
+     "#D9B25F",
+     "#F6F0E2",
+     "#A78BFA",
+     "#E5484D"
+    ],
+    "hook_type": "conflict: the report page with two blank description cells outlined in dashed red, one big line 'Blank. But the text exists.' under a narrowing spotlight",
+    "first_frame": "the ivory catalogue board ZMM_STOCK with two dashed-red blank description cells, the camera already sliding left, one big centred line 'Blank. | But the text exists.' with a spotlight ring narrowing",
+    "asker": "an interviewer on the museum bench asks why some descriptions are blank; the candidate thinks, then answers",
+    "breaks": [
+     "the report reads only the logon language: the visitor counter clicks rows found for E 1 -> 0 and the guide's torch lands on the empty E plaque slot",
+     "without a fallback (one language only, blank, red) vs with a fallback (read sy-langu, then D, always a text, green)"
+    ],
+    "camera": [
+     "horizontal slide across the catalogue board",
+     "slow hold",
+     "slide left to the bench",
+     "long slide right to the exhibit and its plaque rack",
+     "accelerating slide right to the plaque wall",
+     "hold on the code card",
+     "crane up to the SPRAS key tag",
+     "pull back over the gallery"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "horizontal slide right-to-left across the catalogue board with a light push",
+      "from": "catalog x+300 dolly -0.22",
+      "to": "catalog x0 dolly -0.3",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "tease",
+      "move": "tiny drift hold",
+      "from": "catalog x0 dolly -0.3",
+      "to": "catalog x-30 dolly -0.29",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "slide left along the gallery to the bench, dropping lower",
+      "from": "catalog x0 y-300",
+      "to": "bench x-1500 y-130 dolly -0.14",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "long slide right past the catalogue to the exhibit plinths",
+      "from": "bench x-1500",
+      "to": "exhibit x+1500 y-330 dolly -0.26",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "accelerating slide right to the brass plaque wall",
+      "from": "exhibit x+1500",
+      "to": "plaque wall x+3000 y-480 dolly -0.24",
+      "easing": "ease-in",
+      "speed": "fast"
+     },
+     {
+      "shot": "fix",
+      "move": "near-static hold, slight lean back",
+      "from": "wall dolly -0.27",
+      "to": "wall dolly -0.22",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "bonus",
+      "move": "crane straight up the plaque wall to the SPRAS key tag",
+      "from": "wall y-500",
+      "to": "key tag y-1400 dolly -0.38",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the whole gallery",
+      "from": "key tag dolly -0.4",
+      "to": "gallery x+800 dolly -1.3",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one gallery, the camera slides catalogue -> bench -> exhibit -> plaque wall -> key tag",
+     "the guide's torch beam falls on the empty E slot of the plaque rack",
+     "the velvet rope closes over the wrong answer and the text-table plaque turns in on its hinge",
+     "the locked pill grows into the brass bonus card with the E and D key letters"
+    ],
+    "typography": "gold engraved heavy sans on dark wine blocks, violet key words; code in mono on dark hinge cards; labels on brass plaques with corner screws",
+    "animations": {
+     "headline_reveal": "engraving: a bright burin point moves left to right across the line leaving gold letters, with tiny sparks",
+     "wrong_answer": "a red velvet museum rope swings across the 'the data is missing' card and it fades behind frosted glass",
+     "object_entrance": "cards turn in on a vertical hinge like a gallery door opening",
+     "emphasis": "a museum spotlight ring narrows onto the key item and darkens the rest",
+     "labels": "brass plaques with four corner screws turning in on a hinge: plain meaning big, the term small in mono",
+     "numbers": "a mechanical visitor counter clicks rows found for E from 1 to 0"
+    },
+    "scenes": [
+     "hook: report with blank descriptions, big line Blank. But the text exists.",
+     "tease: locked senior bonus pill",
+     "ask: Pune plant report blank, German team fine; museum plaque analogy",
+     "break: report reads SY-LANGU, material only has a German text, rows found 1 -> 0",
+     "term: not missing; language-dependent text table MAKT one row per language; without vs with fallback",
+     "fix: read sy-langu, if sy-subrc <> 0 read D; maintain the text in MM02",
+     "bonus: SPRAS one letter E / D, EN / DE on screen = conversion exit ISOLA",
+     "recap: texts live per language; Comment INTERVIEW; link in bio; question 37 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the blank column shown first, then the idea (texts stored per language) before the term language-dependent text table / MAKT, one museum analogy, a fallback read as the fix / experienced: SPRAS (data element SPRAS, domain SPRAS, type LANG length 1) stores E / D internally and the 2-letter ISO code shown on screen comes from the conversion exit ISOLA, so literals in code must be the 1-letter key"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "debug_perf",
+   "hook_formula": "situation",
+   "tag": "SAP DEBUGGING TRICKS · #13",
+   "time": "18:30",
+   "slug": "debug-update-function-module",
+   "voice": "af_sarah",
+   "voice_lang": "en",
+   "pace": "fast",
+   "style": {
+    "accent": "#FF5FA2",
+    "bg": "plum",
+    "captions": "boxed",
+    "motion": "drift",
+    "sfx": "soft",
+    "voice": "af_sarah",
+    "pace": "fast",
+    "grid": true,
+    "cuts": [
+     "stamp",
+     "whip",
+     "iris",
+     "wipe"
+    ],
+    "cast_seed": "29fae89c"
+   },
+   "yt_title": "Debug an Update Function Module in SAP ABAP",
+   "comment_keyword": "PDF",
+   "bonus_tease": "Stay for the end: where failed updates go to wait.",
+   "bonus": "A failed update lands in SM13 with status ERR (the dump is in ST22) and the user gets the express message 'Update was terminated'. After the fix you can repeat the update from SM13.",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Your breakpoint never stops. But the code runs.",
+     "spoken": "Your breakpoint never stops. But the code runs."
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "Stay for the end: where failed updates go to wait.",
+     "spoken": "Stay for the end: where failed updates go to wait."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Why doesn't it stop? asks your teammate on call. Think of the office outbox. You drop a letter in the tray. The courier opens it later, in his van, not at your desk.",
+     "spoken": "Why doesn't it stop? asks your teammate on call. Think of the office outbox. You drop a letter in the tray. The courier opens it later, in his van, not at your desk."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "The save calls a function module in update task. That call only registers it. Nothing runs until commit work, and then it runs in a separate update work process. Your breakpoint waits in your session, so it's never hit.",
+     "spoken": "The save calls a function module IN UPDATE TASK. That call only registers it. Nothing runs until COMMIT WORK, and then it runs in a separate update work process. Your breakpoint waits in your session, so it's never hit."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "So ride along in the van. In the debugger, open settings and tick update debugging. Debugging the update task like this is called update debugging. At commit work, a second debugger opens, inside the update task.",
+     "spoken": "So ride along in the van. In the debugger, open Settings and tick Update Debugging. Debugging the update task like this is called update debugging. At COMMIT WORK, a second debugger opens, inside the update task."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "Three steps. One: a breakpoint in the function module. Two: before you save, switch on update debugging. Three: step past commit work, and the new window stops inside it. Trap: no commit work, and it never runs at all.",
+     "spoken": "3 steps. 1: a breakpoint in the function module. 2: before you save, switch on Update Debugging. 3: step past COMMIT WORK, and the new window stops inside it. Trap: no COMMIT WORK, and it never runs at all."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: a failed update lands in S M thirteen with status error, and the user gets an express message: update was terminated. After the fix, you can repeat the update right there.",
+     "spoken": "Bonus: a failed update lands in SM13 with status error, and the user gets an express message: Update was terminated. After the fix, you can repeat the update right there."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Breakpoint, update debugging, then commit. Comment PDF, and I'll DM you all my free SAP PDFs. Trick thirteen. Follow for trick fourteen.",
+     "spoken": "Breakpoint, update debugging, then commit. Comment PDF, and I'll DM you all my free SAP PDFs. Trick 13. Follow for trick 14."
+    }
+   ],
+   "caption": "Debug an update function module in SAP ABAP: your breakpoint never stops, but the code runs.\n\nCALL FUNCTION ... IN UPDATE TASK is like dropping a letter in the office outbox: the courier opens it later, in his van, not at your desk.\n\n1. IN UPDATE TASK only registers the call. It runs at COMMIT WORK, in a separate update work process (UPD), so a normal breakpoint is never hit\n2. In the debugger: Settings > Update Debugging (switch it on before you save)\n3. Step past COMMIT WORK: a second debugger opens inside the update task and stops at your breakpoint\n4. Trap: no COMMIT WORK = the update function module never runs at all\n\nSenior bonus: a failed update lands in SM13 with status ERR (the dump is in ST22) and the user gets the express message 'Update was terminated'. After the fix you can repeat the update from SM13.\n\nComment PDF and I'll send you all our free ABAP PDFs in your DMs.\n\nSend this to the teammate who's on call tonight.\n\nTrick 13 of SAP Debugging Tricks. Follow for trick 14.\n\nAll my free + paid ABAP PDFs: link in bio 📘",
+   "hashtags": [
+    "#sapabap",
+    "#abapdebugging",
+    "#sapdeveloper",
+    "#s4hana",
+    "#abapdeveloper"
+   ],
+   "creative": {
+    "concept": "The office outbox at 2 AM: CALL FUNCTION IN UPDATE TASK drops a letter in the outbox tray, COMMIT WORK sends the courier, who opens it later in his van (a separate update work process), so the breakpoint at your desk is never hit; update debugging means riding along in the van",
+    "metaphor": "your dialog session is your desk, the update function module call is a letter in the outbox, COMMIT WORK is the courier collecting it, the courier van is the update work process UPD with a second debugger screen, SM13 is the shelf of returned letters stamped ERR",
+    "art": "a plum-purple night office with big windows over a sleeping city with a few lit windows, a wooden desk with a monitor, a lilac outbox tray, a white courier van with a pink stripe at the kerb, kraft-paper return boxes on a shelf",
+    "palette": [
+     "#1E0F24",
+     "#34183D",
+     "#FF5FA2",
+     "#FBF3EA",
+     "#7FB8FF",
+     "#C89A62"
+    ],
+    "hook_type": "situation: the debugger screen with a red breakpoint that is never hit and a green 'Order 4711 saved' toast, one big line 'Breakpoint set. Never stops.'",
+    "first_frame": "the desk monitor with a red breakpoint dot on the IN UPDATE TASK call and a green saved toast, the camera already drifting right, one big centred line 'Breakpoint set. | Never stops.' with a pink highlighter stroke sweeping under it",
+    "asker": "a teammate on call at 2:14 AM asks why the breakpoint doesn't stop; the senior answers",
+    "breaks": [
+     "the letter drops into the outbox, is collected at COMMIT WORK and driven away; the franking counter shows WP: UPD, the 'just set a breakpoint' note is stamped RETURN TO SENDER",
+     "without update debugging (breakpoint in your session, never hit) vs with it (a second debugger opens inside the update task)"
+    ],
+    "camera": [
+     "drift right onto the desk monitor",
+     "slow hold",
+     "drift left to the on-call corner",
+     "long drift right to the outbox",
+     "drift on to the courier van",
+     "hold on the van",
+     "rise to the SM13 shelf",
+     "pull back over the office"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "sideways drift with a small push in on the monitor",
+      "from": "desk x+160 dolly -0.16 rot -0.5 deg",
+      "to": "desk x0 dolly -0.3",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "tease",
+      "move": "tiny drift hold",
+      "from": "desk dolly -0.3",
+      "to": "desk x+20 dolly -0.31",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "drift left to the on-call corner, settling lower",
+      "from": "desk x0 y-250",
+      "to": "call x-1500 y-150 dolly -0.15 rot 0.5 deg",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "long drift right past the desk to the outbox tray",
+      "from": "call x-1500",
+      "to": "outbox x+1500 y-300 dolly -0.24",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "drift right following the letter to the courier van",
+      "from": "outbox x+1500",
+      "to": "van x+3000 y-280 dolly -0.2",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "fix",
+      "move": "near-static hold with a gentle lean back",
+      "from": "van dolly -0.22",
+      "to": "van dolly -0.18",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "bonus",
+      "move": "vertical rise from the van to the SM13 return shelf",
+      "from": "van y-320",
+      "to": "shelf y-1100 dolly -0.35",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over office and street",
+      "from": "shelf dolly -0.37",
+      "to": "office x+900 dolly -1.25",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one night office and street, the camera drifts desk -> on-call corner -> outbox -> van -> return shelf",
+     "the letter Z_UPDATE_ORDER drops into the outbox and is carried off at COMMIT WORK",
+     "the second debugger screen appears above the van when update debugging is switched on",
+     "the locked pill grows into the pink bonus card over the SM13 boxes stamped ERR"
+    ],
+    "typography": "heavy sans in warm paper white on plum blocks, pink highlighter behind key words, code in mono on dark monitors, labels on perforated postage stamps",
+    "animations": {
+     "headline_reveal": "a date-stamp roller rolls left to right across each line and inks the letters behind it",
+     "wrong_answer": "the 'just set a breakpoint' note is franked with a pink RETURN TO SENDER stamp and slides back out of frame to the left",
+     "object_entrance": "cards are posted through a letterbox slit: they squeeze in tilted from above and flop flat",
+     "emphasis": "a pink highlighter pass behind the key word",
+     "labels": "postage stamps with perforated edges and a pink inner frame: plain meaning big, the term small in mono",
+     "numbers": "a franking-machine counter prints the work process WP: UPD"
+    },
+    "scenes": [
+     "hook: breakpoint set, order saved, big line Breakpoint set. Never stops.",
+     "tease: locked senior bonus pill",
+     "ask: teammate on call asks why; office outbox analogy",
+     "break: IN UPDATE TASK only registers, runs at COMMIT WORK in a separate update work process; breakpoint never hit",
+     "term: Settings > Update Debugging = update debugging; second debugger at COMMIT WORK",
+     "fix: 3 steps + trap no COMMIT WORK = never runs",
+     "bonus: SM13 status ERR, express message Update was terminated, repeat from SM13",
+     "recap: breakpoint, update debugging, commit; Comment PDF; link in bio; trick 14 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: why a breakpoint in an update function module is never hit (the call is only registered, it runs at COMMIT WORK in the update work process) with one outbox/courier analogy, then the Update Debugging setting and 3 steps / experienced: without COMMIT WORK the update FM never runs (ROLLBACK WORK discards it); failed V1 updates stay in SM13 with status ERR, the short dump is in ST22, the user gets the express message 'Update was terminated', and the record can be repeated from SM13 after the fix"
+   }
+  },
+  {
+   "type": "reel",
+   "mode": "viral",
+   "pillar": "interview",
+   "hook_formula": "interviewer",
+   "tag": "SAP INTERVIEW QUESTIONS · #38",
+   "time": "21:15",
+   "slug": "interview-clear-refresh-free-25d",
+   "voice": "af_bella",
+   "voice_lang": "en",
+   "pace": "calm",
+   "style": {
+    "accent": "#FFD23F",
+    "bg": "midnight",
+    "captions": "lower",
+    "motion": "zoom",
+    "sfx": "punchy",
+    "voice": "af_bella",
+    "pace": "calm",
+    "grid": false,
+    "cuts": [
+     "glitch",
+     "flash",
+     "spin",
+     "zoomthrough"
+    ],
+    "cast_seed": "5db38566"
+   },
+   "yt_title": "SAP ABAP Interview: CLEAR vs REFRESH vs FREE",
+   "comment_keyword": "INTERVIEW",
+   "bonus_tease": "The bonus is the header line trap interviewers love to test.",
+   "bonus": "On a table with a header line, REFRESH itab empties the rows but CLEAR itab only clears the header line. That's why old code is full of REFRESH. New code: no header lines, just CLEAR or FREE.",
+   "slides": [
+    {
+     "kind": "scene",
+     "scene": "hook",
+     "voiceover": "Interviewer asks: clear, refresh, free. What's the difference?",
+     "spoken": "Interviewer asks: CLEAR, REFRESH, FREE. What's the difference?"
+    },
+    {
+     "kind": "scene",
+     "scene": "tease",
+     "voiceover": "The bonus is the header line trap interviewers love to test.",
+     "spoken": "The bonus is the header line trap interviewers love to test."
+    },
+    {
+     "kind": "scene",
+     "scene": "ask",
+     "voiceover": "Most freshers say: all three empty the table. Half true. Think of a hotel room. You can empty the room and keep the key, or check out and give the key back.",
+     "spoken": "Most freshers say: all three empty the table. Half true. Think of a hotel room. You can empty the room and keep the key, or check out and give the key back."
+    },
+    {
+     "kind": "scene",
+     "scene": "break",
+     "voiceover": "Old code often has a table with a header line. Inside a loop over plants, it says clear i tab. But that only wipes the header line. The rows stay, so plant two's report also shows plant one's rows.",
+     "spoken": "Old code often has a table with a header line. Inside a loop over plants, it says CLEAR itab. But that only wipes the header line. The rows stay, so plant 2's report also shows plant 1's rows."
+    },
+    {
+     "kind": "scene",
+     "scene": "term",
+     "voiceover": "Most freshers say: clear is broken. It isn't. An old table can hide a work area under its own name. That's called a header line. Clear i tab empties that line. Clear i tab with square brackets empties the rows.",
+     "spoken": "Most freshers say: CLEAR is broken. It isn't. An old table can hide a work area under its own name. That's called a header line. CLEAR itab empties that line. CLEAR itab with square brackets empties the rows."
+    },
+    {
+     "kind": "scene",
+     "scene": "fix",
+     "voiceover": "So, the three. Clear deletes all rows and keeps a small first block of memory, ready to refill. Refresh only deletes the rows, and it's obsolete now. Free deletes the rows and gives all the memory back. Use it when a big table is done for good.",
+     "spoken": "So, the three. CLEAR deletes all rows and keeps a small first block of memory, ready to refill. REFRESH only deletes the rows, and it's obsolete now. FREE deletes the rows and gives all the memory back. Use it when a big table is done for good."
+    },
+    {
+     "kind": "scene",
+     "scene": "bonus",
+     "voiceover": "Bonus: on a header line table, refresh i tab empties the rows, but clear i tab doesn't. That's why old code is full of refresh. New code: no header lines, just clear or free.",
+     "spoken": "Bonus: on a header line table, REFRESH itab empties the rows, but CLEAR itab doesn't. That's why old code is full of REFRESH. New code: no header lines, just CLEAR or FREE."
+    },
+    {
+     "kind": "scene",
+     "scene": "recap",
+     "voiceover": "Clear to reuse, free to give back. Comment interview, and I'll DM you twenty five free S four HANA interview questions. Question thirty eight of one hundred SAP interview questions. Follow so you don't miss number thirty nine.",
+     "spoken": "CLEAR to reuse, FREE to give back. Comment INTERVIEW, and I'll DM you 25 free S/4HANA interview questions. Question 38 of 100 SAP interview questions. Follow so you don't miss number 39."
+    }
+   ],
+   "caption": "SAP ABAP interview question: CLEAR vs REFRESH vs FREE. What's the difference?\n\nMost freshers say \"all three empty the table\". Half true. Think of a hotel room: empty the room and keep the key, or check out and give the key back.\n\n1. CLEAR itab: deletes all rows, keeps a small first block of memory (the initial memory), ready to refill\n2. REFRESH itab: deletes the rows. Obsolete statement, use CLEAR in new code\n3. FREE itab: deletes the rows and releases ALL the memory. Use it when a big table is done for good\n4. Header line trap: on an old table WITH HEADER LINE, CLEAR itab only wipes the header line (a work area with the same name). CLEAR itab[] empties the rows\n\nInterview bonus: on a header-line table REFRESH itab empties the rows but CLEAR itab doesn't. That's why old code is full of REFRESH. New code: no header lines, just CLEAR or FREE.\n\nComment INTERVIEW and I'll send you 25 free S/4HANA interview questions in your DMs.\n\nSend this to a friend with an SAP interview this week.\n\nQuestion 38 of 100 SAP interview questions. Follow so you don't miss number 39.\n\nMore free ABAP PDFs + my paid series: link in bio 📘",
+   "hashtags": [
+    "#sapabap",
+    "#sapinterview",
+    "#abapdeveloper",
+    "#s4hana",
+    "#sapdeveloper"
+   ],
+   "creative": {
+    "concept": "The hotel at midnight: an internal table is a hotel room and its rows are suitcases; CLEAR empties the room and you keep the key (a small first memory block), REFRESH is the old wing's word for the same clean-up, FREE is checking out and handing the key back; the header-line trap is a door card outside with the same room number that CLEAR wipes while the suitcases stay",
+    "metaphor": "the internal table is room 204, rows are suitcases, the header line is the door card with the same number, memory is the room key, the key rack shows the three statements, the old wing is legacy code with header lines",
+    "art": "a midnight-blue hotel corridor: maroon carpet with a gold chevron pattern, warm wall sconces, a navy reception board with split-flap-style rows, a wooden door 204 with a cream door card and a room full of coloured suitcases, a wooden key rack with three big key tags",
+    "palette": [
+     "#0A1230",
+     "#162251",
+     "#FFD23F",
+     "#F5F1E6",
+     "#5A1E2E",
+     "#6B4A35"
+    ],
+    "hook_type": "conflict: the plant 2 stock report full of plant 1 rows marked 'last run' in red, one big line 'CLEAR didn't clear it.' in a blinking room-light frame",
+    "first_frame": "the reception board 'STOCK REPORT · PLANT 2' with three red Pune rows, the camera already zooming in, one big centred line 'CLEAR didn't | clear it.' inside a blinking yellow dashed frame",
+    "asker": "an interviewer at the hotel reception desk asks the question; the candidate shrugs at first, then answers",
+    "breaks": [
+     "CLEAR itab inside a loop over plants only wipes the door card (header line): the suitcases stay and the elevator indicator counts rows 120 -> 240, plant 2 shows plant 1's rows",
+     "without the brackets (CLEAR itab = header line only, red) vs with them (CLEAR itab[] = all rows, green)"
+    ],
+    "camera": [
+     "zoom in on the reception board",
+     "slow hold",
+     "travel left to the reception desk",
+     "long travel right to room 204",
+     "hold on the door and the suitcases",
+     "rise and travel to the key rack",
+     "crane up to the old wing sign",
+     "pull back over the corridor"
+    ],
+    "camera_paths": [
+     {
+      "shot": "hook",
+      "move": "straight zoom in on the reception board",
+      "from": "board dolly -0.05",
+      "to": "board dolly -0.32",
+      "easing": "ease-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "tease",
+      "move": "tiny creep in",
+      "from": "board dolly -0.32",
+      "to": "board x+20 dolly -0.34",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "ask",
+      "move": "travel left along the corridor to the reception desk, zooming out a little",
+      "from": "board x0 y-300",
+      "to": "desk x-1500 y-140 dolly -0.16",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "break",
+      "move": "long travel right past the board to room 204",
+      "from": "desk x-1500",
+      "to": "room x+1500 y-200 dolly -0.22",
+      "easing": "ease-in-out",
+      "speed": "fast"
+     },
+     {
+      "shot": "term",
+      "move": "slow push toward the door card, then ease back",
+      "from": "room dolly -0.3",
+      "to": "room x-30 dolly -0.26",
+      "easing": "linear",
+      "speed": "slow"
+     },
+     {
+      "shot": "fix",
+      "move": "accelerating rise and travel right to the key rack",
+      "from": "room y-240",
+      "to": "key rack x+3000 y-560 dolly -0.3",
+      "easing": "ease-in",
+      "speed": "fast"
+     },
+     {
+      "shot": "bonus",
+      "move": "crane up from the key rack to the old wing sign",
+      "from": "key rack y-570",
+      "to": "old wing y-1150 dolly -0.36",
+      "easing": "ease-in-out",
+      "speed": "medium"
+     },
+     {
+      "shot": "recap",
+      "move": "wide pull-back over the whole corridor",
+      "from": "old wing dolly -0.38",
+      "to": "corridor x+800 dolly -1.3",
+      "easing": "ease-in-out",
+      "speed": "slow"
+     }
+    ],
+    "transitions": [
+     "no cuts: one hotel corridor, the camera travels reception board -> desk -> room 204 -> key rack -> old wing sign",
+     "the door card wipes clean while the suitcases stay in the room",
+     "the 'CLEAR is broken' card drops through a laundry-chute trapdoor and the header-line keycard slides in",
+     "the locked pill grows into the yellow interview bonus card"
+    ],
+    "typography": "split-flap style heavy sans in cream on navy blocks, yellow key words, code in mono on elevator cards, labels on hotel keycards with a magnetic stripe",
+    "animations": {
+     "headline_reveal": "split-flap board: each letter flips through random letters for a moment before it lands",
+     "wrong_answer": "the 'CLEAR is broken' card drops through a laundry-chute trapdoor whose two brass flaps swing open",
+     "object_entrance": "elevator doors slide apart to reveal each card",
+     "emphasis": "a blinking yellow dashed room-number light frame round the key item",
+     "labels": "hotel keycards with a navy magnetic stripe and a gold chip, sliding in from the right: plain meaning big, the term small in mono",
+     "numbers": "an elevator floor indicator counts rows 120 -> 240"
+    },
+    "scenes": [
+     "hook: plant 2 report with plant 1 rows, big line CLEAR didn't clear it.",
+     "tease: locked interview bonus pill",
+     "ask: interviewer asks; hotel room analogy, keep the key vs check out",
+     "break: CLEAR itab in a loop only wipes the header line, rows 120 -> 240",
+     "term: header line = a work area with the table's own name; CLEAR itab vs CLEAR itab[]",
+     "fix: CLEAR keeps a small first block, REFRESH obsolete, FREE gives all memory back",
+     "bonus: on a header-line table REFRESH empties rows, CLEAR doesn't; new code CLEAR or FREE",
+     "recap: CLEAR to reuse, FREE to give back; Comment INTERVIEW; link in bio; question 38 follow line"
+    ]
+   },
+   "quality": {
+    "beginner_can_follow": true,
+    "terms_explained": true,
+    "logical_order": true,
+    "example_accurate": true,
+    "visuals_teach": true,
+    "facts_correct": true,
+    "learns_something": true,
+    "notes": "fresher: the visible bug first (plant 2 shows plant 1 rows), then header line explained in plain words before the term, then the three statements with one hotel analogy / experienced: per the ABAP keyword documentation CLEAR itab deletes all rows and releases memory except the initial memory requirement, FREE itab also releases the initial memory, REFRESH itab is an obsolete statement that always addresses the table body, so on a WITH HEADER LINE table REFRESH itab = CLEAR itab[] while CLEAR itab clears only the header line"
+   }
+  }
+ ]
+}

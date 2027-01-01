@@ -1,0 +1,21 @@
+AMDP is always faster? No. AMDP vs CDS view in SAP ABAP
+
+Day 21 of CDS & RAP Mastery.
+
+A simple join of orders and customers written as an AMDP runs about as fast as the same CDS view: both run inside HANA. The AMDP just can't be reused by other apps and runs only on HANA. Like a restaurant: the menu dish (CDS) vs your own recipe card (AMDP), cooked in the same kitchen.
+
+1. AMDP = ABAP Managed Database Procedure: a method of an ABAP class (INTERFACES if_amdp_marker_hdb) written in SQLScript, BY DATABASE PROCEDURE FOR HDB LANGUAGE SQLSCRIPT USING <tables>
+2. CDS view: joins, filters, totals. Reusable, with annotations and access control (DCL)
+3. AMDP: many steps with in-between results, or HANA-only features like RANK
+
+Senior bonus: the order seniors follow is CDS view first, then ABAP SQL, AMDP last. And AMDP methods are edited only in Eclipse ADT, not in SE24.
+
+Comment CDS and I'll send you the free CDS View Mastery preview in your DMs.
+
+Send this to the friend who writes AMDP for everything.
+
+Day 22 tomorrow at 10 AM: top customers with AMDP and RANK. Follow so you don't miss it.
+
+All my free + paid ABAP PDFs: link in bio 📘
+
+#sapabap #cdsviews #s4hana #saphana #abapdeveloper
