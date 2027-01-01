@@ -81,3 +81,7 @@ Then: the lesser-known tool or trick, exactly where to click / what to type, wha
 
 ## Follow growth rules (27 Dec 2026)
 See NIGHTLY_RUN.md FOLLOW GROWTH: a numbered reason to follow at the end of every reel, a fast Part 2 at 21:15 after any reel with 10K+ views in the last 3 days, and 13:00 asked as an interview question.
+
+
+## Sunday product reel (1 Jan 2027)
+Every Sunday the 13:00 slot is the weekly product reel (NIGHTLY_RUN.md RESOURCE PROMOTION): SE11 -> CDS -> CDS & RAP guide, rotating by viral.promo_next. The scenario list pauses that day.
